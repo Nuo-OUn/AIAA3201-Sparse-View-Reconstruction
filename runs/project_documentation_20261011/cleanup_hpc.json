@@ -1,0 +1,286 @@
+{
+  "workspace": "/hpc2hdd/home/hyan904/project/Project_4",
+  "scope": "p4/scripts/tests source-backed pyc only",
+  "files": [
+    {
+      "path": "p4/__pycache__/evaluate.cpython-311.pyc",
+      "bytes": 38089,
+      "sha256": "773307667de2556f2dd388796e1927919ff9527653bebe207005a15c7de29b11",
+      "retained_source": "p4/evaluate.py",
+      "source_sha256": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df"
+    },
+    {
+      "path": "p4/__pycache__/common.cpython-311.pyc",
+      "bytes": 3347,
+      "sha256": "def39de8c727a2c7d0d8e8afd28b7398bbeac32db00f64340c6da63c2f5f1d53",
+      "retained_source": "p4/common.py",
+      "source_sha256": "c8c8de966c3acdcdb32656a7f385fdfa3e99821c45ec4934ab7acba56a172452"
+    },
+    {
+      "path": "p4/__pycache__/data.cpython-312.pyc",
+      "bytes": 37604,
+      "sha256": "c8abdf4e4ea867eab9a7fb18a9afec89ac3fcd8a0a00ad5e45e93df7a280e116",
+      "retained_source": "p4/data.py",
+      "source_sha256": "f042e23dc6c5adf5f7a52172ba9f88164092fba42439972471f492bf267a670d"
+    },
+    {
+      "path": "p4/__pycache__/train.cpython-311.pyc",
+      "bytes": 53558,
+      "sha256": "3a6d8a7faf0d238122fce9a00a17b884e9588b3979f7edcbb6fc886cb92f9e6e",
+      "retained_source": "p4/train.py",
+      "source_sha256": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160"
+    },
+    {
+      "path": "p4/__pycache__/report.cpython-311.pyc",
+      "bytes": 44152,
+      "sha256": "95ab897fe1de2e78faa54ce5049e2435c9f319ebb15691242e835e9a4b2d60bf",
+      "retained_source": "p4/report.py",
+      "source_sha256": "36e78d0678c01c09aac7ec932a76e1ea756589798edca392d39cec2c1f1645fb"
+    },
+    {
+      "path": "p4/__pycache__/common.cpython-312.pyc",
+      "bytes": 2898,
+      "sha256": "10e5df228bcb31db4197c29055b7e7c9b119f9789925cd0d9a28237d400073e5",
+      "retained_source": "p4/common.py",
+      "source_sha256": "c8c8de966c3acdcdb32656a7f385fdfa3e99821c45ec4934ab7acba56a172452"
+    },
+    {
+      "path": "p4/__pycache__/geometry.cpython-312.pyc",
+      "bytes": 37648,
+      "sha256": "eec2afdfcbc27915a845b7b1f65c1bb3c768d0b930d60e71c85bc6d81c0d8b2c",
+      "retained_source": "p4/geometry.py",
+      "source_sha256": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f"
+    },
+    {
+      "path": "p4/__pycache__/evaluate.cpython-312.pyc",
+      "bytes": 31482,
+      "sha256": "f432cf0bc3c0193475c2b8100f606cb686d3847cb1352be6bd857d70b40e5357",
+      "retained_source": "p4/evaluate.py",
+      "source_sha256": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df"
+    },
+    {
+      "path": "p4/__pycache__/__init__.cpython-311.pyc",
+      "bytes": 224,
+      "sha256": "d7c6e3942d390a15494be942ea0fbfeb094a204e5b6de072ded1e44f6e8f89cb",
+      "retained_source": "p4/__init__.py",
+      "source_sha256": "0437621499065f9feca915b85492de00106d9375da8aad7a178d92e5687b4a79"
+    },
+    {
+      "path": "p4/__pycache__/data.cpython-311.pyc",
+      "bytes": 43307,
+      "sha256": "dbd722a9b333a21796b34a5081a0a78310542fc48db928d2202da7771b96cfab",
+      "retained_source": "p4/data.py",
+      "source_sha256": "f042e23dc6c5adf5f7a52172ba9f88164092fba42439972471f492bf267a670d"
+    },
+    {
+      "path": "p4/__pycache__/verify_reference.cpython-312.pyc",
+      "bytes": 11786,
+      "sha256": "4e233c163c746209c461d872a7bd2bf5fa228fd63062df75125557e38dadeb8e",
+      "retained_source": "p4/verify_reference.py",
+      "source_sha256": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+    },
+    {
+      "path": "p4/__pycache__/__init__.cpython-312.pyc",
+      "bytes": 213,
+      "sha256": "62ed2dfeb26177addf449fd54383d3cd569660960823ce7d24547445c39641a5",
+      "retained_source": "p4/__init__.py",
+      "source_sha256": "0437621499065f9feca915b85492de00106d9375da8aad7a178d92e5687b4a79"
+    },
+    {
+      "path": "p4/__pycache__/train.cpython-312.pyc",
+      "bytes": 47760,
+      "sha256": "1472fbfd8b7762f3b7f96177237a0a1ef85ca25dee76eb809218f63733164984",
+      "retained_source": "p4/train.py",
+      "source_sha256": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160"
+    },
+    {
+      "path": "p4/__pycache__/geometry.cpython-311.pyc",
+      "bytes": 42465,
+      "sha256": "3f08c774c36cbf548feeb204a8db808b76b5f797afdef2e4e41ce96605bb66ca",
+      "retained_source": "p4/geometry.py",
+      "source_sha256": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f"
+    },
+    {
+      "path": "p4/__pycache__/initialize.cpython-311.pyc",
+      "bytes": 53244,
+      "sha256": "fba23c21de83fdada0fc57c49fe84958fd6b8c73e71ba398ba7424f94f67bc8e",
+      "retained_source": "p4/initialize.py",
+      "source_sha256": "047e2035677092a1a8949fc6d8dd4dbcbf99ee6fae69eb0e8d23c7a1080b6b30"
+    },
+    {
+      "path": "p4/__pycache__/verify_reference.cpython-311.pyc",
+      "bytes": 13998,
+      "sha256": "6094eee9cdaedc5edb66d8caf2fd0d5acf1d0ac0c1ee553dcd05d46f4af1ed29",
+      "retained_source": "p4/verify_reference.py",
+      "source_sha256": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+    },
+    {
+      "path": "p4/part2/__pycache__/assets.cpython-312.pyc",
+      "bytes": 13876,
+      "sha256": "79332adc101744a6f62cabe8b1b4a579b4994bbd4d4388a06769e1e5d06962ab",
+      "retained_source": "p4/part2/assets.py",
+      "source_sha256": "28e61b896e52896fe6fb9c35dce038eecb89fb2fcfff73a2c6b982697621bed0"
+    },
+    {
+      "path": "p4/part2/__pycache__/pipeline.cpython-311.pyc",
+      "bytes": 35301,
+      "sha256": "daa1be7b1386427dfd553ac69f8eb0112d13342c4f2e7c35a83c73e931a3a1da",
+      "retained_source": "p4/part2/pipeline.py",
+      "source_sha256": "25afda5fc2b1d618124c86879715f5aca5841fda6f365747a943c44fb6acc486"
+    },
+    {
+      "path": "p4/part2/__pycache__/compatibility.cpython-312.pyc",
+      "bytes": 3865,
+      "sha256": "16ca1d31f2f7341d7fd4e7f43c59e4b75e27c4fc8531154ceecf94ace978afbd",
+      "retained_source": "p4/part2/compatibility.py",
+      "source_sha256": "6f650e683e96220c7d103551fefdc410ba59f95685fe853b3498f60c2ed27388"
+    },
+    {
+      "path": "p4/part2/__pycache__/__init__.cpython-311.pyc",
+      "bytes": 650,
+      "sha256": "ec14749c9b2d2cdbf3519446bdf7a9283c787df2791b1b6569caad63479b0f49",
+      "retained_source": "p4/part2/__init__.py",
+      "source_sha256": "6280d4c654795303e6010506d91b1a0fbbdaceb05b4a6ac642e76de576ba1e47"
+    },
+    {
+      "path": "p4/part2/__pycache__/pipeline.cpython-312.pyc",
+      "bytes": 29753,
+      "sha256": "b5045b52a854a9d5185ea95489938c9e9cad385446fdd44628812ce3675f165f",
+      "retained_source": "p4/part2/pipeline.py",
+      "source_sha256": "25afda5fc2b1d618124c86879715f5aca5841fda6f365747a943c44fb6acc486"
+    },
+    {
+      "path": "p4/part2/__pycache__/__main__.cpython-312.pyc",
+      "bytes": 2611,
+      "sha256": "fa5baf1dbdc9d6aee065a52d1464c4d0eabd832b88cc84594fde017626298fed",
+      "retained_source": "p4/part2/__main__.py",
+      "source_sha256": "5d097dcc99ada9ad191abd76a4289eaab699251a987684d5667f7c8f072de766"
+    },
+    {
+      "path": "p4/part2/__pycache__/evaluation.cpython-312.pyc",
+      "bytes": 18711,
+      "sha256": "bd14ff7da2562b8aec62e2f38d5bd8c51c9832f5ce27a7873a53b930d97ddfa2",
+      "retained_source": "p4/part2/evaluation.py",
+      "source_sha256": "be8b9531881338307901a625ce09e878b4cb9b3d9f871fffd93f3a1cefa305ec"
+    },
+    {
+      "path": "p4/part2/__pycache__/__init__.cpython-312.pyc",
+      "bytes": 584,
+      "sha256": "08a6dac6d935010ba54c0071285ef7b5aa204e88cf0b04036eac0a6e4e9676d2",
+      "retained_source": "p4/part2/__init__.py",
+      "source_sha256": "6280d4c654795303e6010506d91b1a0fbbdaceb05b4a6ac642e76de576ba1e47"
+    },
+    {
+      "path": "p4/part3/__pycache__/plan.cpython-312.pyc",
+      "bytes": 6303,
+      "sha256": "21546ef182c12cdd00e08ede5ea8c1556b9d24ed231a3dce54b7bc9bff7fc184",
+      "retained_source": "p4/part3/plan.py",
+      "source_sha256": "36a50ed7e54068e67c3a545b7cb9add2b360281dd545098ad66a65f9b726f9a9"
+    },
+    {
+      "path": "p4/part3/__pycache__/views.cpython-312.pyc",
+      "bytes": 28539,
+      "sha256": "f790fa5e1bb0f6704ea4be1b76581b2f4761139766d791e20b9a0b2d713a8cd3",
+      "retained_source": "p4/part3/views.py",
+      "source_sha256": "dc54fcd86ec4c577f43b9a46a406c3fdd1ad6ec2ffed32697ae20cc6753ee8a4"
+    },
+    {
+      "path": "p4/part3/__pycache__/views.cpython-311.pyc",
+      "bytes": 32359,
+      "sha256": "b28e7196d8e1a06c78b3bace5265e06fb427c8e0e0ab48e532d7953caeec88b7",
+      "retained_source": "p4/part3/views.py",
+      "source_sha256": "dc54fcd86ec4c577f43b9a46a406c3fdd1ad6ec2ffed32697ae20cc6753ee8a4"
+    },
+    {
+      "path": "p4/part3/__pycache__/trainer.cpython-311.pyc",
+      "bytes": 30501,
+      "sha256": "a298d2746392e38b7abb0c2036885347f8c7952204c6b92113c71754085ea51e",
+      "retained_source": "p4/part3/trainer.py",
+      "source_sha256": "5bd7dbbd69ee4e166f8406eec0b178890b794fb8ec68fa5cecfad910f711be11"
+    },
+    {
+      "path": "p4/part3/__pycache__/trainer.cpython-312.pyc",
+      "bytes": 25203,
+      "sha256": "0d20871a6f18aec360c86dc2faa628c89cd03ec20368c74c060afce13f5efe30",
+      "retained_source": "p4/part3/trainer.py",
+      "source_sha256": "5bd7dbbd69ee4e166f8406eec0b178890b794fb8ec68fa5cecfad910f711be11"
+    },
+    {
+      "path": "p4/part3/__pycache__/__init__.cpython-311.pyc",
+      "bytes": 17041,
+      "sha256": "67998926d68fd567406ab23e79f2c6827605698a5bf7dd11b36f4a627f0cdf1a",
+      "retained_source": "p4/part3/__init__.py",
+      "source_sha256": "050cbe909a142373e0023f7059a45171d4a2cd1624a0460497c91f86d9530e71"
+    },
+    {
+      "path": "p4/part3/__pycache__/__main__.cpython-311.pyc",
+      "bytes": 6480,
+      "sha256": "d05b07f61806ea331d099c4378530b0c12e6823e2deee04580188dc6d2eef47d",
+      "retained_source": "p4/part3/__main__.py",
+      "source_sha256": "3fcdb696d51b4276ed2d7e381792b7278b2af15370bed79bf94567db388cc8b6"
+    },
+    {
+      "path": "p4/part3/__pycache__/__main__.cpython-312.pyc",
+      "bytes": 5577,
+      "sha256": "877dcdaa19fa754bf567c503b17125fc4c3e3d8f7370198849bc146e63bc822c",
+      "retained_source": "p4/part3/__main__.py",
+      "source_sha256": "3fcdb696d51b4276ed2d7e381792b7278b2af15370bed79bf94567db388cc8b6"
+    },
+    {
+      "path": "p4/part3/__pycache__/__init__.cpython-312.pyc",
+      "bytes": 15167,
+      "sha256": "e8e6ac5f2b764e46908f020b0cc049b5756932d8f5582be418409f74e9d1c830",
+      "retained_source": "p4/part3/__init__.py",
+      "source_sha256": "050cbe909a142373e0023f7059a45171d4a2cd1624a0460497c91f86d9530e71"
+    },
+    {
+      "path": "scripts/__pycache__/submit_job.cpython-311.pyc",
+      "bytes": 40514,
+      "sha256": "b2c475391750b81641f419760918160462a000f2198e65d327ebcc88f04d2964",
+      "retained_source": "scripts/submit_job.py",
+      "source_sha256": "a0fd7ab0d376d042c609070713d0673d7728ddbd63840e379674b0235f89bb48"
+    },
+    {
+      "path": "scripts/__pycache__/submit_job.cpython-38.pyc",
+      "bytes": 19935,
+      "sha256": "b533b0cea31eb6ab3e0e839eb92608ff48e4725c68f54304ab798ad914cde3d6",
+      "retained_source": "scripts/submit_job.py",
+      "source_sha256": "a0fd7ab0d376d042c609070713d0673d7728ddbd63840e379674b0235f89bb48"
+    },
+    {
+      "path": "scripts/baseline_foundation_20261007/__pycache__/gs_validate.cpython-38.pyc",
+      "bytes": 24552,
+      "sha256": "d4f37e34f720881e4bfb198a4aa593600f0251ae1c6424438c930d019790b479",
+      "retained_source": "scripts/baseline_foundation_20261007/gs_validate.py",
+      "source_sha256": "e2b90728e531e69248b2694752640f2e1c0d5d40893aac6f09d9752a28bb504a"
+    },
+    {
+      "path": "scripts/baseline_foundation_20261007/__pycache__/gs_room_followthrough_20261009.cpython-38.pyc",
+      "bytes": 19387,
+      "sha256": "f2e2423cace552d446e209da1e74c48260e0934689d3b12e2817388f4b5b1e3c",
+      "retained_source": "scripts/baseline_foundation_20261007/gs_room_followthrough_20261009.py",
+      "source_sha256": "510c0c2455aaf7b969f6ea9bb5164c46dab711f5c4170586709845d190e63201"
+    }
+  ],
+  "bytes": 838684,
+  "count": 37,
+  "removed_empty_directories": [
+    "p4/__pycache__",
+    "p4/part2/__pycache__",
+    "p4/part3/__pycache__",
+    "scripts/__pycache__",
+    "scripts/baseline_foundation_20261007/__pycache__"
+  ],
+  "deleted": true,
+  "preserved": [
+    "all source",
+    "configs",
+    "data",
+    "weights",
+    "logs",
+    "runs",
+    "envs",
+    "vendor",
+    ".cache"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "original_descriptor": "qss_features.build",
+  "source": {
+    "path": "/workspace/owner_a/code/ConsistencyGS-medium32-releases/9e0b84b84767df7945740c6926a2b2ae0eea7de8/qss_features.py",
+    "bytes": 6234,
+    "sha256": "39be036d9db90e82ddb0bec0e58bdef92378bc9934646d87cfd0c12ec68542ce"
+  },
+  "frames": 49,
+  "generation_resolution": [
+    480,
+    720
+  ],
+  "dino_resize": [
+    336,
+    504
+  ],
+  "dino_normalization": "ImageNet",
+  "feature_width": 3848,
+  "training_candidate_representation": "original inference uint8 / 255",
+  "reference_candidate_representation": "original three-mode RGB float32",
+  "pixels_modified": false,
+  "GT_in_inference": false
+}

@@ -1,0 +1,35 @@
+{
+  "action": "Waymo-405841/C2/R2/render",
+  "argv": [
+    "bash",
+    "scripts/part3_python.sh",
+    "render",
+    "--dataset",
+    "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/_dataset",
+    "--parent",
+    "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R1/checkpoints/latest.pth",
+    "--output",
+    "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/rendering",
+    "--branch",
+    "C2",
+    "--round",
+    "2",
+    "--config",
+    "configs/part3.json",
+    "--seed",
+    "2026",
+    "--max-seconds",
+    "419"
+  ],
+  "started_at": "2026-10-08T02:25:16.536271+00:00",
+  "job_id": "12942555",
+  "state": "COMPLETE",
+  "exit_code": 0,
+  "seconds": 6.577967122022528,
+  "outputs": [
+    {
+      "path": "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/rendering/rendered.json",
+      "sha256": "378743dd43e5b86c0015bd39ecf5f29f12e9aa63d09d7c4ee634690474157d2e"
+    }
+  ]
+}

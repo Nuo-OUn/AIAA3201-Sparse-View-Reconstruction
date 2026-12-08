@@ -1,0 +1,27 @@
+{
+  "status": "AUTHOR_EVALUATION_PROTOCOL_RESOLVED",
+  "source_comment": "https://github.com/facebookresearch/vggt-omega/issues/63#issuecomment-5786529814",
+  "author": "jytime",
+  "author_association": "CONTRIBUTOR",
+  "author_statement": "Earlier evaluator incorrectly used max_size416; the fix uses max_size512. Reproduction checkpoint was trained with weaker augmentation and can degrade under unusual input resolution.",
+  "fixed_commit": "48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6",
+  "actual_project_validation_commit": "48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6",
+  "already_executed_corrected_native_entry": true,
+  "primary_result": "official_omega_sintel_native_v2/full/summary.json",
+  "documented416_contrast_interpretation": "Inference README example is not the author corrected benchmark setting; preserve contrast, do not choose configuration by observed test score.",
+  "official_protocol_check": "PASS",
+  "paper_numeric_equivalence": "UNVERIFIED",
+  "remaining_numeric_deltas": {
+    "AUC3_percentage_points": -0.5,
+    "AUC30_percentage_points": -1.937037037037058,
+    "AbsRel": -0.00253658768782114,
+    "delta125_percentage_points": 0.4032363760351245
+  },
+  "no_new_threshold_after_results": true,
+  "new_GPU_seconds": 0,
+  "sources": {
+    "primary_sources\\omega_eval_fix_commit.json": "15f2bdade9aa8a2f682e97107dad4a0b5f9daa3f4d379c4278366a740c80739c",
+    "primary_sources\\omega_issue_63_comments.json": "2c48dba29e3a6cd092447313714558492efea6a3fc006b3064bd133505cb3deb"
+  },
+  "supersedes_only": "Prior claim that the benchmark resize policy could not be bound to author instructions; does not supersede raw measurements or establish exact paper agreement."
+}

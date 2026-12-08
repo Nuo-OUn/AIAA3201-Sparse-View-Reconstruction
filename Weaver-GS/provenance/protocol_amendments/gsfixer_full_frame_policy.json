@@ -1,0 +1,57 @@
+{
+  "status": "AUTHORIZED",
+  "policy": "GSFIXER_FULL_FRAME_RESIZE",
+  "user_instruction": "和GSFixer原论文一样的处理就行",
+  "official_git_commit": "19e0216934b60cb167a3ddb3c16ba1b95fe68ff4",
+  "official_sources": [
+    {
+      "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/followup_after56/gsfixer_official/base.py",
+      "bytes": 8095,
+      "sha256": "e05372d274e65a39e88bd8c91c13230b115af8499bc536d05d0f57df9476acff"
+    },
+    {
+      "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/followup_after56/gsfixer_official/sparse.py",
+      "bytes": 11255,
+      "sha256": "68d2679bc20597da137036b1acbeebafabae970eff733d935ad9c475fc2ddcd4"
+    },
+    {
+      "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/followup_after56/gsfixer_official/train_mipnerf360_sparse_view_recon_all_scene.py",
+      "bytes": 2920,
+      "sha256": "89cf5e058beb286e5796f4780e11b3de715a855e2351d0d616c6d184d7709748"
+    }
+  ],
+  "review": {
+    "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/followup_after56/gsfixer_full_frame_review.json",
+    "bytes": 27111,
+    "sha256": "928dee762367cebbc1013203cae5ad4b557999f509d0ab17bd74b6e09080a83a"
+  },
+  "scenes": [
+    "nerfbusters/aloe",
+    "nerfbusters/art",
+    "nerfbusters/car",
+    "nerfbusters/century",
+    "nerfbusters/flowers",
+    "nerfbusters/garbage",
+    "nerfbusters/picnic",
+    "nerfbusters/pikachu",
+    "nerfbusters/pipe",
+    "nerfbusters/plant",
+    "nerfbusters/roses",
+    "nerfbusters/table"
+  ],
+  "rotation_degrees": 0,
+  "aspect_crop": false,
+  "interpolation": "bilinear",
+  "target_grid": [
+    720,
+    480
+  ],
+  "source_minimum_edge": 480,
+  "undistortion_and_geometry_thresholds_unchanged": true,
+  "base_preparation_source": {
+    "path": "/workspace/owner_a/code/ConsistencyGS-medium32-releases/5d8aa2d2f01c399f4aec621f54a68b94c1d61fc5/scale399_preparation.py",
+    "bytes": 46625,
+    "sha256": "60c3843e146d7d415eb3492db56351fb5fa5b9cd4468b0790a029c886479f1b4"
+  },
+  "disclosure": "GSFixer preserves direction and resizes the full render to its diffusion grid. NeRFBusters is a new OOD dataset here; the campaign applies this full-frame mapping consistently to canonical RGB, GT and intrinsics at 720x480. This is not an original-paper NeRFBusters protocol or native-resolution evaluation."
+}

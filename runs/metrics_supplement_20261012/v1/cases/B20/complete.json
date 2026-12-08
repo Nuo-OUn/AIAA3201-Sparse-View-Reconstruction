@@ -1,0 +1,48 @@
+{
+  "status": "complete",
+  "id": "B20",
+  "scene": "DL3DV-2",
+  "label": "C1@13000",
+  "model_hashes": {
+    "point_cloud.ply": "dff4952ce4fb645ee81a44313da6145d423ae88981b1798606d4a54b814ea3cc"
+  },
+  "selection_unchanged": true,
+  "train_registered": {
+    "frames": 11,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 41.468627904625784,
+    "psnr_infinite": false,
+    "ssim": 0.9933663281527433,
+    "lpips_alex": 0.0037987318778918548
+  },
+  "train_input_reference": {
+    "frames": 11,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 25.635159707408558,
+    "psnr_infinite": false,
+    "ssim": 0.8395897041667592,
+    "lpips_alex": 0.031096288257024506
+  },
+  "registered_frames": 11,
+  "attempted_training_frames": 11,
+  "coverage": 1.0,
+  "validation": {
+    "status": "RENDERED_AWAITING_CANONICAL_PUBLICATION",
+    "source": "/hpc2hdd/home/hyan904/project/Project_4/runs/metrics_supplement_20261012/v1/cases/B20/validation_raw"
+  },
+  "historical_loss": {
+    "status": "ALREADY_RECORDED",
+    "final_loss": {
+      "status": "AVAILABLE",
+      "kind": "raw_single_sampled_real_view_and_optional_pseudo_view_before_update_not_EMA",
+      "iteration": 13000,
+      "real_loss": 0.004713531583547592,
+      "pseudo_loss": 0.0375157967209816,
+      "pseudo_coefficient": 0.3,
+      "total_loss_reconstructed_from_logged_terms": 0.01596827059984207,
+      "not_full_train_set_metric": true,
+      "source": "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/training_trace.json"
+    }
+  },
+  "elapsed_seconds": 8.316334432922304
+}

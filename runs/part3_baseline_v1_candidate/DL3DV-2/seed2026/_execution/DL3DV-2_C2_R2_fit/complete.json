@@ -1,0 +1,39 @@
+{
+  "action": "DL3DV-2/C2/R2/fit",
+  "argv": [
+    "bash",
+    "scripts/part3_python.sh",
+    "train",
+    "--dataset",
+    "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/_dataset",
+    "--parent",
+    "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R1/checkpoints/latest.pth",
+    "--origin",
+    "runs/part3/DL3DV-2/seed2026/R0/checkpoints/latest.pth",
+    "--output",
+    "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2",
+    "--branch",
+    "C2",
+    "--round",
+    "2",
+    "--config",
+    "configs/part3.json",
+    "--seed",
+    "2026",
+    "--max-seconds",
+    "488",
+    "--generated",
+    "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/generation"
+  ],
+  "started_at": "2026-10-08T02:25:53.442725+00:00",
+  "job_id": "12942565",
+  "state": "COMPLETE",
+  "exit_code": 0,
+  "seconds": 58.191402547003236,
+  "outputs": [
+    {
+      "path": "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/training_status.json",
+      "sha256": "2d77c0fbff5e6a79c33629ca126c64050f658320056991ca3e93db63cbcd3e21"
+    }
+  ]
+}

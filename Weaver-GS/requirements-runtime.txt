@@ -1,0 +1,18 @@
+# Reference runtime: Linux, Python 3.11, CUDA 12.4; see complete observed lock.
+torch==2.6.0
+torchvision==0.21.0
+diffusers==0.32.1
+transformers==4.51.3
+numpy==1.26.4
+Pillow==11.1.0
+accelerate
+einops
+omegaconf
+opencv-python
+plyfile
+scipy
+tqdm
+safetensors
+huggingface-hub
+lpips
+# Native extensions must be built from code/native_project/vendor sources.

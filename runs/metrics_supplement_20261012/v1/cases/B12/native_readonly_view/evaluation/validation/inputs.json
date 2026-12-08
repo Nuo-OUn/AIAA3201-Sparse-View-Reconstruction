@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "plan_hash": "25cb4cc4649c992adadc31ea6cf2a4bb6be7a6df795d576d20b907a8ca4c1506",
+  "native_model_sha256": {
+    "hierarchy.ply": "d07cc7192f654cd8c3a36095fa98e5133286df4ec73baba3085b544306174535",
+    "metadata.json": "a0bf12864eaf21ea283eaf442117c5741fa8acd2a7a55a33f6364d99bc57cc2a",
+    "sparse/0/cameras.bin": "54f6ee251b3a762bfd1182ec35d462382a5565aaed7c049de2c2ac08fe057dc5",
+    "sparse/0/images.bin": "343fe67d97ec66d5ed31e50b2635f337175edb1481e00eb2f259f2242be0756d"
+  },
+  "part2_protocol_hash": "b541ec2f4aef895c2b22a0639be4c9c8a17c47ff93f1abb4377afcfbe7b6f929",
+  "renderer": "native_i3dgs_hierarchy_full_K_v1",
+  "diagnostic": false,
+  "config_sha256": "595dae04efb41298289a0d032d30284d28d5f7c73456ff566ba8a2108e206db1",
+  "evaluation_config": {
+    "alignment": "single_training_only_sim3",
+    "target_projection": "full_fx_fy_cx_cy",
+    "render_tau": 1.0,
+    "shared_sparse_pose_comparison": true,
+    "lpips_network": "alex",
+    "reference_convention_must_be_verified": true
+  },
+  "implementation_sha256": {
+    "p4/part2/evaluation.py": "be8b9531881338307901a625ce09e878b4cb9b3d9f871fffd93f3a1cefa305ec",
+    "p4/part2/pipeline.py": "25afda5fc2b1d618124c86879715f5aca5841fda6f365747a943c44fb6acc486",
+    "p4/part2/assets.py": "28e61b896e52896fe6fb9c35dce038eecb89fb2fcfff73a2c6b982697621bed0",
+    "p4/part2/compatibility.py": "6f650e683e96220c7d103551fefdc410ba59f95685fe853b3498f60c2ed27388",
+    "scripts/part2_native.py": "0c6277c763d087fa5987bc61dbf1cc3d6e7a6d9ba0ec9266b3ee9756c9d3e086",
+    "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+    "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+    "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+    "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+  }
+}

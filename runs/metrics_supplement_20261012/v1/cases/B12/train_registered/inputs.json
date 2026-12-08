@@ -1,0 +1,16 @@
+{
+  "plan_sha256": "e9d76760523ffde79436b633852a47f52c5f6df42ba69a1ec19a9200b89c5f2e",
+  "model_hashes": {
+    "hierarchy.ply": "d07cc7192f654cd8c3a36095fa98e5133286df4ec73baba3085b544306174535",
+    "metadata.json": "a0bf12864eaf21ea283eaf442117c5741fa8acd2a7a55a33f6364d99bc57cc2a",
+    "sparse/0/cameras.bin": "54f6ee251b3a762bfd1182ec35d462382a5565aaed7c049de2c2ac08fe057dc5",
+    "sparse/0/images.bin": "343fe67d97ec66d5ed31e50b2635f337175edb1481e00eb2f259f2242be0756d"
+  },
+  "script_sha256": "d8b2d3787bfa42592e8365139f79c7fa89be8b804dd8a739bf3f6995ec8318f3",
+  "dataset_fingerprint": "e334876d2598ca3deee8aa87813fe88938180cf1721ff6b7e5af10a1c2808572",
+  "scene": "DL3DV-2",
+  "case": "B12",
+  "metric_protocol": "Unchanged pinned project renderers: float RGB PSNR, 3DGS SSIM, LPIPS-Alex v0.1",
+  "targets_sha256": "bd5d4f03835da7378b76150f48e3428189beae6a630c5cc5fd0547ec49eaa298",
+  "scope": "registered_estimated_cameras"
+}

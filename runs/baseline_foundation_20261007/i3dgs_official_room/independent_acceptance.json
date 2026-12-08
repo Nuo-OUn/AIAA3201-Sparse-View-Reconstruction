@@ -1,0 +1,820 @@
+{
+  "status": "PASS",
+  "scope": "One pinned native room run, file/protocol/computation coverage; not paper quality equivalence or all configurations",
+  "gates": {
+    "native_complete": true,
+    "input_names_order_split": true,
+    "no_test_gaussian_update": true,
+    "test_outputs_exact": true,
+    "decoded_rgb_dimensions": true,
+    "finite_csv": true,
+    "exposure_from_train_neighbors": true
+  },
+  "quality_reproduction": "UNVERIFIED",
+  "native_csv_metrics": {
+    "PSNR": 28.2939,
+    "SSIM": 0.8767,
+    "LPIPS_VGG_raw01": 0.2363
+  },
+  "missing_test_images": [],
+  "unexpected_test_images": [],
+  "metadata_metrics": {
+    "num keyframes": 291,
+    "time": 213.0103689560201,
+    "PSNR": 28.34335290468656,
+    "SSIM": 0.8830412076069758,
+    "LPIPS": 0.24814420709243187,
+    "R\u00b0": 0.7129975777638131,
+    "t": 3.9538610726594925
+  },
+  "decoded_images": [
+    {
+      "name": "DSCF4667.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "ed657575ad82a5ed2109d92f9c2674b85941d844bae8a3457acf09d1c9141bf7"
+    },
+    {
+      "name": "DSCF4675.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "29ba53c7926592e0dbd4a53193a0e6a2440199239d5349cbabe9f0726a42f206"
+    },
+    {
+      "name": "DSCF4683.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "0c9b1c3ee4334b6ea39bd286346ab823a441236076050666ff71c44ae91ebd21"
+    },
+    {
+      "name": "DSCF4691.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "21cbeefadf81b854475d2125caf108bba92b14dabe94bf3481a32a2a91ccae4b"
+    },
+    {
+      "name": "DSCF4699.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "5220a65e379f4e958526f4fa3c8e68eef0087d650ca3700c7aed41c09a086de0"
+    },
+    {
+      "name": "DSCF4707.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "f002a8d43faace414c477879d416bf9637d80f7805fa91eeb9e5c04d319515de"
+    },
+    {
+      "name": "DSCF4715.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "01951fc881526e96155c1105c63396c9ad13610eb7e94fe650b1d4092c8b6437"
+    },
+    {
+      "name": "DSCF4723.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "2ae9fd8737547b44c20b871745a1ead83ae0bbeb9ea72f19608aa889c89b1f29"
+    },
+    {
+      "name": "DSCF4731.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "a00e07428eb848c21749cb3a9e05148a5e65bca48f39d28a8b69cd4522aa7abc"
+    },
+    {
+      "name": "DSCF4739.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "12723450294c17efbec3756fed1118dae3a18cc5fe0deb8026476d9ff3365fc7"
+    },
+    {
+      "name": "DSCF4747.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "63146a89d32bad70ebfeabbe9e50cab1f33fa3444c9d0ab1841ec10f07a34ff9"
+    },
+    {
+      "name": "DSCF4755.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "fb3a9310a7335c3796de6a194ac50c3d37e72e16f647317767dee2897c3f4d8b"
+    },
+    {
+      "name": "DSCF4763.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "99cc6411ead684008ffe7f9c7b51be02210160087227d8f0d69e91ca2e43f73f"
+    },
+    {
+      "name": "DSCF4771.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "a556b6ea0a968443af4ea531ac3d7db130a639c7091b351da9db8f2667e97a24"
+    },
+    {
+      "name": "DSCF4779.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "d2d38deb800a914e4bd5200275d6516252b5ab6b017a654d8f82f6ba839d4db8"
+    },
+    {
+      "name": "DSCF4787.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "8120a5e2bbfcb5d2a622433f7ad94e9bf91969db0a719457c20f5b2c01de3af2"
+    },
+    {
+      "name": "DSCF4795.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "ad52483421a394142b0f6feddb24c97967eb28e838521a50946c3441ecdde2d4"
+    },
+    {
+      "name": "DSCF4803.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "30ee4f51fafef851b4351f728acfcaa69ffd5c641a526c26d408499d5f87a4de"
+    },
+    {
+      "name": "DSCF4811.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "eb4b9a5859fdbc0882e4f900fefd0da884e5bfd18ccedcfb04a31ff0d5e7aedb"
+    },
+    {
+      "name": "DSCF4819.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "cf2f8037c877f22480cdac4c8e90198ecf7b7ddc59a9a08226719244a2b64cf8"
+    },
+    {
+      "name": "DSCF4827.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "c18beb0ef97d2714a8deb10e6a80187e090b07809f801769604285d4a1d2b24e"
+    },
+    {
+      "name": "DSCF4835.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "ca3bebf7e82aea0575080f9bffe2e0110f29b9649808d3c7c40fb093b78d607f"
+    },
+    {
+      "name": "DSCF4843.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "1b38c92035708f13ef9ca4a0319805e5d1da70b12d4c2274d7b93591f69c9fa4"
+    },
+    {
+      "name": "DSCF4851.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "682e0d8fcb5f238c4b8b28bdee7c51b5bfe1e60300d271bd6b2f31eaba059be2"
+    },
+    {
+      "name": "DSCF4859.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "4f472f5745d4167ab7a1c5fc59655209651a1aab49c0fc81c9f40ba9356f479d"
+    },
+    {
+      "name": "DSCF4867.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "27cf627bb84ec5fd2fe99aaf190124804741fbad46ce983874ab66d80965ec7b"
+    },
+    {
+      "name": "DSCF4875.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "6a84f334380718cc5327f4d3a7e3ab3a1f91153cc9de4455d104582fca7ee063"
+    },
+    {
+      "name": "DSCF4883.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "8a14d3e02713d18dffa85da9dbc6440879213e05ac2d64bc60bf512dc29cd46a"
+    },
+    {
+      "name": "DSCF4891.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "1014f1f144dcd1903c42bac0fb58a3ae5e08b8976997f69d6d98dfa4a6867ba0"
+    },
+    {
+      "name": "DSCF4899.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "5c01f6485413a6e079c0836b3b8d3e5b3cc0082d8b7883edeb84176563fe102a"
+    },
+    {
+      "name": "DSCF4907.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "6ab15d7995244f974ab0b7f141f8039185537262a28b877904cbd28a61e6d519"
+    },
+    {
+      "name": "DSCF4915.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "cf61ad9e87fb9d85ff0e7de8d71a99aa165f5a4c9a32b8783d64261d1646dc64"
+    },
+    {
+      "name": "DSCF4923.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "448d0e0de1445fb0eb33897f8920959da8549d2be5eed70f4d99684623c825ea"
+    },
+    {
+      "name": "DSCF4931.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "7c2a5ba045a5a4e7c4ef7e4a2c40cf05ef72008fd4999c632a1e302336c4bb3e"
+    },
+    {
+      "name": "DSCF4939.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "bd343a5de14164567a3cfc2da1b0d39873dd62a31c4ebc942ca569ce2fee021d"
+    },
+    {
+      "name": "DSCF4947.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "7e10ba45c5aca640be842c587557404e74a5187872d51bbc2ceb09945dad8842"
+    },
+    {
+      "name": "DSCF4955.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "e0176f8bcce0f16e276424ce0ae6edc69773f1382ff4f5cad68c2a51d2fdd2a8"
+    },
+    {
+      "name": "DSCF4963.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "7223518431a3b97a3a349fe80f2379fbd1a55aa1b57b5b3009311d660902315f"
+    },
+    {
+      "name": "DSCF4971.JPG",
+      "format": "JPEG",
+      "size": [
+        1557,
+        1038
+      ],
+      "mode": "RGB",
+      "sha256": "239c3500be4aaed0158b94e1995f1f945540c0c5b0907682f89909a91a79b4ee"
+    }
+  ],
+  "exposure_checks": [
+    {
+      "name": "DSCF4667.JPG",
+      "neighbors": [
+        "DSCF4669.JPG"
+      ],
+      "max_abs_difference": 0.0,
+      "arithmetic_bound": 4.76837158203125e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4675.JPG",
+      "neighbors": [
+        "DSCF4674.JPG",
+        "DSCF4677.JPG"
+      ],
+      "max_abs_difference": 2.9802322387695312e-08,
+      "arithmetic_bound": 4.828907549381256e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4683.JPG",
+      "neighbors": [
+        "DSCF4682.JPG",
+        "DSCF4686.JPG"
+      ],
+      "max_abs_difference": 2.9802322387695312e-08,
+      "arithmetic_bound": 4.789063154930773e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4811.JPG",
+      "neighbors": [
+        "DSCF4810.JPG",
+        "DSCF4812.JPG"
+      ],
+      "max_abs_difference": 9.313225746154785e-10,
+      "arithmetic_bound": 4.823267545361887e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4819.JPG",
+      "neighbors": [
+        "DSCF4818.JPG",
+        "DSCF4820.JPG"
+      ],
+      "max_abs_difference": 2.9802322387695312e-08,
+      "arithmetic_bound": 4.76837158203125e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4827.JPG",
+      "neighbors": [
+        "DSCF4826.JPG",
+        "DSCF4828.JPG"
+      ],
+      "max_abs_difference": 9.313225746154785e-10,
+      "arithmetic_bound": 4.90162221922219e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4835.JPG",
+      "neighbors": [
+        "DSCF4834.JPG",
+        "DSCF4837.JPG"
+      ],
+      "max_abs_difference": 2.3283064365386963e-10,
+      "arithmetic_bound": 4.776154014507483e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4843.JPG",
+      "neighbors": [
+        "DSCF4842.JPG",
+        "DSCF4844.JPG"
+      ],
+      "max_abs_difference": 2.9802322387695312e-08,
+      "arithmetic_bound": 4.76837158203125e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4851.JPG",
+      "neighbors": [
+        "DSCF4850.JPG",
+        "DSCF4852.JPG"
+      ],
+      "max_abs_difference": 2.9802322387695312e-08,
+      "arithmetic_bound": 4.769145078853398e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4859.JPG",
+      "neighbors": [
+        "DSCF4858.JPG",
+        "DSCF4860.JPG"
+      ],
+      "max_abs_difference": 5.960464477539063e-08,
+      "arithmetic_bound": 4.80532008850787e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4867.JPG",
+      "neighbors": [
+        "DSCF4866.JPG",
+        "DSCF4868.JPG"
+      ],
+      "max_abs_difference": 2.9802322387695312e-08,
+      "arithmetic_bound": 4.76837158203125e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4875.JPG",
+      "neighbors": [
+        "DSCF4874.JPG",
+        "DSCF4876.JPG"
+      ],
+      "max_abs_difference": 4.656612873077393e-10,
+      "arithmetic_bound": 4.776336481882026e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4883.JPG",
+      "neighbors": [
+        "DSCF4881.JPG",
+        "DSCF4884.JPG"
+      ],
+      "max_abs_difference": 2.9802322387695312e-08,
+      "arithmetic_bound": 4.76837158203125e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4891.JPG",
+      "neighbors": [
+        "DSCF4890.JPG",
+        "DSCF4892.JPG"
+      ],
+      "max_abs_difference": 2.9802322387695312e-08,
+      "arithmetic_bound": 4.76837158203125e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4899.JPG",
+      "neighbors": [
+        "DSCF4898.JPG",
+        "DSCF4900.JPG"
+      ],
+      "max_abs_difference": 2.9802322387695312e-08,
+      "arithmetic_bound": 4.76837158203125e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4907.JPG",
+      "neighbors": [
+        "DSCF4906.JPG",
+        "DSCF4908.JPG"
+      ],
+      "max_abs_difference": 2.9802322387695312e-08,
+      "arithmetic_bound": 4.76837158203125e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4923.JPG",
+      "neighbors": [
+        "DSCF4914.JPG",
+        "DSCF4922.JPG"
+      ],
+      "max_abs_difference": 2.3283064365386963e-10,
+      "arithmetic_bound": 4.76837158203125e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4931.JPG",
+      "neighbors": [
+        "DSCF4798.JPG",
+        "DSCF4775.JPG"
+      ],
+      "max_abs_difference": 2.9802322387695312e-08,
+      "arithmetic_bound": 4.786053153793546e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4771.JPG",
+      "neighbors": [
+        "DSCF4936.JPG",
+        "DSCF4937.JPG"
+      ],
+      "max_abs_difference": 5.960464477539063e-08,
+      "arithmetic_bound": 4.786874399087537e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4939.JPG",
+      "neighbors": [
+        "DSCF4796.JPG",
+        "DSCF4940.JPG"
+      ],
+      "max_abs_difference": 5.960464477539063e-08,
+      "arithmetic_bound": 4.798066299827042e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4779.JPG",
+      "neighbors": [
+        "DSCF4941.JPG",
+        "DSCF4942.JPG"
+      ],
+      "max_abs_difference": 5.960464477539063e-08,
+      "arithmetic_bound": 4.814172598344157e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4947.JPG",
+      "neighbors": [
+        "DSCF4760.JPG",
+        "DSCF4950.JPG"
+      ],
+      "max_abs_difference": 2.9802322387695312e-08,
+      "arithmetic_bound": 4.76837158203125e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4795.JPG",
+      "neighbors": [
+        "DSCF4950.JPG",
+        "DSCF4951.JPG"
+      ],
+      "max_abs_difference": 2.9802322387695312e-08,
+      "arithmetic_bound": 4.76837158203125e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4955.JPG",
+      "neighbors": [
+        "DSCF4954.JPG",
+        "DSCF4956.JPG"
+      ],
+      "max_abs_difference": 5.960464477539063e-08,
+      "arithmetic_bound": 4.798749273504654e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4803.JPG",
+      "neighbors": [
+        "DSCF4954.JPG",
+        "DSCF4956.JPG"
+      ],
+      "max_abs_difference": 5.960464477539063e-08,
+      "arithmetic_bound": 4.798749273504654e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4739.JPG",
+      "neighbors": [
+        "DSCF4961.JPG",
+        "DSCF4962.JPG"
+      ],
+      "max_abs_difference": 5.960464477539063e-08,
+      "arithmetic_bound": 4.775920103838871e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4963.JPG",
+      "neighbors": [
+        "DSCF4733.JPG",
+        "DSCF4740.JPG"
+      ],
+      "max_abs_difference": 5.960464477539063e-08,
+      "arithmetic_bound": 4.790424270595395e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4731.JPG",
+      "neighbors": [
+        "DSCF4966.JPG",
+        "DSCF4967.JPG"
+      ],
+      "max_abs_difference": 5.960464477539063e-08,
+      "arithmetic_bound": 4.777547530920856e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4971.JPG",
+      "neighbors": [
+        "DSCF4727.JPG",
+        "DSCF4726.JPG"
+      ],
+      "max_abs_difference": 5.960464477539063e-08,
+      "arithmetic_bound": 4.780173696872225e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4723.JPG",
+      "neighbors": [
+        "DSCF4700.JPG",
+        "DSCF4722.JPG"
+      ],
+      "max_abs_difference": 5.960464477539063e-08,
+      "arithmetic_bound": 4.831302362617862e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4699.JPG",
+      "neighbors": [
+        "DSCF4721.JPG",
+        "DSCF4705.JPG"
+      ],
+      "max_abs_difference": 4.656612873077393e-10,
+      "arithmetic_bound": 4.810474933947262e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4707.JPG",
+      "neighbors": [
+        "DSCF4706.JPG",
+        "DSCF4697.JPG"
+      ],
+      "max_abs_difference": 5.960464477539063e-08,
+      "arithmetic_bound": 4.819431751457159e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4747.JPG",
+      "neighbors": [
+        "DSCF4746.JPG",
+        "DSCF4748.JPG"
+      ],
+      "max_abs_difference": 2.3283064365386963e-10,
+      "arithmetic_bound": 4.796141297447321e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4691.JPG",
+      "neighbors": [
+        "DSCF4694.JPG",
+        "DSCF4711.JPG"
+      ],
+      "max_abs_difference": 5.960464477539063e-08,
+      "arithmetic_bound": 4.801132433840394e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4715.JPG",
+      "neighbors": [
+        "DSCF4782.JPG",
+        "DSCF4928.JPG"
+      ],
+      "max_abs_difference": 2.9802322387695312e-08,
+      "arithmetic_bound": 4.76837158203125e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4755.JPG",
+      "neighbors": [
+        "DSCF4754.JPG",
+        "DSCF4784.JPG"
+      ],
+      "max_abs_difference": 2.9802322387695312e-08,
+      "arithmetic_bound": 4.76837158203125e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4787.JPG",
+      "neighbors": [
+        "DSCF4784.JPG",
+        "DSCF4788.JPG"
+      ],
+      "max_abs_difference": 2.9802322387695312e-08,
+      "arithmetic_bound": 4.76837158203125e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4763.JPG",
+      "neighbors": [
+        "DSCF4764.JPG",
+        "DSCF4792.JPG"
+      ],
+      "max_abs_difference": 5.960464477539063e-08,
+      "arithmetic_bound": 4.808045730442245e-07,
+      "status": "PASS"
+    },
+    {
+      "name": "DSCF4915.JPG",
+      "neighbors": [
+        "DSCF4916.JPG"
+      ],
+      "max_abs_difference": 0.0,
+      "arithmetic_bound": 4.76837158203125e-07,
+      "status": "PASS"
+    }
+  ],
+  "events_counts": {
+    "input_seen": 311,
+    "optimization_step": 8520,
+    "keyframe_step": 8520,
+    "gaussian_step": 8459
+  },
+  "criteria_sha256": "9c9cdccbbea9efc711d32987d657bd82a81b3e3e45ac1ee731a3820791655886",
+  "csv_sha256": "2491688b2dbd9d57ec405cb423dd5bcf393389adf3ba4e84c5651e0cba732aaf"
+}

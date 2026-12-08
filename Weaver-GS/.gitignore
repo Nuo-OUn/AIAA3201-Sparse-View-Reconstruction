@@ -1,0 +1,17 @@
+# This folder intentionally includes small evidence and source dependencies.
+!**/data/
+!**/data/**
+!**/vendor/
+!**/vendor/**
+!models/frame_scorer.pt
+__pycache__/
+*.pyc
+.env
+.env.*
+.ssh/
+external/
+runtime/
+!code/native_project/**/runtime/
+!code/native_project/**/runtime/**
+checkpoints/
+*.tmp

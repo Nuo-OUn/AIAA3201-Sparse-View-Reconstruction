@@ -1,0 +1,4162 @@
+[
+  {
+    "update": 1,
+    "pair": "Waymo-405841__p3",
+    "repeat": 0,
+    "augmentation": "reverse",
+    "timestep": 303,
+    "noise_seeds": [
+      1114603842,
+      1525158850
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 2,
+    "pair": "Re10k-1__p2",
+    "repeat": 0,
+    "augmentation": "reverse",
+    "timestep": 412,
+    "noise_seeds": [
+      85111400,
+      619042882
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 3,
+    "pair": "S2-Barn__p2",
+    "repeat": 0,
+    "augmentation": "reverse",
+    "timestep": 909,
+    "noise_seeds": [
+      1616307191,
+      635003190
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 4,
+    "pair": "Re10k-1__p1",
+    "repeat": 0,
+    "augmentation": "reverse",
+    "timestep": 979,
+    "noise_seeds": [
+      232690072,
+      1223370761
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 5,
+    "pair": "DL3DV-2__p2",
+    "repeat": 0,
+    "augmentation": "reverse",
+    "timestep": 417,
+    "noise_seeds": [
+      1118855040,
+      1605589460
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 6,
+    "pair": "DL3DV-2__p3",
+    "repeat": 0,
+    "augmentation": "reverse",
+    "timestep": 40,
+    "noise_seeds": [
+      131443971,
+      1170689128
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 7,
+    "pair": "Waymo-405841__p1",
+    "repeat": 0,
+    "augmentation": "reverse",
+    "timestep": 908,
+    "noise_seeds": [
+      657052707,
+      1028264071
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 8,
+    "pair": "Re10k-1__p0",
+    "repeat": 0,
+    "augmentation": "reverse",
+    "timestep": 762,
+    "noise_seeds": [
+      1163537026,
+      1294672051
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 9,
+    "pair": "Waymo-405841__p2",
+    "repeat": 0,
+    "augmentation": "reverse",
+    "timestep": 361,
+    "noise_seeds": [
+      92124842,
+      1202792268
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 10,
+    "pair": "S2-Barn__p1",
+    "repeat": 0,
+    "augmentation": "reverse",
+    "timestep": 153,
+    "noise_seeds": [
+      1158155528,
+      974945490
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 11,
+    "pair": "DL3DV-2__p1",
+    "repeat": 0,
+    "augmentation": "reverse",
+    "timestep": 956,
+    "noise_seeds": [
+      157394951,
+      1356740757
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 12,
+    "pair": "S2-Barn__p3",
+    "repeat": 0,
+    "augmentation": "reverse",
+    "timestep": 619,
+    "noise_seeds": [
+      666416845,
+      173475204
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 13,
+    "pair": "Re10k-1__p3",
+    "repeat": 0,
+    "augmentation": "reverse",
+    "timestep": 186,
+    "noise_seeds": [
+      39961408,
+      1011713650
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 14,
+    "pair": "S2-Barn__p0",
+    "repeat": 0,
+    "augmentation": "reverse",
+    "timestep": 85,
+    "noise_seeds": [
+      583869406,
+      1405810603
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 15,
+    "pair": "DL3DV-2__p0",
+    "repeat": 0,
+    "augmentation": "reverse",
+    "timestep": 801,
+    "noise_seeds": [
+      1207436356,
+      180771198
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 16,
+    "pair": "Waymo-405841__p0",
+    "repeat": 0,
+    "augmentation": "reverse",
+    "timestep": 511,
+    "noise_seeds": [
+      1692687500,
+      1620257821
+    ],
+    "text_dropout": true,
+    "receiver": 1
+  },
+  {
+    "update": 17,
+    "pair": "Waymo-405841__p3",
+    "repeat": 1,
+    "augmentation": "nonuniform",
+    "timestep": 600,
+    "noise_seeds": [
+      1009924730,
+      1269650244
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 18,
+    "pair": "Waymo-405841__p1",
+    "repeat": 1,
+    "augmentation": "nonuniform",
+    "timestep": 820,
+    "noise_seeds": [
+      685341452,
+      1358956002
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 19,
+    "pair": "S2-Barn__p0",
+    "repeat": 1,
+    "augmentation": "nonuniform",
+    "timestep": 881,
+    "noise_seeds": [
+      696161736,
+      1512689219
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 20,
+    "pair": "Waymo-405841__p0",
+    "repeat": 1,
+    "augmentation": "nonuniform",
+    "timestep": 567,
+    "noise_seeds": [
+      947524650,
+      1568167790
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 21,
+    "pair": "Re10k-1__p1",
+    "repeat": 1,
+    "augmentation": "nonuniform",
+    "timestep": 458,
+    "noise_seeds": [
+      155414630,
+      143107918
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 22,
+    "pair": "S2-Barn__p1",
+    "repeat": 1,
+    "augmentation": "nonuniform",
+    "timestep": 32,
+    "noise_seeds": [
+      485740539,
+      218749601
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 23,
+    "pair": "Re10k-1__p0",
+    "repeat": 1,
+    "augmentation": "nonuniform",
+    "timestep": 971,
+    "noise_seeds": [
+      1770583125,
+      1412986954
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 24,
+    "pair": "S2-Barn__p2",
+    "repeat": 1,
+    "augmentation": "nonuniform",
+    "timestep": 33,
+    "noise_seeds": [
+      1226772941,
+      1030013836
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 25,
+    "pair": "DL3DV-2__p2",
+    "repeat": 1,
+    "augmentation": "nonuniform",
+    "timestep": 794,
+    "noise_seeds": [
+      411390449,
+      1915298276
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 26,
+    "pair": "DL3DV-2__p0",
+    "repeat": 1,
+    "augmentation": "nonuniform",
+    "timestep": 108,
+    "noise_seeds": [
+      1335183026,
+      1575619911
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 27,
+    "pair": "DL3DV-2__p3",
+    "repeat": 1,
+    "augmentation": "nonuniform",
+    "timestep": 900,
+    "noise_seeds": [
+      1342247004,
+      687311759
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 28,
+    "pair": "Re10k-1__p3",
+    "repeat": 1,
+    "augmentation": "nonuniform",
+    "timestep": 932,
+    "noise_seeds": [
+      1499933815,
+      955407902
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 29,
+    "pair": "Re10k-1__p2",
+    "repeat": 1,
+    "augmentation": "nonuniform",
+    "timestep": 857,
+    "noise_seeds": [
+      372758582,
+      779392452
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 30,
+    "pair": "S2-Barn__p3",
+    "repeat": 1,
+    "augmentation": "nonuniform",
+    "timestep": 219,
+    "noise_seeds": [
+      1129905547,
+      486119956
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 31,
+    "pair": "Waymo-405841__p2",
+    "repeat": 1,
+    "augmentation": "nonuniform",
+    "timestep": 399,
+    "noise_seeds": [
+      1570940318,
+      116693186
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 32,
+    "pair": "DL3DV-2__p1",
+    "repeat": 1,
+    "augmentation": "nonuniform",
+    "timestep": 962,
+    "noise_seeds": [
+      710458481,
+      854959533
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 33,
+    "pair": "DL3DV-2__p3",
+    "repeat": 2,
+    "augmentation": "reverse",
+    "timestep": 705,
+    "noise_seeds": [
+      225600396,
+      89404665
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 34,
+    "pair": "Re10k-1__p1",
+    "repeat": 2,
+    "augmentation": "reverse",
+    "timestep": 416,
+    "noise_seeds": [
+      988784687,
+      288993437
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 35,
+    "pair": "DL3DV-2__p0",
+    "repeat": 2,
+    "augmentation": "reverse",
+    "timestep": 950,
+    "noise_seeds": [
+      1705397851,
+      2015260991
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 36,
+    "pair": "S2-Barn__p3",
+    "repeat": 2,
+    "augmentation": "reverse",
+    "timestep": 902,
+    "noise_seeds": [
+      188149137,
+      835083642
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 37,
+    "pair": "Waymo-405841__p1",
+    "repeat": 2,
+    "augmentation": "reverse",
+    "timestep": 377,
+    "noise_seeds": [
+      872011841,
+      1297278485
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 38,
+    "pair": "Waymo-405841__p2",
+    "repeat": 2,
+    "augmentation": "reverse",
+    "timestep": 334,
+    "noise_seeds": [
+      674649095,
+      1375070965
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 39,
+    "pair": "Re10k-1__p2",
+    "repeat": 2,
+    "augmentation": "reverse",
+    "timestep": 591,
+    "noise_seeds": [
+      514623682,
+      2012399955
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 40,
+    "pair": "Waymo-405841__p3",
+    "repeat": 2,
+    "augmentation": "reverse",
+    "timestep": 982,
+    "noise_seeds": [
+      510134300,
+      1561708600
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 41,
+    "pair": "Re10k-1__p3",
+    "repeat": 2,
+    "augmentation": "reverse",
+    "timestep": 266,
+    "noise_seeds": [
+      1409874920,
+      1944855083
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 42,
+    "pair": "S2-Barn__p1",
+    "repeat": 2,
+    "augmentation": "reverse",
+    "timestep": 264,
+    "noise_seeds": [
+      235771123,
+      257368192
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 43,
+    "pair": "DL3DV-2__p1",
+    "repeat": 2,
+    "augmentation": "reverse",
+    "timestep": 545,
+    "noise_seeds": [
+      1641815691,
+      566659094
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 44,
+    "pair": "Re10k-1__p0",
+    "repeat": 2,
+    "augmentation": "reverse",
+    "timestep": 438,
+    "noise_seeds": [
+      1287498933,
+      1518251350
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 45,
+    "pair": "S2-Barn__p0",
+    "repeat": 2,
+    "augmentation": "reverse",
+    "timestep": 949,
+    "noise_seeds": [
+      1308175343,
+      2028255138
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 46,
+    "pair": "S2-Barn__p2",
+    "repeat": 2,
+    "augmentation": "reverse",
+    "timestep": 899,
+    "noise_seeds": [
+      1690084592,
+      1840946191
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 47,
+    "pair": "Waymo-405841__p0",
+    "repeat": 2,
+    "augmentation": "reverse",
+    "timestep": 939,
+    "noise_seeds": [
+      1518488922,
+      452176661
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 48,
+    "pair": "DL3DV-2__p2",
+    "repeat": 2,
+    "augmentation": "reverse",
+    "timestep": 47,
+    "noise_seeds": [
+      1707198841,
+      1573856147
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 49,
+    "pair": "DL3DV-2__p1",
+    "repeat": 3,
+    "augmentation": "nonuniform",
+    "timestep": 274,
+    "noise_seeds": [
+      1623627829,
+      445431467
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 50,
+    "pair": "Re10k-1__p2",
+    "repeat": 3,
+    "augmentation": "nonuniform",
+    "timestep": 765,
+    "noise_seeds": [
+      1527313839,
+      1398219075
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 51,
+    "pair": "Waymo-405841__p3",
+    "repeat": 3,
+    "augmentation": "nonuniform",
+    "timestep": 106,
+    "noise_seeds": [
+      1627761426,
+      2082432510
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 52,
+    "pair": "Waymo-405841__p1",
+    "repeat": 3,
+    "augmentation": "nonuniform",
+    "timestep": 235,
+    "noise_seeds": [
+      195137795,
+      612495895
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 53,
+    "pair": "DL3DV-2__p3",
+    "repeat": 3,
+    "augmentation": "nonuniform",
+    "timestep": 905,
+    "noise_seeds": [
+      1935392964,
+      1796072502
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 54,
+    "pair": "S2-Barn__p3",
+    "repeat": 3,
+    "augmentation": "nonuniform",
+    "timestep": 559,
+    "noise_seeds": [
+      990230638,
+      1147646332
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 55,
+    "pair": "S2-Barn__p2",
+    "repeat": 3,
+    "augmentation": "nonuniform",
+    "timestep": 260,
+    "noise_seeds": [
+      930079410,
+      1655143791
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 56,
+    "pair": "Re10k-1__p0",
+    "repeat": 3,
+    "augmentation": "nonuniform",
+    "timestep": 646,
+    "noise_seeds": [
+      317550328,
+      1948215529
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 57,
+    "pair": "Waymo-405841__p2",
+    "repeat": 3,
+    "augmentation": "nonuniform",
+    "timestep": 206,
+    "noise_seeds": [
+      992289545,
+      965320889
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 58,
+    "pair": "S2-Barn__p1",
+    "repeat": 3,
+    "augmentation": "nonuniform",
+    "timestep": 168,
+    "noise_seeds": [
+      38999015,
+      1168219979
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 59,
+    "pair": "S2-Barn__p0",
+    "repeat": 3,
+    "augmentation": "nonuniform",
+    "timestep": 704,
+    "noise_seeds": [
+      789962688,
+      808434268
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 60,
+    "pair": "Re10k-1__p3",
+    "repeat": 3,
+    "augmentation": "nonuniform",
+    "timestep": 954,
+    "noise_seeds": [
+      1635930736,
+      1358876767
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 61,
+    "pair": "DL3DV-2__p0",
+    "repeat": 3,
+    "augmentation": "nonuniform",
+    "timestep": 258,
+    "noise_seeds": [
+      1078462161,
+      931292986
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 62,
+    "pair": "Re10k-1__p1",
+    "repeat": 3,
+    "augmentation": "nonuniform",
+    "timestep": 473,
+    "noise_seeds": [
+      1673140668,
+      921568334
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 63,
+    "pair": "Waymo-405841__p0",
+    "repeat": 3,
+    "augmentation": "nonuniform",
+    "timestep": 194,
+    "noise_seeds": [
+      1302895278,
+      122976000
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 64,
+    "pair": "DL3DV-2__p2",
+    "repeat": 3,
+    "augmentation": "nonuniform",
+    "timestep": 537,
+    "noise_seeds": [
+      1867386858,
+      1788598239
+    ],
+    "text_dropout": true,
+    "receiver": 1
+  },
+  {
+    "update": 65,
+    "pair": "Re10k-1__p1",
+    "repeat": 4,
+    "augmentation": "reverse",
+    "timestep": 45,
+    "noise_seeds": [
+      320900828,
+      2097430218
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 66,
+    "pair": "DL3DV-2__p3",
+    "repeat": 4,
+    "augmentation": "reverse",
+    "timestep": 151,
+    "noise_seeds": [
+      987003181,
+      1296854243
+    ],
+    "text_dropout": true,
+    "receiver": 1
+  },
+  {
+    "update": 67,
+    "pair": "Waymo-405841__p0",
+    "repeat": 4,
+    "augmentation": "reverse",
+    "timestep": 138,
+    "noise_seeds": [
+      200229566,
+      1412277729
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 68,
+    "pair": "S2-Barn__p3",
+    "repeat": 4,
+    "augmentation": "reverse",
+    "timestep": 374,
+    "noise_seeds": [
+      701145001,
+      608431321
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 69,
+    "pair": "Re10k-1__p2",
+    "repeat": 4,
+    "augmentation": "reverse",
+    "timestep": 118,
+    "noise_seeds": [
+      938844778,
+      482249913
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 70,
+    "pair": "DL3DV-2__p1",
+    "repeat": 4,
+    "augmentation": "reverse",
+    "timestep": 305,
+    "noise_seeds": [
+      2100982496,
+      205513735
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 71,
+    "pair": "Waymo-405841__p2",
+    "repeat": 4,
+    "augmentation": "reverse",
+    "timestep": 298,
+    "noise_seeds": [
+      1207158452,
+      709014560
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 72,
+    "pair": "S2-Barn__p1",
+    "repeat": 4,
+    "augmentation": "reverse",
+    "timestep": 992,
+    "noise_seeds": [
+      1039481590,
+      202258698
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 73,
+    "pair": "Waymo-405841__p1",
+    "repeat": 4,
+    "augmentation": "reverse",
+    "timestep": 151,
+    "noise_seeds": [
+      978237491,
+      1979693082
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 74,
+    "pair": "DL3DV-2__p0",
+    "repeat": 4,
+    "augmentation": "reverse",
+    "timestep": 166,
+    "noise_seeds": [
+      1557445419,
+      431363893
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 75,
+    "pair": "DL3DV-2__p2",
+    "repeat": 4,
+    "augmentation": "reverse",
+    "timestep": 644,
+    "noise_seeds": [
+      6464659,
+      1384193739
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 76,
+    "pair": "Re10k-1__p3",
+    "repeat": 4,
+    "augmentation": "reverse",
+    "timestep": 484,
+    "noise_seeds": [
+      1287001723,
+      407119176
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 77,
+    "pair": "S2-Barn__p2",
+    "repeat": 4,
+    "augmentation": "reverse",
+    "timestep": 140,
+    "noise_seeds": [
+      207755339,
+      948346335
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 78,
+    "pair": "S2-Barn__p0",
+    "repeat": 4,
+    "augmentation": "reverse",
+    "timestep": 985,
+    "noise_seeds": [
+      770299299,
+      2039139271
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 79,
+    "pair": "Re10k-1__p0",
+    "repeat": 4,
+    "augmentation": "reverse",
+    "timestep": 343,
+    "noise_seeds": [
+      575689564,
+      1613163449
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 80,
+    "pair": "Waymo-405841__p3",
+    "repeat": 4,
+    "augmentation": "reverse",
+    "timestep": 685,
+    "noise_seeds": [
+      1919160252,
+      442252593
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 81,
+    "pair": "Re10k-1__p1",
+    "repeat": 5,
+    "augmentation": "nonuniform",
+    "timestep": 250,
+    "noise_seeds": [
+      1180843283,
+      1522792361
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 82,
+    "pair": "Waymo-405841__p2",
+    "repeat": 5,
+    "augmentation": "nonuniform",
+    "timestep": 568,
+    "noise_seeds": [
+      1963354790,
+      1359805761
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 83,
+    "pair": "Re10k-1__p0",
+    "repeat": 5,
+    "augmentation": "nonuniform",
+    "timestep": 882,
+    "noise_seeds": [
+      1681262672,
+      309772749
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 84,
+    "pair": "S2-Barn__p0",
+    "repeat": 5,
+    "augmentation": "nonuniform",
+    "timestep": 385,
+    "noise_seeds": [
+      265529153,
+      2060322108
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 85,
+    "pair": "Waymo-405841__p3",
+    "repeat": 5,
+    "augmentation": "nonuniform",
+    "timestep": 443,
+    "noise_seeds": [
+      493463146,
+      362763837
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 86,
+    "pair": "S2-Barn__p1",
+    "repeat": 5,
+    "augmentation": "nonuniform",
+    "timestep": 934,
+    "noise_seeds": [
+      686625450,
+      612290114
+    ],
+    "text_dropout": true,
+    "receiver": 1
+  },
+  {
+    "update": 87,
+    "pair": "Waymo-405841__p0",
+    "repeat": 5,
+    "augmentation": "nonuniform",
+    "timestep": 709,
+    "noise_seeds": [
+      1822455233,
+      135663011
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 88,
+    "pair": "Waymo-405841__p1",
+    "repeat": 5,
+    "augmentation": "nonuniform",
+    "timestep": 450,
+    "noise_seeds": [
+      737601249,
+      70534991
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 89,
+    "pair": "DL3DV-2__p2",
+    "repeat": 5,
+    "augmentation": "nonuniform",
+    "timestep": 63,
+    "noise_seeds": [
+      1642230294,
+      1327325438
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 90,
+    "pair": "DL3DV-2__p1",
+    "repeat": 5,
+    "augmentation": "nonuniform",
+    "timestep": 877,
+    "noise_seeds": [
+      1127237374,
+      1183730127
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 91,
+    "pair": "S2-Barn__p3",
+    "repeat": 5,
+    "augmentation": "nonuniform",
+    "timestep": 131,
+    "noise_seeds": [
+      1343431579,
+      1780532190
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 92,
+    "pair": "DL3DV-2__p0",
+    "repeat": 5,
+    "augmentation": "nonuniform",
+    "timestep": 98,
+    "noise_seeds": [
+      1322791184,
+      1974272389
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 93,
+    "pair": "Re10k-1__p3",
+    "repeat": 5,
+    "augmentation": "nonuniform",
+    "timestep": 365,
+    "noise_seeds": [
+      1644969092,
+      112709699
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 94,
+    "pair": "DL3DV-2__p3",
+    "repeat": 5,
+    "augmentation": "nonuniform",
+    "timestep": 197,
+    "noise_seeds": [
+      1999878120,
+      1583029481
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 95,
+    "pair": "Re10k-1__p2",
+    "repeat": 5,
+    "augmentation": "nonuniform",
+    "timestep": 230,
+    "noise_seeds": [
+      638627442,
+      1836882904
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 96,
+    "pair": "S2-Barn__p2",
+    "repeat": 5,
+    "augmentation": "nonuniform",
+    "timestep": 651,
+    "noise_seeds": [
+      588160856,
+      1374390102
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 97,
+    "pair": "S2-Barn__p1",
+    "repeat": 6,
+    "augmentation": "reverse",
+    "timestep": 109,
+    "noise_seeds": [
+      1778606169,
+      1601537312
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 98,
+    "pair": "Waymo-405841__p3",
+    "repeat": 6,
+    "augmentation": "reverse",
+    "timestep": 730,
+    "noise_seeds": [
+      1276392226,
+      1174088046
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 99,
+    "pair": "Re10k-1__p1",
+    "repeat": 6,
+    "augmentation": "reverse",
+    "timestep": 466,
+    "noise_seeds": [
+      485117983,
+      511191804
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 100,
+    "pair": "Waymo-405841__p2",
+    "repeat": 6,
+    "augmentation": "reverse",
+    "timestep": 344,
+    "noise_seeds": [
+      1526023105,
+      2062174076
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 101,
+    "pair": "Re10k-1__p2",
+    "repeat": 6,
+    "augmentation": "reverse",
+    "timestep": 409,
+    "noise_seeds": [
+      1446037075,
+      1471700215
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 102,
+    "pair": "S2-Barn__p2",
+    "repeat": 6,
+    "augmentation": "reverse",
+    "timestep": 211,
+    "noise_seeds": [
+      2060941355,
+      1676840197
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 103,
+    "pair": "Waymo-405841__p0",
+    "repeat": 6,
+    "augmentation": "reverse",
+    "timestep": 754,
+    "noise_seeds": [
+      863078812,
+      1968873442
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 104,
+    "pair": "S2-Barn__p3",
+    "repeat": 6,
+    "augmentation": "reverse",
+    "timestep": 741,
+    "noise_seeds": [
+      431139490,
+      2039501611
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 105,
+    "pair": "DL3DV-2__p3",
+    "repeat": 6,
+    "augmentation": "reverse",
+    "timestep": 81,
+    "noise_seeds": [
+      1539077916,
+      1738605927
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 106,
+    "pair": "Re10k-1__p3",
+    "repeat": 6,
+    "augmentation": "reverse",
+    "timestep": 985,
+    "noise_seeds": [
+      239060525,
+      992196074
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 107,
+    "pair": "Waymo-405841__p1",
+    "repeat": 6,
+    "augmentation": "reverse",
+    "timestep": 547,
+    "noise_seeds": [
+      711890337,
+      1053084703
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 108,
+    "pair": "DL3DV-2__p1",
+    "repeat": 6,
+    "augmentation": "reverse",
+    "timestep": 866,
+    "noise_seeds": [
+      1494199304,
+      1174658982
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 109,
+    "pair": "DL3DV-2__p2",
+    "repeat": 6,
+    "augmentation": "reverse",
+    "timestep": 77,
+    "noise_seeds": [
+      1870405506,
+      833234967
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 110,
+    "pair": "Re10k-1__p0",
+    "repeat": 6,
+    "augmentation": "reverse",
+    "timestep": 673,
+    "noise_seeds": [
+      1107472981,
+      1787459324
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 111,
+    "pair": "S2-Barn__p0",
+    "repeat": 6,
+    "augmentation": "reverse",
+    "timestep": 512,
+    "noise_seeds": [
+      741056762,
+      502932702
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 112,
+    "pair": "DL3DV-2__p0",
+    "repeat": 6,
+    "augmentation": "reverse",
+    "timestep": 173,
+    "noise_seeds": [
+      2054779477,
+      2054157992
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 113,
+    "pair": "DL3DV-2__p0",
+    "repeat": 7,
+    "augmentation": "nonuniform",
+    "timestep": 739,
+    "noise_seeds": [
+      569726819,
+      133125878
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 114,
+    "pair": "Waymo-405841__p0",
+    "repeat": 7,
+    "augmentation": "nonuniform",
+    "timestep": 150,
+    "noise_seeds": [
+      553916989,
+      181572737
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 115,
+    "pair": "DL3DV-2__p3",
+    "repeat": 7,
+    "augmentation": "nonuniform",
+    "timestep": 533,
+    "noise_seeds": [
+      807749630,
+      1338568228
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 116,
+    "pair": "Waymo-405841__p1",
+    "repeat": 7,
+    "augmentation": "nonuniform",
+    "timestep": 265,
+    "noise_seeds": [
+      1579618267,
+      853984889
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 117,
+    "pair": "S2-Barn__p1",
+    "repeat": 7,
+    "augmentation": "nonuniform",
+    "timestep": 642,
+    "noise_seeds": [
+      1662877876,
+      514057655
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 118,
+    "pair": "Re10k-1__p1",
+    "repeat": 7,
+    "augmentation": "nonuniform",
+    "timestep": 620,
+    "noise_seeds": [
+      435422548,
+      517252314
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 119,
+    "pair": "S2-Barn__p3",
+    "repeat": 7,
+    "augmentation": "nonuniform",
+    "timestep": 749,
+    "noise_seeds": [
+      732105963,
+      953228821
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 120,
+    "pair": "Re10k-1__p2",
+    "repeat": 7,
+    "augmentation": "nonuniform",
+    "timestep": 435,
+    "noise_seeds": [
+      435444863,
+      1179520217
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 121,
+    "pair": "Re10k-1__p0",
+    "repeat": 7,
+    "augmentation": "nonuniform",
+    "timestep": 799,
+    "noise_seeds": [
+      1674309695,
+      1954124900
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 122,
+    "pair": "S2-Barn__p0",
+    "repeat": 7,
+    "augmentation": "nonuniform",
+    "timestep": 924,
+    "noise_seeds": [
+      1741355556,
+      1808753503
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 123,
+    "pair": "Waymo-405841__p3",
+    "repeat": 7,
+    "augmentation": "nonuniform",
+    "timestep": 902,
+    "noise_seeds": [
+      313828670,
+      1496048842
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 124,
+    "pair": "Re10k-1__p3",
+    "repeat": 7,
+    "augmentation": "nonuniform",
+    "timestep": 131,
+    "noise_seeds": [
+      17373915,
+      532854209
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 125,
+    "pair": "Waymo-405841__p2",
+    "repeat": 7,
+    "augmentation": "nonuniform",
+    "timestep": 51,
+    "noise_seeds": [
+      1128257481,
+      1247693243
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 126,
+    "pair": "S2-Barn__p2",
+    "repeat": 7,
+    "augmentation": "nonuniform",
+    "timestep": 822,
+    "noise_seeds": [
+      242058410,
+      1074952057
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 127,
+    "pair": "DL3DV-2__p1",
+    "repeat": 7,
+    "augmentation": "nonuniform",
+    "timestep": 220,
+    "noise_seeds": [
+      196170467,
+      63803930
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 128,
+    "pair": "DL3DV-2__p2",
+    "repeat": 7,
+    "augmentation": "nonuniform",
+    "timestep": 161,
+    "noise_seeds": [
+      1223807733,
+      926989236
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 129,
+    "pair": "Re10k-1__p1",
+    "repeat": 8,
+    "augmentation": "reverse",
+    "timestep": 853,
+    "noise_seeds": [
+      1296836080,
+      183389211
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 130,
+    "pair": "Waymo-405841__p0",
+    "repeat": 8,
+    "augmentation": "reverse",
+    "timestep": 799,
+    "noise_seeds": [
+      87949790,
+      749185801
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 131,
+    "pair": "DL3DV-2__p1",
+    "repeat": 8,
+    "augmentation": "reverse",
+    "timestep": 835,
+    "noise_seeds": [
+      1670294054,
+      417689812
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 132,
+    "pair": "Re10k-1__p3",
+    "repeat": 8,
+    "augmentation": "reverse",
+    "timestep": 551,
+    "noise_seeds": [
+      1164527685,
+      1291014188
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 133,
+    "pair": "DL3DV-2__p0",
+    "repeat": 8,
+    "augmentation": "reverse",
+    "timestep": 317,
+    "noise_seeds": [
+      404537947,
+      1153612064
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 134,
+    "pair": "Waymo-405841__p1",
+    "repeat": 8,
+    "augmentation": "reverse",
+    "timestep": 102,
+    "noise_seeds": [
+      1042105208,
+      1537841193
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 135,
+    "pair": "Re10k-1__p0",
+    "repeat": 8,
+    "augmentation": "reverse",
+    "timestep": 733,
+    "noise_seeds": [
+      407700402,
+      670114828
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 136,
+    "pair": "DL3DV-2__p3",
+    "repeat": 8,
+    "augmentation": "reverse",
+    "timestep": 317,
+    "noise_seeds": [
+      1132261345,
+      1331021430
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 137,
+    "pair": "Re10k-1__p2",
+    "repeat": 8,
+    "augmentation": "reverse",
+    "timestep": 941,
+    "noise_seeds": [
+      713539957,
+      43595622
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 138,
+    "pair": "S2-Barn__p3",
+    "repeat": 8,
+    "augmentation": "reverse",
+    "timestep": 727,
+    "noise_seeds": [
+      1233892962,
+      47102675
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 139,
+    "pair": "S2-Barn__p1",
+    "repeat": 8,
+    "augmentation": "reverse",
+    "timestep": 622,
+    "noise_seeds": [
+      2010624637,
+      1044604466
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 140,
+    "pair": "S2-Barn__p0",
+    "repeat": 8,
+    "augmentation": "reverse",
+    "timestep": 725,
+    "noise_seeds": [
+      909146035,
+      1068120169
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 141,
+    "pair": "Waymo-405841__p3",
+    "repeat": 8,
+    "augmentation": "reverse",
+    "timestep": 937,
+    "noise_seeds": [
+      1516291258,
+      1090852681
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 142,
+    "pair": "S2-Barn__p2",
+    "repeat": 8,
+    "augmentation": "reverse",
+    "timestep": 76,
+    "noise_seeds": [
+      1145199776,
+      936143904
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 143,
+    "pair": "DL3DV-2__p2",
+    "repeat": 8,
+    "augmentation": "reverse",
+    "timestep": 983,
+    "noise_seeds": [
+      372284400,
+      585242210
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 144,
+    "pair": "Waymo-405841__p2",
+    "repeat": 8,
+    "augmentation": "reverse",
+    "timestep": 20,
+    "noise_seeds": [
+      1122920315,
+      1969709949
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 145,
+    "pair": "Waymo-405841__p0",
+    "repeat": 9,
+    "augmentation": "nonuniform",
+    "timestep": 428,
+    "noise_seeds": [
+      299962250,
+      358199294
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 146,
+    "pair": "DL3DV-2__p0",
+    "repeat": 9,
+    "augmentation": "nonuniform",
+    "timestep": 44,
+    "noise_seeds": [
+      1773544995,
+      552801297
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 147,
+    "pair": "Waymo-405841__p3",
+    "repeat": 9,
+    "augmentation": "nonuniform",
+    "timestep": 283,
+    "noise_seeds": [
+      1816934920,
+      1807881914
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 148,
+    "pair": "Re10k-1__p3",
+    "repeat": 9,
+    "augmentation": "nonuniform",
+    "timestep": 765,
+    "noise_seeds": [
+      140095728,
+      781874077
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 149,
+    "pair": "DL3DV-2__p1",
+    "repeat": 9,
+    "augmentation": "nonuniform",
+    "timestep": 347,
+    "noise_seeds": [
+      707138963,
+      1930121436
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 150,
+    "pair": "S2-Barn__p1",
+    "repeat": 9,
+    "augmentation": "nonuniform",
+    "timestep": 949,
+    "noise_seeds": [
+      1800873811,
+      1322431311
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 151,
+    "pair": "S2-Barn__p2",
+    "repeat": 9,
+    "augmentation": "nonuniform",
+    "timestep": 439,
+    "noise_seeds": [
+      1928227643,
+      570475251
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 152,
+    "pair": "S2-Barn__p3",
+    "repeat": 9,
+    "augmentation": "nonuniform",
+    "timestep": 92,
+    "noise_seeds": [
+      1942407441,
+      1605028707
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 153,
+    "pair": "Re10k-1__p1",
+    "repeat": 9,
+    "augmentation": "nonuniform",
+    "timestep": 312,
+    "noise_seeds": [
+      1144116517,
+      278729928
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 154,
+    "pair": "S2-Barn__p0",
+    "repeat": 9,
+    "augmentation": "nonuniform",
+    "timestep": 72,
+    "noise_seeds": [
+      1909430928,
+      1028326863
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 155,
+    "pair": "Re10k-1__p0",
+    "repeat": 9,
+    "augmentation": "nonuniform",
+    "timestep": 595,
+    "noise_seeds": [
+      1997344846,
+      1724471301
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 156,
+    "pair": "Waymo-405841__p2",
+    "repeat": 9,
+    "augmentation": "nonuniform",
+    "timestep": 924,
+    "noise_seeds": [
+      288718640,
+      815831130
+    ],
+    "text_dropout": true,
+    "receiver": 1
+  },
+  {
+    "update": 157,
+    "pair": "Waymo-405841__p1",
+    "repeat": 9,
+    "augmentation": "nonuniform",
+    "timestep": 71,
+    "noise_seeds": [
+      1492157185,
+      1655168910
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 158,
+    "pair": "DL3DV-2__p2",
+    "repeat": 9,
+    "augmentation": "nonuniform",
+    "timestep": 572,
+    "noise_seeds": [
+      1603622075,
+      1097487102
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 159,
+    "pair": "Re10k-1__p2",
+    "repeat": 9,
+    "augmentation": "nonuniform",
+    "timestep": 339,
+    "noise_seeds": [
+      381481506,
+      1069997126
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 160,
+    "pair": "DL3DV-2__p3",
+    "repeat": 9,
+    "augmentation": "nonuniform",
+    "timestep": 965,
+    "noise_seeds": [
+      1461719352,
+      575431569
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 161,
+    "pair": "DL3DV-2__p0",
+    "repeat": 10,
+    "augmentation": "reverse",
+    "timestep": 988,
+    "noise_seeds": [
+      1016200478,
+      249328197
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 162,
+    "pair": "S2-Barn__p0",
+    "repeat": 10,
+    "augmentation": "reverse",
+    "timestep": 394,
+    "noise_seeds": [
+      1162616658,
+      1905131066
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 163,
+    "pair": "Waymo-405841__p1",
+    "repeat": 10,
+    "augmentation": "reverse",
+    "timestep": 376,
+    "noise_seeds": [
+      1150071543,
+      1850250650
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 164,
+    "pair": "Re10k-1__p1",
+    "repeat": 10,
+    "augmentation": "reverse",
+    "timestep": 716,
+    "noise_seeds": [
+      1735377342,
+      1950717476
+    ],
+    "text_dropout": true,
+    "receiver": 1
+  },
+  {
+    "update": 165,
+    "pair": "S2-Barn__p1",
+    "repeat": 10,
+    "augmentation": "reverse",
+    "timestep": 928,
+    "noise_seeds": [
+      711318510,
+      1311153964
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 166,
+    "pair": "S2-Barn__p2",
+    "repeat": 10,
+    "augmentation": "reverse",
+    "timestep": 893,
+    "noise_seeds": [
+      23756192,
+      756930067
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 167,
+    "pair": "DL3DV-2__p2",
+    "repeat": 10,
+    "augmentation": "reverse",
+    "timestep": 224,
+    "noise_seeds": [
+      1319213101,
+      285754026
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 168,
+    "pair": "Re10k-1__p0",
+    "repeat": 10,
+    "augmentation": "reverse",
+    "timestep": 750,
+    "noise_seeds": [
+      186879505,
+      916593235
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 169,
+    "pair": "Waymo-405841__p2",
+    "repeat": 10,
+    "augmentation": "reverse",
+    "timestep": 773,
+    "noise_seeds": [
+      380076810,
+      1305404854
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 170,
+    "pair": "S2-Barn__p3",
+    "repeat": 10,
+    "augmentation": "reverse",
+    "timestep": 394,
+    "noise_seeds": [
+      1257021089,
+      97512201
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 171,
+    "pair": "DL3DV-2__p3",
+    "repeat": 10,
+    "augmentation": "reverse",
+    "timestep": 109,
+    "noise_seeds": [
+      18267328,
+      294627507
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 172,
+    "pair": "Re10k-1__p3",
+    "repeat": 10,
+    "augmentation": "reverse",
+    "timestep": 571,
+    "noise_seeds": [
+      1567265424,
+      488799996
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 173,
+    "pair": "Re10k-1__p2",
+    "repeat": 10,
+    "augmentation": "reverse",
+    "timestep": 824,
+    "noise_seeds": [
+      2139586246,
+      1667785639
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 174,
+    "pair": "DL3DV-2__p1",
+    "repeat": 10,
+    "augmentation": "reverse",
+    "timestep": 773,
+    "noise_seeds": [
+      730892942,
+      576529727
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 175,
+    "pair": "Waymo-405841__p0",
+    "repeat": 10,
+    "augmentation": "reverse",
+    "timestep": 588,
+    "noise_seeds": [
+      88200970,
+      103147233
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 176,
+    "pair": "Waymo-405841__p3",
+    "repeat": 10,
+    "augmentation": "reverse",
+    "timestep": 947,
+    "noise_seeds": [
+      1960987743,
+      1993093453
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 177,
+    "pair": "S2-Barn__p0",
+    "repeat": 11,
+    "augmentation": "nonuniform",
+    "timestep": 408,
+    "noise_seeds": [
+      1713831126,
+      568218665
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 178,
+    "pair": "DL3DV-2__p3",
+    "repeat": 11,
+    "augmentation": "nonuniform",
+    "timestep": 430,
+    "noise_seeds": [
+      1427083461,
+      1653403095
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 179,
+    "pair": "DL3DV-2__p2",
+    "repeat": 11,
+    "augmentation": "nonuniform",
+    "timestep": 108,
+    "noise_seeds": [
+      1691101812,
+      20534667
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 180,
+    "pair": "Re10k-1__p0",
+    "repeat": 11,
+    "augmentation": "nonuniform",
+    "timestep": 995,
+    "noise_seeds": [
+      1536901352,
+      1112939312
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 181,
+    "pair": "S2-Barn__p2",
+    "repeat": 11,
+    "augmentation": "nonuniform",
+    "timestep": 56,
+    "noise_seeds": [
+      2009610527,
+      696583067
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 182,
+    "pair": "Re10k-1__p1",
+    "repeat": 11,
+    "augmentation": "nonuniform",
+    "timestep": 880,
+    "noise_seeds": [
+      149080388,
+      1721442083
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 183,
+    "pair": "S2-Barn__p3",
+    "repeat": 11,
+    "augmentation": "nonuniform",
+    "timestep": 982,
+    "noise_seeds": [
+      445137276,
+      475422972
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 184,
+    "pair": "Waymo-405841__p0",
+    "repeat": 11,
+    "augmentation": "nonuniform",
+    "timestep": 531,
+    "noise_seeds": [
+      589902100,
+      1887228745
+    ],
+    "text_dropout": true,
+    "receiver": 1
+  },
+  {
+    "update": 185,
+    "pair": "DL3DV-2__p0",
+    "repeat": 11,
+    "augmentation": "nonuniform",
+    "timestep": 976,
+    "noise_seeds": [
+      11453129,
+      586544977
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 186,
+    "pair": "S2-Barn__p1",
+    "repeat": 11,
+    "augmentation": "nonuniform",
+    "timestep": 943,
+    "noise_seeds": [
+      654356189,
+      1230133292
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 187,
+    "pair": "DL3DV-2__p1",
+    "repeat": 11,
+    "augmentation": "nonuniform",
+    "timestep": 230,
+    "noise_seeds": [
+      2100453120,
+      669794275
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 188,
+    "pair": "Waymo-405841__p2",
+    "repeat": 11,
+    "augmentation": "nonuniform",
+    "timestep": 926,
+    "noise_seeds": [
+      453163678,
+      1089201930
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 189,
+    "pair": "Waymo-405841__p3",
+    "repeat": 11,
+    "augmentation": "nonuniform",
+    "timestep": 739,
+    "noise_seeds": [
+      1676217950,
+      1154824927
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 190,
+    "pair": "Re10k-1__p3",
+    "repeat": 11,
+    "augmentation": "nonuniform",
+    "timestep": 73,
+    "noise_seeds": [
+      213612662,
+      608776505
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 191,
+    "pair": "Re10k-1__p2",
+    "repeat": 11,
+    "augmentation": "nonuniform",
+    "timestep": 689,
+    "noise_seeds": [
+      1520676347,
+      1585244045
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 192,
+    "pair": "Waymo-405841__p1",
+    "repeat": 11,
+    "augmentation": "nonuniform",
+    "timestep": 471,
+    "noise_seeds": [
+      1174124161,
+      667524050
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 193,
+    "pair": "Waymo-405841__p2",
+    "repeat": 12,
+    "augmentation": "reverse",
+    "timestep": 887,
+    "noise_seeds": [
+      309254130,
+      1407870459
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 194,
+    "pair": "Waymo-405841__p1",
+    "repeat": 12,
+    "augmentation": "reverse",
+    "timestep": 244,
+    "noise_seeds": [
+      1997824908,
+      1805646350
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 195,
+    "pair": "DL3DV-2__p0",
+    "repeat": 12,
+    "augmentation": "reverse",
+    "timestep": 226,
+    "noise_seeds": [
+      2144317485,
+      198629535
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 196,
+    "pair": "Re10k-1__p0",
+    "repeat": 12,
+    "augmentation": "reverse",
+    "timestep": 84,
+    "noise_seeds": [
+      1003249891,
+      1869935116
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 197,
+    "pair": "DL3DV-2__p1",
+    "repeat": 12,
+    "augmentation": "reverse",
+    "timestep": 889,
+    "noise_seeds": [
+      914442391,
+      589826383
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 198,
+    "pair": "Waymo-405841__p0",
+    "repeat": 12,
+    "augmentation": "reverse",
+    "timestep": 794,
+    "noise_seeds": [
+      1838744574,
+      672998993
+    ],
+    "text_dropout": true,
+    "receiver": 1
+  },
+  {
+    "update": 199,
+    "pair": "Re10k-1__p2",
+    "repeat": 12,
+    "augmentation": "reverse",
+    "timestep": 88,
+    "noise_seeds": [
+      339002605,
+      409663264
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 200,
+    "pair": "DL3DV-2__p3",
+    "repeat": 12,
+    "augmentation": "reverse",
+    "timestep": 297,
+    "noise_seeds": [
+      354830057,
+      1388861566
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 201,
+    "pair": "DL3DV-2__p2",
+    "repeat": 12,
+    "augmentation": "reverse",
+    "timestep": 92,
+    "noise_seeds": [
+      639534508,
+      119054969
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 202,
+    "pair": "Re10k-1__p1",
+    "repeat": 12,
+    "augmentation": "reverse",
+    "timestep": 326,
+    "noise_seeds": [
+      1649959960,
+      1328436807
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 203,
+    "pair": "S2-Barn__p2",
+    "repeat": 12,
+    "augmentation": "reverse",
+    "timestep": 553,
+    "noise_seeds": [
+      1819128135,
+      2131900719
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 204,
+    "pair": "Re10k-1__p3",
+    "repeat": 12,
+    "augmentation": "reverse",
+    "timestep": 12,
+    "noise_seeds": [
+      853355204,
+      624909620
+    ],
+    "text_dropout": true,
+    "receiver": 1
+  },
+  {
+    "update": 205,
+    "pair": "S2-Barn__p1",
+    "repeat": 12,
+    "augmentation": "reverse",
+    "timestep": 679,
+    "noise_seeds": [
+      1502017463,
+      2034929900
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 206,
+    "pair": "S2-Barn__p3",
+    "repeat": 12,
+    "augmentation": "reverse",
+    "timestep": 966,
+    "noise_seeds": [
+      499084679,
+      1841516210
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 207,
+    "pair": "S2-Barn__p0",
+    "repeat": 12,
+    "augmentation": "reverse",
+    "timestep": 123,
+    "noise_seeds": [
+      1824030333,
+      1623454450
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 208,
+    "pair": "Waymo-405841__p3",
+    "repeat": 12,
+    "augmentation": "reverse",
+    "timestep": 326,
+    "noise_seeds": [
+      1960701963,
+      920287931
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 209,
+    "pair": "DL3DV-2__p1",
+    "repeat": 13,
+    "augmentation": "nonuniform",
+    "timestep": 106,
+    "noise_seeds": [
+      376051858,
+      573658207
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 210,
+    "pair": "S2-Barn__p2",
+    "repeat": 13,
+    "augmentation": "nonuniform",
+    "timestep": 162,
+    "noise_seeds": [
+      1608836492,
+      1053088634
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 211,
+    "pair": "Waymo-405841__p2",
+    "repeat": 13,
+    "augmentation": "nonuniform",
+    "timestep": 485,
+    "noise_seeds": [
+      1671173227,
+      1523892990
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 212,
+    "pair": "Waymo-405841__p0",
+    "repeat": 13,
+    "augmentation": "nonuniform",
+    "timestep": 81,
+    "noise_seeds": [
+      601818765,
+      1889108758
+    ],
+    "text_dropout": true,
+    "receiver": 1
+  },
+  {
+    "update": 213,
+    "pair": "Re10k-1__p3",
+    "repeat": 13,
+    "augmentation": "nonuniform",
+    "timestep": 95,
+    "noise_seeds": [
+      346179985,
+      1381657818
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 214,
+    "pair": "Re10k-1__p2",
+    "repeat": 13,
+    "augmentation": "nonuniform",
+    "timestep": 388,
+    "noise_seeds": [
+      1998487946,
+      647296193
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 215,
+    "pair": "DL3DV-2__p2",
+    "repeat": 13,
+    "augmentation": "nonuniform",
+    "timestep": 340,
+    "noise_seeds": [
+      318154791,
+      451101093
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 216,
+    "pair": "DL3DV-2__p0",
+    "repeat": 13,
+    "augmentation": "nonuniform",
+    "timestep": 614,
+    "noise_seeds": [
+      1860226664,
+      1744626153
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 217,
+    "pair": "Waymo-405841__p3",
+    "repeat": 13,
+    "augmentation": "nonuniform",
+    "timestep": 846,
+    "noise_seeds": [
+      897600088,
+      276409150
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 218,
+    "pair": "S2-Barn__p0",
+    "repeat": 13,
+    "augmentation": "nonuniform",
+    "timestep": 912,
+    "noise_seeds": [
+      1811083427,
+      889352541
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 219,
+    "pair": "Re10k-1__p1",
+    "repeat": 13,
+    "augmentation": "nonuniform",
+    "timestep": 127,
+    "noise_seeds": [
+      540532673,
+      1591885386
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 220,
+    "pair": "DL3DV-2__p3",
+    "repeat": 13,
+    "augmentation": "nonuniform",
+    "timestep": 784,
+    "noise_seeds": [
+      1657968446,
+      918633148
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 221,
+    "pair": "Waymo-405841__p1",
+    "repeat": 13,
+    "augmentation": "nonuniform",
+    "timestep": 10,
+    "noise_seeds": [
+      1539584544,
+      97784684
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 222,
+    "pair": "Re10k-1__p0",
+    "repeat": 13,
+    "augmentation": "nonuniform",
+    "timestep": 465,
+    "noise_seeds": [
+      1508758991,
+      2143461644
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 223,
+    "pair": "S2-Barn__p1",
+    "repeat": 13,
+    "augmentation": "nonuniform",
+    "timestep": 704,
+    "noise_seeds": [
+      629170177,
+      208850975
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 224,
+    "pair": "S2-Barn__p3",
+    "repeat": 13,
+    "augmentation": "nonuniform",
+    "timestep": 990,
+    "noise_seeds": [
+      557623124,
+      1959101954
+    ],
+    "text_dropout": true,
+    "receiver": 1
+  },
+  {
+    "update": 225,
+    "pair": "Re10k-1__p2",
+    "repeat": 14,
+    "augmentation": "reverse",
+    "timestep": 496,
+    "noise_seeds": [
+      721764258,
+      1016276137
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 226,
+    "pair": "S2-Barn__p2",
+    "repeat": 14,
+    "augmentation": "reverse",
+    "timestep": 499,
+    "noise_seeds": [
+      743143221,
+      70046098
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 227,
+    "pair": "Re10k-1__p3",
+    "repeat": 14,
+    "augmentation": "reverse",
+    "timestep": 478,
+    "noise_seeds": [
+      811522109,
+      1119514625
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 228,
+    "pair": "DL3DV-2__p3",
+    "repeat": 14,
+    "augmentation": "reverse",
+    "timestep": 905,
+    "noise_seeds": [
+      802305456,
+      1935394768
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 229,
+    "pair": "DL3DV-2__p2",
+    "repeat": 14,
+    "augmentation": "reverse",
+    "timestep": 127,
+    "noise_seeds": [
+      878549495,
+      1903812669
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 230,
+    "pair": "Waymo-405841__p0",
+    "repeat": 14,
+    "augmentation": "reverse",
+    "timestep": 981,
+    "noise_seeds": [
+      1320940168,
+      948042903
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 231,
+    "pair": "Waymo-405841__p1",
+    "repeat": 14,
+    "augmentation": "reverse",
+    "timestep": 862,
+    "noise_seeds": [
+      579478138,
+      1947844708
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 232,
+    "pair": "Re10k-1__p1",
+    "repeat": 14,
+    "augmentation": "reverse",
+    "timestep": 658,
+    "noise_seeds": [
+      945541960,
+      2016880813
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 233,
+    "pair": "Waymo-405841__p3",
+    "repeat": 14,
+    "augmentation": "reverse",
+    "timestep": 771,
+    "noise_seeds": [
+      655676203,
+      871415211
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 234,
+    "pair": "Waymo-405841__p2",
+    "repeat": 14,
+    "augmentation": "reverse",
+    "timestep": 306,
+    "noise_seeds": [
+      18241041,
+      864830333
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 235,
+    "pair": "Re10k-1__p0",
+    "repeat": 14,
+    "augmentation": "reverse",
+    "timestep": 153,
+    "noise_seeds": [
+      1995455205,
+      734363170
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 236,
+    "pair": "S2-Barn__p1",
+    "repeat": 14,
+    "augmentation": "reverse",
+    "timestep": 824,
+    "noise_seeds": [
+      733824042,
+      1951585910
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 237,
+    "pair": "S2-Barn__p0",
+    "repeat": 14,
+    "augmentation": "reverse",
+    "timestep": 855,
+    "noise_seeds": [
+      841067634,
+      649557953
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 238,
+    "pair": "DL3DV-2__p0",
+    "repeat": 14,
+    "augmentation": "reverse",
+    "timestep": 177,
+    "noise_seeds": [
+      386378994,
+      906612050
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 239,
+    "pair": "S2-Barn__p3",
+    "repeat": 14,
+    "augmentation": "reverse",
+    "timestep": 866,
+    "noise_seeds": [
+      105215870,
+      2049829382
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 240,
+    "pair": "DL3DV-2__p1",
+    "repeat": 14,
+    "augmentation": "reverse",
+    "timestep": 883,
+    "noise_seeds": [
+      991539252,
+      213739110
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 241,
+    "pair": "S2-Barn__p1",
+    "repeat": 15,
+    "augmentation": "nonuniform",
+    "timestep": 488,
+    "noise_seeds": [
+      1721847180,
+      797830230
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 242,
+    "pair": "DL3DV-2__p0",
+    "repeat": 15,
+    "augmentation": "nonuniform",
+    "timestep": 455,
+    "noise_seeds": [
+      1090400709,
+      1678411938
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 243,
+    "pair": "Waymo-405841__p1",
+    "repeat": 15,
+    "augmentation": "nonuniform",
+    "timestep": 61,
+    "noise_seeds": [
+      1100011047,
+      1003915972
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 244,
+    "pair": "DL3DV-2__p2",
+    "repeat": 15,
+    "augmentation": "nonuniform",
+    "timestep": 564,
+    "noise_seeds": [
+      836734521,
+      1654313340
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 245,
+    "pair": "Waymo-405841__p0",
+    "repeat": 15,
+    "augmentation": "nonuniform",
+    "timestep": 175,
+    "noise_seeds": [
+      1554727843,
+      157036884
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 246,
+    "pair": "DL3DV-2__p1",
+    "repeat": 15,
+    "augmentation": "nonuniform",
+    "timestep": 703,
+    "noise_seeds": [
+      2073646364,
+      1116498443
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 247,
+    "pair": "Waymo-405841__p2",
+    "repeat": 15,
+    "augmentation": "nonuniform",
+    "timestep": 159,
+    "noise_seeds": [
+      1018493713,
+      452544469
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 248,
+    "pair": "Waymo-405841__p3",
+    "repeat": 15,
+    "augmentation": "nonuniform",
+    "timestep": 589,
+    "noise_seeds": [
+      1294985121,
+      1225123644
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 249,
+    "pair": "Re10k-1__p2",
+    "repeat": 15,
+    "augmentation": "nonuniform",
+    "timestep": 158,
+    "noise_seeds": [
+      413743148,
+      1692551852
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 250,
+    "pair": "DL3DV-2__p3",
+    "repeat": 15,
+    "augmentation": "nonuniform",
+    "timestep": 601,
+    "noise_seeds": [
+      2083668276,
+      216763950
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 251,
+    "pair": "S2-Barn__p0",
+    "repeat": 15,
+    "augmentation": "nonuniform",
+    "timestep": 475,
+    "noise_seeds": [
+      1871290770,
+      1306374176
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 252,
+    "pair": "S2-Barn__p3",
+    "repeat": 15,
+    "augmentation": "nonuniform",
+    "timestep": 128,
+    "noise_seeds": [
+      1203539018,
+      681692691
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 253,
+    "pair": "Re10k-1__p3",
+    "repeat": 15,
+    "augmentation": "nonuniform",
+    "timestep": 311,
+    "noise_seeds": [
+      316531799,
+      764188178
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 254,
+    "pair": "S2-Barn__p2",
+    "repeat": 15,
+    "augmentation": "nonuniform",
+    "timestep": 942,
+    "noise_seeds": [
+      2026379977,
+      1945225914
+    ],
+    "text_dropout": true,
+    "receiver": 1
+  },
+  {
+    "update": 255,
+    "pair": "Re10k-1__p0",
+    "repeat": 15,
+    "augmentation": "nonuniform",
+    "timestep": 694,
+    "noise_seeds": [
+      1164251861,
+      112839856
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 256,
+    "pair": "Re10k-1__p1",
+    "repeat": 15,
+    "augmentation": "nonuniform",
+    "timestep": 618,
+    "noise_seeds": [
+      1890541064,
+      162528334
+    ],
+    "text_dropout": true,
+    "receiver": 1
+  },
+  {
+    "update": 257,
+    "pair": "Re10k-1__p3",
+    "repeat": 16,
+    "augmentation": "reverse",
+    "timestep": 706,
+    "noise_seeds": [
+      2006363258,
+      156331495
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 258,
+    "pair": "Waymo-405841__p1",
+    "repeat": 16,
+    "augmentation": "reverse",
+    "timestep": 302,
+    "noise_seeds": [
+      94392044,
+      1129453658
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 259,
+    "pair": "S2-Barn__p1",
+    "repeat": 16,
+    "augmentation": "reverse",
+    "timestep": 16,
+    "noise_seeds": [
+      55701940,
+      1588485185
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 260,
+    "pair": "S2-Barn__p3",
+    "repeat": 16,
+    "augmentation": "reverse",
+    "timestep": 58,
+    "noise_seeds": [
+      738956002,
+      1447004772
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 261,
+    "pair": "S2-Barn__p0",
+    "repeat": 16,
+    "augmentation": "reverse",
+    "timestep": 429,
+    "noise_seeds": [
+      559124427,
+      552289932
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 262,
+    "pair": "Waymo-405841__p3",
+    "repeat": 16,
+    "augmentation": "reverse",
+    "timestep": 608,
+    "noise_seeds": [
+      1536106632,
+      1022366350
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 263,
+    "pair": "DL3DV-2__p3",
+    "repeat": 16,
+    "augmentation": "reverse",
+    "timestep": 941,
+    "noise_seeds": [
+      1996205443,
+      1633443722
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 264,
+    "pair": "DL3DV-2__p1",
+    "repeat": 16,
+    "augmentation": "reverse",
+    "timestep": 867,
+    "noise_seeds": [
+      1112372913,
+      1984368409
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 265,
+    "pair": "Re10k-1__p0",
+    "repeat": 16,
+    "augmentation": "reverse",
+    "timestep": 946,
+    "noise_seeds": [
+      576186017,
+      1018126806
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 266,
+    "pair": "Re10k-1__p2",
+    "repeat": 16,
+    "augmentation": "reverse",
+    "timestep": 156,
+    "noise_seeds": [
+      301366741,
+      1296003998
+    ],
+    "text_dropout": true,
+    "receiver": 1
+  },
+  {
+    "update": 267,
+    "pair": "Waymo-405841__p0",
+    "repeat": 16,
+    "augmentation": "reverse",
+    "timestep": 695,
+    "noise_seeds": [
+      1637757773,
+      799772673
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 268,
+    "pair": "Re10k-1__p1",
+    "repeat": 16,
+    "augmentation": "reverse",
+    "timestep": 719,
+    "noise_seeds": [
+      944928282,
+      1166881337
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 269,
+    "pair": "S2-Barn__p2",
+    "repeat": 16,
+    "augmentation": "reverse",
+    "timestep": 117,
+    "noise_seeds": [
+      607302412,
+      1617031228
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 270,
+    "pair": "DL3DV-2__p2",
+    "repeat": 16,
+    "augmentation": "reverse",
+    "timestep": 336,
+    "noise_seeds": [
+      1487761947,
+      1440991628
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 271,
+    "pair": "Waymo-405841__p2",
+    "repeat": 16,
+    "augmentation": "reverse",
+    "timestep": 940,
+    "noise_seeds": [
+      672656623,
+      149378678
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 272,
+    "pair": "DL3DV-2__p0",
+    "repeat": 16,
+    "augmentation": "reverse",
+    "timestep": 315,
+    "noise_seeds": [
+      1920693980,
+      2129302390
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 273,
+    "pair": "DL3DV-2__p2",
+    "repeat": 17,
+    "augmentation": "nonuniform",
+    "timestep": 884,
+    "noise_seeds": [
+      949604562,
+      1339616747
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 274,
+    "pair": "S2-Barn__p3",
+    "repeat": 17,
+    "augmentation": "nonuniform",
+    "timestep": 219,
+    "noise_seeds": [
+      1036973293,
+      509514811
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 275,
+    "pair": "S2-Barn__p1",
+    "repeat": 17,
+    "augmentation": "nonuniform",
+    "timestep": 685,
+    "noise_seeds": [
+      1366231248,
+      404965763
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 276,
+    "pair": "S2-Barn__p2",
+    "repeat": 17,
+    "augmentation": "nonuniform",
+    "timestep": 911,
+    "noise_seeds": [
+      1810009678,
+      1334659021
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 277,
+    "pair": "Re10k-1__p2",
+    "repeat": 17,
+    "augmentation": "nonuniform",
+    "timestep": 608,
+    "noise_seeds": [
+      401397573,
+      342481483
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 278,
+    "pair": "Waymo-405841__p2",
+    "repeat": 17,
+    "augmentation": "nonuniform",
+    "timestep": 539,
+    "noise_seeds": [
+      761457610,
+      1041989644
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 279,
+    "pair": "S2-Barn__p0",
+    "repeat": 17,
+    "augmentation": "nonuniform",
+    "timestep": 832,
+    "noise_seeds": [
+      2025229640,
+      431255393
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 280,
+    "pair": "DL3DV-2__p3",
+    "repeat": 17,
+    "augmentation": "nonuniform",
+    "timestep": 656,
+    "noise_seeds": [
+      944986163,
+      303432871
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 281,
+    "pair": "Waymo-405841__p0",
+    "repeat": 17,
+    "augmentation": "nonuniform",
+    "timestep": 716,
+    "noise_seeds": [
+      810916813,
+      621206629
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 282,
+    "pair": "Waymo-405841__p3",
+    "repeat": 17,
+    "augmentation": "nonuniform",
+    "timestep": 361,
+    "noise_seeds": [
+      204054467,
+      714989787
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 283,
+    "pair": "DL3DV-2__p0",
+    "repeat": 17,
+    "augmentation": "nonuniform",
+    "timestep": 537,
+    "noise_seeds": [
+      140560394,
+      1767773180
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 284,
+    "pair": "Re10k-1__p0",
+    "repeat": 17,
+    "augmentation": "nonuniform",
+    "timestep": 978,
+    "noise_seeds": [
+      579139637,
+      1494771172
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 285,
+    "pair": "Re10k-1__p1",
+    "repeat": 17,
+    "augmentation": "nonuniform",
+    "timestep": 115,
+    "noise_seeds": [
+      148025340,
+      2120893467
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 286,
+    "pair": "Waymo-405841__p1",
+    "repeat": 17,
+    "augmentation": "nonuniform",
+    "timestep": 517,
+    "noise_seeds": [
+      1040543075,
+      1076608515
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 287,
+    "pair": "Re10k-1__p3",
+    "repeat": 17,
+    "augmentation": "nonuniform",
+    "timestep": 509,
+    "noise_seeds": [
+      1396874789,
+      840254204
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 288,
+    "pair": "DL3DV-2__p1",
+    "repeat": 17,
+    "augmentation": "nonuniform",
+    "timestep": 162,
+    "noise_seeds": [
+      585530042,
+      1429478924
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 289,
+    "pair": "Re10k-1__p0",
+    "repeat": 18,
+    "augmentation": "reverse",
+    "timestep": 843,
+    "noise_seeds": [
+      1486546149,
+      2081160655
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 290,
+    "pair": "Waymo-405841__p0",
+    "repeat": 18,
+    "augmentation": "reverse",
+    "timestep": 591,
+    "noise_seeds": [
+      416776599,
+      430468874
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 291,
+    "pair": "S2-Barn__p1",
+    "repeat": 18,
+    "augmentation": "reverse",
+    "timestep": 648,
+    "noise_seeds": [
+      20849469,
+      1521875729
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 292,
+    "pair": "Re10k-1__p2",
+    "repeat": 18,
+    "augmentation": "reverse",
+    "timestep": 689,
+    "noise_seeds": [
+      221916208,
+      297388652
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 293,
+    "pair": "S2-Barn__p3",
+    "repeat": 18,
+    "augmentation": "reverse",
+    "timestep": 752,
+    "noise_seeds": [
+      1124864685,
+      877141495
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 294,
+    "pair": "DL3DV-2__p3",
+    "repeat": 18,
+    "augmentation": "reverse",
+    "timestep": 769,
+    "noise_seeds": [
+      485353153,
+      1668818190
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 295,
+    "pair": "S2-Barn__p0",
+    "repeat": 18,
+    "augmentation": "reverse",
+    "timestep": 257,
+    "noise_seeds": [
+      1777752620,
+      55694803
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 296,
+    "pair": "DL3DV-2__p1",
+    "repeat": 18,
+    "augmentation": "reverse",
+    "timestep": 249,
+    "noise_seeds": [
+      1481501967,
+      85278188
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 297,
+    "pair": "Waymo-405841__p1",
+    "repeat": 18,
+    "augmentation": "reverse",
+    "timestep": 921,
+    "noise_seeds": [
+      702014825,
+      71264461
+    ],
+    "text_dropout": true,
+    "receiver": 0
+  },
+  {
+    "update": 298,
+    "pair": "Waymo-405841__p2",
+    "repeat": 18,
+    "augmentation": "reverse",
+    "timestep": 684,
+    "noise_seeds": [
+      339901331,
+      361703447
+    ],
+    "text_dropout": true,
+    "receiver": 1
+  },
+  {
+    "update": 299,
+    "pair": "Waymo-405841__p3",
+    "repeat": 18,
+    "augmentation": "reverse",
+    "timestep": 60,
+    "noise_seeds": [
+      1141193521,
+      1741000925
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 300,
+    "pair": "S2-Barn__p2",
+    "repeat": 18,
+    "augmentation": "reverse",
+    "timestep": 313,
+    "noise_seeds": [
+      2043982321,
+      1000496435
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 301,
+    "pair": "DL3DV-2__p2",
+    "repeat": 18,
+    "augmentation": "reverse",
+    "timestep": 11,
+    "noise_seeds": [
+      314271816,
+      929118208
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 302,
+    "pair": "Re10k-1__p1",
+    "repeat": 18,
+    "augmentation": "reverse",
+    "timestep": 31,
+    "noise_seeds": [
+      1521987497,
+      1038670925
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 303,
+    "pair": "DL3DV-2__p0",
+    "repeat": 18,
+    "augmentation": "reverse",
+    "timestep": 461,
+    "noise_seeds": [
+      1443900700,
+      759282926
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 304,
+    "pair": "Re10k-1__p3",
+    "repeat": 18,
+    "augmentation": "reverse",
+    "timestep": 967,
+    "noise_seeds": [
+      1065649275,
+      442431427
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 305,
+    "pair": "DL3DV-2__p1",
+    "repeat": 19,
+    "augmentation": "nonuniform",
+    "timestep": 652,
+    "noise_seeds": [
+      1465162164,
+      1830525330
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 306,
+    "pair": "Waymo-405841__p0",
+    "repeat": 19,
+    "augmentation": "nonuniform",
+    "timestep": 249,
+    "noise_seeds": [
+      1729076726,
+      1238371932
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 307,
+    "pair": "S2-Barn__p0",
+    "repeat": 19,
+    "augmentation": "nonuniform",
+    "timestep": 563,
+    "noise_seeds": [
+      1442848590,
+      131967277
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 308,
+    "pair": "DL3DV-2__p2",
+    "repeat": 19,
+    "augmentation": "nonuniform",
+    "timestep": 509,
+    "noise_seeds": [
+      442832804,
+      328984978
+    ],
+    "text_dropout": true,
+    "receiver": 1
+  },
+  {
+    "update": 309,
+    "pair": "DL3DV-2__p3",
+    "repeat": 19,
+    "augmentation": "nonuniform",
+    "timestep": 821,
+    "noise_seeds": [
+      1691067366,
+      997652221
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 310,
+    "pair": "Waymo-405841__p1",
+    "repeat": 19,
+    "augmentation": "nonuniform",
+    "timestep": 351,
+    "noise_seeds": [
+      441543488,
+      2105701968
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 311,
+    "pair": "Re10k-1__p0",
+    "repeat": 19,
+    "augmentation": "nonuniform",
+    "timestep": 680,
+    "noise_seeds": [
+      1155300383,
+      1306723751
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 312,
+    "pair": "Waymo-405841__p2",
+    "repeat": 19,
+    "augmentation": "nonuniform",
+    "timestep": 703,
+    "noise_seeds": [
+      1619347320,
+      1681614849
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 313,
+    "pair": "Waymo-405841__p3",
+    "repeat": 19,
+    "augmentation": "nonuniform",
+    "timestep": 490,
+    "noise_seeds": [
+      2027177953,
+      1533130819
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 314,
+    "pair": "Re10k-1__p1",
+    "repeat": 19,
+    "augmentation": "nonuniform",
+    "timestep": 696,
+    "noise_seeds": [
+      937647115,
+      211453692
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 315,
+    "pair": "Re10k-1__p3",
+    "repeat": 19,
+    "augmentation": "nonuniform",
+    "timestep": 180,
+    "noise_seeds": [
+      1156927977,
+      896646200
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 316,
+    "pair": "DL3DV-2__p0",
+    "repeat": 19,
+    "augmentation": "nonuniform",
+    "timestep": 721,
+    "noise_seeds": [
+      1619168997,
+      964010861
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 317,
+    "pair": "S2-Barn__p3",
+    "repeat": 19,
+    "augmentation": "nonuniform",
+    "timestep": 357,
+    "noise_seeds": [
+      265937911,
+      1891734173
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 318,
+    "pair": "Re10k-1__p2",
+    "repeat": 19,
+    "augmentation": "nonuniform",
+    "timestep": 21,
+    "noise_seeds": [
+      1108866076,
+      1729823752
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  },
+  {
+    "update": 319,
+    "pair": "S2-Barn__p1",
+    "repeat": 19,
+    "augmentation": "nonuniform",
+    "timestep": 994,
+    "noise_seeds": [
+      520296375,
+      1603869285
+    ],
+    "text_dropout": false,
+    "receiver": 0
+  },
+  {
+    "update": 320,
+    "pair": "S2-Barn__p2",
+    "repeat": 19,
+    "augmentation": "nonuniform",
+    "timestep": 149,
+    "noise_seeds": [
+      440078999,
+      957457419
+    ],
+    "text_dropout": false,
+    "receiver": 1
+  }
+]

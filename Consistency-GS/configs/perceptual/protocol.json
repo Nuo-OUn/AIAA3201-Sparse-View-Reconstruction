@@ -1,0 +1,256 @@
+{
+  "name": "Consistency-GS true-GT perceptual and cross-mode consistency",
+  "groups": {
+    "P0A": {
+      "weight": 0.0,
+      "seed": 20261023,
+      "replicate": "A"
+    },
+    "P1A": {
+      "weight": 1.0,
+      "seed": 20261023,
+      "replicate": "A"
+    },
+    "P0B": {
+      "weight": 0.0,
+      "seed": 20261025,
+      "replicate": "B"
+    },
+    "P1B": {
+      "weight": 1.0,
+      "seed": 20261025,
+      "replicate": "B"
+    }
+  },
+  "generator_training": {
+    "name": "Consistency-GS true-GT perceptual and cross-mode consistency",
+    "version": 1,
+    "groups": {
+      "P0A": {
+        "weight": 0.0,
+        "seed": 20261023,
+        "replicate": "A"
+      },
+      "P1A": {
+        "weight": 1.0,
+        "seed": 20261023,
+        "replicate": "A"
+      },
+      "P0B": {
+        "weight": 0.0,
+        "seed": 20261025,
+        "replicate": "B"
+      },
+      "P1B": {
+        "weight": 1.0,
+        "seed": 20261025,
+        "replicate": "B"
+      }
+    },
+    "training_scenes": [
+      "Re10k-1",
+      "DL3DV-2",
+      "Waymo-405841",
+      "S2-Barn"
+    ],
+    "validation_scenes": [
+      "S2-kitchen",
+      "S2-KITTI360-0000-0128-0367"
+    ],
+    "training_pairs": 16,
+    "training_seed": {
+      "A": 20261023,
+      "B": 20261025
+    },
+    "initial": "fresh original GSFixer; P0/P1 identical within each seed; A matches old W0/W1, B independent",
+    "targets": "real photographs only, VAE posterior mode; no generated/dense-render pseudo-target",
+    "data": "Reuse frozen real-camera sequences/conditions/GT from the four existing sources; no new rendering",
+    "pair_uses": 20,
+    "reverse_uses": 10,
+    "nonuniform_uses": 10,
+    "frames": 49,
+    "resolution": [
+      480,
+      720
+    ],
+    "references": "real first/last only; fixed caption from normal first reference; recompute reversed reference features",
+    "validation": "two scenes never used in THIS LoRA training; use old train photos, no test; endpoints excluded from scoring",
+    "loss": {
+      "P0": "repair + mu*perceptual",
+      "P1": "repair + consistency + mu*perceptual"
+    },
+    "consistency": "exact physical internal camera intersection; full causal VAE; alternating one-sided stop-gradient",
+    "noise": "same uniformly sampled training timestep, independently sampled per-version noise, paired across groups",
+    "prediction_type": "read actual frozen DDIM config; velocity expected, fail unknown types",
+    "lora": {
+      "rank": 32,
+      "alpha": 32,
+      "blocks": 42,
+      "projections": 336,
+      "backbone": "BF16 frozen",
+      "factors": "FP32",
+      "dropout": 0
+    },
+    "optimizer": {
+      "kind": "AdamW",
+      "lr": 1e-05,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.01,
+      "warmup": false,
+      "decay": false,
+      "gradient_clipping": false,
+      "steps_per_two_videos": 1
+    },
+    "text_dropout": 0.1,
+    "checkpoints": [
+      128,
+      256,
+      320
+    ],
+    "selected": 320,
+    "inference": {
+      "tasks": 48,
+      "steps": 50,
+      "cfg": 6,
+      "seeds": [
+        42,
+        2026
+      ],
+      "new_videos": true
+    },
+    "metrics": [
+      "PSNR",
+      "SSIM",
+      "LPIPS-Alex v0.1"
+    ],
+    "accuracy": "same common physical cameras, normal separately",
+    "descriptive_support_screen": "Primary P1-P0 separately in training seeds A/B; perceptual effect P0A-W0/P1A-W1; B historical comparison unpaired",
+    "resources": {
+      "training": "4 independent A800 emergency GPUs, each1GPU",
+      "generation": "single A40 debug after all4training COMPLETE",
+      "calibration": "one formal A800 allocation; four train jobs held without GPU until frozen-mu success",
+      "expected_training_gpu_hours": [
+        32,
+        48
+      ],
+      "expected_generation_gpu_hours": [
+        10,
+        14
+      ],
+      "hard_total_gpu_seconds": 259200,
+      "accounting": "A800/A40 separate; actual plus full inflight; no borrowing old budgets"
+    },
+    "no_downstream_gs": true,
+    "no_download": true,
+    "no_test_rgb": true,
+    "no_github": true,
+    "memory": "sequential DiT passes; exact recomputed VAE cotangent; no detached causal cache; no spatial/temporal tiling",
+    "acceptance": "real nonzero consistency->LoRA, self-zero, correct maps, data isolation, complete RNG/Adam restore"
+  },
+  "updates_each": 320,
+  "training_videos_each_update": 2,
+  "checkpoints": [
+    128,
+    256,
+    320
+  ],
+  "selected": 320,
+  "objectives": {
+    "P0": "repair + mu*perceptual",
+    "P1": "repair + consistency + mu*perceptual"
+  },
+  "perceptual": {
+    "backbone": "ImageNet VGG16 frozen",
+    "layers": [
+      3,
+      8,
+      15,
+      22
+    ],
+    "layer_weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "distance": "feature L1",
+    "frames": "all47 internal real-GT cameras of each version, averaged across two versions",
+    "preprocess": "RGB [0,1], native full480x720, ImageNet mean/std; no crop/mask/resize in VGG",
+    "alpha_bar_min": 0.25,
+    "vae": "full native causal49RGB/13latent graph; no independent frame decoding",
+    "gradient": "exact full VAE VJP and exactly recomputed DiT; no detached RGB loss",
+    "mu_rule": "four predetermined training-only A probes, one per scene; min(.2*median(gRepair/gPerc),.5*min(gRepair/gPerc)); freeze before any optimizer update"
+  },
+  "consistency": "unchanged physical internal camera RGB L1, alternating stop side, alpha_bar>=.25",
+  "repair": "unchanged scheduler-dependent paired denoising, half loss per video",
+  "optimizer": {
+    "kind": "AdamW",
+    "lr": 1e-05,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "warmup": false,
+    "decay": false,
+    "gradient_clipping": false,
+    "steps_per_two_videos": 1
+  },
+  "evaluation": {
+    "scenes": [
+      "S2-kitchen",
+      "S2-KITTI360-0000-0128-0367"
+    ],
+    "modes": [
+      "normal",
+      "reverse",
+      "nonuniform"
+    ],
+    "generation_seeds": [
+      42,
+      2026
+    ],
+    "new_videos": 48,
+    "steps": 50,
+    "cfg": 6,
+    "resolution": [
+      480,
+      720
+    ],
+    "frames": 49,
+    "references": [
+      "G0",
+      "W0",
+      "W1"
+    ],
+    "reference_reuse": "same physical cameras, GT and conditioning hashes; original A800 outputs vs new A40 disclosed",
+    "primary": "P1-P0 separately per training seed; P0A-W0/P1A-W1 paired init/schedule, B historical comparisons unpaired",
+    "no_3dgs": true,
+    "no_test_rgb": true,
+    "development_scenes_previously_used": true
+  },
+  "resources": {
+    "training": "4 independent A800 emergency GPUs, each1GPU",
+    "generation": "single A40 debug after all4training COMPLETE",
+    "calibration": "one formal A800 allocation; four train jobs held without GPU until frozen-mu success",
+    "expected_training_gpu_hours": [
+      32,
+      48
+    ],
+    "expected_generation_gpu_hours": [
+      10,
+      14
+    ],
+    "hard_total_gpu_seconds": 259200,
+    "accounting": "A800/A40 separate; actual plus full inflight; no borrowing old budgets"
+  },
+  "no_download": true,
+  "no_github": true,
+  "no_trace_teacher": true,
+  "no_parameter_search": true
+}

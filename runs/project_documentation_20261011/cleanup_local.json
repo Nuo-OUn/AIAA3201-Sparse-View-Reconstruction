@@ -1,0 +1,26 @@
+{
+  "workspace": "E:\\Users\\AWLCr\\Desktop\\Project_4",
+  "scope": "p4/scripts/tests source-backed pyc only",
+  "files": [],
+  "bytes": 0,
+  "count": 0,
+  "removed_empty_directories": [
+    "p4/__pycache__",
+    "p4/part2/__pycache__",
+    "p4/part3/__pycache__",
+    "scripts/__pycache__",
+    "tests/__pycache__"
+  ],
+  "deleted": true,
+  "preserved": [
+    "all source",
+    "configs",
+    "data",
+    "weights",
+    "logs",
+    "runs",
+    "envs",
+    "vendor",
+    ".cache"
+  ]
+}

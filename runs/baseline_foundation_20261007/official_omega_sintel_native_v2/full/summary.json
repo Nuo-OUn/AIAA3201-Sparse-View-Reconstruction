@@ -1,0 +1,51 @@
+{
+  "execution_integrity": "PASS",
+  "errors": [],
+  "stage": "full",
+  "prepared_manifest_sha256": "258b7bda92d7135940e90488dc1f0cd87ffecdbb3ee98667fffa124b1c094f72",
+  "criteria_sha256": "43132fdf00b73fa9f1e8aca548163c16f47e455439ce139398c620340d528c5c",
+  "source_commit": "48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6",
+  "execution": {
+    "command": [
+      "/hpc2hdd/home/hyan904/project/Project_4/envs/part1/bin/python",
+      "-B",
+      "/hpc2hdd/home/hyan904/project/Project_4/vendor/vggt-omega/eval/evaluate.py",
+      "--dataset",
+      "sintel",
+      "--data-root",
+      "/hpc2ssd/JH_DATA/spooler/hyan904/Project_4/data/prepared/official_validation/neural/sintel_native_20261008T021116Z",
+      "--checkpoint",
+      "/hpc2hdd/home/hyan904/project/Project_4/weights/vggt_omega/vggt_omega_1b_416_reproduce.pt",
+      "--output",
+      "/hpc2hdd/home/hyan904/project/Project_4/runs/baseline_foundation_20261007/official_omega_sintel_native_v2/full/native_output.json"
+    ],
+    "cwd": "/hpc2hdd/home/hyan904/project/Project_4",
+    "started_utc": "2026-10-08T02:43:25.175358+00:00",
+    "elapsed_seconds": 32.83268789597787,
+    "returncode": 0,
+    "time_limit_seconds": 720,
+    "timed_out": false,
+    "source_modified": false,
+    "validation_runner_sha256": "99030b10e9357c47ed8a8f159731446b727fa61a966414075c68adb53c65ce79"
+  },
+  "native_output_sha256": "1e90fac2d220ddc749bf5237aaffc447c98471375ca1bf3b717e9b4b672febb8",
+  "metrics": {
+    "AUC@3": 35.0,
+    "AUC@30": 71.46296296296295,
+    "AbsRel": 0.09146341231217886,
+    "delta125": 90.30323637603513
+  },
+  "source_protocol": "official native max_size512, unchanged",
+  "official_reproduction": "UNVERIFIED_CONFIG_BINDING",
+  "raw_prediction_finiteness": "UNVERIFIED_NATIVE_ENTRY_DOES_NOT_SAVE_PREDICTIONS",
+  "paper_signed_deltas": {
+    "AUC@3": -0.5,
+    "AUC@30": -1.937037037037058,
+    "delta125": 0.4032363760351245,
+    "AbsRel": -0.00253658768782114
+  },
+  "throughput_note": "One-scene walltime includes process/import/model load and CPU depth/pose evaluation. Multiplying by 16 is a conservative cold-start upper planning proxy, not measured full throughput.",
+  "full_planning_cold_start_proxy_seconds": null,
+  "full_stage_hard_limit_seconds": 720,
+  "scope": "No GS training; not a project-protocol comparison; one scene is only a subset check."
+}

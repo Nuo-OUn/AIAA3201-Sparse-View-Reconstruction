@@ -1,0 +1,325 @@
+{
+  "campaign_revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+  "original_scientific_revision": "5d8aa2d2f01c399f4aec621f54a68b94c1d61fc5",
+  "entry_modules": [
+    "scale399_training",
+    "scale399_data",
+    "scale399_preparation",
+    "scale399_qss",
+    "scale399_features",
+    "scale399_reconstruction",
+    "scale399_native_entry",
+    "native_join_correspondence",
+    "scale399_ood_admission",
+    "paper_controls_selection",
+    "qss_model",
+    "qss_core"
+  ],
+  "internal_import_graph": {
+    "allocation": [
+      "math",
+      "os",
+      "time"
+    ],
+    "camera_math": [
+      "numpy"
+    ],
+    "common": [
+      "hashlib",
+      "json",
+      "os",
+      "pathlib",
+      "subprocess"
+    ],
+    "geometry_math": [
+      "numpy"
+    ],
+    "gpu_tasks": [
+      "common"
+    ],
+    "knn_runtime": [
+      "common",
+      "numpy",
+      "p4",
+      "simple_knn",
+      "sys",
+      "torch"
+    ],
+    "native_join_correspondence": [
+      "collections",
+      "qss_core"
+    ],
+    "official_ood_policy": [
+      "paper_controls_policy",
+      "pathlib",
+      "scale399_plan",
+      "scale399_qss"
+    ],
+    "paper_controls_policy": [
+      "pathlib",
+      "scale399_plan",
+      "scale399_qss"
+    ],
+    "paper_controls_selection": [
+      "functools",
+      "paper_controls_policy",
+      "pathlib",
+      "scale399_features",
+      "scale399_qss"
+    ],
+    "phase3_hardware": [
+      "os",
+      "pathlib",
+      "scale399_training"
+    ],
+    "pikachu_admission_exception": [
+      "ast",
+      "hashlib",
+      "json",
+      "pathlib",
+      "scale399_qss"
+    ],
+    "publisher_geometry": [
+      "common",
+      "cv2",
+      "geometry_math",
+      "importlib",
+      "numpy",
+      "p4",
+      "struct",
+      "sys",
+      "time"
+    ],
+    "qssp_patch": [
+      "qss_core",
+      "torch"
+    ],
+    "qss_core": [
+      "hashlib",
+      "json",
+      "math"
+    ],
+    "qss_features": [
+      "PIL",
+      "common",
+      "gc",
+      "gpu_tasks",
+      "math",
+      "numpy",
+      "os",
+      "pathlib",
+      "qss_core",
+      "qss_model",
+      "qss_prepare",
+      "qssp_patch",
+      "sys",
+      "time",
+      "torch"
+    ],
+    "qss_model": [
+      "qss_prepare",
+      "torch"
+    ],
+    "qss_prepare": [
+      "common",
+      "os",
+      "pathlib"
+    ],
+    "qualify": [
+      "PIL",
+      "camera_math",
+      "common",
+      "cv2",
+      "hashlib",
+      "time",
+      "traceback"
+    ],
+    "scale399_artifacts": [
+      "__future__",
+      "getpass",
+      "json",
+      "official_ood_policy",
+      "os",
+      "paper_controls_policy",
+      "pathlib",
+      "scale399_plan",
+      "scale399_qss"
+    ],
+    "scale399_case_identity": [
+      "ast",
+      "copy",
+      "inspect",
+      "json",
+      "pathlib"
+    ],
+    "scale399_data": [
+      "__future__",
+      "argparse",
+      "ast",
+      "camera_math",
+      "concurrent",
+      "datetime",
+      "hashlib",
+      "itertools",
+      "json",
+      "numpy",
+      "pathlib",
+      "re",
+      "scale399_plan",
+      "scale399_preparation",
+      "subprocess",
+      "sys",
+      "time"
+    ],
+    "scale399_empty_split_adapter": [
+      "ast",
+      "copy",
+      "inspect",
+      "json",
+      "scale399_qss"
+    ],
+    "scale399_features": [
+      "__future__",
+      "allocation",
+      "argparse",
+      "copy",
+      "csv",
+      "gc",
+      "importlib",
+      "io",
+      "json",
+      "numpy",
+      "os",
+      "pathlib",
+      "qss_features",
+      "qss_model",
+      "qss_prepare",
+      "scale399_qss",
+      "scale399_reconstruction",
+      "scripts",
+      "signal",
+      "subprocess",
+      "sys",
+      "time",
+      "torch",
+      "types"
+    ],
+    "scale399_native_entry": [
+      "pathlib",
+      "scale399_case_identity",
+      "scale399_empty_split_adapter",
+      "scale399_reconstruction",
+      "sys"
+    ],
+    "scale399_ood_admission": [
+      "ast",
+      "copy",
+      "importlib",
+      "json",
+      "os",
+      "pathlib",
+      "pikachu_admission_exception",
+      "scale399_qss",
+      "sys"
+    ],
+    "scale399_plan": [
+      "__future__",
+      "argparse",
+      "csv",
+      "hashlib",
+      "json",
+      "pathlib"
+    ],
+    "scale399_preparation": [
+      "__future__",
+      "argparse",
+      "ast",
+      "camera_math",
+      "common",
+      "copy",
+      "fcntl",
+      "gpu_tasks",
+      "hashlib",
+      "importlib",
+      "json",
+      "knn_runtime",
+      "numpy",
+      "os",
+      "pathlib",
+      "publisher_geometry",
+      "qualify",
+      "scale399_plan",
+      "scale399_training",
+      "scripts",
+      "subprocess",
+      "sys",
+      "time",
+      "torch",
+      "types"
+    ],
+    "scale399_qss": [
+      "__future__",
+      "collections",
+      "contextlib",
+      "copy",
+      "hashlib",
+      "json",
+      "math",
+      "native_join_correspondence",
+      "os",
+      "pathlib",
+      "qss_core",
+      "qss_features",
+      "qss_model",
+      "random",
+      "scripts",
+      "statistics",
+      "torch"
+    ],
+    "scale399_reconstruction": [
+      "__future__",
+      "allocation",
+      "argparse",
+      "ast",
+      "copy",
+      "gc",
+      "importlib",
+      "native_join_correspondence",
+      "official_ood_policy",
+      "os",
+      "pathlib",
+      "scale399_preparation",
+      "scale399_qss",
+      "scripts",
+      "signal",
+      "subprocess",
+      "sys",
+      "time",
+      "torch",
+      "types"
+    ],
+    "scale399_training": [
+      "__future__",
+      "argparse",
+      "collections",
+      "copy",
+      "fcntl",
+      "gc",
+      "hashlib",
+      "importlib",
+      "json",
+      "math",
+      "numpy",
+      "os",
+      "pathlib",
+      "phase3_hardware",
+      "random",
+      "scale399_artifacts",
+      "signal",
+      "subprocess",
+      "sys",
+      "time",
+      "torch"
+    ]
+  }
+}

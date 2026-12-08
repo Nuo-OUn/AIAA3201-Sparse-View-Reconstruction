@@ -1,0 +1,40 @@
+{
+  "action": "Re10k-1/C2/R1/fit",
+  "argv": [
+    "bash",
+    "scripts/part3_python.sh",
+    "train",
+    "--dataset",
+    "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/_dataset",
+    "--parent",
+    "runs/part3/Re10k-1/seed2026/R0/checkpoints/latest.pth",
+    "--origin",
+    "runs/part3/Re10k-1/seed2026/R0/checkpoints/latest.pth",
+    "--output",
+    "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R1",
+    "--branch",
+    "C2",
+    "--round",
+    "1",
+    "--config",
+    "configs/part3.json",
+    "--seed",
+    "2026",
+    "--max-seconds",
+    "660",
+    "--generated",
+    "runs/baseline_foundation_20261007/fusion/shared_r1_v1/Re10k-1/C2/generation",
+    "--allow-legacy-parent"
+  ],
+  "started_at": "2026-10-08T02:28:02.831409+00:00",
+  "job_id": "12942567",
+  "state": "COMPLETE",
+  "exit_code": 0,
+  "seconds": 56.18895345903002,
+  "outputs": [
+    {
+      "path": "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R1/training_status.json",
+      "sha256": "c49e9f3b50f887f81cbc67f1874fd70ddd0ba38c85c89f27bdb4683e87a43cf7"
+    }
+  ]
+}

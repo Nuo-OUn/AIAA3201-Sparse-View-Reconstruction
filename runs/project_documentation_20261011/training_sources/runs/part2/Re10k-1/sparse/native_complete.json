@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "protocol_hash": "0938f1381151b0c8d3f754a0d873326a74892c3f58d778d0c1af2858456dc4dc",
+  "elapsed_seconds": 23.058708029042464,
+  "peak_allocated_bytes": 4316368896,
+  "peak_reserved_bytes": 8736735232,
+  "device": "NVIDIA A40",
+  "torch": "2.7.1+cu118",
+  "cuda": "11.8",
+  "model_sha256": {
+    "hierarchy.ply": "dabc1517d59a1bc1d267ecc14e65f26a1c5accc847f7be6cfe39013d443a08a1",
+    "metadata.json": "53b73b79a82b4e0567a6118f735da7f48465259b2879ddb9fb55a71462fc3d5a",
+    "sparse/0/cameras.bin": "9d2a614f5ef6c512b7d3406ca6274568a816d52858f635ecd55d2486e0830f52",
+    "sparse/0/images.bin": "94b3a40e8c20594e5e836de6ee2cb678f81c9c32928ac2f813ed196cdd1fcae7"
+  },
+  "numerical_compatibility": {
+    "name": "megaloc_fp32_transport_aggregation_v1",
+    "scope": "cluster_features_output_fp32_before_official_sinkhorn_weighted_einsum",
+    "backbone_and_learned_layers": "official_i3dgs_fp16",
+    "sinkhorn": "official_unchanged_fp32",
+    "weights_changed": false,
+    "bootstrap_shape": {
+      "name": "i3dgs_variable_bootstrap_capacity_v1",
+      "official_commit": "cf4d5b9762359a1d6de76fb9abf7b3dc764c1a42",
+      "trigger": "EOF bootstrap can contain fewer than the configured 8 cameras",
+      "scope": "grow indexing buffer and select same official MiniBA at actual camera count",
+      "point_budget_changed": false,
+      "matches_or_observations_dropped": false,
+      "extra_constructor_rng_preserved": true
+    },
+    "implementation_sha256": {
+      "p4/part2/assets.py": "28e61b896e52896fe6fb9c35dce038eecb89fb2fcfff73a2c6b982697621bed0",
+      "p4/part2/compatibility.py": "6f650e683e96220c7d103551fefdc410ba59f95685fe853b3498f60c2ed27388",
+      "scripts/part2_native.py": "0c6277c763d087fa5987bc61dbf1cc3d6e7a6d9ba0ec9266b3ee9756c9d3e086"
+    }
+  },
+  "resume_supported": false,
+  "reference_poses_used": false,
+  "diagnostic": false
+}

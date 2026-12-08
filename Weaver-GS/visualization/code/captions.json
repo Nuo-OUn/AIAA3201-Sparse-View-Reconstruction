@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Final reconstruction",
+    "zh_title": "最终重建与同位置细节",
+    "file": "01_reconstruction_comparison/reconstruction_comparison",
+    "caption": "Final 30k DL3DV reconstructions at matched held-out cameras, with 3, 6 and 9 input views. Standard FT + Normal (G1), DTS FT + Normal (W0), DTS + Random and Weaver-GS are compared with the same ground truth. Orange rectangles identify identical pixel crops across methods. Scenes were chosen from a GT-only overview for content diversity; the camera is the median ordered common held-out target in each case. These examples illustrate local differences rather than establish an average improvement. Three additional scenes are provided in the supplement.",
+    "supplements": ["01_reconstruction_comparison/reconstruction_additional_scenes"]
+  },
+  {
+    "id": 2,
+    "title": "Matched direct repair",
+    "zh_title": "直接修复与局部细节",
+    "file": "02_direct_repair/direct_repair_details",
+    "caption": "Matched direct repairs on four predefined validation scenes. Each comparison uses the same 6-view, 7k degraded input and target camera. The panels show the degraded image, official GSFixer weights (G0), standard fine-tuning (G1), DTS fine-tuning with Normal sampling (W0), the original Weaver-GS selector's chosen candidate, and GT. The selector chooses an intact W0 candidate; it does not fuse pixels. Crops are fixed across methods. Full-context comparisons at frames 9, 23 and 38, including severe failure cases, accompany this figure. No W5 result is included.",
+    "supplements": ["02_direct_repair/direct_repair_full_context_1", "02_direct_repair/direct_repair_full_context_2", "02_direct_repair/direct_repair_full_context_3", "02_direct_repair/direct_repair_full_context_4"]
+  },
+  {
+    "id": 3,
+    "title": "Temporal complementarity and selection",
+    "zh_title": "三拍法互补与真实选帧",
+    "file": "03_temporal_selection/temporal_selection",
+    "caption": "Normal, Reverse and Nonuniform candidates for exactly matched physical cameras. The teal border marks the original frozen selector's actual choice. Rows A-C deliberately show three different chosen modes; they are not a random sample of selection frequencies. For each mode, the nearest eligible target to predeclared sequence positions 10, 23 and 38 was used. The plots below show the actual source-photograph index at all 49 input positions, with the displayed cameras marked. They depict temporal order, not a spatial camera path. All candidates remain unmodified whole frames. An indoor example is supplied separately.",
+    "supplements": ["03_temporal_selection/temporal_selection_indoor"]
+  },
+  {
+    "id": 4,
+    "title": "Selector effectiveness",
+    "zh_title": "评分器收益与可利用空间",
+    "file": "04_selector_effectiveness/selector_effectiveness",
+    "caption": "Image selection on 8,883 exact-GT targets from the original 21 validation scenes, covering 3/6/9 views and 7k/17k/27k stages. These scenes were used for model selection and are not an independent test set. The upper panels show scene-equal paired gains over the exact uniform-random expectation; bars are 95% scene-bootstrap intervals. The lower panels show the fraction of random-to-oracle composite-regret headroom recovered. The official-E oracle chooses one candidate and reports all metrics from that same image; it is an image-selection reference, not a 3D upper bound. PR-IQA uses the disclosed raw full-map mean for 495 zero-overlap candidate evaluations. Per-view/stage quality and Top-1 under the original training target are provided separately.",
+    "supplements": ["04_selector_effectiveness/selector_breakdown", "04_selector_effectiveness/selector_training_target_top1"]
+  },
+  {
+    "id": 5,
+    "title": "Scene-level gains and losses",
+    "zh_title": "逐场景收益分布与失败情况",
+    "file": "05_scene_gain_distribution/scene_gains_main",
+    "caption": "Official-protocol 30k reconstruction gains for all 28 DL3DV test scenes, compared with DTS FT + Normal and DTS + Random. Each dot is a paired scene; the horizontal coordinate is the PSNR gain and the vertical coordinate is the LPIPS reduction. The upper-right quadrant improves both. Teal diamonds show scene-equal means with marginal 95% scene-bootstrap intervals. Negative cases are retained. Mip-NeRF 360 and NeRFBusters are shown in a separate supplement with their own scene counts and scales; datasets are not pooled. Full per-scene values are also supplied as heatmaps and CSV tables.",
+    "supplements": ["05_scene_gain_distribution/scene_gains_ood", "05_scene_gain_distribution/all_scene_gains_vs_normal", "05_scene_gain_distribution/all_scene_gains_vs_random"]
+  }
+]

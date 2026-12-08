@@ -1,0 +1,20 @@
+{
+  "status": "PASS_CPU_CLOSURE_CHECKS",
+  "mode": "results",
+  "job_id": "12967757",
+  "completed_beijing": "2026-10-11T03:41:07.318317+08:00",
+  "wall_seconds": 15.496396698057652,
+  "files_verified": 3049,
+  "bytes_hashed": 9981351971,
+  "file_manifest_sha256": "7c4eee9a77b8c49c30d4abaac2e924b9ff564ae41594f71cebdf0b13363d49e9",
+  "gpu_seconds": 0,
+  "new_CNY": 0,
+  "detail": {
+    "case_count": 36,
+    "paired_repair_evidence_files": 2181,
+    "official_reproduction_results_mixed_into_project_table": false,
+    "old_metrics_changed": false,
+    "training_or_rendering_performed": false
+  },
+  "requires_combined_interpretation": true
+}

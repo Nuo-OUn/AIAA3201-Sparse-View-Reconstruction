@@ -1,0 +1,16 @@
+{
+  "schema_version": 2,
+  "plan_hash": "b99dd3b704e673ffda82db4533943d3411d6af54251eb77311e140864c0a6090",
+  "ply_sha256": "63f9e39a0d4c52b4ee9f69bafec4aa938008a2f3a870bcf313163a09839ef72c",
+  "training_protocol_hash": "cfce5d4a770e2efbaa995353ac23720060ccf52b488b7c7a9852ee2a035d0e17",
+  "iteration": 13000,
+  "snapshot_metadata_hash": "f0e8455a808f0b894fa2f4ccdc617a96977e4e48ac6f22aa594ca478fcd6cfb7",
+  "run_config_hash": "10728d9648f09af6f14ee89d8ad5bd2fd0b87d016fada304b6702aa3390233eb",
+  "diagnostic": false,
+  "implementation_sha256": {
+    "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+    "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+    "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+    "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+  }
+}

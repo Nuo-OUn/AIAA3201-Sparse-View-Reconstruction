@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "critical_source_ast": [
+    {
+      "module": "qss_model.py",
+      "symbol": "QualityHead",
+      "ast_exact": true
+    },
+    {
+      "module": "qss_model.py",
+      "symbol": "pairwise_loss",
+      "ast_exact": true
+    },
+    {
+      "module": "qss_model.py",
+      "symbol": "descriptor",
+      "ast_exact": true
+    },
+    {
+      "module": "qss_model.py",
+      "symbol": "DinoFeatures",
+      "ast_exact": true
+    },
+    {
+      "module": "qss_core.py",
+      "symbol": "ranking_target",
+      "ast_exact": true
+    },
+    {
+      "module": "qss_core.py",
+      "symbol": "candidate_index",
+      "ast_exact": true
+    },
+    {
+      "module": "qss_core.py",
+      "symbol": "forbid_target_gt",
+      "ast_exact": true
+    },
+    {
+      "module": "qss_features.py",
+      "symbol": "build",
+      "ast_exact": true
+    },
+    {
+      "module": "scale399_qss.py",
+      "symbol": "train_frame",
+      "ast_exact": true
+    },
+    {
+      "module": "scale399_qss.py",
+      "symbol": "score_packet",
+      "ast_exact": true
+    },
+    {
+      "module": "scale399_qss.py",
+      "symbol": "build_features",
+      "ast_exact": true
+    },
+    {
+      "module": "scale399_qss.py",
+      "symbol": "decisions",
+      "ast_exact": true
+    },
+    {
+      "module": "scale399_qss.py",
+      "symbol": "exact_candidates",
+      "ast_exact": true
+    },
+    {
+      "module": "native_join_correspondence.py",
+      "symbol": "duplicates",
+      "ast_exact": true
+    },
+    {
+      "module": "native_join_correspondence.py",
+      "symbol": "exact_join_candidates",
+      "ast_exact": true
+    }
+  ],
+  "scorer_tensors_exact": true,
+  "scorer_inference_exact": true,
+  "adapter_assets": [
+    {
+      "name": "G1_adapter_1000.pt",
+      "sha256": "0f1605d2096beed806c08c1e58317f7d64e8391ede5ed9ac2918cc12362f5063",
+      "tensor_count": 672,
+      "metadata_private_paths": false
+    },
+    {
+      "name": "W0_adapter_1000.pt",
+      "sha256": "f26b0db4b73ffeb2495ebd5f2534b70684090a9dee5a51d0dcad3b3bfb09c52b",
+      "tensor_count": 672,
+      "metadata_private_paths": false
+    }
+  ],
+  "original_manuscript_unchanged": true,
+  "gpu_work_launched": false
+}

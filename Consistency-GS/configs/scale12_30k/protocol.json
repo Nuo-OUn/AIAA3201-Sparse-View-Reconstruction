@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "created": "2026-10-26T09:06:28.928175+00:00",
+  "models": [
+    "G0",
+    "W0_A",
+    "W5_A",
+    "W0_B",
+    "W5_B"
+  ],
+  "scenes": [
+    "S2-kitchen",
+    "S2-KITTI360-0000-0128-0367",
+    "treehill",
+    "tandt_train"
+  ],
+  "endpoint": 30000,
+  "initial": 7000,
+  "generation_at": [
+    7000,
+    17000,
+    27000
+  ],
+  "evaluation_at": [
+    7000,
+    17000,
+    27000,
+    30000
+  ],
+  "clips_per_round": 7,
+  "frames": 49,
+  "height": 480,
+  "width": 720,
+  "denoising_steps": 50,
+  "cfg": 6,
+  "seed": 43,
+  "training": "Unchanged project_v1 native TrainManager.train, original full densification/pruning/opacity reset",
+  "pseudo_weight": "sin((global_iteration-7000)/(30000-7000)*pi), lambda_reg=1; never reset per round",
+  "native_final_iteration": "Native final 30000 logs backward but skips optimizer.step: 22999 new step CALLS; actual per-group Adam counters reported separately because densification can replace gradients",
+  "exposure": "Rendering disabled, parent exposure state preserved; absent p4 exposure initialized frozen identity",
+  "trajectories": "Native ellipse/nearest training anchors/interpolation; three paths precomputed once with seed43, shared by all models",
+  "real_sampling": "Original native ReplayDataLoader, independent common torch seed at each real-view draw to prevent branch-dependent densification RNG altering view order",
+  "generated_sampling": "Original StatefulRegSet, independent common torch seed at each draw; all 343 generated frames retained as native",
+  "metrics": "float RGB arithmetic per-frame PSNR, native SSIM, learned LPIPS-VGG v0.1; float reconstruction and uint8 repair scores are separate",
+  "resource": {
+    "partition": "emergency_gpu",
+    "qos": "emergency_gpu",
+    "gpu": "a800",
+    "array": "0-19%8",
+    "gpus_per_task": 1,
+    "wall_seconds": 14400,
+    "soft_seconds": 13200,
+    "hard_gpu_seconds": 345600,
+    "target_gpu_hours": [
+      45,
+      60
+    ]
+  },
+  "independence": "treehill and tandt_train excluded from 12-scene LoRA training; camera-path repair development and reconstruction test cameras separated. Publisher dense SfM dependency disclosed.",
+  "coexistence": "Existing repair-evaluation jobs continue untouched; scheduler enforces account eight-GPU quota. Independent ledger.",
+  "limitations": [
+    "kitchen/KITTI were development scenes; KITTI pose error remains.",
+    "treehill/Train known dense-SfM cameras; sparse8 RGB only for reconstruction, not sparse-only pose recovery.",
+    "Two LoRA training seeds, one paired generation/reconstruction seed43; not two complete reconstruction seeds.",
+    "Old Alex scores cannot be combined numerically with new VGG scores; old short2000 and new full30k are different protocols."
+  ],
+  "lora_updates": 960,
+  "training_seeds": {
+    "W0_A": 20261023,
+    "W5_A": 20261023,
+    "W0_B": 20261025,
+    "W5_B": 20261025
+  },
+  "cases": 20,
+  "generated_clips": 420,
+  "primary": "Fixed30k: W5_A-W0_A and W5_B-W0_B per scene; both versus same G0. No averaging training seeds before displaying them.",
+  "authorization": "User explicitly chose direct full30k three-round generation/reconstruction; replaces previous no-downstream restriction only for this new run."
+}

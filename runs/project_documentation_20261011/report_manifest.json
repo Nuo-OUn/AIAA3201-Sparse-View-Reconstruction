@@ -1,0 +1,11 @@
+{
+  "report": "docs/REPRODUCTION_RESULTS.zh-CN.md",
+  "sha256": "f20b7af95a6a32bdbed310a228dfc63881f7fd1e3f1291dee4bd392b5fe01d28",
+  "source_evidence_sha256": "cba8f9af10ab91e1be1d9b0a1b53c8d81d1c178659d030a5c912eb64cabc507e",
+  "final_models": 24,
+  "test_rows_equal_frozen_registry": true,
+  "n_gt_1": 0,
+  "training_metrics_missing": 24,
+  "validation_available": 9,
+  "GPU_seconds": 0
+}

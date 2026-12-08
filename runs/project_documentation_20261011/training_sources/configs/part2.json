@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "protocol_name": "p2_i3dgs_train_rgb_original_stride_offset1_v1",
+  "status": "implementation_prepared_gpu_validation_pending",
+  "scenes": {"Waymo-405841": {"stride": 10, "offset": 1}, "DL3DV-2": {"stride": 30, "offset": 1}, "Re10k-1": {"stride": 30, "offset": 1}},
+  "extra_scenes": {"room": {"stride": 30, "offset": 1}, "garden": {"stride": 30, "offset": 1}},
+  "selection": "original_index % stride == offset; require every selected frame to belong to train; never renumber after splitting",
+  "input_intrinsics": "unknown; official shared focal and centered principal point estimated from training RGB",
+  "reference_poses_used": false,
+  "seed": 0,
+  "num_iterations_per_keyframe": 30,
+  "finetune_epochs": [],
+  "smoke": {"scene": "DL3DV-2", "first_train_frames": 32, "num_iterations_per_keyframe": 3, "max_seconds": 1200, "termination_grace_seconds": 30, "allocation_time": "00:25:00"},
+  "bridge": {"max_points": 250000, "min_opacity": 0.05, "seed": 2026, "geometry": "finite_hierarchy_leaf_centers_with_DC_SH_color"},
+  "evaluation": {"alignment": "single_training_only_sim3", "target_projection": "full_fx_fy_cx_cy", "render_tau": 1.0, "shared_sparse_pose_comparison": true, "lpips_network": "alex", "reference_convention_must_be_verified": true},
+  "environment": {"path": "envs/part2", "python": "3.12", "torch": "2.7.1", "torchvision": "0.22.1", "cuda": "11.8", "torch_index": "https://download.pytorch.org/whl/cu118", "cuda_home": "/hpc2ssd/softwares/cuda/cuda-11.8", "gpu_validation": "pending", "resume": "unsupported_by_official_i3dgs; never auto-restart partial model"},
+  "sources": {
+    "i3dgs": {"url": "https://github.com/graphdeco-inria/i3dgs.git", "commit": "cf4d5b9762359a1d6de76fb9abf7b3dc764c1a42", "path": "vendor/i3dgs"},
+    "megaloc": {"url": "https://github.com/gmberton/MegaLoc.git", "commit": "5fe0dd697c4a70ba3e23607f6716ab3c606b16db", "path": "vendor/megaloc"},
+    "da3": {"url": "https://github.com/ByteDance-Seed/Depth-Anything-3.git", "commit": "40674546e40144452ec93035ac77d762f4b5d16f", "path": "vendor/part2-da3"},
+    "fused_ssim": {"url": "https://github.com/rahul-goel/fused-ssim.git", "commit": "a7c48d6dd7ac6dc39a7958c7c4452e0b10418f38", "path": "vendor/part2-fused-ssim"},
+    "graphdecoviewer": {"url": "https://github.com/graphdeco-inria/graphdecoviewer.git", "commit": "e38ebe5b1aa663a0cb3e1f06a2383f9128ef56b4", "path": "vendor/part2-graphdecoviewer"}
+  },
+  "submodules": {"submodules/Depth-Anything-V2": "a561b849ebae10a6f5ef49e26c83cbbcd36c71bf", "submodules/xfeat": "e92685f57f8318b18725c5c8c0bd28c7fe188d9a", "submodules/diff-gaussian-rasterization/third_party/glm": "6f14f4792a0cde5d0cf2c910506724d61cb95834"},
+  "xformers_wheel": {"url": "https://download.pytorch.org/whl/cu118/xformers-0.0.31-cp39-abi3-manylinux_2_28_x86_64.whl", "sha256": "79a208babff2715d9304f4ec5c33441b70a4052ef8aa75ee34fb5e7d4d7a39a5"},
+  "weights": {
+    "da3-base": {"repo_id": "depth-anything/DA3-BASE", "revision": "f4a6c9b3c95e41c82048423d3493a81ec3fa810e", "files": ["config.json", "model.safetensors"]},
+    "dav2-small": {"repo_id": "depth-anything/Depth-Anything-V2-Small", "revision": "03876f8651c73a60fe4c2c48294e09fcb6838fcf", "files": ["depth_anything_v2_vits.pth"]},
+    "megaloc": {"repo_id": "gberton/MegaLoc", "revision": "a0f34722c4297ff787e022433799250180860af7", "files": ["config.json", "model.safetensors"]}
+  }
+}

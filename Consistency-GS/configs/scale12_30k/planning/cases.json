@@ -1,0 +1,142 @@
+[
+  {
+    "index": 0,
+    "scene": "S2-kitchen",
+    "model": "G0",
+    "training_seed": null,
+    "task": "S2-kitchen__G0"
+  },
+  {
+    "index": 1,
+    "scene": "S2-kitchen",
+    "model": "W0_A",
+    "training_seed": 20261023,
+    "task": "S2-kitchen__W0_A"
+  },
+  {
+    "index": 2,
+    "scene": "S2-kitchen",
+    "model": "W5_A",
+    "training_seed": 20261023,
+    "task": "S2-kitchen__W5_A"
+  },
+  {
+    "index": 3,
+    "scene": "S2-kitchen",
+    "model": "W0_B",
+    "training_seed": 20261025,
+    "task": "S2-kitchen__W0_B"
+  },
+  {
+    "index": 4,
+    "scene": "S2-kitchen",
+    "model": "W5_B",
+    "training_seed": 20261025,
+    "task": "S2-kitchen__W5_B"
+  },
+  {
+    "index": 5,
+    "scene": "S2-KITTI360-0000-0128-0367",
+    "model": "G0",
+    "training_seed": null,
+    "task": "S2-KITTI360-0000-0128-0367__G0"
+  },
+  {
+    "index": 6,
+    "scene": "S2-KITTI360-0000-0128-0367",
+    "model": "W0_A",
+    "training_seed": 20261023,
+    "task": "S2-KITTI360-0000-0128-0367__W0_A"
+  },
+  {
+    "index": 7,
+    "scene": "S2-KITTI360-0000-0128-0367",
+    "model": "W5_A",
+    "training_seed": 20261023,
+    "task": "S2-KITTI360-0000-0128-0367__W5_A"
+  },
+  {
+    "index": 8,
+    "scene": "S2-KITTI360-0000-0128-0367",
+    "model": "W0_B",
+    "training_seed": 20261025,
+    "task": "S2-KITTI360-0000-0128-0367__W0_B"
+  },
+  {
+    "index": 9,
+    "scene": "S2-KITTI360-0000-0128-0367",
+    "model": "W5_B",
+    "training_seed": 20261025,
+    "task": "S2-KITTI360-0000-0128-0367__W5_B"
+  },
+  {
+    "index": 10,
+    "scene": "treehill",
+    "model": "G0",
+    "training_seed": null,
+    "task": "treehill__G0"
+  },
+  {
+    "index": 11,
+    "scene": "treehill",
+    "model": "W0_A",
+    "training_seed": 20261023,
+    "task": "treehill__W0_A"
+  },
+  {
+    "index": 12,
+    "scene": "treehill",
+    "model": "W5_A",
+    "training_seed": 20261023,
+    "task": "treehill__W5_A"
+  },
+  {
+    "index": 13,
+    "scene": "treehill",
+    "model": "W0_B",
+    "training_seed": 20261025,
+    "task": "treehill__W0_B"
+  },
+  {
+    "index": 14,
+    "scene": "treehill",
+    "model": "W5_B",
+    "training_seed": 20261025,
+    "task": "treehill__W5_B"
+  },
+  {
+    "index": 15,
+    "scene": "tandt_train",
+    "model": "G0",
+    "training_seed": null,
+    "task": "tandt_train__G0"
+  },
+  {
+    "index": 16,
+    "scene": "tandt_train",
+    "model": "W0_A",
+    "training_seed": 20261023,
+    "task": "tandt_train__W0_A"
+  },
+  {
+    "index": 17,
+    "scene": "tandt_train",
+    "model": "W5_A",
+    "training_seed": 20261023,
+    "task": "tandt_train__W5_A"
+  },
+  {
+    "index": 18,
+    "scene": "tandt_train",
+    "model": "W0_B",
+    "training_seed": 20261025,
+    "task": "tandt_train__W0_B"
+  },
+  {
+    "index": 19,
+    "scene": "tandt_train",
+    "model": "W5_B",
+    "training_seed": 20261025,
+    "task": "tandt_train__W5_B"
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "common_frames": 5,
+  "estimated_frames": 5,
+  "reference_frames": 10,
+  "registration_rate": 0.5,
+  "ate_rmse": 0.0038334499331007963,
+  "ate_mean": 0.0035989889830247202,
+  "ate_median": 0.003729825735742148,
+  "rotation_mean_deg": 0.8799691168310588,
+  "rotation_median_deg": 0.8619919207686374,
+  "frame_names": [
+    "00001.png",
+    "00121.png",
+    "00211.png",
+    "00241.png",
+    "00271.png"
+  ],
+  "translation_errors": [
+    0.002091938402875956,
+    0.004707228920050026,
+    0.0021266349027431073,
+    0.005339316953712367,
+    0.003729825735742148
+  ],
+  "rotation_errors_deg": [
+    0.6798723907412133,
+    0.7898816550159024,
+    0.8619919207686374,
+    0.9633290270658165,
+    1.104770590563724
+  ],
+  "reference_kind": "SfM_reference_nonmetric",
+  "translation_units": "reference_trajectory_units",
+  "attempted_frames": 10,
+  "missing_names": [
+    "00031.png",
+    "00061.png",
+    "00091.png",
+    "00151.png",
+    "00181.png"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "status": "ALL_ACTIVE_EXPERIMENTS_VERIFIED",
+  "checked_at": "2026-11-14T19:40:43.127605+08:00",
+  "counts": {
+    "main": 336,
+    "original_ood": 126,
+    "paper_controls": 84,
+    "official_gsfixer_ood": 63,
+    "visual_diagnostics": 25
+  },
+  "actual_gpu_hours": 2182.9050000000007,
+  "source_inventory_sha256": "2c9df3d2d49ea7170ebd1804af6af5226bee01b74baa9965636aa89434046b25",
+  "official_protocol": "gsfixer_public_png_vgg01_19e02169_v1",
+  "paper_read_only": true
+}

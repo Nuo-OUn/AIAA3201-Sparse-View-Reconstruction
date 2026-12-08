@@ -1,0 +1,211 @@
+{
+  "stage1_release": "baseline-practical-v1-20261011",
+  "git_head": "d17742117fcc6d66f63a40cc9f8db16bf9b0a313",
+  "git_status_before_stage2": "Only existing untracked scripts/re10k_cause_20261011 and scripts/vggt_cause_20261011; no tracked modifications",
+  "scientific_source_checks": [
+    {
+      "path": "configs/evaluation_protocols/content_disjoint_v1.json",
+      "expected": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "actual": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "unchanged": true
+    },
+    {
+      "path": "configs/evaluation_protocols/content_disjoint_validation_v1.json",
+      "expected": "75819b584e9d83ee2f96794f10aa32ef7920c8969709b08e64fc559220f6348c",
+      "actual": "75819b584e9d83ee2f96794f10aa32ef7920c8969709b08e64fc559220f6348c",
+      "unchanged": true
+    },
+    {
+      "path": "configs/later_assets.lock.json",
+      "expected": "610680fe18ab1ae94a292f9b40f744a481fee3e4ebe60cd1ac94ca408a4450cc",
+      "actual": "610680fe18ab1ae94a292f9b40f744a481fee3e4ebe60cd1ac94ca408a4450cc",
+      "unchanged": true
+    },
+    {
+      "path": "configs/part1.json",
+      "expected": "b23ff7d6958f9f8935076ae88e755212864aa401aabecc5e29a8018a3e81613c",
+      "actual": "b23ff7d6958f9f8935076ae88e755212864aa401aabecc5e29a8018a3e81613c",
+      "unchanged": true
+    },
+    {
+      "path": "configs/part2.json",
+      "expected": "595dae04efb41298289a0d032d30284d28d5f7c73456ff566ba8a2108e206db1",
+      "actual": "595dae04efb41298289a0d032d30284d28d5f7c73456ff566ba8a2108e206db1",
+      "unchanged": true
+    },
+    {
+      "path": "configs/part3.json",
+      "expected": "78c72f360ff7d8c0819234b00f8781f7902f3adf5d912a25e3b8e0b90dd21298",
+      "actual": "78c72f360ff7d8c0819234b00f8781f7902f3adf5d912a25e3b8e0b90dd21298",
+      "unchanged": true
+    },
+    {
+      "path": "configs/vendor-lock.json",
+      "expected": "7a05e7daa0f721b11fe0575b59550ca495f0edb2ee48cdfa1927e6dc02088509",
+      "actual": "7a05e7daa0f721b11fe0575b59550ca495f0edb2ee48cdfa1927e6dc02088509",
+      "unchanged": true
+    },
+    {
+      "path": "p4/__init__.py",
+      "expected": "0437621499065f9feca915b85492de00106d9375da8aad7a178d92e5687b4a79",
+      "actual": "0437621499065f9feca915b85492de00106d9375da8aad7a178d92e5687b4a79",
+      "unchanged": true
+    },
+    {
+      "path": "p4/baseline_results.py",
+      "expected": "e95512b2b04579a8411fa7e1fe1085c0cbeb1016d0fb7ff9dbe4d593412cbf29",
+      "actual": "e95512b2b04579a8411fa7e1fe1085c0cbeb1016d0fb7ff9dbe4d593412cbf29",
+      "unchanged": true
+    },
+    {
+      "path": "p4/common.py",
+      "expected": "c8c8de966c3acdcdb32656a7f385fdfa3e99821c45ec4934ab7acba56a172452",
+      "actual": "c8c8de966c3acdcdb32656a7f385fdfa3e99821c45ec4934ab7acba56a172452",
+      "unchanged": true
+    },
+    {
+      "path": "p4/data.py",
+      "expected": "f042e23dc6c5adf5f7a52172ba9f88164092fba42439972471f492bf267a670d",
+      "actual": "f042e23dc6c5adf5f7a52172ba9f88164092fba42439972471f492bf267a670d",
+      "unchanged": true
+    },
+    {
+      "path": "p4/evaluate.py",
+      "expected": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+      "actual": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+      "unchanged": true
+    },
+    {
+      "path": "p4/evaluation_protocol.py",
+      "expected": "a6c36c030560be692692200e815ceff3c48b81d595a93f86fe71e56a03422d00",
+      "actual": "a6c36c030560be692692200e815ceff3c48b81d595a93f86fe71e56a03422d00",
+      "unchanged": true
+    },
+    {
+      "path": "p4/extra_data.py",
+      "expected": "c561d8e298e8068f4007a4374d8fd1f39392e9664acad18fa6f007fbb334f85a",
+      "actual": "c561d8e298e8068f4007a4374d8fd1f39392e9664acad18fa6f007fbb334f85a",
+      "unchanged": true
+    },
+    {
+      "path": "p4/geometry.py",
+      "expected": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+      "actual": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+      "unchanged": true
+    },
+    {
+      "path": "p4/initialize.py",
+      "expected": "047e2035677092a1a8949fc6d8dd4dbcbf99ee6fae69eb0e8d23c7a1080b6b30",
+      "actual": "047e2035677092a1a8949fc6d8dd4dbcbf99ee6fae69eb0e8d23c7a1080b6b30",
+      "unchanged": true
+    },
+    {
+      "path": "p4/part1_extensions.py",
+      "expected": "41500472c2f89a99d57f98ba12dfdb060db65ac100b3f1843ca49f64fff138bc",
+      "actual": "41500472c2f89a99d57f98ba12dfdb060db65ac100b3f1843ca49f64fff138bc",
+      "unchanged": true
+    },
+    {
+      "path": "p4/part2/__init__.py",
+      "expected": "6280d4c654795303e6010506d91b1a0fbbdaceb05b4a6ac642e76de576ba1e47",
+      "actual": "6280d4c654795303e6010506d91b1a0fbbdaceb05b4a6ac642e76de576ba1e47",
+      "unchanged": true
+    },
+    {
+      "path": "p4/part2/__main__.py",
+      "expected": "5d097dcc99ada9ad191abd76a4289eaab699251a987684d5667f7c8f072de766",
+      "actual": "5d097dcc99ada9ad191abd76a4289eaab699251a987684d5667f7c8f072de766",
+      "unchanged": true
+    },
+    {
+      "path": "p4/part2/assets.py",
+      "expected": "28e61b896e52896fe6fb9c35dce038eecb89fb2fcfff73a2c6b982697621bed0",
+      "actual": "28e61b896e52896fe6fb9c35dce038eecb89fb2fcfff73a2c6b982697621bed0",
+      "unchanged": true
+    },
+    {
+      "path": "p4/part2/compatibility.py",
+      "expected": "6f650e683e96220c7d103551fefdc410ba59f95685fe853b3498f60c2ed27388",
+      "actual": "6f650e683e96220c7d103551fefdc410ba59f95685fe853b3498f60c2ed27388",
+      "unchanged": true
+    },
+    {
+      "path": "p4/part2/evaluation.py",
+      "expected": "be8b9531881338307901a625ce09e878b4cb9b3d9f871fffd93f3a1cefa305ec",
+      "actual": "be8b9531881338307901a625ce09e878b4cb9b3d9f871fffd93f3a1cefa305ec",
+      "unchanged": true
+    },
+    {
+      "path": "p4/part2/pipeline.py",
+      "expected": "25afda5fc2b1d618124c86879715f5aca5841fda6f365747a943c44fb6acc486",
+      "actual": "25afda5fc2b1d618124c86879715f5aca5841fda6f365747a943c44fb6acc486",
+      "unchanged": true
+    },
+    {
+      "path": "p4/part3/__init__.py",
+      "expected": "050cbe909a142373e0023f7059a45171d4a2cd1624a0460497c91f86d9530e71",
+      "actual": "050cbe909a142373e0023f7059a45171d4a2cd1624a0460497c91f86d9530e71",
+      "unchanged": true
+    },
+    {
+      "path": "p4/part3/__main__.py",
+      "expected": "3fcdb696d51b4276ed2d7e381792b7278b2af15370bed79bf94567db388cc8b6",
+      "actual": "3fcdb696d51b4276ed2d7e381792b7278b2af15370bed79bf94567db388cc8b6",
+      "unchanged": true
+    },
+    {
+      "path": "p4/part3/plan.py",
+      "expected": "36a50ed7e54068e67c3a545b7cb9add2b360281dd545098ad66a65f9b726f9a9",
+      "actual": "36a50ed7e54068e67c3a545b7cb9add2b360281dd545098ad66a65f9b726f9a9",
+      "unchanged": true
+    },
+    {
+      "path": "p4/part3/trainer.py",
+      "expected": "5bd7dbbd69ee4e166f8406eec0b178890b794fb8ec68fa5cecfad910f711be11",
+      "actual": "5bd7dbbd69ee4e166f8406eec0b178890b794fb8ec68fa5cecfad910f711be11",
+      "unchanged": true
+    },
+    {
+      "path": "p4/part3/views.py",
+      "expected": "dc54fcd86ec4c577f43b9a46a406c3fdd1ad6ec2ffed32697ae20cc6753ee8a4",
+      "actual": "dc54fcd86ec4c577f43b9a46a406c3fdd1ad6ec2ffed32697ae20cc6753ee8a4",
+      "unchanged": true
+    },
+    {
+      "path": "p4/report.py",
+      "expected": "36e78d0678c01c09aac7ec932a76e1ea756589798edca392d39cec2c1f1645fb",
+      "actual": "36e78d0678c01c09aac7ec932a76e1ea756589798edca392d39cec2c1f1645fb",
+      "unchanged": true
+    },
+    {
+      "path": "p4/train.py",
+      "expected": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+      "actual": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+      "unchanged": true
+    },
+    {
+      "path": "p4/validation_results.py",
+      "expected": "93bf256d94d38f43d73a3ebc94ea564606a37fed242be371705472ee55080b5c",
+      "actual": "93bf256d94d38f43d73a3ebc94ea564606a37fed242be371705472ee55080b5c",
+      "unchanged": true
+    },
+    {
+      "path": "p4/verify_reference.py",
+      "expected": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5",
+      "actual": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5",
+      "unchanged": true
+    }
+  ],
+  "all_unchanged": true,
+  "source_snapshot": "runs/baseline_practical_closure_20261011/integrity_retry_v2/integrity/source_snapshot.tar.gz",
+  "source_snapshot_sha256": "5c8c0c800c5947a63bc15cfce9232c6e8056ca90b4de806a23a6716dda84e163",
+  "release_files": {
+    "runs\\baseline_practical_closure_20261011\\release_v1\\acceptance_table.json": "0b6ce1189e6673d9bcd21607dfd3922808d9ddc69947e1cd18f30060fa023065",
+    "runs\\baseline_practical_closure_20261011\\release_v1\\evidence_manifest.json": "b312353504a20cdf85033eb82e54a731c7eadb9eb750834c4ee9c0cfdcbf59c7",
+    "runs\\baseline_practical_closure_20261011\\release_v1\\regression.json": "4a0b2bc86c7e8bcf62ae201be3c9d582372cd23603a919c2274c7c70145c5895",
+    "runs\\baseline_practical_closure_20261011\\release_v1\\REPORT.zh-CN.md": "e5960bf06ddfefee3e6bc1c3990f1e12a1c94602dc324458ed4cfd31c39e9a33",
+    "runs\\baseline_practical_closure_20261011\\release_v1\\RESULTS.zh-CN.md": "021dd58fd44fdc211b237956ad6308c3d36a037e1814d482294e72c7d1716607",
+    "runs\\baseline_practical_closure_20261011\\release_v1\\result_registry.json": "eefdeb9aea0c26010fc51f2ddfc65c82e22f4d6d8e738ff2bf570ed5a88e06e5"
+  },
+  "action": "retain existing immutable snapshot and original outputs; new Stage2 namespace only"
+}

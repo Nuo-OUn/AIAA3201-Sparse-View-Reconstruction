@@ -1,0 +1,100 @@
+--- omega_sintel_native.py
++++ omega_sintel_native_v2.py
+@@ -17,7 +17,7 @@
+ import time
+ 
+ ROOT=Path(__file__).resolve().parents[2]
+-BASE=ROOT/'runs/baseline_foundation_20261007/official_omega_sintel_native'
++BASE=ROOT/'runs/baseline_foundation_20261007/official_omega_sintel_native_v2'
+ VENDOR=ROOT/'vendor/vggt-omega'
+ COMMIT='48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6'
+ WEIGHT=ROOT/'weights/vggt_omega/vggt_omega_1b_416_reproduce.pt'
+@@ -97,10 +97,12 @@
+         if not np.isfinite(batch.extrinsics).all():raise ValueError('Nonfinite reference poses')
+         for i,name in enumerate(batch.frame_names):
+             arr=cropped[i];valid=np.isfinite(arr)&(arr>0.1)&(arr<100.0);n=int(valid.sum())
+-            if n<10:raise ValueError('Native depth metric would skip frame '+scene+'/'+name)
+             rows.append({'scene':scene,'frame_name':name,'source_frame_number':frame_map[scene][i]+1,
+                          'target_after_native_resize_crop_hw':list(arr.shape),'valid_target_depth_pixels':n,
+-                         'total_target_depth_pixels':int(arr.size),'native_metric_would_skip':False})
++                         'total_target_depth_pixels':int(arr.size),'native_metric_would_skip':n<10,'native_skip_reason':'fewer than 10 target pixels in literal native (0.1,100) mask' if n<10 else None})
++    for scene in scenes:
++        if not any(r['scene']==scene and not r['native_metric_would_skip'] for r in rows):
++            raise ValueError('Native depth evaluator would fail on an entirely invalid scene: '+scene)
+     return rows
+ 
+ 
+@@ -126,11 +128,11 @@
+     if len(list((raw/'training/depth/alley_1').glob('*.dpt')))!=10:raise AssertionError('Fixture must omit forty unselected depths')
+     save(BASE/'cpu_fixture/summary.json',{'status':'PASS','native_command':command,'native_execution_seconds':execution['elapsed_seconds'],
+          'all_rgb':50,'all_cameras':50,'depth_files':10,'unselected_depth_files_absent':40,'native_selected_frames':rows,
+-         'scope':'Synthetic file-coverage and native preparation interface only; no official benchmark scores','gpu_seconds':0,'checkpoint_loaded':False})
++         'scope':'Synthetic file-coverage and native preparation interface only; no official benchmark scores','gpu_seconds':0,'checkpoint_loaded':False,'depth_valid_frame_count':sum(not r['native_metric_would_skip'] for r in rows),'depth_skipped_frame_count':sum(r['native_metric_would_skip'] for r in rows)})
+     print(json.dumps({'fixture':'PASS','prepared_selected_frames':len(rows),'gpu_seconds':0}))
+ 
+ 
+-def prepare(fetch_receipt):
++def prepare(fetch_receipt,reuse_native_prepare=None):
+     if not fetch_receipt:raise ValueError('--fetch-receipt is required after approved download completes')
+     if (BASE/'prepared_manifest.json').exists():raise FileExistsError('Prepared manifest already exists; use it unchanged')
+     source=source_check();receipt=load(fetch_receipt)
+@@ -152,11 +154,27 @@
+     if sha(WEIGHT)!=WEIGHT_SHA:raise ValueError('416 Reproduction weight SHA mismatch')
+     identifier=datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
+     output=ROOT/'data/prepared/official_validation/neural'/('sintel_native_'+identifier)
+-    if output.exists():raise FileExistsError(output)
+-    command=[sys.executable,'-B',str(VENDOR/'eval/prepare.py'),'sintel','--raw-root',str(raw),'--output',str(output)]
+-    execution=native_process(command,BASE/('prepare_'+identifier),600)
++    if reuse_native_prepare:
++        execution=load(reuse_native_prepare)
++        command=execution['command']
++        output=Path(command[command.index('--output')+1]).resolve()
++        # The data directory resolves to the SSD mount, while the native CLI
++        # recorded the equivalent approved HDD alias. Validate resolved parent
++        # below, but retain the literal argument for command identity.
++        expected=[sys.executable,'-B',str(VENDOR/'eval/prepare.py'),'sintel','--raw-root',str(raw),'--output',command[command.index('--output')+1]]
++        allowed_parent=(ROOT/'data/prepared/official_validation/neural').resolve()
++        if command!=expected or execution['returncode']!=0 or execution['timed_out'] or output.parent!=allowed_parent or not output.is_dir():
++            raise ValueError('Only a completed identical native prepare in the approved dataset directory may be reused')
++        save(BASE/'native_prepare_reuse.json',{'execution_receipt':str(Path(reuse_native_prepare).resolve()),'sha256':sha(reuse_native_prepare),'prepared_root':str(output),'native_source_rechecked':True,'no_rewrite':True})
++    else:
++        if output.exists():raise FileExistsError(output)
++        command=[sys.executable,'-B',str(VENDOR/'eval/prepare.py'),'sintel','--raw-root',str(raw),'--output',str(output)]
++        execution=native_process(command,BASE/('prepare_'+identifier),600)
+     scenes=list(load(VENDOR/'eval/frames/sintel.json'));rows=native_prepared_audit(output,scenes)
+-    if len(rows)!=160:raise ValueError('Expected all 160 native depth frames to be valid')
++    if len(rows)!=160:raise ValueError('Expected all 160 selected frames to be audited')
++    actual_skips={(r['scene'],r['frame_name']) for r in rows if r['native_metric_would_skip']}
++    expected_skips={('mountain_1',f'{i:05d}.png') for i in (37,40,29,41,48,42)}
++    if actual_skips!=expected_skips:raise ValueError('Depth mask coverage differs from independent raw-depth diagnosis')
+     files={str(p.relative_to(output)):dict(stat(p),sha256=sha(p)) for p in output.rglob('*') if p.is_file()}
+     if len(files)!=353:raise ValueError('Unexpected prepared artifact count')
+     manifest={'status':'PREPARED_VERIFIED','source':source,'prepared_root':str(output),'prepared_files':files,
+@@ -166,12 +184,12 @@
+               'weight':str(WEIGHT),'weight_sha256':WEIGHT_SHA,'weight_stat':stat(WEIGHT),
+               'native_execution':execution,'depth_frame_audit':rows,'scenes':16,'frames':160,'pose_pairs':720,
+               'resolution_policy':'Unchanged official eval/model.py max_size512 patch16. 416 Reproduction weights. NOT a balanced416 adapter.',
+-              'gpu_seconds':0,'checkpoint_loaded':False}
++              'gpu_seconds':0,'checkpoint_loaded':False,'depth_valid_frame_count':sum(not r['native_metric_would_skip'] for r in rows),'depth_skipped_frame_count':sum(r['native_metric_would_skip'] for r in rows)}
+     criteria={'frozen_before_gpu':True,'source_commit':COMMIT,'frame_map_sha256':FRAME_SHA,
+               'validation_runner_sha256':sha(__file__),
+               'native_entry':'vendor/vggt-omega/eval/evaluate.py','one_scene':{'scenes':['alley_1'],'frames':10,'pose_pairs':45},
+               'full':{'scenes':scenes,'frames':160,'pose_pairs':720},
+-              'acceptance':['Exact selected filenames and order in every scene; no omitted scenes/frames.','Exact total frame, scene and pair counts.','All aggregate and per-scene metrics numeric/finite; AUC and delta125 bounded by their documented units, AbsRel and mean angular errors nonnegative.','CPU check guarantees each of 160 GT depth frames has >=10 valid pixels after native resize/crop, so none should be skipped by native depth evaluation.','Native process success, source/weight identity and stable prepared inputs.'],
++              'acceptance':['Exact selected filenames and order in every scene; no omitted scenes/frames.','Exact total frame, scene and pair counts.','All aggregate and per-scene metrics numeric/finite; AUC and delta125 bounded by their documented units, AbsRel and mean angular errors nonnegative.','CPU check records 154 valid depth frames and six mountain_1 frames legitimately skipped by the unchanged native target-depth mask. All160 RGB/pose frames and all720 pose pairs remain evaluated; no scene has zero valid depth frames.','Native process success, source/weight identity and stable prepared inputs.'],
+               'paper_reference':{'AUC@3':35.5,'AUC@30':73.4,'delta125':89.9,'AbsRel':0.094},
+               'paper_reference_url':f'https://github.com/facebookresearch/vggt-omega/blob/{COMMIT}/reproduction.md',
+               'paper_reproduction_verdict':'UNVERIFIED_CONFIG_BINDING: signed deltas are reported, never thresholded into PASS while 416-document vs native512 association is unresolved.',
+@@ -240,10 +258,10 @@
+ 
+ if __name__=='__main__':
+     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--mode',choices=['fixture','prepare','gpu'],required=True)
+-    p.add_argument('--fetch-receipt',type=Path);p.add_argument('--stage',choices=['one','full']);p.add_argument('--time-limit-seconds',type=int)
++    p.add_argument('--fetch-receipt',type=Path);p.add_argument('--reuse-native-prepare',type=Path);p.add_argument('--stage',choices=['one','full']);p.add_argument('--time-limit-seconds',type=int)
+     a=p.parse_args();BASE.mkdir(parents=True,exist_ok=True)
+     if a.mode=='fixture':fixture()
+-    elif a.mode=='prepare':prepare(a.fetch_receipt)
++    elif a.mode=='prepare':prepare(a.fetch_receipt,a.reuse_native_prepare)
+     else:
+         if not a.stage:p.error('--stage is required in gpu mode')
+         gpu(a.stage,a.time_limit_seconds)

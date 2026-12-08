@@ -1,0 +1,3 @@
+group,weight,updates,repair_last20,weighted_consistency_last20,pure_update_seconds,consistency_active_updates,transformer_forwards,transformer_backwards
+W2,2.0,320,0.11281637949869036,0.020919188298285006,15278.099423125852,154,794,640
+W5,5.0,320,0.11451431009918452,0.048893617233261466,15616.339017889462,154,794,640

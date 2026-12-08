@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "tests": [
+    "36 approved cases classified without dropping or substituting a row",
+    "reject legacy Re10k35 scope",
+    "reject Alex/VGG relabeling",
+    "reject superseded mixed-RNG C1/C2",
+    "reject online endpoint promoted to converged quality",
+    "reject held-out exposure fitting"
+  ],
+  "upstream_suites": [
+    {
+      "name": "test_content_disjoint_protocol",
+      "count": 10,
+      "evidence": "runs/baseline_practical_closure_20261011/integrity_retry_v2/integrity/tests/test_content_disjoint_protocol.json"
+    },
+    {
+      "name": "test_data",
+      "count": 6,
+      "evidence": "runs/baseline_practical_closure_20261011/integrity_retry_v2/integrity/tests/test_data.json"
+    },
+    {
+      "name": "test_evaluate",
+      "count": 11,
+      "evidence": "runs/baseline_practical_closure_20261011/integrity_retry_v2/integrity/tests/test_evaluate.json"
+    },
+    {
+      "name": "test_geometry",
+      "count": 9,
+      "evidence": "runs/baseline_practical_closure_20261011/integrity_retry_v2/integrity/tests/test_geometry.json"
+    },
+    {
+      "name": "test_initialize",
+      "count": 15,
+      "evidence": "runs/baseline_practical_closure_20261011/integrity_retry_v2/integrity/tests/test_initialize.json"
+    },
+    {
+      "name": "test_part2",
+      "count": 11,
+      "evidence": "runs/baseline_practical_closure_20261011/integrity_retry_v2/integrity/tests/test_part2.json"
+    },
+    {
+      "name": "test_part2_runtime",
+      "count": 2,
+      "evidence": "runs/baseline_practical_closure_20261011/integrity_retry_v2/integrity/tests/test_part2_runtime.json"
+    },
+    {
+      "name": "test_part3",
+      "count": 10,
+      "evidence": "runs/baseline_practical_closure_20261011/integrity_retry_v2/integrity/tests/test_part3.json"
+    },
+    {
+      "name": "test_train_adapter",
+      "count": 7,
+      "evidence": "runs/baseline_practical_closure_20261011/integrity_retry_v2/integrity/tests/test_train_adapter.json"
+    },
+    {
+      "name": "test_validation_protocol",
+      "count": 13,
+      "evidence": "runs/baseline_practical_closure_20261011/integrity_retry_v2/integrity/tests/test_validation_protocol.json"
+    }
+  ]
+}

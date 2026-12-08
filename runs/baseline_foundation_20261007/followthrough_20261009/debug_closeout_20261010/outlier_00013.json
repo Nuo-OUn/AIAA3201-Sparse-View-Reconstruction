@@ -1,0 +1,43 @@
+{
+  "source_frame": "DSCF4771.JPG",
+  "native_png": "00013.png",
+  "same_reference_PNG_sha256": "eeb9d43bc3baa49cc56bc8fb120e6542eca6655c61f50c9dd7300f509fb6ac9f",
+  "shape": [
+    1038,
+    1557,
+    3
+  ],
+  "independent_PSNR": {
+    "official": {
+      "PSNR_from_RGB_PNG_float64": 32.347673171559464,
+      "MSE": 0.0005824151759658479,
+      "sha256": "5d303773658b85be935b996350d1bf0ebb3f9a45ee2a837c77bc4377a42efd8c"
+    },
+    "project": {
+      "PSNR_from_RGB_PNG_float64": 26.67905013958532,
+      "MSE": 0.002148300284903874,
+      "sha256": "baa07147eb4b637ed9a956262b3b56ad526a693a2d2e2cf13f11466f293c20e6"
+    }
+  },
+  "positive_extra_error_by_quadrant": {
+    "upper_left": {
+      "positive_extra_squared_error_fraction": 0.021995274748644118,
+      "pixels": 403782
+    },
+    "upper_right": {
+      "positive_extra_squared_error_fraction": 0.03433642752037183,
+      "pixels": 404301
+    },
+    "lower_left": {
+      "positive_extra_squared_error_fraction": 0.0197615045012835,
+      "pixels": 403782
+    },
+    "lower_right": {
+      "positive_extra_squared_error_fraction": 0.9239067932296999,
+      "pixels": 404301
+    }
+  },
+  "visual_observation": "Project render contains a broad translucent brown occlusion across lower-right floor/table/sofa that is absent from GT and the earlier native render. Mechanism not yet proven.",
+  "scope": "Diagnostic localization only. No pixels masked, no change to official metrics or39frame evaluation, no threshold widened.",
+  "cause_status": "UNVERIFIED: checkpoint/model divergence is visible; duplicate/incorrect GT and PSNR aggregation ruled out for this frame."
+}

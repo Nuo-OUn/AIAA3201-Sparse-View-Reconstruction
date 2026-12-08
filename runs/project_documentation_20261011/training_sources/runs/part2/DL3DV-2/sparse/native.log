@@ -1,0 +1,52 @@
+WARNING:root: Failed to read COLMAP files in /hpc2ssd/JH_DATA/spooler/hyan904/Project_4/runs/part2/DL3DV-2/sparse/input/sparse/0: cannot unpack non-iterable NoneType object
+/hpc2hdd/home/hyan904/project/Project_4/vendor/megaloc/megaloc_model.py:318: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  if npatch == N and w == h:
+/hpc2hdd/home/hyan904/project/Project_4/vendor/megaloc/megaloc_model.py:328: TracerWarning: Converting a tensor to a Python float might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  M = int(math.sqrt(N))
+/hpc2hdd/home/hyan904/project/Project_4/vendor/megaloc/megaloc_model.py:330: TracerWarning: Converting a tensor to a Python float might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  sx = float(w0 + self.interpolate_offset) / M
+/hpc2hdd/home/hyan904/project/Project_4/vendor/megaloc/megaloc_model.py:331: TracerWarning: Converting a tensor to a Python float might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  sy = float(h0 + self.interpolate_offset) / M
+/hpc2hdd/home/hyan904/project/Project_4/vendor/megaloc/megaloc_model.py:340: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  assert (w0, h0) == patch_pos_embed.shape[-2:]
+/hpc2hdd/home/hyan904/project/Project_4/vendor/megaloc/megaloc_model.py:59: TracerWarning: Converting a tensor to a Python float might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  norm = -torch.tensor(math.log(n + m), device=S.device)
+/hpc2hdd/home/hyan904/project/Project_4/vendor/megaloc/megaloc_model.py:59: TracerWarning: torch.tensor results are registered as constants in the trace. You can safely ignore this warning if you use this function to create tensors out of constant variables that would be the same every time you call this function. In any other case, this might cause the trace to be incorrect.
+  norm = -torch.tensor(math.log(n + m), device=S.device)
+/hpc2hdd/home/hyan904/project/Project_4/vendor/megaloc/megaloc_model.py:61: TracerWarning: Converting a tensor to a Python float might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  log_a[-1] = log_a[-1] + math.log(n - m)
+/hpc2hdd/home/hyan904/project/Project_4/vendor/i3dgs/poses/feature_detector.py:177: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  assert B == 1, "Rotated descriptors require batch size 1"
+/hpc2hdd/home/hyan904/project/Project_4/vendor/i3dgs/poses/feature_detector.py:148: TracerWarning: torch.tensor results are registered as constants in the trace. You can safely ignore this warning if you use this function to create tensors out of constant variables that would be the same every time you call this function. In any other case, this might cause the trace to be incorrect.
+  return 2. * (x/(torch.tensor([W-1, H-1], device = x.device, dtype = x.dtype))) - 1.
+/hpc2hdd/home/hyan904/project/Project_4/vendor/i3dgs/submodules/xfeat/modules/interpolator.py:19: TracerWarning: torch.tensor results are registered as constants in the trace. You can safely ignore this warning if you use this function to create tensors out of constant variables that would be the same every time you call this function. In any other case, this might cause the trace to be incorrect.
+  return 2. * (x/(torch.tensor([W-1, H-1], device = x.device, dtype = x.dtype))) - 1.
+/hpc2hdd/home/hyan904/project/Project_4/vendor/i3dgs/poses/feature_detector.py:240: TracerWarning: torch.tensor results are registered as constants in the trace. You can safely ignore this warning if you use this function to create tensors out of constant variables that would be the same every time you call this function. In any other case, this might cause the trace to be incorrect.
+  mkpts = mkpts.float() * torch.tensor([rw1, rh1], device=mkpts.device, dtype=torch.float).view(1, 1, -1)
+Provide model format: '.bin' or '.txt'
+Initializing modules and running just in time compilation, may take a while...
+Compiling feature extractor (batch=1)
+Starting reconstruction for /hpc2ssd/JH_DATA/spooler/hyan904/Project_4/runs/part2/DL3DV-2/sparse/input
+
+  0%|          | 0/11 [00:00<?, ?it/s]
+  0%|          | 0/11 [00:00<?, ?it/s, [36mf:179.2,[36mnKF:0[0m,[36mnGS:0[0m]
+  0%|          | 0/11 [00:00<?, ?it/s, [36mf:179.2,[36mnKF:0[0m,[36mnGS:0[0m]
+ 18%|█▊        | 2/11 [00:00<00:00, 14.41it/s, [36mf:179.2,[36mnKF:0[0m,[36mnGS:0[0m]
+ 18%|█▊        | 2/11 [00:00<00:00, 14.41it/s, [36mf:179.2,[36mnKF:0[0m,[36mnGS:0[0m]
+ 18%|█▊        | 2/11 [00:00<00:00, 14.41it/s, [36mf:179.2,[36mnKF:0[0m,[36mnGS:0[0m]
+ 18%|█▊        | 2/11 [00:00<00:00, 14.41it/s, [36mf:179.2,[36mnKF:0[0m,[36mnGS:0[0m]
+ 18%|█▊        | 2/11 [00:00<00:00, 14.41it/s, [36mf:179.2,[36mnKF:0[0m,[36mnGS:0[0m]
+ 18%|█▊        | 2/11 [00:00<00:00, 14.41it/s, [36mf:179.2,[36mnKF:0[0m,[36mnGS:0[0m]
+ 64%|██████▎   | 7/11 [00:00<00:00, 29.42it/s, [36mf:179.2,[36mnKF:0[0m,[36mnGS:0[0m]
+ 64%|██████▎   | 7/11 [00:01<00:00, 29.42it/s, [36mf:205.5,[36mnKF:8[0m,[36mnGS:51953[0m]
+ 64%|██████▎   | 7/11 [00:02<00:00, 29.42it/s, [36mf:205.3,[36mnKF:9[0m,[36mnGS:36772[0m]
+ 64%|██████▎   | 7/11 [00:02<00:00, 29.42it/s, [36mf:205.3,[36mnKF:10[0m,[36mnGS:37404[0m]
+ 64%|██████▎   | 7/11 [00:02<00:00, 29.42it/s, [36mf:205.3,[36mnKF:11[0m,[36mnGS:38158[0m]
+100%|██████████| 11/11 [00:02<00:00,  3.06it/s, [36mf:205.3,[36mnKF:11[0m,[36mnGS:38158[0m]
+100%|██████████| 11/11 [00:02<00:00,  3.82it/s, [36mf:205.3,[36mnKF:11[0m,[36mnGS:38158[0m]
+Inference mode enabled: updated 0 existing nodes, added 38158 new nodes. Total hierarchy nodes: 38158
+Saving the reconstruction to: /hpc2ssd/JH_DATA/spooler/hyan904/Project_4/runs/part2/DL3DV-2/sparse/model
+max_gpu_allocated_gb:  4.8259172439575195
+max_n_active_gaussians:  51953
+Saved hierarchy with 38158 nodes (38158 CPU + 0 new active) to /hpc2ssd/JH_DATA/spooler/hyan904/Project_4/runs/part2/DL3DV-2/sparse/model/hierarchy.ply
+num keyframes: 11, time: 2.876, FPS: 3.824, Gaussians: 38158

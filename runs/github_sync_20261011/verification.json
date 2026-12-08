@@ -1,0 +1,9 @@
+{
+  "unchanged_scientific_sources": 353,
+  "source_hash_changes": [],
+  "readme_internal_links_verified": 13,
+  "credential_pattern_findings": 0,
+  "largest_file_bytes": 13119791,
+  "historical_document_link_gaps": 19,
+  "historical_gap_note": "All 19 pre-existing gaps are in the unchanged archived pre-release document; its original relative paths are preserved. Current README links resolve."
+}

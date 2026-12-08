@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "protocol_name": "p1_extensions_rgb_mod8_v1",
+  "status": "prepared_execution_not_started",
+  "source_part1_sha256": "b23ff7d6958f9f8935076ae88e755212864aa401aabecc5e29a8018a3e81613c",
+  "methods": [
+    "colmap",
+    "vggt"
+  ],
+  "experiments": [
+    {
+      "kind": "extra_scene",
+      "scenes": [
+        "room",
+        "garden"
+      ],
+      "seeds": [
+        2026
+      ]
+    },
+    {
+      "kind": "course_seed_repeat",
+      "scenes": [
+        "Waymo-405841",
+        "DL3DV-2",
+        "Re10k-1"
+      ],
+      "seeds": [
+        2027,
+        2028
+      ]
+    }
+  ],
+  "seed_configs": {
+    "2026": {
+      "path": "configs/part1_extensions/seed_2026.json",
+      "sha256": "4e4582ee6c76615196da2f0df29ae9843d0d05d8d26214abe9f6e3c82f342b75"
+    },
+    "2027": {
+      "path": "configs/part1_extensions/seed_2027.json",
+      "sha256": "185cb6b4daecaba9e4d01c2a8aaba64c70d40da63aa3e531ab925c40d8afae31"
+    },
+    "2028": {
+      "path": "configs/part1_extensions/seed_2028.json",
+      "sha256": "9683ad790653dd29b93edd7df70d73ba7ec5ebaae455af8dbf081e1d2c9fec28"
+    }
+  },
+  "prepared_root": "data/prepared",
+  "run_root": "runs/part1_extensions",
+  "training_walltime": "01:00:00",
+  "training_max_seconds": 3300,
+  "training_max_attempts": 2,
+  "resource_policy": "formal_normal_A40_via_shared_submit_job; downloads_and_COLMAP_on_CPU",
+  "baseline_2026_course_results": "existing_runs/part1_are_referenced_but_never_overwritten",
+  "reference_access": "independent_evaluator_only"
+}

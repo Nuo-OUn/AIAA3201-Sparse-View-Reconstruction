@@ -1,0 +1,146 @@
+{
+  "status": "complete",
+  "diagnostic": true,
+  "formal_baseline": false,
+  "scene": "Re10k-1",
+  "split": "validation",
+  "case": "re10k_sparse_strict",
+  "epoch": 0,
+  "actual_Gaussian_updates": 30,
+  "model_inputs": {
+    "case": "re10k_sparse_strict",
+    "epoch": 0,
+    "model": "/hpc2hdd/home/hyan904/project/Project_4/runs/baseline_foundation_20261007/remaining_20261009/i3dgs/re10k_sparse_strict/model",
+    "model_sha256": {
+      "metadata.json": "6102967b23fed1a0eacfc972b4c9451f1fad196787fc99dc6f960817c4477abb",
+      "hierarchy.ply": "08fca10d0c9d19fc029a684326ed4c7f686d231ab5bbf99c04ccf28c869d5e12",
+      "sparse/0/cameras.bin": "9d2a614f5ef6c512b7d3406ca6274568a816d52858f635ecd55d2486e0830f52",
+      "sparse/0/images.bin": "65c78bded9f51171017e15705a8fadf4feca02cca4cda6a7110893e27348baef"
+    },
+    "input_manifest_sha256": "0d04c5de1576bf6a8c1bb26acbde038b07c0066a636a511cfc8771183fda694d",
+    "events_sha256": "a1a3053cf47bdeb344cf724a873a522c6c318a699b03be1b260af2a27c9318bf",
+    "export_camera_checks": [
+      {
+        "name": "00001.png",
+        "pose_max_abs": 2.7443860073361748e-08,
+        "K_after_half_pixel_max_abs": 0.0
+      },
+      {
+        "name": "00121.png",
+        "pose_max_abs": 2.7483453957088955e-08,
+        "K_after_half_pixel_max_abs": 0.0
+      },
+      {
+        "name": "00211.png",
+        "pose_max_abs": 3.140223980846457e-08,
+        "K_after_half_pixel_max_abs": 0.0
+      },
+      {
+        "name": "00241.png",
+        "pose_max_abs": 3.999421660516589e-08,
+        "K_after_half_pixel_max_abs": 0.0
+      },
+      {
+        "name": "00271.png",
+        "pose_max_abs": 2.5924927093967653e-08,
+        "K_after_half_pixel_max_abs": 0.0
+      }
+    ],
+    "actual_Gaussian_updates": 30,
+    "plan_sha256": "c40cebec17ccb4f20ff27c9d8c9de80a7715ac5c8da8598bf5110330127059a6",
+    "sidecar_sha256": "2b8a5f5dbd3d0aedd7c0083d4a7402d83cdbadc934e0d3b7f2712b3f14eefedb"
+  },
+  "metrics": {
+    "frames": 11,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 11.132218296145497,
+    "psnr_infinite": false,
+    "ssim": 0.40561977977102454,
+    "lpips_alex": 0.4461120773445476
+  },
+  "per_frame_sha256": "ad79e570cbeade9e62c4f231aecce7d333b8ca9c6f3343a40a6a40195b3215ed",
+  "exposure": "RAW_NO_HELDOUT_FIT",
+  "alignment": {
+    "kind": "single_training_only_sim3",
+    "estimated_to_reference": {
+      "scale": 2.5485569234142122,
+      "rotation": [
+        [
+          0.9443271478225884,
+          -0.026267380923905032,
+          0.3279577146289651
+        ],
+        [
+          0.029792090245749664,
+          0.9995397109107036,
+          -0.0057269251205304145
+        ],
+        [
+          -0.32765632794750715,
+          0.01517863669587984,
+          0.9446750445227236
+        ]
+      ],
+      "translation": [
+        0.49571861408732965,
+        -0.1622805336619103,
+        3.9744752952002966
+      ]
+    },
+    "fit_image_names": [
+      "00001.png",
+      "00121.png",
+      "00211.png",
+      "00241.png",
+      "00271.png"
+    ],
+    "test_rgb_used_for_fitting": false
+  },
+  "pose_metrics": {
+    "common_frames": 5,
+    "estimated_frames": 5,
+    "reference_frames": 10,
+    "registration_rate": 0.5,
+    "ate_rmse": 0.0038391167669423556,
+    "ate_mean": 0.0036058616457025306,
+    "ate_median": 0.0037319598739277053,
+    "rotation_mean_deg": 0.8771239401252171,
+    "rotation_median_deg": 0.8588448100298313,
+    "frame_names": [
+      "00001.png",
+      "00121.png",
+      "00211.png",
+      "00241.png",
+      "00271.png"
+    ],
+    "translation_errors": [
+      0.0020947795930903825,
+      0.004714249763089374,
+      0.0021446517363066285,
+      0.005343667262098565,
+      0.0037319598739277053
+    ],
+    "rotation_errors_deg": [
+      0.676606462671459,
+      0.7865631215900522,
+      0.8588448100298313,
+      0.9609677751135827,
+      1.1026375312211598
+    ],
+    "reference_kind": "SfM_reference_nonmetric",
+    "translation_units": "reference_trajectory_units",
+    "attempted_frames": 10,
+    "missing_names": [
+      "00031.png",
+      "00061.png",
+      "00091.png",
+      "00151.png",
+      "00181.png"
+    ]
+  },
+  "training": false,
+  "validation_policy_sha256": "75819b584e9d83ee2f96794f10aa32ef7920c8969709b08e64fc559220f6348c",
+  "test_RGB_opened": false,
+  "metric_protocol": "PSNR_float_RGB; standard_3DGS_SSIM_11_sigma1.5_zero_padding; LPIPS_AlexNet_v0.1_normalized_minus1_plus1",
+  "publication": "Scoped diagnostic only. Formal p4.validation_results deliberately rejects diagnostic=True."
+}

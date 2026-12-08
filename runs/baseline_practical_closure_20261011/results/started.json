@@ -1,0 +1,10 @@
+{
+  "job_id": "12967757",
+  "beijing": "2026-10-11T03:40:51.821959+08:00",
+  "mode": "results",
+  "plan_sha256": "c37d368823dd463f7cbdea3b2d6bd56deb0412b6dd57ab0c03f48daced924ded",
+  "command": [
+    "scripts/baseline_foundation_20261007/practical_closure_20261011.py",
+    "results"
+  ]
+}

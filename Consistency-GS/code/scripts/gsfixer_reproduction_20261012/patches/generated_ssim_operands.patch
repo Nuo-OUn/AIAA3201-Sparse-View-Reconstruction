@@ -1,0 +1,11 @@
+--- a/Reconstruction/train.py
++++ b/Reconstruction/train.py
+@@ -209,7 +209,7 @@
+
+                 Ll1 = l1_loss(reg_image, reg_gt_image)
+                 psnr_value = 20 * torch.log10(1.0 / torch.sqrt(Ll1**2))
+-                ssim_value = ssim(image, gt_image)
++                ssim_value = ssim(reg_image, reg_gt_image)
+                 reg_loss = (1.0 - self.args.opt.lambda_dssim) * Ll1 + self.args.opt.lambda_dssim * (1.0 - ssim_value)
+                 reg_weight = self.args.lambda_reg * np.sin(
+                     (iteration - self.args.start_diffusion_iter)

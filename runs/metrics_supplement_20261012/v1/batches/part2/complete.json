@@ -1,0 +1,91 @@
+{
+  "status": "complete",
+  "results": [
+    {
+      "id": "B10",
+      "argv": [
+        "bash",
+        "scripts/part2_run.sh",
+        "-B",
+        "scripts/metrics_supplement_20261012/evaluate_case.py",
+        "--case",
+        "B10"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 38.42796045506839,
+      "log_sha256": "beec0c23a3404ba7d14ed2aff861e1283644b931f9995cf50730c4fffb242180"
+    },
+    {
+      "id": "B11",
+      "argv": [
+        "bash",
+        "scripts/part2_run.sh",
+        "-B",
+        "scripts/metrics_supplement_20261012/evaluate_case.py",
+        "--case",
+        "B11"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 18.645567483035848,
+      "log_sha256": "15c0b6b63cf4d4b08f1a8efd8010a5402832df0ea78b1612b8e168590f23486c"
+    },
+    {
+      "id": "B12",
+      "argv": [
+        "bash",
+        "scripts/part2_run.sh",
+        "-B",
+        "scripts/metrics_supplement_20261012/evaluate_case.py",
+        "--case",
+        "B12"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 24.403602246078663,
+      "log_sha256": "13f11e791ec25fe0940a59e6bc70358e0eda14c1591ddfb358a4501422b43d66"
+    },
+    {
+      "id": "B13",
+      "argv": [
+        "bash",
+        "scripts/part2_run.sh",
+        "-B",
+        "scripts/metrics_supplement_20261012/evaluate_case.py",
+        "--case",
+        "B13"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 13.435840651975013,
+      "log_sha256": "0a7811ed8c5b4962387164a81617a8dc4a0208d702e594c4574051ddaabb545e"
+    },
+    {
+      "id": "B14",
+      "argv": [
+        "bash",
+        "scripts/part2_run.sh",
+        "-B",
+        "scripts/metrics_supplement_20261012/evaluate_case.py",
+        "--case",
+        "B14"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 21.848866743966937,
+      "log_sha256": "c7dd37fe549ea6d8913e5e2c6f2d8b0b38d4cfc4c8d65c4313e293a91bb272f3"
+    },
+    {
+      "id": "B15",
+      "argv": [
+        "bash",
+        "scripts/part2_run.sh",
+        "-B",
+        "scripts/metrics_supplement_20261012/evaluate_case.py",
+        "--case",
+        "B15"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 12.534329693997279,
+      "log_sha256": "5eace05af333283ba8a098ba105fbbb2f45a16ca95aaa5ceba6bfa1d87f2425e"
+    }
+  ],
+  "elapsed_seconds": 129.89544940402266,
+  "completed_utc": "2026-10-12T06:13:36.909086+00:00"
+}

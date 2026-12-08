@@ -1,0 +1,37 @@
+{
+  "job_id": "12942565",
+  "approval_receipt": "/hpc2ssd/JH_DATA/spooler/hyan904/Project_4/runs/baseline_foundation_20261007/selective_rerun/infra_recovery_v3/approval_receipt.json",
+  "approval_sha256": "3a5c2703dfb7cb3b1d3eef2bd52f12b3f6374d8b84b14fd70973f7a917268a07",
+  "plan_sha256": "700e254f67882bf57d245d9404a92a18325ac956133b1acc3ec975d08de7d87d",
+  "scene": "DL3DV-2",
+  "started_at": "2026-10-08T02:21:33.559705+00:00",
+  "deadline_seconds": 778,
+  "scheduler_job": {
+    "source": "scheduler_exported_epochs_cross_checked_with_durable_submit_ledger",
+    "job_id": "12942565",
+    "job_name": "p4_bf_selective_v3_DL3DV_2",
+    "partition": "debug",
+    "request_id": "6f7b39ca970b41f19c85a18908bbfc1f",
+    "command": [
+      "bash",
+      "scripts/run_python.sh",
+      "-B",
+      "scripts/baseline_foundation_20261007/selective_rerun_v3.py",
+      "--mode",
+      "run",
+      "--scene",
+      "DL3DV-2",
+      "--approval",
+      "runs/baseline_foundation_20261007/selective_rerun/infra_recovery_v3/approval_receipt.json"
+    ],
+    "cpus": 4,
+    "scheduler_start_epoch": 1791426092,
+    "scheduler_end_epoch": 1791426932,
+    "checked_epoch": 1791426093.5579112,
+    "submitted_walltime_seconds": 840,
+    "remaining_wall_seconds": 838.442088842392,
+    "deadline_seconds": 778,
+    "exit_margin_seconds": 60,
+    "compute_Slurm_CLI_used": false
+  }
+}

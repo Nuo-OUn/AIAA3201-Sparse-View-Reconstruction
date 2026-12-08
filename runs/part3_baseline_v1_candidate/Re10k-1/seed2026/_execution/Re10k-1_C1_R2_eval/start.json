@@ -1,0 +1,22 @@
+{
+  "action": "Re10k-1/C1/R2/eval",
+  "argv": [
+    "bash",
+    "scripts/run_python.sh",
+    "-m",
+    "p4.evaluate",
+    "--prepared",
+    "data/prepared/Re10k-1",
+    "--dataset",
+    "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/_dataset",
+    "--model",
+    "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2",
+    "--iteration",
+    "13000",
+    "--split",
+    "test"
+  ],
+  "started_at": "2026-10-08T02:30:35.896287+00:00",
+  "job_id": "12942567",
+  "state": "RUNNING"
+}

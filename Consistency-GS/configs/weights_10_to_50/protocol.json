@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "experiment": "Multimode downstream 3DGS controlled continuation",
+  "source_run": "${PROJECT_ROOT}/runs/gsfixer_multimode_extreme_weights_20261025",
+  "models": [
+    "W10",
+    "W15",
+    "W20",
+    "W50"
+  ],
+  "scenes": [
+    "S2-kitchen",
+    "S2-KITTI360-0000-0128-0367"
+  ],
+  "generation_seeds": [
+    42,
+    2026
+  ],
+  "modes": [
+    "normal",
+    "reverse",
+    "nonuniform"
+  ],
+  "actual_updates": 2000,
+  "checkpoints": [
+    0,
+    1000,
+    2000
+  ],
+  "primary": "Fixed320 LoRA, normal mode, independent GS validation after2000; new10/15/20/50 versus frozen0/.1/.5/1/2/5, all outcomes retained",
+  "parent": "same full p4 sparse R0 at global iteration 7000, including native Adam moments",
+  "optimizer": "pinned parent options; native Adam; global LR and SH continued at 7001..9000",
+  "density_control": false,
+  "opacity_reset": false,
+  "camera_optimization": false,
+  "exposure": false,
+  "loss": "parent native L1/SSIM; real every update; generated 0.3 every fourth global step",
+  "generated_weight": 0.3,
+  "generated_every": 4,
+  "generated_frames": "47 unique internal cameras; exclude both reference endpoints",
+  "sampling": "real sequence continues parent Python RNG/remaining queue; fixed generated index seed20261023; common per scene",
+  "generated_resize": "native camera render bilinear align_corners=False to 480x720, exactly as original repair input",
+  "evaluation": "original independent validation split + registered sparse training frames; no test RGB",
+  "metrics": "float RGB [0,1], arithmetic per-frame PSNR/native11x11SSIM/LPIPS-Alex v0.1, no exposure fitting",
+  "inference_runs_are_not_training_replicates": true,
+  "short_run_not_full_30k": true,
+  "render_restore_atol": 2e-06,
+  "render_restore_rtol": 1e-05,
+  "resources": {
+    "gpu": "A800",
+    "partition": "emergency_gpu",
+    "lanes": 4,
+    "training_lanes": 4,
+    "generation_lanes": 4,
+    "reconstruction_lanes": 4,
+    "hard_gpu_seconds": 129600,
+    "estimate_gpu_hours": [
+      24,
+      30
+    ],
+    "estimated_elapsed_hours_four_available": [
+      6,
+      8
+    ],
+    "include_failures": true,
+    "include_full_inflight": true
+  },
+  "limitations": [
+    "Previously project-used development scenes",
+    "Estimated cameras and dense-to-sparse alignment error retained",
+    "Generation input cameras originate from the dense training-only reconstruction; not a strictly sparse-only geometry claim",
+    "Generated videos target original train-pool cameras; independent validation cameras are evaluator-only",
+    "Single reconstruction sampling sequence, two generation seeds; no significance claim"
+  ],
+  "name": "Additional consistency coefficients 10, 15, 20 and 50",
+  "weights": {
+    "W10": 10.0,
+    "W15": 15.0,
+    "W20": 20.0,
+    "W50": 50.0
+  },
+  "historical_generation_source": "${PROJECT_ROOT}/runs/gsfixer_multimode_20261023/a800_evaluation_v1",
+  "generator_training": {
+    "name": "GSFixer multi-mode consistency first validation",
+    "version": 1,
+    "groups": {
+      "W10": "normal+augmentation; consistency=10.0",
+      "W15": "normal+augmentation; consistency=15.0",
+      "W20": "normal+augmentation; consistency=20.0",
+      "W50": "normal+augmentation; consistency=50.0"
+    },
+    "training_scenes": [
+      "Re10k-1",
+      "DL3DV-2",
+      "Waymo-405841",
+      "S2-Barn"
+    ],
+    "validation_scenes": [
+      "S2-kitchen",
+      "S2-KITTI360-0000-0128-0367"
+    ],
+    "training_pairs": 16,
+    "training_seed": 20261023,
+    "initial": "identical fresh zero-B LoRA; no inherited TRACE or TeachGS adapters/optimizer",
+    "targets": "real photographs only, VAE posterior mode; no generated/dense-render pseudo-target",
+    "data": "Rebuild real-camera sequences from four existing sources; old16 interpolated clips lack full GT",
+    "pair_uses": 20,
+    "reverse_uses": 10,
+    "nonuniform_uses": 10,
+    "frames": 49,
+    "resolution": [
+      480,
+      720
+    ],
+    "references": "real first/last only; fixed caption from normal first reference; recompute reversed reference features",
+    "validation": "two scenes never used in THIS LoRA training; use old train photos, no test; endpoints excluded from scoring",
+    "loss": "(Lrepair1+Lrepair2)/2 + weight*LcommonRGB when alpha_bar>=.25; all arms retain augmentation",
+    "consistency": "exact physical internal camera intersection; full causal VAE; alternating one-sided stop-gradient",
+    "noise": "same uniformly sampled training timestep, independently sampled per-version noise, paired across groups",
+    "prediction_type": "read actual frozen DDIM config; velocity expected, fail unknown types",
+    "lora": {
+      "rank": 32,
+      "alpha": 32,
+      "blocks": 42,
+      "projections": 336,
+      "backbone": "BF16 frozen",
+      "factors": "FP32",
+      "dropout": 0
+    },
+    "optimizer": {
+      "kind": "AdamW",
+      "lr": 1e-05,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.01,
+      "warmup": false,
+      "decay": false,
+      "gradient_clipping": false,
+      "steps_per_two_videos": 1
+    },
+    "text_dropout": 0.1,
+    "checkpoints": [
+      128,
+      192,
+      256,
+      320
+    ],
+    "selected": 320,
+    "inference": {
+      "tasks": 48,
+      "steps": 50,
+      "cfg": 6,
+      "seeds": [
+        42,
+        2026
+      ],
+      "new_videos": true
+    },
+    "metrics": [
+      "PSNR",
+      "SSIM",
+      "LPIPS-Alex v0.1"
+    ],
+    "accuracy": "same common physical cameras, normal separately",
+    "descriptive_support_screen": "All ten fixed weights reported; no automatic expansion, single training seed",
+    "resources": {
+      "gpu": "A800",
+      "partition": "emergency_gpu",
+      "lanes": 4,
+      "training_lanes": 4,
+      "generation_lanes": 4,
+      "reconstruction_lanes": 4,
+      "hard_gpu_seconds": 129600,
+      "estimate_gpu_hours": [
+        24,
+        30
+      ],
+      "estimated_elapsed_hours_four_available": [
+        6,
+        8
+      ],
+      "include_failures": true,
+      "include_full_inflight": true
+    },
+    "no_downstream_gs": false,
+    "no_download": true,
+    "no_test_rgb": true,
+    "no_github": true,
+    "memory": "sequential DiT passes; exact recomputed VAE cotangent; no detached causal cache; no spatial/temporal tiling",
+    "acceptance": "real nonzero consistency->LoRA, self-zero, correct maps, data isolation, complete RNG/Adam restore"
+  },
+  "generator_training_policy": "Four fresh same-initialization A800 LoRAs; normal+augmentation; only coefficients 10/15/20/50 change",
+  "wait_for": "${PROJECT_ROOT}/runs/gsfixer_multimode_weight_sweep_20261023",
+  "generator_updates": 320,
+  "new_repairs": 48,
+  "new_gs_cases": 48,
+  "compare_archived": [
+    "W0",
+    "W01",
+    "W05",
+    "W1",
+    "W2",
+    "W5"
+  ],
+  "no_test_rgb": true,
+  "no_download": true,
+  "no_auto_parameter_search": true,
+  "reference_sweep": "${PROJECT_ROOT}/runs/gsfixer_multimode_weight_sweep_20261023"
+}

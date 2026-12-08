@@ -1,0 +1,74 @@
+{
+  "scale12": {
+    "status": "VERIFIED_COMPLETE",
+    "training_models": 4,
+    "updates_each": 960,
+    "repair_videos": 120,
+    "actual_gpu_seconds": 212137,
+    "independent_checks": 10372
+  },
+  "g1_repair": {
+    "status": "VERIFIED_COMPLETE",
+    "training_models": 2,
+    "updates_each": 960,
+    "repair_videos": 48,
+    "actual_gpu_seconds": 83723,
+    "reconstruction": "CANCELLED_NOT_RUN"
+  },
+  "scale12_30k": {
+    "status": "VERIFIED_COMPLETE",
+    "cases": 20,
+    "final_iteration": 30000,
+    "clips": 420,
+    "evaluation_endpoints": 80,
+    "new_optimizer_step_calls": 459980,
+    "actual_gpu_seconds": 165211,
+    "independent_checks": 37967
+  },
+  "weights_2_5": {
+    "status": "VERIFIED_COMPLETE",
+    "training_models": 2,
+    "updates_each": 320,
+    "repair_videos": 24,
+    "GS_cases": 24,
+    "GS_updates_each": 2000,
+    "actual_gpu_seconds": 43946
+  },
+  "weights_10_to_50": {
+    "status": "VERIFIED_COMPLETE",
+    "training_models": 4,
+    "updates_each": 320,
+    "repair_videos": 48,
+    "GS_cases": 48,
+    "GS_updates_each": 2000,
+    "actual_gpu_seconds": 91110
+  },
+  "perceptual": {
+    "status": "VERIFIED_COMPLETE",
+    "training_models": 4,
+    "updates_each": 320,
+    "repair_videos": 48,
+    "actual_gpu_seconds": 116991,
+    "GS_cases": 0
+  },
+  "early_30k": {
+    "status": "VERIFIED_COMPLETE",
+    "cases": 9,
+    "clips": 189,
+    "final_iteration": 30000,
+    "actual_gpu_seconds": 68453
+  },
+  "notes": [
+    "Historical verification/ledger values, not new GPU reruns. Failed attempts are included in actual GPU seconds.",
+    "Only published small files are rehashed during this release; large tensors are not re-read.",
+    "Two generation seeds are not two independent training runs."
+  ],
+  "weights_0_to_1": {
+    "status": "VERIFIED_COMPLETE",
+    "training_models": 4,
+    "updates_each": 320,
+    "repair_videos": 48,
+    "GS_cases": 48,
+    "GS_updates_each": 2000
+  }
+}

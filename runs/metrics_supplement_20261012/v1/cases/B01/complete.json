@@ -1,0 +1,64 @@
+{
+  "status": "complete",
+  "id": "B01",
+  "scene": "Waymo-405841",
+  "label": "colmap+3DGS",
+  "model_hashes": {
+    "point_cloud.ply": "d8b6efba34b47aaeb7bc1d7783b46e3a58f3a2d96d78d2438730cbf1c3d7c088"
+  },
+  "selection_unchanged": true,
+  "train_registered": {
+    "frames": 149,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 34.68192507902272,
+    "psnr_infinite": false,
+    "ssim": 0.9578786024311244,
+    "lpips_alex": 0.05882096020567337
+  },
+  "train_input_reference": {
+    "frames": 149,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 16.87116140056278,
+    "psnr_infinite": false,
+    "ssim": 0.54125432100072,
+    "lpips_alex": 0.3384817098611153
+  },
+  "registered_frames": 149,
+  "attempted_training_frames": 149,
+  "coverage": 1.0,
+  "validation": {
+    "status": "AVAILABLE",
+    "iteration": 30000,
+    "metrics": {
+      "psnr_db": 16.84131258105042,
+      "ssim": 0.541526665687561,
+      "lpips_alex": 0.3399238979816437,
+      "frames": 25,
+      "aggregation": "arithmetic_mean_per_image"
+    },
+    "coverage": {
+      "selected": 25,
+      "original_validation": 25
+    },
+    "source": "runs/part1/Waymo-405841/colmap/gs/evaluation/validation/iteration_30000",
+    "approved_summary": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/colmap/gs/iteration_30000/summary.json",
+    "approved_summary_sha256": "17e2f627003e38b0fd29345318856322ba71d91ca3b0e97a9c3739a8d0034859",
+    "model_ply_sha256": "d8b6efba34b47aaeb7bc1d7783b46e3a58f3a2d96d78d2438730cbf1c3d7c088",
+    "same_model_as_test": true
+  },
+  "historical_loss": {
+    "status": "ALREADY_RECORDED",
+    "final_loss": {
+      "status": "AVAILABLE",
+      "kind": "raw_single_sampled_real_view_before_update_not_EMA",
+      "iteration": 30000,
+      "real_loss": 0.013034513220191002,
+      "l1": 0.007759619504213333,
+      "ssim": 0.9658659100532532,
+      "formula": "(1 - 0.2) * L1 + 0.2 * (1 - SSIM)",
+      "not_full_train_set_metric": true,
+      "source": "runs/part1/Waymo-405841/colmap/gs/training_trace.json"
+    }
+  },
+  "elapsed_seconds": 37.217610944993794
+}

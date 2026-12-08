@@ -1,0 +1,11 @@
+{
+  "status": "verified",
+  "models_unchanged": 24,
+  "formal_validation_models": 24,
+  "training_registered_models": 24,
+  "training_all_original_input_models": 24,
+  "old_test_registry_unchanged": true,
+  "scientific_source_files_unchanged": 25,
+  "table_sha256": "574fd85b8eaf175628653c2864b533d15655e2e010bbbddcd59963344a4d3a5f",
+  "report_sha256": "dd311a77971eb11dba902e671c60daa3d94ae86c9088e8ed9bbdd0e4fe056129"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "scope": "part1",
+  "prefer_debug_gpu": true,
+  "allow_paid_gpu_fallback": false,
+  "gpu_training_walltime": "00:25:00",
+  "gpu_training_max_seconds": 1200,
+  "max_training_attempts": 4
+}

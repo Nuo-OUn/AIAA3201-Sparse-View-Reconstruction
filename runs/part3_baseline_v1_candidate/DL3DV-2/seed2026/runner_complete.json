@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "actions": [
+    "DL3DV-2/C1/R1/fit",
+    "DL3DV-2/C1/R1/eval",
+    "DL3DV-2/C2/R1/fit",
+    "DL3DV-2/C2/R1/eval",
+    "DL3DV-2/C1/R2/render",
+    "DL3DV-2/C1/R2/gen",
+    "DL3DV-2/C1/R2/fit",
+    "DL3DV-2/C1/R2/eval",
+    "DL3DV-2/C2/R2/render",
+    "DL3DV-2/C2/R2/gen",
+    "DL3DV-2/C2/R2/fit",
+    "DL3DV-2/C2/R2/eval"
+  ],
+  "job_id": "12942565",
+  "seconds": 324.70695471198997,
+  "old_results_modified": false
+}

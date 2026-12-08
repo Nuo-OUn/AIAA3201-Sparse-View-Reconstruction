@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/hpc2hdd/home/hyan904/project/Project_4/envs/part1/bin/python",
+    "-B",
+    "-m",
+    "p4.validation_results",
+    "--source",
+    "/hpc2hdd/home/hyan904/project/Project_4/runs/metrics_supplement_20261012/v1/cases/B21/validation_raw",
+    "--output",
+    "/hpc2hdd/home/hyan904/project/Project_4/runs/metrics_supplement_20261012/v1/cases/B21/validation_approved"
+  ],
+  "returncode": 0,
+  "stdout": "{\"status\": \"complete\", \"scene\": \"DL3DV-2\", \"split\": \"validation\", \"coverage\": {\"selected\": 38, \"original_validation\": 38}, \"metrics\": {\"psnr_db\": 18.533840710110802, \"ssim\": 0.6475746647307747, \"lpips_alex\": 0.19767575779635654, \"frames\": 38, \"aggregation\": \"arithmetic_mean_per_image\"}}\n",
+  "stderr": ""
+}

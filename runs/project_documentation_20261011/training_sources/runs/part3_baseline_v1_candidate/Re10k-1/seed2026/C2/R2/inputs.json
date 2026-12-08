@@ -1,0 +1,23 @@
+{
+  "dataset_fingerprint": "77c38578f24e01254f57429e88ba24fa39caa3f2287f84da266d8a05da00d33d",
+  "config_hash": "21e9dcdf4c0d6840020fdd62decd698c0885ce213d797c4f5a98e824715f14c6",
+  "seed": 2026,
+  "branch": "C2",
+  "round": 2,
+  "initial_iteration": 10000,
+  "final_iteration": 13000,
+  "parent_checkpoint_sha256": "924e55372d9c15980b8f76671b53ce36e5b238d2ff86cf4f024693a186cd5dd7",
+  "generated_manifest_sha256": "856b30fb65e392ae3bde90be0ebc3e71cc22680a063e6d293ca4217c4c30f04f",
+  "implementation_sha256": {
+    "__init__.py": "050cbe909a142373e0023f7059a45171d4a2cd1624a0460497c91f86d9530e71",
+    "trainer.py": "5bd7dbbd69ee4e166f8406eec0b178890b794fb8ec68fa5cecfad910f711be11",
+    "views.py": "dc54fcd86ec4c577f43b9a46a406c3fdd1ad6ec2ffed32697ae20cc6753ee8a4"
+  },
+  "sampling_protocol": "independent_pseudo_rng_v1",
+  "pseudo_rng_round_policy": "reset_each_new_round_seed_plus_1000003_plus_round; restore_same_stage",
+  "legacy_parent_adoption_authorized": false,
+  "backend_adapter_sha256": {
+    "train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+    "geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "iteration": 10000,
+  "ply_sha256": "62d93c5223ec618d54920a44d770e85736f22bc8d5a17670b0d4c1effc553852",
+  "active_sh_degree": 3,
+  "protocol_hash": "f55f4692e603cd505f507f1d45f58700c5c4ae0fd4ffb27552f769fbaf9dcc7f",
+  "training_seconds": 63.374794161878526,
+  "snapshot_boundary": "after_optimizer",
+  "diagnostic": false
+}

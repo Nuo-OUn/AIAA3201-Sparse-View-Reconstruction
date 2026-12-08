@@ -1,0 +1,16 @@
+{
+  "path": "vendor/i3dgs/submodules/xfeat",
+  "commit": "e92685f57f8318b18725c5c8c0bd28c7fe188d9a",
+  "raw_git_diff": "",
+  "tracked_content_checked": 47,
+  "tracked_content_mismatches": [],
+  "submodules": [
+    {
+      "path": "third_party/ALIKE",
+      "head": "4e61fc77e75fb1cb3e7447d0a21f854cc61a0d32",
+      "expected": "4e61fc77e75fb1cb3e7447d0a21f854cc61a0d32",
+      "initialized": true
+    }
+  ],
+  "git_version": "git version 2.25.1"
+}

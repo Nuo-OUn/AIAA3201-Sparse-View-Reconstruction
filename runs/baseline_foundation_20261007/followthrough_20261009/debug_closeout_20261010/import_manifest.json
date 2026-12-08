@@ -1,0 +1,278 @@
+{
+  "retrieved_beijing": "2026-10-10T18:48:30.456721+08:00",
+  "files": [
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/accepted/segment_1.json",
+      "sha256": "f19568271ee55be9b5cb15c1b18e1c5e309f2d1b2971850c2039b7e9f91e0fe0",
+      "bytes": 2079
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/accepted/segment_2.json",
+      "sha256": "c525b80d8712af5517ad7a128981ee8a0e2ba1edb9cdd6360dc2d1283731d837",
+      "bytes": 2093
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/completed.json",
+      "sha256": "047a9aa415352f157795ed5d7d34d4f5650df81e28faaffbc2940db85e39110e",
+      "bytes": 2467
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/deployment_lock.json",
+      "sha256": "badef09502397e3be62eae2807a03a7ef7f8f27a34cf8e28023ac3372e51cd2a",
+      "bytes": 918
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/deployment_validation.json",
+      "sha256": "39280dd03ae8ad811007e45daa8678c3592d895b30a0943d8967228de3cbd1ea",
+      "bytes": 1593
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/latest_observation.json",
+      "sha256": "b061d9124701e97d5f550df423351fe8a1b2f1d53f2877978d706075f71a2750",
+      "bytes": 558
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/original/00_debug_handoff_failure_20261010.json",
+      "sha256": "09e422e193215752e0002b75afd249905352cfa4b0c7602ba1adf0eea4f0dbec",
+      "bytes": 2075
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/original/01_receipt.json",
+      "sha256": "8ebfce669cbdd31abf0c8579f12d78779492a480919ec999dfd9ec888b510180",
+      "bytes": 1663
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/original/02_progress.json",
+      "sha256": "7145a023f5da85a8db592221be5dcb04e4b8aa9d9e855d844cc463fd8602ea58",
+      "bytes": 346
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/original/03_claim.json",
+      "sha256": "62aaa347c95c183efc434c8a90c2363187b76c252d867f56bdff414ad16ca5b7",
+      "bytes": 112
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/original/04_claim.json",
+      "sha256": "e7fa3bccab9aa143652b7fd68a9ac0b32ee54b4506a74ffe88c56dfd7cf7bf33",
+      "bytes": 107
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/review.json",
+      "sha256": "2f8931dceb3626c724dc18cc1493affdfc993d9fe4d5a2eb15fb974dc610a820",
+      "bytes": 5171
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/state.json",
+      "sha256": "8b1af410916e559f6ec2d38a16421a862e662828f3b6133218c5fe7b675bae8d",
+      "bytes": 297
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/submissions/cpu_1/claim.json",
+      "sha256": "e547a30eaca202a74069df7521b1085f698e47708c1c30cb34ff4fe27cb7fc17",
+      "bytes": 111
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/submissions/cpu_1/forecast.json",
+      "sha256": "5c7bb34881f94d9265a5d199c66af48a28672604157578ccd4f4b8f7cd160453",
+      "bytes": 926
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/submissions/cpu_1/preflight.json",
+      "sha256": "1714ed72571b2a899fae7553eb7d3d1802597198ba895be0ece3fc0460511ab7",
+      "bytes": 6055
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/submissions/cpu_1/process.json",
+      "sha256": "2b1a0dba62ae2b91e2feb54ecda86adec2d108e99fe60a10ede2b120ecd3f2b8",
+      "bytes": 6058
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/submissions/cpu_1/submission.json",
+      "sha256": "071579a7b688186cc3aec059b3153b661875e3070b95338875f4da7c0f982fb2",
+      "bytes": 2845
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/submissions/evaluate_1/claim.json",
+      "sha256": "cbff539909834710be83abdc9d471f2156e66b0446484dc122cdd4ccda54ada8",
+      "bytes": 116
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/submissions/evaluate_1/forecast.json",
+      "sha256": "c6cc41f0d293c8cd42f5b97d44b274deec6a38f949a5ca49223d52f631000da3",
+      "bytes": 930
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/submissions/evaluate_1/preflight.json",
+      "sha256": "d8283d91dd1461ab596f413ebae6911f450a4d25c6566b3a8f49708938ee5b6d",
+      "bytes": 5949
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/submissions/evaluate_1/process.json",
+      "sha256": "905dd74b75665d791b2f3746751b6836396f86ce613ef9fa8ed3e54da5c3f31a",
+      "bytes": 5950
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/submissions/evaluate_1/submission.json",
+      "sha256": "f6ebd40b4da8443229fad8372ad93aba0bc12254cf21cc6ee177885da55e95a2",
+      "bytes": 2796
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/submissions/segment_2/claim.json",
+      "sha256": "4a41599bc1fe4232910e0240307969e18da63b088d05429fd7730ad67003e8fa",
+      "bytes": 115
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/submissions/segment_2/forecast.json",
+      "sha256": "39904da987d92b6ef6d9789e4bcd2a7e20da1535e971e0625f153a05a34baff6",
+      "bytes": 931
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/submissions/segment_2/preflight.json",
+      "sha256": "6768b3676e1f844504af5ab2fcae7aa0dd155078568980f1d9735b673eb7941c",
+      "bytes": 5814
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/submissions/segment_2/process.json",
+      "sha256": "ed3355c1c164c2717d3ee852d343b7a6422cba877f265f3560b4198a9699d705",
+      "bytes": 5815
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_cpu_recovery_v1/submissions/segment_2/submission.json",
+      "sha256": "0ab8c72b445330fb05b210d63080476ee0c3bfa373f3f3ceae13dbef57996ead",
+      "bytes": 2715
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/completed.json",
+      "sha256": "66bfeab9ad25e536d9f4bb28a4a98810d0bc02b6400c76d90672e333ed2031bd",
+      "bytes": 17160
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/criteria.json",
+      "sha256": "e1da23dcaf2b90804ddc9fb51835ecae8c78fde80104a0183ec7a5f5ee822b8f",
+      "bytes": 22190
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/evaluation/completed.json",
+      "sha256": "62c6cde0151796c7114e9764d1f86442dfa172ce59cb6c23dd40ded4bb7a9359",
+      "bytes": 1686
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/evaluation/frames.json",
+      "sha256": "9a677a0ec8c5c7beb7d7f8c8b5973344010e800e7bc48ae28a8b767612d66949",
+      "bytes": 24144
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/evaluation/model/per_view.json",
+      "sha256": "d735a2dba2617613379c76c5bf4a680ea61f83b236becc178cc187df5842af66",
+      "bytes": 4277
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/evaluation/model/results.json",
+      "sha256": "156675fe752fb843f835addb1bc96bc9b139097a92d5170328579e404b9ee36f",
+      "bytes": 111
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/full_trace.json",
+      "sha256": "fd16c29533561d4064f55355e0654806affe84a04851aa2990ca962d90163157",
+      "bytes": 10822540
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/probe/completed.json",
+      "sha256": "3ba13249c40530a3cba41df2002d8d059549893e0fcdb99a5c583256bbcb1bb7",
+      "bytes": 30656
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/progress.json",
+      "sha256": "13a2717fdd9d21ff59d6d975566b4d7f4e8f6dcf6c2390eba7c95d4ddbfd105c",
+      "bytes": 90
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/segments/0001/boundary_audit.json",
+      "sha256": "791e1f0188198de7533695eb7f448cd03ee58c3f8392397ef40ac189821865d6",
+      "bytes": 13303
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/segments/0001/camera_contract.json",
+      "sha256": "e5f7eb5b4b9441f900109e35ee17200d507a1ff7c73a2b7b70005f03923eed89",
+      "bytes": 362931
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/segments/0001/entry_state.json",
+      "sha256": "723e4384328cced299f92172044d0049a56325f85b21d2a02ba0d36638a143c2",
+      "bytes": 9996
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/segments/0001/observer/trace.json",
+      "sha256": "96bb247b057d893572f4b2269669dd42d091985502beec5928cf5a784c01132a",
+      "bytes": 6275281
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/segments/0001/process_exit.json",
+      "sha256": "aceba704fbc950e21f5cd9f9282d41a3cae917b295120bb1fcb8999513ad2be3",
+      "bytes": 84
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/segments/0001/receipt.json",
+      "sha256": "8ebfce669cbdd31abf0c8579f12d78779492a480919ec999dfd9ec888b510180",
+      "bytes": 1663
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/segments/0001/started.json",
+      "sha256": "746f018747bb16dec3d1382ef5e22bf033b5285ddc68f728472212fa28b6fae5",
+      "bytes": 696
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/segments/0002/boundary_audit.json",
+      "sha256": "d8af23832bee57666a5a922e12382e087a97371e81d6434df2c9008d8f7daaa5",
+      "bytes": 12665
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/segments/0002/entry_state.json",
+      "sha256": "20168cf5f2414a37eab84d545d9ef11ceb74ced5addae2d5e7b4e8ee6cfc8048",
+      "bytes": 9690
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/segments/0002/observer/trace.json",
+      "sha256": "e19bce35b4c6e2ee4f8be154f96e00961b3fb46b2e3a7cafd4256ccd33f1cb10",
+      "bytes": 4599024
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/segments/0002/process_exit.json",
+      "sha256": "aceba704fbc950e21f5cd9f9282d41a3cae917b295120bb1fcb8999513ad2be3",
+      "bytes": 84
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/segments/0002/receipt.json",
+      "sha256": "8265810a7c92b7becca53d4a6321c78b7bda7065832c39c88380cb1e82bdfefe",
+      "bytes": 1671
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/segments/0002/started.json",
+      "sha256": "5f92d4d580b0417cda67e836c4cc14012cc007013dbca985299cb9cbfb021957",
+      "bytes": 712
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/official_gs_room/full/model/per_view.json",
+      "sha256": "f7ea56a86b779025e6ce3d88e029f22675c73e01f7a6f6b728c32d84337c2606",
+      "bytes": 4287
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/official_gs_room/full/model/results.json",
+      "sha256": "e764804f8f8abb2619590d16e8016f366f070df3f77b1aac3c3a6f9285c96fb2",
+      "bytes": 114
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/official_gs_room/input_manifest.json",
+      "sha256": "fb32de8d3c2f8bf7463e963eb78351fe867f5a4c491d910d06ccedcad85aa42f",
+      "bytes": 106227
+    },
+    {
+      "path": "runs/baseline_foundation_20261007/official_gs_room/metrics/completed.json",
+      "sha256": "39359b636808f01c471e877319e5fc38831bc5f0d03bd4c009f2b0df1c82fb71",
+      "bytes": 656
+    }
+  ],
+  "total_bytes": 22388543,
+  "source": "hyan904@hpc2login.hpc.hkust-gz.edu.cn:/hpc2hdd/home/hyan904/project/Project_4",
+  "old_results_modified": false
+}

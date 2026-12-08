@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "method": "vggt_ba",
+  "scene": "Re10k-1",
+  "source_dataset": "runs/part1/Re10k-1/vggt/dataset",
+  "matching_run": "runs/part1/Re10k-1/colmap",
+  "prepared_root": "data/prepared",
+  "output": "runs/part1_vggt_ba/Re10k-1/vggt_ba",
+  "camera_model": "SIMPLE_PINHOLE",
+  "focal_initialization": "median_neural_fx_fy",
+  "seed": 2026,
+  "threads": 4,
+  "ba_max_iterations": 100,
+  "ba_max_seconds": 300,
+  "minimum_observations_per_image": 6,
+  "reference_pose_or_K_used": false
+}

@@ -1,0 +1,22 @@
+{
+  "status": "numeric_and_source_checks_passed",
+  "pages": 26,
+  "fixed_models_checked": 24,
+  "core_frozen_files_unchanged": 32,
+  "metric_pages": [
+    3,
+    6,
+    7,
+    8,
+    11
+  ],
+  "contact_sheets": [
+    "runs\\metrics_supplement_20261012\\publication_v1\\contact_01.jpg",
+    "runs\\metrics_supplement_20261012\\publication_v1\\contact_10.jpg",
+    "runs\\metrics_supplement_20261012\\publication_v1\\contact_19.jpg"
+  ],
+  "visual_QA_pending": false,
+  "report_sha256": "09531ef84a078da9639b3518efc8e25af1fa32f33a3f679a9c4bbcc7c39c05c7",
+  "pdf_sha256": "0e3aa61b2e1457b03cb1dd043ba9be92515a4eb2777b10ede3c53b3056ff0fe0",
+  "visual_QA": "PASS: 26-page overview plus full-resolution pages 3,6,8,11,12 inspected; no clipped text, overlapping cells, missing glyphs or orphaned one-row tables"
+}

@@ -1,0 +1,113 @@
+{
+  "name": "G1 conventional normal-only paired repair, matched scale960 follow-up",
+  "groups": {
+    "G1_A": {
+      "weight": 0.0,
+      "training_seed": 20261023
+    },
+    "G1_B": {
+      "weight": 0.0,
+      "training_seed": 20261025
+    }
+  },
+  "training_scenes": 12,
+  "base_pairs": 48,
+  "repetitions_per_pair": 20,
+  "updates_per_model": 960,
+  "parent": "original GSFixer; fresh seed-paired LoRA; old 320 adapters never resumed",
+  "optimization": {
+    "lora_rank": 32,
+    "lora_alpha": 32,
+    "blocks": 42,
+    "projections": 336,
+    "backbone": "BF16 frozen",
+    "lora": "FP32",
+    "lr": 1e-05,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "dropout": 0,
+    "text_dropout": 0.1,
+    "warmup": 0,
+    "decay": false,
+    "clipping": false
+  },
+  "losses": {
+    "repair": "Two independent noise streams on identical normal video; half loss each, one AdamW step",
+    "consistency": 0.0,
+    "perceptual_training_loss": false
+  },
+  "video": {
+    "frames": 49,
+    "height": 480,
+    "width": 720,
+    "denoising_steps": 50,
+    "cfg": 6
+  },
+  "data": {
+    "old4": "unchanged cached real GT pairs",
+    "new8": [
+      "bicycle",
+      "bonsai",
+      "counter",
+      "garden",
+      "stump",
+      "flowers",
+      "db_drjohnson",
+      "tandt_truck"
+    ],
+    "paths": "Geometry/co-visibility ordered static multiview paths, not acquisition-time videos; nonuniform means monotone selection on frozen path, never RGB interpolation",
+    "selection": "No RGB quality metric used; same geometric gates for greedy and bounded beam alternatives",
+    "known_camera_dependency": "new parents use publisher dense SfM geometry; sparse8 colors re-extracted from eight inputs only; not sparse-only geometry recovery"
+  },
+  "evaluation": {
+    "repairs": 48,
+    "modes": [
+      "normal",
+      "reverse",
+      "nonuniform"
+    ],
+    "generation_seeds": [
+      42,
+      2026
+    ],
+    "metric": "LPIPS-VGG v0.1",
+    "reconstruction_cases": 8,
+    "reconstruction_clips": 168,
+    "global_steps": [
+      7000,
+      17000,
+      27000,
+      30000
+    ],
+    "reconstruction_seed": 43,
+    "primary": "Fixed30k same-seed W5-G1 and W0-G1, G1-G0; separate repair vs reconstruction tables"
+  },
+  "resources": {
+    "max_gpu_concurrency": 8,
+    "training_independent_gpus": 2,
+    "generation_reconstruction_max_gpus": 8,
+    "partition": "emergency_gpu",
+    "excluded_nodes": [
+      "gpu1-36"
+    ],
+    "hard_gpu_seconds": 259200,
+    "target_gpu_hours": [
+      37,
+      49
+    ],
+    "include_failures": true,
+    "full_inflight_reservation": true,
+    "scope": "Independent entire G1 chain, no prior budget borrowing"
+  },
+  "authorization": "User: add G1 full workflow after current full30k test, submit now. Training held until durable full predecessor completion.",
+  "training_versions": [
+    "normal",
+    "normal"
+  ],
+  "augmentation": false,
+  "comparison": "G1 normal+normal; W0 normal+augmentation; W5 normal+augmentation+5RGBconsistency. G1-W5 compares full scheme, not isolated consistency."
+}

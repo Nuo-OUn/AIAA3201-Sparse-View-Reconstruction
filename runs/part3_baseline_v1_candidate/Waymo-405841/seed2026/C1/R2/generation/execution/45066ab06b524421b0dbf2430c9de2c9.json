@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "action": "generate",
+  "started_at": "2026-10-08T02:23:06.406919+00:00",
+  "slurm_job_id": "12942555",
+  "argv": [
+    "generate",
+    "--rendered",
+    "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/rendering",
+    "--output",
+    "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/generation",
+    "--branch",
+    "C1",
+    "--round",
+    "2",
+    "--config",
+    "configs/part3.json",
+    "--seed",
+    "2026",
+    "--max-seconds",
+    "549"
+  ],
+  "ended_at": "2026-10-08T02:23:36.452263+00:00",
+  "process_seconds": 30.04536582803121
+}

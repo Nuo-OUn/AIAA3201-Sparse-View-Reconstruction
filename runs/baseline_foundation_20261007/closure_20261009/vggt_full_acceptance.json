@@ -1,0 +1,512 @@
+{
+  "status": "FULL41_NATIVE_EXECUTION_INPUT_BINDING_AND_INDEPENDENT_AUC_PASS",
+  "recorded_utc": "2026-10-09T02:43:23.080905+00:00",
+  "command": "python -B scripts/baseline_foundation_20261007/vggt_full_closeout_20261009.py",
+  "script_sha256": "d6f98994041fa04d836befc23f18d7bf97b43c663a18f59c6c0a13ff014d68ef",
+  "GPU_seconds_for_this_check": 0,
+  "job_id": "12947045",
+  "coverage": {
+    "categories": 41,
+    "sequences": 399,
+    "frames": 3990,
+    "pose_pairs": 17955
+  },
+  "metrics": [
+    {
+      "metric": "AUC@3",
+      "ours_percent": 57.37067148449262,
+      "official_FF_Quick_percent": 56.65,
+      "signed_delta_percentage_points": 0.7206714844926196
+    },
+    {
+      "metric": "AUC@5",
+      "ours_percent": 67.93170731707318,
+      "official_FF_Quick_percent": 67.45,
+      "signed_delta_percentage_points": 0.48170731707317316
+    },
+    {
+      "metric": "AUC@15",
+      "ours_percent": 83.7809093646492,
+      "official_FF_Quick_percent": 83.89,
+      "signed_delta_percentage_points": -0.1090906353507961
+    },
+    {
+      "metric": "AUC@30",
+      "ours_percent": 89.74218608852755,
+      "official_FF_Quick_percent": 89.98,
+      "signed_delta_percentage_points": -0.23781391147245756
+    }
+  ],
+  "per_category": [
+    {
+      "category": "apple",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.6903703703703704,
+      "Auc_5": 0.7715555555555556,
+      "Auc_15": 0.8832592592592593,
+      "Auc_30": 0.9324444444444444
+    },
+    {
+      "category": "backpack",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.6133333333333333,
+      "Auc_5": 0.7248888888888889,
+      "Auc_15": 0.8894814814814814,
+      "Auc_30": 0.941037037037037
+    },
+    {
+      "category": "banana",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.6370370370370371,
+      "Auc_5": 0.7231111111111111,
+      "Auc_15": 0.8614814814814815,
+      "Auc_30": 0.9222222222222223
+    },
+    {
+      "category": "baseballbat",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.45037037037037037,
+      "Auc_5": 0.5573333333333333,
+      "Auc_15": 0.7364444444444445,
+      "Auc_30": 0.8135555555555556
+    },
+    {
+      "category": "baseballglove",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.5066666666666667,
+      "Auc_5": 0.6057777777777777,
+      "Auc_15": 0.76,
+      "Auc_30": 0.8348888888888889
+    },
+    {
+      "category": "bench",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.837037037037037,
+      "Auc_5": 0.8928888888888888,
+      "Auc_15": 0.9614814814814815,
+      "Auc_30": 0.979925925925926
+    },
+    {
+      "category": "bicycle",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.682962962962963,
+      "Auc_5": 0.7746666666666666,
+      "Auc_15": 0.9017777777777778,
+      "Auc_30": 0.9436296296296296
+    },
+    {
+      "category": "bottle",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.5111111111111111,
+      "Auc_5": 0.644,
+      "Auc_15": 0.8466666666666667,
+      "Auc_30": 0.9196296296296296
+    },
+    {
+      "category": "bowl",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.6185185185185185,
+      "Auc_5": 0.7248888888888889,
+      "Auc_15": 0.857037037037037,
+      "Auc_30": 0.9027407407407407
+    },
+    {
+      "category": "broccoli",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.5259259259259259,
+      "Auc_5": 0.636,
+      "Auc_15": 0.8197037037037037,
+      "Auc_30": 0.898074074074074
+    },
+    {
+      "category": "cake",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.4866666666666667,
+      "Auc_5": 0.6084444444444445,
+      "Auc_15": 0.812,
+      "Auc_30": 0.8910370370370371
+    },
+    {
+      "category": "car",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.585925925925926,
+      "Auc_5": 0.696,
+      "Auc_15": 0.832,
+      "Auc_30": 0.8718518518518519
+    },
+    {
+      "category": "carrot",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.5385185185185185,
+      "Auc_5": 0.6808888888888889,
+      "Auc_15": 0.8768888888888889,
+      "Auc_30": 0.9377037037037037
+    },
+    {
+      "category": "cellphone",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.31851851851851853,
+      "Auc_5": 0.39022222222222225,
+      "Auc_15": 0.5414814814814815,
+      "Auc_30": 0.6370370370370371
+    },
+    {
+      "category": "chair",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.8362962962962963,
+      "Auc_5": 0.8937777777777778,
+      "Auc_15": 0.9628148148148148,
+      "Auc_30": 0.9814074074074074
+    },
+    {
+      "category": "cup",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.5703703703703704,
+      "Auc_5": 0.6835555555555556,
+      "Auc_15": 0.845037037037037,
+      "Auc_30": 0.9147407407407407
+    },
+    {
+      "category": "donut",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.5148148148148148,
+      "Auc_5": 0.6506666666666666,
+      "Auc_15": 0.8521481481481481,
+      "Auc_30": 0.9196296296296296
+    },
+    {
+      "category": "hairdryer",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.5088888888888888,
+      "Auc_5": 0.6471111111111111,
+      "Auc_15": 0.8537777777777777,
+      "Auc_30": 0.92
+    },
+    {
+      "category": "handbag",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.40444444444444444,
+      "Auc_5": 0.532,
+      "Auc_15": 0.7711111111111111,
+      "Auc_30": 0.8714074074074074
+    },
+    {
+      "category": "hydrant",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.797037037037037,
+      "Auc_5": 0.8697777777777778,
+      "Auc_15": 0.9505185185185185,
+      "Auc_30": 0.9748888888888889
+    },
+    {
+      "category": "keyboard",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.44814814814814813,
+      "Auc_5": 0.5693333333333334,
+      "Auc_15": 0.7522962962962964,
+      "Auc_30": 0.8234074074074074
+    },
+    {
+      "category": "laptop",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.5955555555555555,
+      "Auc_5": 0.7026666666666667,
+      "Auc_15": 0.8468148148148148,
+      "Auc_30": 0.9162222222222223
+    },
+    {
+      "category": "microwave",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.5925925925925926,
+      "Auc_5": 0.6946666666666667,
+      "Auc_15": 0.86,
+      "Auc_30": 0.922074074074074
+    },
+    {
+      "category": "motorcycle",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.7637037037037037,
+      "Auc_5": 0.8497777777777777,
+      "Auc_15": 0.9448888888888889,
+      "Auc_30": 0.9718518518518519
+    },
+    {
+      "category": "mouse",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.5525925925925926,
+      "Auc_5": 0.6942222222222222,
+      "Auc_15": 0.876,
+      "Auc_30": 0.9346666666666666
+    },
+    {
+      "category": "orange",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.5437037037037037,
+      "Auc_5": 0.6786666666666666,
+      "Auc_15": 0.8709629629629629,
+      "Auc_30": 0.932
+    },
+    {
+      "category": "parkingmeter",
+      "sequences": 6,
+      "pairs": 270,
+      "Auc_3": 0.5691358024691358,
+      "Auc_5": 0.6651851851851852,
+      "Auc_15": 0.8664197530864197,
+      "Auc_30": 0.9297530864197531
+    },
+    {
+      "category": "pizza",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.3333333333333333,
+      "Auc_5": 0.47244444444444444,
+      "Auc_15": 0.7188148148148148,
+      "Auc_30": 0.8205925925925925
+    },
+    {
+      "category": "plant",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.8007407407407408,
+      "Auc_5": 0.8693333333333333,
+      "Auc_15": 0.9548148148148148,
+      "Auc_30": 0.9774074074074074
+    },
+    {
+      "category": "stopsign",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.3837037037037037,
+      "Auc_5": 0.5502222222222222,
+      "Auc_15": 0.8198518518518518,
+      "Auc_30": 0.9070370370370371
+    },
+    {
+      "category": "teddybear",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.7111111111111111,
+      "Auc_5": 0.8053333333333333,
+      "Auc_15": 0.9244444444444444,
+      "Auc_30": 0.9603703703703703
+    },
+    {
+      "category": "toaster",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.74,
+      "Auc_5": 0.8208888888888889,
+      "Auc_15": 0.9327407407407408,
+      "Auc_30": 0.9652592592592593
+    },
+    {
+      "category": "toilet",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.3637037037037037,
+      "Auc_5": 0.4573333333333333,
+      "Auc_15": 0.6112592592592593,
+      "Auc_30": 0.6962962962962963
+    },
+    {
+      "category": "toybus",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.5622222222222222,
+      "Auc_5": 0.66,
+      "Auc_15": 0.8017777777777778,
+      "Auc_30": 0.8618518518518519
+    },
+    {
+      "category": "toyplane",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.47333333333333333,
+      "Auc_5": 0.5848888888888889,
+      "Auc_15": 0.7417777777777778,
+      "Auc_30": 0.8042222222222222
+    },
+    {
+      "category": "toytrain",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.5,
+      "Auc_5": 0.6146666666666667,
+      "Auc_15": 0.7914074074074074,
+      "Auc_30": 0.85
+    },
+    {
+      "category": "toytruck",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.28296296296296297,
+      "Auc_5": 0.38133333333333336,
+      "Auc_15": 0.6165925925925926,
+      "Auc_30": 0.7458518518518519
+    },
+    {
+      "category": "tv",
+      "sequences": 3,
+      "pairs": 135,
+      "Auc_3": 0.6024691358024692,
+      "Auc_5": 0.7214814814814815,
+      "Auc_15": 0.8834567901234568,
+      "Auc_30": 0.9358024691358025
+    },
+    {
+      "category": "umbrella",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.7148148148148148,
+      "Auc_5": 0.8102222222222222,
+      "Auc_15": 0.9297777777777778,
+      "Auc_30": 0.964
+    },
+    {
+      "category": "vase",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.6896296296296296,
+      "Auc_5": 0.7848888888888889,
+      "Auc_15": 0.9155555555555556,
+      "Auc_30": 0.9553333333333334
+    },
+    {
+      "category": "wineglass",
+      "sequences": 10,
+      "pairs": 450,
+      "Auc_3": 0.6637037037037037,
+      "Auc_5": 0.7568888888888889,
+      "Auc_15": 0.8754074074074074,
+      "Auc_30": 0.9124444444444444
+    }
+  ],
+  "maximum_independent_category_AUC_error": 3.3306690738754696e-16,
+  "aggregation": "macro mean over41categories; each category pools all selected sequence pairs",
+  "reference_metric": "AUC of max(rotation error, sign-invariant translation direction error), in degrees",
+  "official_commit": {
+    "vggt": {
+      "commit": "4b8be14b574b58c91ecd699122daf3d8004901d4",
+      "tracked_clean": true,
+      "origin": "https://github.com/facebookresearch/vggt.git",
+      "sparse_paths": [
+        "evaluation",
+        "vggt"
+      ],
+      "files": {
+        ".gitattributes": "aaccaa098b58fcbf82a467f2995def326edc472d6295dc23bd9c68bc56ae49f5",
+        ".gitignore": "3f07b33ec4deda781e6a0f09411d718a1f4d007fdd057abebf693ba61b9d31f9",
+        "CODE_OF_CONDUCT.md": "b161b3e2ec4712ebf69efc38ef796d2c701a323aac51cf11759d38e9c56c39bd",
+        "CONTRIBUTING.md": "070a356a3efc36dcf29a5215d3461f20a142156e376b5cc245f92b5581fd1e1a",
+        "LICENSE.txt": "1d8ca66080a2701508a70be4ddad4be28c509bcc3397a682fb8edf767fdd7a00",
+        "README.md": "0b7fc3926ade360cf29b7825f412955e5289beed28e0d0d8caa1a6dacb1dbf12",
+        "demo_gradio.py": "d20825c91932e0e0a9a62320f5be173a203e2d88359462e8cebf518e7be3e07a",
+        "demo_viser.py": "977a4867c867c5875f57709024f4b242124b458ac19a370820041d992313e6e5",
+        "evaluation/README.md": "e8d0657f3dc44ba4cf25362b71b8f784f359f301f49b676b214198243459b6f8",
+        "evaluation/ba.py": "d3e45cfe61cf4c0f5496ca695e3314dfa1e9d74836f208621fdcf1aceb4b569d",
+        "evaluation/preprocess_co3d.py": "65f65eede73ac5c4a8d12de86c042c87127253c7473d71797e4d3173f744b5ba",
+        "evaluation/tensor_to_pycolmap.py": "dbaaf4d3015071a09c1ae19f27968f54ab589a44bf86d4af04f8089e60ccd066",
+        "evaluation/test_co3d.py": "911c10b62f7abb533e453d344c2fbf95326b44e9b9838cff666294f0e26d9c49",
+        "pyproject.toml": "e12fc8148c698f5134f3783f0f59f620377600af371eb05f2de43487bc782634",
+        "requirements.txt": "171720da9f30387a5232065fd7848d767cc6cb9fafca2da928aa686cb79923f2",
+        "requirements_demo.txt": "a5e5609bc39c71a93daa3d2727b759fd39f8103869b4876489190f6f91a7b776",
+        "vggt/heads/camera_head.py": "30cec11cd81ba9ea4d93c3f9f8a3e798aae7b8880aece6799b41e16f8d7faa6e",
+        "vggt/heads/dpt_head.py": "914f356ec1a161edaf1326120ab6578118dc2cfc2033d42766f6a356d9cebe74",
+        "vggt/heads/head_act.py": "428bdb087f457b809a66e22d7d01147c1cb4dab43bb0d98bc61c7f05d8383a1e",
+        "vggt/heads/track_head.py": "3c1fc9a58f95b651ac60fca0d8754854fcf2f5d0eb549ed4ab1dc28de90735ae",
+        "vggt/heads/track_modules/__init__.py": "3cb62676c3fad403516673b2e99cdb6cbc0b71f814c3bb7f551bfa1e8495e062",
+        "vggt/heads/track_modules/base_track_predictor.py": "8afb4311f71b74a85a2faf12386e72a782678e8d5e223a95645b951e6fbae185",
+        "vggt/heads/track_modules/blocks.py": "b3de5b19d81b8fbe0975d2dc8ab9af59ab1c20ee100226e3ef50f847aad2a379",
+        "vggt/heads/track_modules/modules.py": "0302a0be44a67abb2ade79f28d5366fe09881bccab1047aba071b18fbd9c8e04",
+        "vggt/heads/track_modules/utils.py": "920f38e2017c794f7e5f7a720b0e31eae56519c9756dcf351e694b1ba6d94faf",
+        "vggt/heads/utils.py": "2dce4c0dca1974a5250cc5d5d95bd3417e3ba9494978437a12d5ab6bbff4d4df",
+        "vggt/layers/__init__.py": "e3c28c7b775165b6844000eb69f44d104d6c3803ac7da5d59f6ac3ecfb46d9d8",
+        "vggt/layers/attention.py": "896b024b9b5ec0e91ad1e35daf0c6c7ca1c2d52526d870d29599d62578b4db60",
+        "vggt/layers/block.py": "92330a49b2166858709fe7c788e9095442b2391faa1d6fbd7efbb3ddc9b26aec",
+        "vggt/layers/drop_path.py": "b9f8236e86054b9d9a71275efcad2a9ecaa1f86b529d4b8d6109ddb5e806f67a",
+        "vggt/layers/layer_scale.py": "abb7bbfae152a9de2e6d0961ab5e75c79428e849281bfe50dd07b66b54b485d1",
+        "vggt/layers/mlp.py": "255825c73b60a916dd00eb1e38aacbcdbf316e40d6a005efb46e245b7edb43aa",
+        "vggt/layers/patch_embed.py": "40da6add3d811198ea3e17cb99cdd4e5cda59e369efbbe3d18d89308618cf142",
+        "vggt/layers/rope.py": "c56b073724f4d56cc531e381835a2c3dc348f192aefd9e855e3e59ab3c7d6641",
+        "vggt/layers/swiglu_ffn.py": "7b4319195ff93393985291e06cd0aff4e207007547ed6c1c9d7ee58e194031c8",
+        "vggt/layers/vision_transformer.py": "c1a3732e5bd8f177d2575634d038cf09a475eb4543f90608d772a8820c810b80",
+        "vggt/models/aggregator.py": "f19e854264c716d5b4108873f634ed1aba01feb0533bcc3ea1da1e609947bbe9",
+        "vggt/models/vggt.py": "488142f70eb265e7b5f3a017b1f88385f4652f50092f4c2a3b893bdd6c59e63e",
+        "vggt/utils/geometry.py": "c0691f3c710566eaa6d6b7e9a378b00cde5a8378dcabd13fa43e477ee3a94b47",
+        "vggt/utils/load_fn.py": "f418a8aa89d989ff99d1566b498846a6ab2e88a378aa9eef1ae97c3477c99951",
+        "vggt/utils/pose_enc.py": "cc01606b046b2f3db5141f4e6512a61172d1df2913b2aef485d1adb88e18e342",
+        "vggt/utils/rotation.py": "7fc9d4d34e93b212c79b761ea9f963baff18f8cfbb78ba9e2c24e403222c6608",
+        "vggt/utils/visual_track.py": "b6b6103f62dfa470565100a1c6166c87fad234fcef75ffb78af70157ac2746de",
+        "vggt_to_colmap.py": "f5afffa038b19ecfefbdd0dd6307dbe341bea7a8c1fd4e8f59104135a50ce474",
+        "visual_util.py": "0864eb884ed68196c3251df2413abe358ac40d40f558a2306d8d32c9a9568b36"
+      }
+    },
+    "lightglue": {
+      "commit": "eb42fee2d71449efb0aa5c10549752b5d75384d8",
+      "tracked_clean": true,
+      "origin": "https://github.com/cvg/LightGlue.git",
+      "sparse_paths": [
+        "lightglue"
+      ],
+      "files": {
+        ".flake8": "3d9dd2f59e2dd85d7b1b21c9ca474bae65e292573ac07abebea4642cd9f0896a",
+        ".gitattributes": "cbb517c33c5d479e46e945b4f2511c5633e96416e8e381153263b109fd2aacf7",
+        ".gitignore": "19aa5a9faeb93c69fce4055d65c9defc82081bd8cecd026685ba3f009627ce60",
+        "LICENSE": "0e6031ed3e62dc91dc8b1c8f240abd200b1083f60773362e64e339fe01d1bf18",
+        "README.md": "19dbb3380634bde27d76d6dc0dc6167432a3d2d43082a8653311cbfeee972d43",
+        "benchmark.py": "16df6cab6ee1ab09b4d3919cbe62c6c271a82a860ac9609011a394faef186925",
+        "demo.ipynb": "16a16bf4e1ec46beb5f9883b4e65363a5165e0c5cd68dafa29e309dc86438118",
+        "lightglue/__init__.py": "cf4322abb908f69282198931fb23c09a1ef1101b066d57842402e6436a92eaa3",
+        "lightglue/aliked.py": "60b24397c52e8a08d838828967cd03f5d6066c1f7c3c433805bf11dcb0d5228e",
+        "lightglue/disk.py": "386583f7ad0011d0574bd1039b18d9b7fdc94b9221279b79adaa6179240bdfa4",
+        "lightglue/dog_hardnet.py": "54525b5b0bc347c53f5d363892f085347069c6ede68d260d234824cb426b0b2d",
+        "lightglue/lightglue.py": "dcb75b9cad1985c5e7a537c512d4318d47fbcc99df75b39a513de60e027c039f",
+        "lightglue/sift.py": "9fa24851ff25b6f09cb06fa62aed1d07fa9cb6aa340c79d6467b3bdfdd4508cd",
+        "lightglue/superpoint.py": "23e8a26137b44f37e9a319313822c5b38d9c55796e756202eb46d64f1979d2b0",
+        "lightglue/utils.py": "c6d9260656a24d826128b68c95d0b7798106d04f4244a77f3b1856573f58e690",
+        "lightglue/viz2d.py": "142195bd74971bbfb8de871e731d412b7a505c2a7389ca8f5d0f29af2a3701e7",
+        "pyproject.toml": "9bb2319ea54ed79df4399612ef0e918b485803d355f7f4e427011a00b47dc079",
+        "requirements.txt": "b22ded89cd2f936b01e90e75f70e5736a905328241bb293d9ddffce3f3344328"
+      }
+    }
+  },
+  "weight_sha256": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0",
+  "official_protocol_execution": "PASS_FULL41_FF_QUICK_NO_BA",
+  "official_numerical_equivalence": "UNVERIFIED_NO_PREDECLARED_SCORE_THRESHOLD",
+  "scope": "VGGT official pose quick benchmark only; no new project3DGS training or test-set change",
+  "raw_evidence_sha256": {
+    "runs/baseline_foundation_20261007/official_vggt_co3d_full_native/v2/gpu/summary.json": "11ef132fa45dd10dc38575539d5b3e4e3e1747aa7cb075ba60bb9f1b042f891d",
+    "runs/baseline_foundation_20261007/official_vggt_co3d_full_native/v2/gpu/execution.json": "8e74b9935cc34aa849e252f92f22b26f1dde729ac9e28a08bb38ec53a8ce5e16",
+    "runs/baseline_foundation_20261007/official_vggt_co3d_full_native/v2/gpu/invocation.json": "f5601dce117f93257f401ec8d9d8345e77c6cd4461cd47802475f5a35ce2b7cb",
+    "runs/baseline_foundation_20261007/official_vggt_co3d_full_native/v2/criteria.json": "0d346f1ad9ec6fba004047db513ad2e93b104410c3db01ba758c64dddd44ef19",
+    "runs/baseline_foundation_20261007/official_vggt_co3d_full_native/v2/selection_verified.json": "a0d5d783623a003e01045a1cf698eb85763da72451972e1e9f07213e9d670e62",
+    "runs/baseline_foundation_20261007/official_vggt_co3d_full_native/v2/input_manifest.json": "1c5c4fd042fd391192905c006521384e5a14c997fd669099d0ada7acc32e4ff6"
+  }
+}

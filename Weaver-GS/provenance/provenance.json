@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-11-14T20:01:31.824962+08:00",
+  "method_ids": {
+    "Standard FT + Normal": "G1_Normal",
+    "DTS FT + Normal": "W0_Normal",
+    "DTS + Random": "Random_Frame",
+    "Weaver-GS": "QSS_Frame"
+  },
+  "original_scorer_sha256": "47cdb9a938f87fb2f764a80cf554bd3c39ac64e7362a9a91357cda330107bd61",
+  "official_protocol": "gsfixer_public_png_vgg01_19e02169_v1",
+  "original_scientific_worker": "5d8aa2d2f01c399f4aec621f54a68b94c1d61fc5",
+  "bootstrap": {
+    "unit": "scene",
+    "replicates": 10000,
+    "seed": 20261114,
+    "interval": "percentile 2.5/97.5",
+    "paired": true
+  },
+  "source_manifest": "sources/asset_manifest.json",
+  "experiment_closeout": "data/experiment_closeout.json",
+  "crop_manifest": "data/crop_and_example_manifest.json",
+  "frame_mapping": "data/trajectory_examples.json",
+  "paper_access": "Read-only naming reference; no edits or compilation"
+}

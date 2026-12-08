@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETE",
+  "effective_scope": "repair_only",
+  "training_models": ["G1_A", "G1_B"],
+  "updates_per_model": 960,
+  "repair_videos": 48,
+  "reconstruction": "CANCELLED_NOT_RUN",
+  "scope_change_date": "2026-10-27",
+  "note": "protocol.json retains the immutable original specification for provenance. Its downstream reconstruction fields were canceled before any G1 reconstruction job; this override defines what was actually delivered."
+}

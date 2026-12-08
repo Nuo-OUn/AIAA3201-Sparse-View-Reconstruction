@@ -1,0 +1,97 @@
+{
+  "status": "SUBMITTED",
+  "stage": "bf_practical_integrity_1011",
+  "job_id": "12967756",
+  "job_name": "p4_bf_practical_integrity_1011",
+  "request_id": "95d99faee6c443119ef44105bbf907f9",
+  "cost_reserved_cny": "0.00",
+  "rate_cny_per_hour": "0.00",
+  "resources": {
+    "partition": "debug",
+    "gpu": null,
+    "cpus": 2,
+    "nodes_checked": [
+      {
+        "node": "cpu1-75",
+        "state": "mixed",
+        "gres": "(null)"
+      },
+      {
+        "node": "cpu3-1",
+        "state": "idle",
+        "gres": "(null)"
+      },
+      {
+        "node": "cpu3-2",
+        "state": "idle",
+        "gres": "(null)"
+      },
+      {
+        "node": "cpu3-18",
+        "state": "idle",
+        "gres": "(null)"
+      },
+      {
+        "node": "cpu3-19",
+        "state": "idle",
+        "gres": "(null)"
+      },
+      {
+        "node": "gpu3-9",
+        "state": "mixed",
+        "gres": "gpu:a40:8(S:0)"
+      }
+    ],
+    "eligible_nodes": [
+      "cpu1-75",
+      "cpu3-1",
+      "cpu3-2",
+      "cpu3-18",
+      "cpu3-19"
+    ]
+  },
+  "storage": {
+    "used_kb": 177630128,
+    "in_doubt_kb": 40960
+  },
+  "partition_snapshot": "cpu1-75|mixed|(null)\ncpu3-1|idle|(null)\ncpu3-2|idle|(null)\ncpu3-18|idle|(null)\ncpu3-19|idle|(null)\ngpu3-9|mixed|gpu:a40:8(S:0)\n",
+  "command": [
+    "bash",
+    "scripts/baseline_foundation_20261007/practical_closure_20261011.sh",
+    "integrity"
+  ],
+  "sbatch_command": [
+    "sbatch",
+    "--parsable",
+    "--job-name=p4_bf_practical_integrity_1011",
+    "--partition=debug",
+    "--qos=debug",
+    "--ntasks=1",
+    "--cpus-per-task=2",
+    "--mem=8G",
+    "--time=00:15:00",
+    "--deadline=2026-10-11T19:55:53",
+    "--chdir=/hpc2hdd/home/hyan904/project/Project_4",
+    "--output=/hpc2hdd/home/hyan904/project/Project_4/logs/%x-%j.out",
+    "--error=/hpc2hdd/home/hyan904/project/Project_4/logs/%x-%j.err",
+    "--comment=project4_request_95d99faee6c443119ef44105bbf907f9",
+    "--exclude=gpu3-9",
+    "--wrap",
+    "exec bash scripts/baseline_foundation_20261007/practical_closure_20261011.sh integrity"
+  ],
+  "forecast": {
+    "basis": "Conservative bounds; throughput has not been measured.",
+    "queue_wait": {
+      "estimate": "unknown",
+      "latest_start_allowance_minutes": 1440
+    },
+    "stage_runtime": {
+      "stage": "bf_practical_integrity_1011",
+      "walltime_limit_seconds": 900
+    },
+    "evaluation_groups": "Not estimated by this wrapper; report each required group in the stage controller.",
+    "export_summary": "Included in this job walltime only if present in its command.",
+    "total_to_validated_results": "Unknown until workload throughput and remaining evaluation stages are known."
+  },
+  "reconciled": []
+}

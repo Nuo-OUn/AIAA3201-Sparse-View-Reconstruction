@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-10-11T05:34:02Z",
+  "host": "hyan904@hpc2login.hpc.hkust-gz.edu.cn",
+  "root": "/hpc2hdd/home/hyan904/project/Project_4",
+  "scope": "Read-only --help and data inspect; no training, download, install or scheduler submission.",
+  "commands": [
+    {
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.data",
+        "inspect"
+      ],
+      "returncode": 0,
+      "seconds": 3.102,
+      "stdout": "{\n  \"Waymo-405841\": {\n    \"folder\": \"data/raw/405841/FRONT\",\n    \"rgb_count\": 199,\n    \"expected_count\": 199,\n    \"first\": \"000000.png\",\n    \"last\": \"000198.png\",\n    \"first_image_size\": [\n      1920,\n      1280\n    ]\n  },\n  \"DL3DV-2\": {\n    \"folder\": \"data/raw/DL3DV-2\",\n    \"rgb_count\": 306,\n    \"expected_count\": 306,\n    \"first\": \"frame_00001.png\",\n    \"last\": \"frame_00306.png\",\n    \"first_image_size\": [\n      256,\n      256\n    ]\n  },\n  \"Re10k-1\": {\n    \"folder\": \"data/raw/Re10k-1\",\n    \"rgb_count\": 279,\n    \"expected_count\": 279,\n    \"first\": \"00000.png\",\n    \"last\": \"00278.png\",\n    \"first_image_size\": [\n      256,\n      256\n    ]\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.initialize",
+        "--help"
+      ],
+      "returncode": 0,
+      "seconds": 0.3174,
+      "stdout": "usage: initialize.py [-h] --method {colmap,vggt,vggt_omega} --scene SCENE\n                     [--diagnostic [{smoke8}]] [--output OUTPUT]\n                     [--prepared-root PREPARED_ROOT] [--threads THREADS]\n                     [--colmap-matching {exhaustive,sequential}]\n                     [--colmap-camera-model {PINHOLE,SIMPLE_PINHOLE}]\n                     [--config CONFIG]\n\nTrain-only COLMAP/VGGT/VGGT-Omega initialization and common COLMAP export.\nNeural inference uses every selected view jointly. An OOM is a recorded\nfailure, never permission to silently change the image count or model\nresolution.\n\noptions:\n  -h, --help            show this help message and exit\n  --method {colmap,vggt,vggt_omega}\n  --scene SCENE\n  --diagnostic [{smoke8}]\n  --output OUTPUT\n  --prepared-root PREPARED_ROOT\n  --threads THREADS\n  --colmap-matching {exhaustive,sequential}\n  --colmap-camera-model {PINHOLE,SIMPLE_PINHOLE}\n                        Explicit calibration prior; defaults to config\n                        colmap.camera_model, then PINHOLE. Changing this\n                        requires a fresh output and separate experiment\n                        identity.\n  --config CONFIG       Explicit frozen initializer config; defaults to\n                        configs/part1.json\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.train",
+        "--help"
+      ],
+      "returncode": 0,
+      "seconds": 0.2558,
+      "stdout": "usage: train.py [-h] --dataset DATASET --output OUTPUT\n                [--iterations ITERATIONS] [--seed SEED]\n                [--checkpoint-iterations CHECKPOINT_ITERATIONS [CHECKPOINT_ITERATIONS ...]]\n                [--checkpoint-every CHECKPOINT_EVERY]\n                [--max-seconds MAX_SECONDS] [--resume] [--diagnostic]\n                [--white-background] [--vendor VENDOR]\n\nTrain the pinned reference 3DGS with full intrinsics and resumable state. The\nrenderer, Gaussian representation, losses, optimizer, learning-rate schedule\nand density-control functions come from the original implementation. This\nadapter supplies a train-only dataset and records job-boundary state. Exposure\ncompensation, depth supervision, anti-aliasing and GUI are disabled. No\ntraining-set metric is labelled as a held-out evaluation metric. Run ``python\n-m p4.train --help`` for command-line arguments. Checkpoints are trusted local\nartifacts and must never be loaded from an untrusted party.\n\noptions:\n  -h, --help            show this help message and exit\n  --dataset DATASET     Train-only images/ and sparse/0 text model\n  --output OUTPUT       Fresh output directory, or existing output with\n                        --resume\n  --iterations ITERATIONS\n                        Fixed total budget, unchanged across resume\n  --seed SEED\n  --checkpoint-iterations CHECKPOINT_ITERATIONS [CHECKPOINT_ITERATIONS ...]\n                        Iterations to save native PLY snapshots plus latest\n                        optimizer checkpoint\n  --checkpoint-every CHECKPOINT_EVERY\n                        Safety checkpoint interval; replaces latest.pth\n                        without accumulating large copies\n  --max-seconds MAX_SECONDS\n                        Stop at an iteration boundary after this process\n                        budget; allow cluster time for checkpoint I/O\n  --resume              Restore output/checkpoints/latest.pth with complete\n                        RNG and sampling state\n  --diagnostic          Mark smoke/debug output; mandatory below 7000\n                        iterations\n  --white-background\n  --vendor VENDOR\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--help"
+      ],
+      "returncode": 0,
+      "seconds": 0.2534,
+      "stdout": "usage: evaluate.py [-h] --prepared PREPARED --dataset DATASET --model MODEL\n                   --iteration ITERATION [--split {test,validation}]\n                   [--output OUTPUT] [--diagnostic] [--vendor VENDOR]\n\nIndependent held-out evaluation of native 3DGS snapshots. Fit exactly one Sim3\non registered training cameras before opening held-out RGBs. Reference cameras\nare transformed into the unchanged Gaussian model's world. Evaluation never\noptimizes poses, exposure, intrinsics, or the model.\n\noptions:\n  -h, --help            show this help message and exit\n  --prepared PREPARED\n  --dataset DATASET\n  --model MODEL\n  --iteration ITERATION\n  --split {test,validation}\n  --output OUTPUT\n  --diagnostic          Force diagnostic labeling; training diagnostics always\n                        retain it\n  --vendor VENDOR\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "bash",
+        "scripts/part2_run.sh",
+        "-m",
+        "p4.part2",
+        "--help"
+      ],
+      "returncode": 0,
+      "seconds": 1.2444,
+      "stdout": "usage: __main__.py [-h] [--prepared PREPARED] [--output OUTPUT]\n                   [--setting {full,sparse,smoke}] [--split {validation,test}]\n                   {prepare,run,export,evaluate,compare,stages}\n\nOfficial i3dgs with strict train-only RGB and independent global-Sim3\nevaluation\n\npositional arguments:\n  {prepare,run,export,evaluate,compare,stages}\n\noptions:\n  -h, --help            show this help message and exit\n  --prepared PREPARED\n  --output OUTPUT\n  --setting {full,sparse,smoke}\n  --split {validation,test}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "bash",
+        "scripts/part3_python.sh",
+        "--help"
+      ],
+      "returncode": 0,
+      "seconds": 0.3614,
+      "stdout": "usage: __main__.py [-h] [--config CONFIG] [--dataset DATASET]\n                   [--output OUTPUT] [--parent PARENT] [--allow-legacy-parent]\n                   [--origin ORIGIN] [--rendered RENDERED]\n                   [--generated GENERATED] [--branch {R0,C0,C1,C2,C3,C5}]\n                   [--round ROUND] [--seed SEED] [--max-seconds MAX_SECONDS]\n                   {r0,render,generate,train,preflight}\n\nPrepare and execute isolated Part 3 stages; this entrypoint never submits\njobs.\n\npositional arguments:\n  {r0,render,generate,train,preflight}\n\noptions:\n  -h, --help            show this help message and exit\n  --config CONFIG\n  --dataset DATASET\n  --output OUTPUT\n  --parent PARENT\n  --allow-legacy-parent\n                        Explicitly adopt a legacy parent into a NEW\n                        independent-pseudo-RNG stage; never resumes an old\n                        stage\n  --origin ORIGIN       Shared immutable R0; required by C3 round two\n  --rendered RENDERED\n  --generated GENERATED\n  --branch {R0,C0,C1,C2,C3,C5}\n  --round ROUND\n  --seed SEED\n  --max-seconds MAX_SECONDS\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "scripts/prepare_assets.py",
+        "--help"
+      ],
+      "returncode": 0,
+      "seconds": 0.1254,
+      "stdout": "usage: prepare_assets.py [-h] {data,vggt,omega,metrics}\n\npositional arguments:\n  {data,vggt,omega,metrics}\n\noptions:\n  -h, --help            show this help message and exit\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "bash",
+        "scripts/part2_run.sh",
+        "scripts/part2_assets.py",
+        "--help"
+      ],
+      "returncode": 0,
+      "seconds": 0.5919,
+      "stdout": "usage: part2_assets.py [-h] {sources,verify,environment-receipt}\n\nCPU source preparation and asset verification; submits no jobs.\n\npositional arguments:\n  {sources,verify,environment-receipt}\n\noptions:\n  -h, --help            show this help message and exit\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "scripts/part3_assets.py",
+        "--help"
+      ],
+      "returncode": 0,
+      "seconds": 0.3335,
+      "stdout": "usage: part3_assets.py [-h] [--fetch-vendor] [--download] [--environment-only]\n\nFetch public pinned GeoQuery assets on CPU; verify every local asset before\nreceipt.\n\noptions:\n  -h, --help          show this help message and exit\n  --fetch-vendor\n  --download          Explicit CPU-only public download\n  --environment-only  Check vendor/imports while CPU downloads run separately\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.baseline_results",
+        "--help"
+      ],
+      "returncode": 0,
+      "seconds": 0.107,
+      "stdout": "usage: baseline_results.py [-h] --source SOURCE --output OUTPUT\n\nCanonical baseline/innovation test aggregation under the approved RGB scope.\nUsage: python -m p4.baseline_results --source SAVED_EVALUATION --output\nNEW_FOLDER The native evaluator may save the original test set. This mandatory\npublication entry selects the same frozen content-disjoint targets for every\nmethod. It never retrains, rerenders, changes old metrics or overwrites an\noutput folder.\n\noptions:\n  -h, --help       show this help message and exit\n  --source SOURCE\n  --output OUTPUT\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.validation_results",
+        "--help"
+      ],
+      "returncode": 0,
+      "seconds": 0.1022,
+      "stdout": "usage: validation_results.py [-h] --source SOURCE --output OUTPUT\n\nAggregate saved validation metrics for tuning under the approved RGB scope.\nUse p4.baseline_results for test evidence. This entry rejects test\nevaluations.\n\noptions:\n  -h, --help       show this help message and exit\n  --source SOURCE\n  --output OUTPUT\n",
+      "stderr": ""
+    }
+  ],
+  "source_sha256": {
+    "p4/data.py": "f042e23dc6c5adf5f7a52172ba9f88164092fba42439972471f492bf267a670d",
+    "p4/initialize.py": "047e2035677092a1a8949fc6d8dd4dbcbf99ee6fae69eb0e8d23c7a1080b6b30",
+    "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+    "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+    "p4/part2/__main__.py": "5d097dcc99ada9ad191abd76a4289eaab699251a987684d5667f7c8f072de766",
+    "p4/part3/__main__.py": "3fcdb696d51b4276ed2d7e381792b7278b2af15370bed79bf94567db388cc8b6",
+    "scripts/prepare_assets.py": "a38363e7fc40128e84fdc79e552364081a90f6d10ce5fbe2dd63c4bf6680cc33",
+    "scripts/part2_assets.py": "f49fe9cc976766f09406d5257e779af9dd290db82428337c6cff7fea911ebb71",
+    "scripts/part3_assets.py": "6ab15c3d0e2226194f302ee1be972a3b803c26dbc06da8a4851516e44673af3f",
+    "scripts/train_stage.py": "a1f29c8d193a83b09a1963a7aaeaec898b1a9a934e1dc4a9516c374ad69fd521",
+    "scripts/runtime.sh": "c1dee52ed7c4ecc9feedb3be1b2c064382c67ea2fe47acd216b39a800c650dfe",
+    "scripts/part2_run.sh": "db115d5c2760ae260c9eec6658f0820112532a9462fd24abe3e82696320ee4c1",
+    "scripts/part3_python.sh": "adee4ec6ca26fdc887cbd3073451c8e7f34bbf11bfa62856119b62393c392c64",
+    "scripts/bootstrap_cpu.sh": "7a425bb179565e4f40c2dec64cb74ba0fc3ae42cdb5ea88a2d84e01565672307",
+    "scripts/part2_setup_cpu.sh": "e6a60a61342a20d9e218d374b7e2d378a94a266a85213fbbc214c117ecc57538",
+    "scripts/part3_setup_cpu.sh": "4fb7b36cfcb554a02dadfa9b4ddc53e024d522e84df60e05a3598a72496a6e96"
+  },
+  "execution_examples": "Training examples were checked against argparse and saved pipeline invocations only; they were not executed.",
+  "status": "PASS"
+}

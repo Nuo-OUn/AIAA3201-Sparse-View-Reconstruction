@@ -1,0 +1,12 @@
+# Python 3.11; observed GSFixer experiment environment (not the old root part3 env).
+torch==2.6.0
+torchvision==0.21.0
+diffusers==0.32.1
+transformers==4.51.3
+lpips==0.1.4
+numpy==1.26.4
+accelerate==1.0.1
+einops==0.8.0
+safetensors==0.5.3
+# Follow the pinned GSFixer requirements for supplementary packages, and compile
+# its CUDA extensions for the target GPU. Do not install the old A40 binary on A800.

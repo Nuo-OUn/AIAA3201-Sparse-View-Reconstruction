@@ -1,0 +1,82 @@
+{
+  "0": {
+    "tasks": [
+      "S2-kitchen__p0__G1_A__normal__s42",
+      "S2-kitchen__p0__G1_A__normal__s2026",
+      "S2-kitchen__p0__G1_A__reverse__s42",
+      "S2-kitchen__p0__G1_A__reverse__s2026",
+      "S2-kitchen__p0__G1_A__nonuniform__s42",
+      "S2-kitchen__p0__G1_A__nonuniform__s2026"
+    ]
+  },
+  "1": {
+    "tasks": [
+      "S2-kitchen__p0__G1_B__normal__s42",
+      "S2-kitchen__p0__G1_B__normal__s2026",
+      "S2-kitchen__p0__G1_B__reverse__s42",
+      "S2-kitchen__p0__G1_B__reverse__s2026",
+      "S2-kitchen__p0__G1_B__nonuniform__s42",
+      "S2-kitchen__p0__G1_B__nonuniform__s2026"
+    ]
+  },
+  "2": {
+    "tasks": [
+      "S2-KITTI360-0000-0128-0367__p0__G1_A__normal__s42",
+      "S2-KITTI360-0000-0128-0367__p0__G1_A__normal__s2026",
+      "S2-KITTI360-0000-0128-0367__p0__G1_A__reverse__s42",
+      "S2-KITTI360-0000-0128-0367__p0__G1_A__reverse__s2026",
+      "S2-KITTI360-0000-0128-0367__p0__G1_A__nonuniform__s42",
+      "S2-KITTI360-0000-0128-0367__p0__G1_A__nonuniform__s2026"
+    ]
+  },
+  "3": {
+    "tasks": [
+      "S2-KITTI360-0000-0128-0367__p0__G1_B__normal__s42",
+      "S2-KITTI360-0000-0128-0367__p0__G1_B__normal__s2026",
+      "S2-KITTI360-0000-0128-0367__p0__G1_B__reverse__s42",
+      "S2-KITTI360-0000-0128-0367__p0__G1_B__reverse__s2026",
+      "S2-KITTI360-0000-0128-0367__p0__G1_B__nonuniform__s42",
+      "S2-KITTI360-0000-0128-0367__p0__G1_B__nonuniform__s2026"
+    ]
+  },
+  "4": {
+    "tasks": [
+      "treehill__p0__G1_A__normal__s42",
+      "treehill__p0__G1_A__normal__s2026",
+      "treehill__p0__G1_A__reverse__s42",
+      "treehill__p0__G1_A__reverse__s2026",
+      "treehill__p0__G1_A__nonuniform__s42",
+      "treehill__p0__G1_A__nonuniform__s2026"
+    ]
+  },
+  "5": {
+    "tasks": [
+      "treehill__p0__G1_B__normal__s42",
+      "treehill__p0__G1_B__normal__s2026",
+      "treehill__p0__G1_B__reverse__s42",
+      "treehill__p0__G1_B__reverse__s2026",
+      "treehill__p0__G1_B__nonuniform__s42",
+      "treehill__p0__G1_B__nonuniform__s2026"
+    ]
+  },
+  "6": {
+    "tasks": [
+      "tandt_train__p0__G1_A__normal__s42",
+      "tandt_train__p0__G1_A__normal__s2026",
+      "tandt_train__p0__G1_A__reverse__s42",
+      "tandt_train__p0__G1_A__reverse__s2026",
+      "tandt_train__p0__G1_A__nonuniform__s42",
+      "tandt_train__p0__G1_A__nonuniform__s2026"
+    ]
+  },
+  "7": {
+    "tasks": [
+      "tandt_train__p0__G1_B__normal__s42",
+      "tandt_train__p0__G1_B__normal__s2026",
+      "tandt_train__p0__G1_B__reverse__s42",
+      "tandt_train__p0__G1_B__reverse__s2026",
+      "tandt_train__p0__G1_B__nonuniform__s42",
+      "tandt_train__p0__G1_B__nonuniform__s2026"
+    ]
+  }
+}

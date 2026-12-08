@@ -1,0 +1,8 @@
+{
+  "old_report_sha256": "f20b7af95a6a32bdbed310a228dfc63881f7fd1e3f1291dee4bd392b5fe01d28",
+  "new_report_sha256": "d5ab29dc960714462ecaa61ab745ff7b4a6a1a3e6a964258472c4a2ae4846054",
+  "updated_metric_rows": 24,
+  "new_validation_links": 15,
+  "frozen_release_changed": false,
+  "models_changed": false
+}

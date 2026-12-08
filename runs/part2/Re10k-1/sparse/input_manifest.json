@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "part": "part2",
+  "scene": "Re10k-1",
+  "setting": "sparse",
+  "source_manifest_sha256": "1e96e31ef27ac7c6945caec6fc6d9f99af481a79f4f2e666a314116ba60266ea",
+  "data_protocol_hash": "c84634c8a78aace8009b3eef0de01f527fcbf0ec75365d2cee43ab8f4350f484",
+  "config_sha256": "595dae04efb41298289a0d032d30284d28d5f7c73456ff566ba8a2108e206db1",
+  "split": "train",
+  "reference_poses_used": false,
+  "input_intrinsics": "unknown; official shared focal and centered principal point estimated from training RGB",
+  "diagnostic": false,
+  "selection": {
+    "stride": 30,
+    "offset": 1
+  },
+  "frames": [
+    {
+      "name": "00001.png",
+      "original_index": 1,
+      "split": "train",
+      "sha256": "cc801434514a33dfd7d2fa56796ff004c45eb63e1c8ffeec7b56576f8221e2c1",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "00031.png",
+      "original_index": 31,
+      "split": "train",
+      "sha256": "8fc4ab69dd1562dda2bfd1953d8c6e8bc217cecf5b36e9085eae4ffc7133acd3",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "00061.png",
+      "original_index": 61,
+      "split": "train",
+      "sha256": "63cedd4b8e95b57653ab903c0b3491e34781b7cec7a2ee72a0cc47a5b0b8e8c8",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "00091.png",
+      "original_index": 91,
+      "split": "train",
+      "sha256": "e723e72ae46032161b2823f9dd29e9f8800eb1a2007e64611397c003c1666057",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "00121.png",
+      "original_index": 121,
+      "split": "train",
+      "sha256": "2799bd49621fd51a317276bce69f8c67347ce5082a4af90b56e3fe495348d0c2",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "00151.png",
+      "original_index": 151,
+      "split": "train",
+      "sha256": "377d189e44e81a80adee00392e2f708ca4103dbbf8dc68d30c81ac36302d21de",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "00181.png",
+      "original_index": 181,
+      "split": "train",
+      "sha256": "21a205877a24e26c723ad3260d1f333e2c5fab37f96441b7466e41f59f802b5b",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "00211.png",
+      "original_index": 211,
+      "split": "train",
+      "sha256": "2c5b26761afcc62c643bb72f7f797100c4d8ce9738d9961663309348a835b6e5",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "00241.png",
+      "original_index": 241,
+      "split": "train",
+      "sha256": "334f4c92ce0f5249cd9bfdbf13b990cdc63c2b0b0b5e081fc7de5f897e17f263",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "00271.png",
+      "original_index": 271,
+      "split": "train",
+      "sha256": "c9917d13b71e3def750606506e7a45cac2d7171a2fbecf91c67db6d77b4135c4",
+      "size": [
+        256,
+        256
+      ]
+    }
+  ],
+  "protocol_hash": "0938f1381151b0c8d3f754a0d873326a74892c3f58d778d0c1af2858456dc4dc"
+}

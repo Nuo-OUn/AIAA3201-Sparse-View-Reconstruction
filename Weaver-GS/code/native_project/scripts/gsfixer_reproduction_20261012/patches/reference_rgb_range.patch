@@ -1,0 +1,16 @@
+--- a/Reconstruction/gsfixer/cogvideo/inference.py
++++ b/Reconstruction/gsfixer/cogvideo/inference.py
+@@ -109,11 +109,11 @@
+ 
+             ref_first_last_image_path = [] # for vggt
+             first_image = control_pixel_values[:, :, 0, :, :].squeeze(0).cpu().clone().permute(1, 2, 0).numpy()
+-            first_image = (first_image * 255).astype(np.uint8)
++            first_image = ((first_image + 1.0) * 0.5 * 255).astype(np.uint8)
+             first_image = Image.fromarray(first_image)
+             ref_first_last_image_path.append(first_image)
+             last_image = control_pixel_values[:, :, -1, :, :].squeeze(0).cpu().clone().permute(1, 2, 0).numpy()
+-            last_image = (last_image * 255).astype(np.uint8)
++            last_image = ((last_image + 1.0) * 0.5 * 255).astype(np.uint8)
+             last_image = Image.fromarray(last_image)
+             ref_first_last_image_path.append(last_image)
+             vggt_images = load_and_preprocess_images_(ref_first_last_image_path).to(self.opts.device)

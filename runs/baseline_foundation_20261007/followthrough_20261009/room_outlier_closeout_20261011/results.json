@@ -1,0 +1,63 @@
+{
+  "status": "PASS_SAVED_MODEL_CAUSAL_DIAGNOSIS_WITH_EXPLICIT_REMAINING_LIMITS",
+  "source_manifest_sha256": "a8ea831fb20d007b23434e22f2282fd18e8bc76c94d3b0f549d68668b1fb653b",
+  "source_files_verified": 57,
+  "original_evaluation_frames_sha256": "9a677a0ec8c5c7beb7d7f8c8b5973344010e800e7bc48ae28a8b767612d66949",
+  "review_script_sha256": "e3997dd31a94c5d5a92fa82b835ce2ad8f6154b0743861aa5bab8574c04fcd9d",
+  "CPU_allocation_seconds": 24,
+  "GPU_allocation_seconds": 66,
+  "new_CNY": 0,
+  "committed_project_CNY": "2.38",
+  "same_model_native_replay_frames": 39,
+  "camera_scope_frames": 311,
+  "layout_corrected_exact_centers": 311,
+  "center_only_corrected_exact_renders": 311,
+  "prior_zero_tolerance_camera_check": "FAIL retained; stride-dependent FP32 inverse rounding causally isolated",
+  "strict_isotropic_rotation_update_check": "Prior FAIL retained; not resolved by this renderer-only check",
+  "dominant_occluder_id": 518799,
+  "occluder_present_in_17165_checkpoint": true,
+  "diagnostic_PNG_metrics_only": {
+    "unmodified": {
+      "MSE": 0.002148300284903873,
+      "PSNR": 26.67905013958533,
+      "source_sha256": "baa07147eb4b637ed9a956262b3b56ad526a693a2d2e2cf13f11466f293c20e6",
+      "arithmetic_rounding_bound_dB": 7.724750656616757e-13
+    },
+    "without_518799": {
+      "MSE": 0.0006375170556254141,
+      "PSNR": 31.95508191968644,
+      "source_sha256": "3a8d29fe601f238601f3f403f4a6253785014331809b5898e54a4e057becb83d",
+      "arithmetic_rounding_bound_dB": 9.224289078612866e-13
+    },
+    "without_geometry_candidates": {
+      "MSE": 0.0005370780535564028,
+      "PSNR": 32.69962593694291,
+      "source_sha256": "5d828484933fb4fe45423f62cf850dd6e5e95e8706ffc3db52246324209d3bfb",
+      "arithmetic_rounding_bound_dB": 9.435901215778957e-13
+    }
+  },
+  "view_scope": {
+    "train": {
+      "frames": 272,
+      "zero_fixed3_effect": 261,
+      "max_fixed3_RMS": 0.0030725695171620474,
+      "max_original_camera_render_abs_difference": 3.5762786865234375e-07,
+      "original_bitwise_render_matches": 19
+    },
+    "test": {
+      "frames": 39,
+      "zero_fixed3_effect": 37,
+      "max_fixed3_RMS": 0.03922591308728752,
+      "max_original_camera_render_abs_difference": 2.980232238769531e-07,
+      "original_bitwise_render_matches": 2
+    }
+  },
+  "artifact_classification": "CONFIRMED_VIEW_DEPENDENT_MODEL_ARTIFACT",
+  "implementation_bug_causing_artifact": "UNVERIFIED; serialization, saved-model renderer and resume-created-only explanations excluded in checked scope",
+  "why_training_formed_these_parameters": "UNVERIFIED; no new training or repeat-variance test",
+  "original_models_and_formal_metrics": "RETAIN_UNCHANGED",
+  "required_reevaluation_from_new_findings": [],
+  "required_retraining_from_new_findings": [],
+  "METHOD_FAILURE": "Not established as a general method-level conclusion",
+  "no_test_selected_model_repair": true
+}

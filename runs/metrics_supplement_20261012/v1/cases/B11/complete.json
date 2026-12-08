@@ -1,0 +1,43 @@
+{
+  "status": "complete",
+  "id": "B11",
+  "scene": "Waymo-405841",
+  "label": "i3dgs-online-sparse",
+  "model_hashes": {
+    "hierarchy.ply": "04e0c5073a7b102c152306ef2b207a0fbaf110118da2efe7cd84018687c7bd8a",
+    "metadata.json": "03e3ecb92dae11d9be139a9de82381fa2d86d68ffd25b47f342f5097d2a174ef",
+    "sparse/0/cameras.bin": "3f87c5b3916b9ef2708d5056187f47fed09e10aaa10e49dd3f3f0014067e70a5",
+    "sparse/0/images.bin": "d01af0cdfee8c9aa486e52894fa2bb79f107e3fb45d23199f003fa36dfa0ad04"
+  },
+  "selection_unchanged": true,
+  "train_registered": {
+    "frames": 10,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 24.492126554080553,
+    "psnr_infinite": false,
+    "ssim": 0.7982856929302216,
+    "lpips_alex": 0.37212917804718015
+  },
+  "train_input_reference": {
+    "frames": 20,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 15.64956411661118,
+    "psnr_infinite": false,
+    "ssim": 0.5528171241283417,
+    "lpips_alex": 0.6064911246299743
+  },
+  "registered_frames": 10,
+  "attempted_training_frames": 20,
+  "coverage": 0.5,
+  "validation": {
+    "status": "RENDERED_AWAITING_CANONICAL_PUBLICATION",
+    "source": "/hpc2hdd/home/hyan904/project/Project_4/runs/metrics_supplement_20261012/v1/cases/B11/native_readonly_view/evaluation/validation"
+  },
+  "historical_loss": {
+    "native_log_sha256": "4e75ed2e4371cb5ebd1f031d9d8f3056b61e68635c8cc0bad48e3c111fabe964",
+    "matching_lines": [],
+    "scalar_named_files": [],
+    "status": "NOT_RECORDED_IN_ORIGINAL_RUN"
+  },
+  "elapsed_seconds": 17.649064636905678
+}

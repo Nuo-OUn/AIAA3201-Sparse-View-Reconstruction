@@ -1,0 +1,1112 @@
+{
+  "version": "baseline-practical-v1-20261011",
+  "cases": [
+    {
+      "source_case": "runs/part1/Waymo-405841/colmap/gs/evaluation/test/iteration_30000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part1/Waymo-405841/colmap/gs/evaluation/test/iteration_30000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 16.944452408556373,
+        "ssim": 0.542456556558609,
+        "lpips_alex": 0.3368860042095184,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part1/Waymo-405841/colmap/gs/evaluation/test/iteration_30000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 30000,
+      "protocol_hash": "abc49d4b9f931e03aa204a5e55ba7ebad13eec085bb8090dd3f15251f5dbc23f",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": null,
+      "protocol_role": "initializer_pipeline_comparison",
+      "comparison_group": "Part1_initializer_30000/Waymo-405841",
+      "display_name": "colmap+3DGS",
+      "comparison_scope": "Whole initialization pipeline, not pose-only ablation",
+      "evaluation_summary_sha256": "13913c869b93396e21d06250eaf2a8c14636212bfd5e73615b4917cf43e2c351"
+    },
+    {
+      "source_case": "runs/part1/Waymo-405841/vggt/gs/evaluation/test/iteration_30000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part1/Waymo-405841/vggt/gs/evaluation/test/iteration_30000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 17.434165177871684,
+        "ssim": 0.56353280544281,
+        "lpips_alex": 0.35872673988342285,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part1/Waymo-405841/vggt/gs/evaluation/test/iteration_30000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 30000,
+      "protocol_hash": "e5796b74bf84654674ec6a497167c1b305673880bde293cb8ae2ce1eb202ec08",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": null,
+      "protocol_role": "initializer_pipeline_comparison",
+      "comparison_group": "Part1_initializer_30000/Waymo-405841",
+      "display_name": "vggt+3DGS",
+      "comparison_scope": "Whole initialization pipeline, not pose-only ablation",
+      "evaluation_summary_sha256": "9a9b7b75982090b7cfa251bf1c1e1b8cd96adfde558f0701317a245eb55a9ab1"
+    },
+    {
+      "source_case": "runs/part1/Waymo-405841/vggt_omega/gs/evaluation/test/iteration_30000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part1/Waymo-405841/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 16.87820419949892,
+        "ssim": 0.5583471536636353,
+        "lpips_alex": 0.3624609065055847,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part1/Waymo-405841/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 30000,
+      "protocol_hash": "692c2bae95a032ec9decf552c9020a1f20ee018e1bfabd47adfef1437fb04aa2",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": null,
+      "protocol_role": "initializer_pipeline_comparison",
+      "comparison_group": "Part1_initializer_30000/Waymo-405841",
+      "display_name": "vggt_omega+3DGS",
+      "comparison_scope": "Whole initialization pipeline, not pose-only ablation",
+      "evaluation_summary_sha256": "e49afcd41962a3cbc3deab4b94eaf21ea0adc762ad9ceb5c39c586522e8fc0b0"
+    },
+    {
+      "source_case": "runs/part2/Waymo-405841/full/evaluation/test",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part2/Waymo-405841/full/evaluation/test/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 16.1969807543634,
+        "ssim": 0.5584897530078888,
+        "lpips_alex": 0.5130229115486145,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part2/Waymo-405841/full/evaluation/test/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "input_frames": 149,
+      "setting": "full",
+      "protocol_role": "strict_train_RGB_default_online_endpoint",
+      "not_a_converged_offline_comparator": true,
+      "held_out_exposure_fit": false,
+      "comparison_group": "Part2_online_density/Waymo-405841",
+      "display_name": "i3dgs-online-full",
+      "comparison_scope": "Default online endpoint; full/sparse input-density comparison",
+      "evaluation_summary_sha256": "5acc356561ea1bb738bbc226f863fc2b66d00972bf844aadb437af43d77eefef"
+    },
+    {
+      "source_case": "runs/part2/Waymo-405841/sparse/evaluation/test",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part2/Waymo-405841/sparse/evaluation/test/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 15.669299036610385,
+        "ssim": 0.5508719420433045,
+        "lpips_alex": 0.6085187339782715,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part2/Waymo-405841/sparse/evaluation/test/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "input_frames": 20,
+      "setting": "sparse",
+      "protocol_role": "strict_train_RGB_default_online_endpoint",
+      "not_a_converged_offline_comparator": true,
+      "held_out_exposure_fit": false,
+      "comparison_group": "Part2_online_density/Waymo-405841",
+      "display_name": "i3dgs-online-sparse",
+      "comparison_scope": "Default online endpoint; full/sparse input-density comparison",
+      "evaluation_summary_sha256": "460fd3e778a4ea888bb283424d4bba3ce0f86e465764d860d3824530cd444191"
+    },
+    {
+      "source_case": "runs/part3/Waymo-405841/seed2026/R0/evaluation/test/iteration_7000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3/Waymo-405841/seed2026/R0/evaluation/test/iteration_7000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 15.523650735089626,
+        "ssim": 0.48655813574790957,
+        "lpips_alex": 0.4702928292751312,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3/Waymo-405841/seed2026/R0/evaluation/test/iteration_7000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 7000,
+      "protocol_hash": "226e93df0a4dd1ed5d6814fd7373d6a83e53fd5e6237f34f1948180e3d9cf823",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 7000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/Waymo-405841",
+      "display_name": "R0@7000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "cfd290442615dbd4e8e012f4088e753af1c046caba5e8b826981e440064cb1ef"
+    },
+    {
+      "source_case": "runs/part3/Waymo-405841/seed2026/C0/R1/evaluation/test/iteration_10000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3/Waymo-405841/seed2026/C0/R1/evaluation/test/iteration_10000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 15.56829034624179,
+        "ssim": 0.4847447657585144,
+        "lpips_alex": 0.47111172914505006,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3/Waymo-405841/seed2026/C0/R1/evaluation/test/iteration_10000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 10000,
+      "protocol_hash": "a5d0db43462676388928cff4fcfa7b06c3665903459aba30d1ddd67f93fd0f2a",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 3000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/Waymo-405841",
+      "display_name": "C0@10000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "e15bbedc52ff44f04467d223e51bd8fb4eb7c91524010557b433d61909f8709a"
+    },
+    {
+      "source_case": "runs/part3/Waymo-405841/seed2026/C0/R2/evaluation/test/iteration_13000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3/Waymo-405841/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 15.528748345042295,
+        "ssim": 0.4820194602012634,
+        "lpips_alex": 0.4734257936477661,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3/Waymo-405841/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 13000,
+      "protocol_hash": "7d6a49f04c7fe9518492be1b1b0e501ce4556146c4e45d6764e2d8d1df08e384",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 3000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/Waymo-405841",
+      "display_name": "C0@13000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "516a96e303d61562db0ce11d7277ad948bfe1bee821049b1a3bfa60cb06079d6"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R1/evaluation/test/iteration_10000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R1/evaluation/test/iteration_10000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 15.62688863426391,
+        "ssim": 0.4909395492076874,
+        "lpips_alex": 0.4669221615791321,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R1/evaluation/test/iteration_10000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 10000,
+      "protocol_hash": "f55f4692e603cd505f507f1d45f58700c5c4ae0fd4ffb27552f769fbaf9dcc7f",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 3000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/Waymo-405841",
+      "display_name": "C1@10000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "4be72f71502301cf4a5b3d71dd3673565527c473aff0927034f6245a6553f0d0"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/evaluation/test/iteration_13000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 15.599074663084117,
+        "ssim": 0.4895140027999878,
+        "lpips_alex": 0.46652939200401305,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 13000,
+      "protocol_hash": "58cdb5f22723bba0a099fddbfbc5499e614f5fe8c281cfc55420fbefe1312397",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 3000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/Waymo-405841",
+      "display_name": "C1@13000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "523a29ef02d593dadd46bb889d90852c02f35b91c2fceaa83ecceb4614ccd0ad"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R1/evaluation/test/iteration_10000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R1/evaluation/test/iteration_10000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 15.539206516125297,
+        "ssim": 0.48517359018325806,
+        "lpips_alex": 0.4699117255210876,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R1/evaluation/test/iteration_10000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 10000,
+      "protocol_hash": "bfe007e8e73cd8e664f7aad8169fc6bc9387b55a13c3883cfe5f70c99aa37782",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 3000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/Waymo-405841",
+      "display_name": "C2@10000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "171220800413a3427993b686dc1aba6405171791a11cca00963af1350f53f147"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/evaluation/test/iteration_13000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 15.529918511338803,
+        "ssim": 0.48406355261802675,
+        "lpips_alex": 0.4710996747016907,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 13000,
+      "protocol_hash": "cfce5d4a770e2efbaa995353ac23720060ccf52b488b7c7a9852ee2a035d0e17",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 3000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/Waymo-405841",
+      "display_name": "C2@13000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "cf1f966dfc1473885d214f0ea4e85b582bf7e9e675a0035dbecb5efb2ad24572"
+    },
+    {
+      "source_case": "runs/part1/DL3DV-2/colmap/gs/evaluation/test/iteration_30000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part1/DL3DV-2/colmap/gs/evaluation/test/iteration_30000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 25.58138277742169,
+        "ssim": 0.8418851861586938,
+        "lpips_alex": 0.04158460912414086,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part1/DL3DV-2/colmap/gs/evaluation/test/iteration_30000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 30000,
+      "protocol_hash": "e213f7c9e289ce52dd6ded0f10012365059b911a7a8a278672a703854620cf27",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": null,
+      "protocol_role": "initializer_pipeline_comparison",
+      "comparison_group": "Part1_initializer_30000/DL3DV-2",
+      "display_name": "colmap+3DGS",
+      "comparison_scope": "Whole initialization pipeline, not pose-only ablation",
+      "evaluation_summary_sha256": "3da36b03ff7865b3d91d22716875b63ff5b8bd4a1cd60ed6808f768ef77c9706"
+    },
+    {
+      "source_case": "runs/part1/DL3DV-2/vggt/gs/evaluation/test/iteration_30000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part1/DL3DV-2/vggt/gs/evaluation/test/iteration_30000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 19.01327801327219,
+        "ssim": 0.507019810187511,
+        "lpips_alex": 0.11024657025551185,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part1/DL3DV-2/vggt/gs/evaluation/test/iteration_30000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 30000,
+      "protocol_hash": "3034fae1fbd0f4586f541ab1fef3c0456039c4bd6c1032df1c9cca588d8cdf03",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": null,
+      "protocol_role": "initializer_pipeline_comparison",
+      "comparison_group": "Part1_initializer_30000/DL3DV-2",
+      "display_name": "vggt+3DGS",
+      "comparison_scope": "Whole initialization pipeline, not pose-only ablation",
+      "evaluation_summary_sha256": "167fb1c4f1e15af0d193f1b4a5570316229dd7f9a7f3cdff7056edd96f27e26a"
+    },
+    {
+      "source_case": "runs/part1/DL3DV-2/vggt_omega/gs/evaluation/test/iteration_30000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part1/DL3DV-2/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 21.691525101373134,
+        "ssim": 0.6869719379987472,
+        "lpips_alex": 0.12583838689785737,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part1/DL3DV-2/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 30000,
+      "protocol_hash": "8dce1351703c2d4bf889813df40bfcbb8abbb328a982fa3f0c3ba2b73c2d74ff",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": null,
+      "protocol_role": "initializer_pipeline_comparison",
+      "comparison_group": "Part1_initializer_30000/DL3DV-2",
+      "display_name": "vggt_omega+3DGS",
+      "comparison_scope": "Whole initialization pipeline, not pose-only ablation",
+      "evaluation_summary_sha256": "b935e858ad15576746efde614391fdeec77bef5f852bb20a209140cddbdc193f"
+    },
+    {
+      "source_case": "runs/part2/DL3DV-2/full/evaluation/test",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part2/DL3DV-2/full/evaluation/test/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 22.851507350076506,
+        "ssim": 0.7633279256331615,
+        "lpips_alex": 0.21316330822614524,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part2/DL3DV-2/full/evaluation/test/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "input_frames": 229,
+      "setting": "full",
+      "protocol_role": "strict_train_RGB_default_online_endpoint",
+      "not_a_converged_offline_comparator": true,
+      "held_out_exposure_fit": false,
+      "comparison_group": "Part2_online_density/DL3DV-2",
+      "display_name": "i3dgs-online-full",
+      "comparison_scope": "Default online endpoint; full/sparse input-density comparison",
+      "evaluation_summary_sha256": "bff7f5293f29961bef3a4a3573df1ed29ee355928d3b42d28564fcb3bab69707"
+    },
+    {
+      "source_case": "runs/part2/DL3DV-2/sparse/evaluation/test",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part2/DL3DV-2/sparse/evaluation/test/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 22.26042919457906,
+        "ssim": 0.7401278370465988,
+        "lpips_alex": 0.29683383114826983,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part2/DL3DV-2/sparse/evaluation/test/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "input_frames": 11,
+      "setting": "sparse",
+      "protocol_role": "strict_train_RGB_default_online_endpoint",
+      "not_a_converged_offline_comparator": true,
+      "held_out_exposure_fit": false,
+      "comparison_group": "Part2_online_density/DL3DV-2",
+      "display_name": "i3dgs-online-sparse",
+      "comparison_scope": "Default online endpoint; full/sparse input-density comparison",
+      "evaluation_summary_sha256": "6cac7ea439b59e8b7d0a682cdd19697be5539d5dcc6b3b43b2cb0010476f7685"
+    },
+    {
+      "source_case": "runs/part3/DL3DV-2/seed2026/R0/evaluation/test/iteration_7000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3/DL3DV-2/seed2026/R0/evaluation/test/iteration_7000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 18.594022578788106,
+        "ssim": 0.6508786724163935,
+        "lpips_alex": 0.19367080325117478,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3/DL3DV-2/seed2026/R0/evaluation/test/iteration_7000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 7000,
+      "protocol_hash": "09c51ca10b1619e945f66f9a4d1f1c93dfbafed738eda9581ac3c196a8195f69",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 7000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/DL3DV-2",
+      "display_name": "R0@7000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "97474201954f25bb0fc91d535dd3d41ddf6e965262d7c36c866e904e4fdadb7d"
+    },
+    {
+      "source_case": "runs/part3/DL3DV-2/seed2026/C0/R1/evaluation/test/iteration_10000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3/DL3DV-2/seed2026/C0/R1/evaluation/test/iteration_10000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 18.608873699244704,
+        "ssim": 0.6489711556679163,
+        "lpips_alex": 0.19308171239800942,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3/DL3DV-2/seed2026/C0/R1/evaluation/test/iteration_10000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 10000,
+      "protocol_hash": "c539242799f9e04cf65c26826137fa5bb3ed55912c9fd940a3aeff5c2aa5b0b1",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 3000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/DL3DV-2",
+      "display_name": "C0@10000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "377add6c99ad52fab5dedcfdc9fae8cceb22b7a81de47e6917a79b7f7562f655"
+    },
+    {
+      "source_case": "runs/part3/DL3DV-2/seed2026/C0/R2/evaluation/test/iteration_13000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3/DL3DV-2/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 18.58237260562113,
+        "ssim": 0.6465023496212103,
+        "lpips_alex": 0.19437758977978659,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3/DL3DV-2/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 13000,
+      "protocol_hash": "e9129f64c86168bef03943186c8d02cf105ee8b8f421807606e8b20b6037018b",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 3000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/DL3DV-2",
+      "display_name": "C0@13000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "25d3b9c42bc5d4ccf9e3c3da1cefb319625aa04942030f75172b7dbce810ee66"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R1/evaluation/test/iteration_10000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R1/evaluation/test/iteration_10000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 18.739818839042027,
+        "ssim": 0.6516409210669689,
+        "lpips_alex": 0.19172625119487444,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R1/evaluation/test/iteration_10000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 10000,
+      "protocol_hash": "da16828b7f5ca3835dfb64e57be9356bb69e95503b453c34dc88cce9d5462d1e",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 3000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/DL3DV-2",
+      "display_name": "C1@10000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "e9e7fa66fbe22c1533f2acd5d7255b529ac4d29626d9ae2c1f6b3b19c3f8ca48"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/evaluation/test/iteration_13000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 18.74228003607999,
+        "ssim": 0.6507596052609957,
+        "lpips_alex": 0.1907249691012578,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 13000,
+      "protocol_hash": "ea7684bfecd48e918b46d9a12622eac5bb253bacae8a8e11f07384143e3eedc7",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 3000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/DL3DV-2",
+      "display_name": "C1@13000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "613f3ff976aece3cc88a67d155b5cd1b014c7eb41070599dc61851d81ecbcbb1"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R1/evaluation/test/iteration_10000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R1/evaluation/test/iteration_10000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 18.593961667692017,
+        "ssim": 0.6493920454612145,
+        "lpips_alex": 0.19424202799414977,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R1/evaluation/test/iteration_10000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 10000,
+      "protocol_hash": "e219eb60da0f15381dc0e59fb3734c436de6e576e71bd99f3c3647324969f358",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 3000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/DL3DV-2",
+      "display_name": "C2@10000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "d3fbdc1451af23f6931f2b6e617b7ca202c673f9be3fe5fcb3ed448bfccb16bb"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/evaluation/test/iteration_13000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 18.597602007153046,
+        "ssim": 0.6483263694323026,
+        "lpips_alex": 0.1947139443304294,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 13000,
+      "protocol_hash": "e7701f8f216fd2b977a5a8b447e7a617f619305eeb5b123da3f2d4ef3a672436",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 3000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/DL3DV-2",
+      "display_name": "C2@13000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "713f5e08f9ac3963875d8859c6e563d70c4692973e41025b0329fa1cb8594721"
+    },
+    {
+      "source_case": "runs/part1/Re10k-1/colmap/gs/evaluation/test/iteration_30000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part1/Re10k-1/colmap/gs/evaluation/test/iteration_30000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 7.632186902805368,
+        "ssim": 0.16797757893800735,
+        "lpips_alex": 0.7363477150599161,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part1/Re10k-1/colmap/gs/evaluation/test/iteration_30000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 30000,
+      "protocol_hash": "c3d033f242a02b8d3d956607e0dd9a46b859dae4f6849f0515de8911df357f80",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": null,
+      "protocol_role": "initializer_pipeline_comparison",
+      "comparison_group": "Part1_initializer_30000/Re10k-1",
+      "display_name": "colmap+3DGS",
+      "comparison_scope": "Whole initialization pipeline, not pose-only ablation",
+      "evaluation_summary_sha256": "99d61ab30c89e1b4ffc983d31bd943fd38a7b42d15baea154d3cf022cc903591"
+    },
+    {
+      "source_case": "runs/part1/Re10k-1/vggt/gs/evaluation/test/iteration_30000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part1/Re10k-1/vggt/gs/evaluation/test/iteration_30000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 11.13344658746339,
+        "ssim": 0.3060099283854167,
+        "lpips_alex": 0.38557923171255326,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part1/Re10k-1/vggt/gs/evaluation/test/iteration_30000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 30000,
+      "protocol_hash": "05df1fb345d5b35eb50bfe13e8b9f48769d1add287b71b2d4c49ad9bb84bb361",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": null,
+      "protocol_role": "initializer_pipeline_comparison",
+      "comparison_group": "Part1_initializer_30000/Re10k-1",
+      "display_name": "vggt+3DGS",
+      "comparison_scope": "Whole initialization pipeline, not pose-only ablation",
+      "evaluation_summary_sha256": "107b1e51311d10d5acf2b3f3439be0710b5f97cca022d75e5ce8bade9188137c"
+    },
+    {
+      "source_case": "runs/part1/Re10k-1/vggt_omega/gs/evaluation/test/iteration_30000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part1/Re10k-1/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 18.854196859248006,
+        "ssim": 0.677692691485087,
+        "lpips_alex": 0.05257492305503951,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part1/Re10k-1/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 30000,
+      "protocol_hash": "bdf41fbd7eddb9aad247fb2ff2d1d34f5a93861270a0ba2c04766c53f28d1769",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": null,
+      "protocol_role": "initializer_pipeline_comparison",
+      "comparison_group": "Part1_initializer_30000/Re10k-1",
+      "display_name": "vggt_omega+3DGS",
+      "comparison_scope": "Whole initialization pipeline, not pose-only ablation",
+      "evaluation_summary_sha256": "66f27eb08891e1683705da6d4f6385756a9f8d37a7e31feb1b9ab49610744c70"
+    },
+    {
+      "source_case": "runs/part2/Re10k-1/full/evaluation/test",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part2/Re10k-1/full/evaluation/test/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 14.076356251587077,
+        "ssim": 0.5428706871138679,
+        "lpips_alex": 0.3553504960404502,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part2/Re10k-1/full/evaluation/test/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "input_frames": 209,
+      "setting": "full",
+      "protocol_role": "strict_train_RGB_default_online_endpoint",
+      "not_a_converged_offline_comparator": true,
+      "held_out_exposure_fit": false,
+      "comparison_group": "Part2_online_density/Re10k-1",
+      "display_name": "i3dgs-online-full",
+      "comparison_scope": "Default online endpoint; full/sparse input-density comparison",
+      "evaluation_summary_sha256": "447cf4c74dac33770d8f275b2006ec7bf6feed474f7846ea38d3e9334ddb7158",
+      "actual_Gaussian_updates": 30,
+      "claim_limits": [
+        "Late bootstrap; input209/10 frames is not retained6/5 keyframes",
+        "Not fully optimized",
+        "Additional100epoch diagnostic is a separate validation experiment"
+      ]
+    },
+    {
+      "source_case": "runs/part2/Re10k-1/sparse/evaluation/test",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part2/Re10k-1/sparse/evaluation/test/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 11.649717604190423,
+        "ssim": 0.4129545854197608,
+        "lpips_alex": 0.41401293211513096,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part2/Re10k-1/sparse/evaluation/test/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "input_frames": 10,
+      "setting": "sparse",
+      "protocol_role": "strict_train_RGB_default_online_endpoint",
+      "not_a_converged_offline_comparator": true,
+      "held_out_exposure_fit": false,
+      "comparison_group": "Part2_online_density/Re10k-1",
+      "display_name": "i3dgs-online-sparse",
+      "comparison_scope": "Default online endpoint; full/sparse input-density comparison",
+      "evaluation_summary_sha256": "d3dd8824e250e7ce90254a112f673bbe95f4ce1630560651f6f634dc6d8da946",
+      "actual_Gaussian_updates": 30,
+      "claim_limits": [
+        "Late bootstrap; input209/10 frames is not retained6/5 keyframes",
+        "Not fully optimized",
+        "Additional100epoch diagnostic is a separate validation experiment"
+      ]
+    },
+    {
+      "source_case": "runs/part3/Re10k-1/seed2026/R0/evaluation/test/iteration_7000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3/Re10k-1/seed2026/R0/evaluation/test/iteration_7000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 14.492881418827986,
+        "ssim": 0.48689257436328465,
+        "lpips_alex": 0.174096936153041,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3/Re10k-1/seed2026/R0/evaluation/test/iteration_7000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 7000,
+      "protocol_hash": "71fd43b171f1f33751c124216309b9bb3374b6a70c767532761988549fa28584",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 7000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/Re10k-1",
+      "display_name": "R0@7000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "e5d23b2572e96a44b452614950104747bccf67a084cb3d22383c81fcd645a29e"
+    },
+    {
+      "source_case": "runs/part3/Re10k-1/seed2026/C0/R1/evaluation/test/iteration_10000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3/Re10k-1/seed2026/C0/R1/evaluation/test/iteration_10000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 14.509865456944718,
+        "ssim": 0.48557692103915745,
+        "lpips_alex": 0.17177856216828027,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3/Re10k-1/seed2026/C0/R1/evaluation/test/iteration_10000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 10000,
+      "protocol_hash": "7d725b635238adc4a8a06f29406d10f684ee338b9bf7890384bcfb423f36714f",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 3000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/Re10k-1",
+      "display_name": "C0@10000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "1a54770a4e81bda4c1a8a8a28e11c76530fb9c882a0770de01c2dd99e574ec40"
+    },
+    {
+      "source_case": "runs/part3/Re10k-1/seed2026/C0/R2/evaluation/test/iteration_13000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3/Re10k-1/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 14.466972239079688,
+        "ssim": 0.4814036455419328,
+        "lpips_alex": 0.18047317696942222,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3/Re10k-1/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 13000,
+      "protocol_hash": "283a9421b2c2f16e2237a8a8195ae29ce899e5da4bd155c85f30c0978f875ccd",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 3000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/Re10k-1",
+      "display_name": "C0@13000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "e3f8bed9fd3da4e76d7598484633c39681ee4aef88f2e64ab8a9c293773bc182"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R1/evaluation/test/iteration_10000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R1/evaluation/test/iteration_10000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 14.585643044321667,
+        "ssim": 0.48981503314442104,
+        "lpips_alex": 0.16776658594608307,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R1/evaluation/test/iteration_10000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 10000,
+      "protocol_hash": "f030f1d6a9a92c07ec2d7638de4ba7ee79738da38bb07c3fc2f02f6c837148b1",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 3000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/Re10k-1",
+      "display_name": "C1@10000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "cd5569d456658b08fb788c009d9effcd9284a29c45e751aa19a8def09722722c"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/evaluation/test/iteration_13000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 14.78551422501142,
+        "ssim": 0.4915359450711144,
+        "lpips_alex": 0.16093372139665815,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 13000,
+      "protocol_hash": "30589755419f8b2a1409e376551c98aead2bf8ff03efc04278eea84a7c28ce43",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 3000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/Re10k-1",
+      "display_name": "C1@13000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "741ed1eccbb9a43059616eb7f8f69f47bff9b43e5e65cddeeba51f0bf4c5b120"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R1/evaluation/test/iteration_10000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R1/evaluation/test/iteration_10000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 14.525440774045308,
+        "ssim": 0.48714005947113037,
+        "lpips_alex": 0.17490309311283958,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R1/evaluation/test/iteration_10000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 10000,
+      "protocol_hash": "6ceb49241bd16e54522cfbff4e7cfd7408ddb333b4195aa4a232b2452a6d5182",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 3000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/Re10k-1",
+      "display_name": "C2@10000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "2ea85d7fbcde0d9197dac46c4ec6801feec3297a82155ffbd24c0cf2560ce438"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/evaluation/test/iteration_13000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 14.5997145934305,
+        "ssim": 0.48715974887212116,
+        "lpips_alex": 0.17294179813729393,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "verified_summary_path": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+      "verification": "PASS_EXACT_OLD_MEMBERSHIP_AND_METRICS",
+      "iteration": 13000,
+      "protocol_hash": "737a0e9c200f7ac193ce2e15e7f9306e4d9f793c17887a2d39ccf36fd06d9332",
+      "training_status": "complete",
+      "seed": 2026,
+      "optimizer_updates_in_stage": 3000,
+      "protocol_role": "paired_project_GeoQuery_adaptation",
+      "comparison_group": "Part3_paired_closure/Re10k-1",
+      "display_name": "C2@13000",
+      "comparison_scope": "R0 shared; compare C0/C1/C2 at the same iteration; R0 is an earlier anchor",
+      "evaluation_summary_sha256": "e47eebd8464a71ead1edadd27ef41fc122283dbc14fd0a2e2231e13a687f9add"
+    }
+  ],
+  "comparison_groups": {
+    "Part1_initializer_30000/Waymo-405841": [
+      "runs/part1/Waymo-405841/colmap/gs/evaluation/test/iteration_30000",
+      "runs/part1/Waymo-405841/vggt/gs/evaluation/test/iteration_30000",
+      "runs/part1/Waymo-405841/vggt_omega/gs/evaluation/test/iteration_30000"
+    ],
+    "Part2_online_density/Waymo-405841": [
+      "runs/part2/Waymo-405841/full/evaluation/test",
+      "runs/part2/Waymo-405841/sparse/evaluation/test"
+    ],
+    "Part3_paired_closure/Waymo-405841": [
+      "runs/part3/Waymo-405841/seed2026/R0/evaluation/test/iteration_7000",
+      "runs/part3/Waymo-405841/seed2026/C0/R1/evaluation/test/iteration_10000",
+      "runs/part3/Waymo-405841/seed2026/C0/R2/evaluation/test/iteration_13000",
+      "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R1/evaluation/test/iteration_10000",
+      "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/evaluation/test/iteration_13000",
+      "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R1/evaluation/test/iteration_10000",
+      "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/evaluation/test/iteration_13000"
+    ],
+    "Part1_initializer_30000/DL3DV-2": [
+      "runs/part1/DL3DV-2/colmap/gs/evaluation/test/iteration_30000",
+      "runs/part1/DL3DV-2/vggt/gs/evaluation/test/iteration_30000",
+      "runs/part1/DL3DV-2/vggt_omega/gs/evaluation/test/iteration_30000"
+    ],
+    "Part2_online_density/DL3DV-2": [
+      "runs/part2/DL3DV-2/full/evaluation/test",
+      "runs/part2/DL3DV-2/sparse/evaluation/test"
+    ],
+    "Part3_paired_closure/DL3DV-2": [
+      "runs/part3/DL3DV-2/seed2026/R0/evaluation/test/iteration_7000",
+      "runs/part3/DL3DV-2/seed2026/C0/R1/evaluation/test/iteration_10000",
+      "runs/part3/DL3DV-2/seed2026/C0/R2/evaluation/test/iteration_13000",
+      "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R1/evaluation/test/iteration_10000",
+      "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/evaluation/test/iteration_13000",
+      "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R1/evaluation/test/iteration_10000",
+      "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/evaluation/test/iteration_13000"
+    ],
+    "Part1_initializer_30000/Re10k-1": [
+      "runs/part1/Re10k-1/colmap/gs/evaluation/test/iteration_30000",
+      "runs/part1/Re10k-1/vggt/gs/evaluation/test/iteration_30000",
+      "runs/part1/Re10k-1/vggt_omega/gs/evaluation/test/iteration_30000"
+    ],
+    "Part2_online_density/Re10k-1": [
+      "runs/part2/Re10k-1/full/evaluation/test",
+      "runs/part2/Re10k-1/sparse/evaluation/test"
+    ],
+    "Part3_paired_closure/Re10k-1": [
+      "runs/part3/Re10k-1/seed2026/R0/evaluation/test/iteration_7000",
+      "runs/part3/Re10k-1/seed2026/C0/R1/evaluation/test/iteration_10000",
+      "runs/part3/Re10k-1/seed2026/C0/R2/evaluation/test/iteration_13000",
+      "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R1/evaluation/test/iteration_10000",
+      "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/evaluation/test/iteration_13000",
+      "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R1/evaluation/test/iteration_10000",
+      "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/evaluation/test/iteration_13000"
+    ]
+  },
+  "cross_group_ranking_allowed": false
+}

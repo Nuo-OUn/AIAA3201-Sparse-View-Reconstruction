@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/hpc2hdd/home/hyan904/project/Project_4/envs/part1/bin/python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_evaluate.py"
+  ],
+  "returncode": 0,
+  "seconds": 0.5261246729642153,
+  "stdout": "",
+  "stderr": "...........\n----------------------------------------------------------------------\nRan 11 tests in 0.304s\n\nOK\n"
+}

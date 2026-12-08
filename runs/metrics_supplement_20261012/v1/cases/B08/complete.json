@@ -1,0 +1,64 @@
+{
+  "status": "complete",
+  "id": "B08",
+  "scene": "Re10k-1",
+  "label": "vggt+3DGS",
+  "model_hashes": {
+    "point_cloud.ply": "892fb0025c0dc5aa2957c169cfe7ccbd42a804b9a8334811e7ddb957bb8a56c4"
+  },
+  "selection_unchanged": true,
+  "train_registered": {
+    "frames": 209,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 28.23107628898442,
+    "psnr_infinite": false,
+    "ssim": 0.9474728147378949,
+    "lpips_alex": 0.03391637358564937
+  },
+  "train_input_reference": {
+    "frames": 209,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 11.321883973826708,
+    "psnr_infinite": false,
+    "ssim": 0.31585841686531685,
+    "lpips_alex": 0.3908641141567504
+  },
+  "registered_frames": 209,
+  "attempted_training_frames": 209,
+  "coverage": 1.0,
+  "validation": {
+    "status": "AVAILABLE",
+    "iteration": 30000,
+    "metrics": {
+      "psnr_db": 11.351724584864849,
+      "ssim": 0.32080898501656274,
+      "lpips_alex": 0.40251560373739764,
+      "frames": 11,
+      "aggregation": "arithmetic_mean_per_image"
+    },
+    "coverage": {
+      "selected": 11,
+      "original_validation": 35
+    },
+    "source": "runs/part1/Re10k-1/vggt/gs/evaluation/validation/iteration_30000",
+    "approved_summary": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt/gs/iteration_30000/summary.json",
+    "approved_summary_sha256": "5a68db60bdc73fc5487c8ff76b2f97bf5e473f833fff19722f91fb8aefd29726",
+    "model_ply_sha256": "892fb0025c0dc5aa2957c169cfe7ccbd42a804b9a8334811e7ddb957bb8a56c4",
+    "same_model_as_test": true
+  },
+  "historical_loss": {
+    "status": "ALREADY_RECORDED",
+    "final_loss": {
+      "status": "AVAILABLE",
+      "kind": "raw_single_sampled_real_view_before_update_not_EMA",
+      "iteration": 30000,
+      "real_loss": 0.028479455038905144,
+      "l1": 0.022277649492025375,
+      "ssim": 0.9467133283615112,
+      "formula": "(1 - 0.2) * L1 + 0.2 * (1 - SSIM)",
+      "not_full_train_set_metric": true,
+      "source": "runs/part1/Re10k-1/vggt/gs/training_trace.json"
+    }
+  },
+  "elapsed_seconds": 26.961756443954073
+}

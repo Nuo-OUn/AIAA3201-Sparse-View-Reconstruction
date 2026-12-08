@@ -1,0 +1,245 @@
+[
+  {
+    "repository": "flow666/GSFixer",
+    "revision": "253dc3b6d83a6dcce03d6033c37ea02b83b6af27",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/GSFixer/config.json",
+    "bytes": 873,
+    "sha256": "c56ca35b09b6510d73883ad82f7e74c006021c2874c9744f998500bcea2d1913"
+  },
+  {
+    "repository": "flow666/GSFixer",
+    "revision": "253dc3b6d83a6dcce03d6033c37ea02b83b6af27",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/GSFixer/diffusion_pytorch_model-00001-of-00002.safetensors",
+    "bytes": 14332521920,
+    "sha256": "49a561b4aa969b3c5742479701a72222f103dc3d6c2521becd09cdba8617e4e9"
+  },
+  {
+    "repository": "flow666/GSFixer",
+    "revision": "253dc3b6d83a6dcce03d6033c37ea02b83b6af27",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/GSFixer/diffusion_pytorch_model-00002-of-00002.safetensors",
+    "bytes": 109215888,
+    "sha256": "aeefe13da715feda7f56938647ccbcdf3cf56310aad364f4945df36379e6b7a4"
+  },
+  {
+    "repository": "flow666/GSFixer",
+    "revision": "253dc3b6d83a6dcce03d6033c37ea02b83b6af27",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/GSFixer/diffusion_pytorch_model.safetensors.index.json",
+    "bytes": 165709,
+    "sha256": "7fb999f13ccffd3794a09db30be5ddcfb9fd566cde786c9a1437669f4f2649e9"
+  },
+  {
+    "repository": "zai-org/CogVideoX-5b-I2V",
+    "revision": "a6f0f4858a8395e7429d82493864ce92bf73af11",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/CogVideoX-5b-I2V/LICENSE",
+    "bytes": 5704,
+    "sha256": "f1702a540abe80caa3458a4eb539d8a138ffeab99d971d14a99083726814037e"
+  },
+  {
+    "repository": "zai-org/CogVideoX-5b-I2V",
+    "revision": "a6f0f4858a8395e7429d82493864ce92bf73af11",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/CogVideoX-5b-I2V/configuration.json",
+    "bytes": 47,
+    "sha256": "5d1cc0f912402522f05f12a681278da402004ad37006c72ecbb461c50065ec6c"
+  },
+  {
+    "repository": "zai-org/CogVideoX-5b-I2V",
+    "revision": "a6f0f4858a8395e7429d82493864ce92bf73af11",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/CogVideoX-5b-I2V/model_index.json",
+    "bytes": 423,
+    "sha256": "dc7e10203a3d10307e19d35026fd8d52b78fe52c0b0d770fe710e17441affd29"
+  },
+  {
+    "repository": "zai-org/CogVideoX-5b-I2V",
+    "revision": "a6f0f4858a8395e7429d82493864ce92bf73af11",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/CogVideoX-5b-I2V/scheduler/scheduler_config.json",
+    "bytes": 482,
+    "sha256": "247ecd6635dae7bf889a7ec69ba951c44d746cb4edef13b9c3b1b16bfeeedba5"
+  },
+  {
+    "repository": "zai-org/CogVideoX-5b-I2V",
+    "revision": "a6f0f4858a8395e7429d82493864ce92bf73af11",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/CogVideoX-5b-I2V/text_encoder/config.json",
+    "bytes": 782,
+    "sha256": "fd42789863fc8c15b592f0ff1aec684cf5d7aaabcdce50f43a447aeaac2491e3"
+  },
+  {
+    "repository": "zai-org/CogVideoX-5b-I2V",
+    "revision": "a6f0f4858a8395e7429d82493864ce92bf73af11",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/CogVideoX-5b-I2V/text_encoder/model-00001-of-00002.safetensors",
+    "bytes": 4994582224,
+    "sha256": "9162b8ae9152e7a8e3bbebc535c8692783f50aec8cd3bb8ef6a751c432dd6392"
+  },
+  {
+    "repository": "zai-org/CogVideoX-5b-I2V",
+    "revision": "a6f0f4858a8395e7429d82493864ce92bf73af11",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/CogVideoX-5b-I2V/text_encoder/model-00002-of-00002.safetensors",
+    "bytes": 4530066360,
+    "sha256": "d3edef29693d52402b1cc7c362f031e052f2e9482ed0c765c6351950434349b0"
+  },
+  {
+    "repository": "zai-org/CogVideoX-5b-I2V",
+    "revision": "a6f0f4858a8395e7429d82493864ce92bf73af11",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/CogVideoX-5b-I2V/text_encoder/model.safetensors.index.json",
+    "bytes": 19885,
+    "sha256": "3bacec0f0cf392399d4a385908f67dd73df99c9e9cfee669f148858ba9fbdb0a"
+  },
+  {
+    "repository": "zai-org/CogVideoX-5b-I2V",
+    "revision": "a6f0f4858a8395e7429d82493864ce92bf73af11",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/CogVideoX-5b-I2V/tokenizer/added_tokens.json",
+    "bytes": 2593,
+    "sha256": "ea5a91a3234f66ea642c8e672d67f0f493759a9bee6910ae304ea9b9492118b5"
+  },
+  {
+    "repository": "zai-org/CogVideoX-5b-I2V",
+    "revision": "a6f0f4858a8395e7429d82493864ce92bf73af11",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/CogVideoX-5b-I2V/tokenizer/special_tokens_map.json",
+    "bytes": 2543,
+    "sha256": "7a1985a994c41886db38c719d2a3d2f40606663cc19d7c5d6a85d349320e06d2"
+  },
+  {
+    "repository": "zai-org/CogVideoX-5b-I2V",
+    "revision": "a6f0f4858a8395e7429d82493864ce92bf73af11",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/CogVideoX-5b-I2V/tokenizer/spiece.model",
+    "bytes": 791656,
+    "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86"
+  },
+  {
+    "repository": "zai-org/CogVideoX-5b-I2V",
+    "revision": "a6f0f4858a8395e7429d82493864ce92bf73af11",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/CogVideoX-5b-I2V/tokenizer/tokenizer_config.json",
+    "bytes": 20617,
+    "sha256": "9c4f8a92630f7c6cc082831b291d6f46f18455d69d1a2a52c9b5f5303ab01469"
+  },
+  {
+    "repository": "zai-org/CogVideoX-5b-I2V",
+    "revision": "a6f0f4858a8395e7429d82493864ce92bf73af11",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/CogVideoX-5b-I2V/vae/config.json",
+    "bytes": 872,
+    "sha256": "fe8805ed9e30af09fecf04f870a2f11391cea21ddf1446fe22ba220fa4538238"
+  },
+  {
+    "repository": "zai-org/CogVideoX-5b-I2V",
+    "revision": "a6f0f4858a8395e7429d82493864ce92bf73af11",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/CogVideoX-5b-I2V/vae/diffusion_pytorch_model.safetensors",
+    "bytes": 862388596,
+    "sha256": "a410e48d988c8224cef392b68db0654485cfd41f345f4a3a81d3e6b765bb995e"
+  },
+  {
+    "repository": "facebook/dinov2-with-registers-large",
+    "revision": "e4c89a4e05589de9b3e188688a303d0f3c04d0f3",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/dinov2-with-registers-large/config.json",
+    "bytes": 1003,
+    "sha256": "03eee42f646659a9480f8911a81fdd81efeedd7ff39083c8e36398068daf72f5"
+  },
+  {
+    "repository": "facebook/dinov2-with-registers-large",
+    "revision": "e4c89a4e05589de9b3e188688a303d0f3c04d0f3",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/dinov2-with-registers-large/model.safetensors",
+    "bytes": 1217539376,
+    "sha256": "edccedab2c4e164e80833096de89a32a6e8d7365870499a066a61dbc8894b42b"
+  },
+  {
+    "repository": "facebook/dinov2-with-registers-large",
+    "revision": "e4c89a4e05589de9b3e188688a303d0f3c04d0f3",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/dinov2-with-registers-large/preprocessor_config.json",
+    "bytes": 436,
+    "sha256": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+  },
+  {
+    "repository": "Salesforce/blip2-opt-2.7b",
+    "revision": "59a1ef6c1e5117b3f65523d1c6066825bcf315e3",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/blip2-opt-2.7b/added_tokens.json",
+    "bytes": 23,
+    "sha256": "bf278ed40222b5cb26b41f7a776034a85a48503238cda9cba490b384fce1a941"
+  },
+  {
+    "repository": "Salesforce/blip2-opt-2.7b",
+    "revision": "59a1ef6c1e5117b3f65523d1c6066825bcf315e3",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/blip2-opt-2.7b/config.json",
+    "bytes": 1029,
+    "sha256": "7faf83ff4e7c25e282dcc614d018205ebcb6e832164018339b40bfe70beffa6b"
+  },
+  {
+    "repository": "Salesforce/blip2-opt-2.7b",
+    "revision": "59a1ef6c1e5117b3f65523d1c6066825bcf315e3",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/blip2-opt-2.7b/generation_config.json",
+    "bytes": 141,
+    "sha256": "68f63fe113bc1a113e277280a350aca9b2c4cfd16c82512a25996556903f4bed"
+  },
+  {
+    "repository": "Salesforce/blip2-opt-2.7b",
+    "revision": "59a1ef6c1e5117b3f65523d1c6066825bcf315e3",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/blip2-opt-2.7b/merges.txt",
+    "bytes": 456318,
+    "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+  },
+  {
+    "repository": "Salesforce/blip2-opt-2.7b",
+    "revision": "59a1ef6c1e5117b3f65523d1c6066825bcf315e3",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/blip2-opt-2.7b/model-00001-of-00002.safetensors",
+    "bytes": 9996328120,
+    "sha256": "b81228c9ac1b3dee1731ee71d51fe3b2c34f915019c44c25a793b51300ae24fc"
+  },
+  {
+    "repository": "Salesforce/blip2-opt-2.7b",
+    "revision": "59a1ef6c1e5117b3f65523d1c6066825bcf315e3",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/blip2-opt-2.7b/model-00002-of-00002.safetensors",
+    "bytes": 4982879016,
+    "sha256": "536bd73b8f1de7d94f503b23fea2eaa4f7f3ea5f74f8f874fcb21d6df1555a19"
+  },
+  {
+    "repository": "Salesforce/blip2-opt-2.7b",
+    "revision": "59a1ef6c1e5117b3f65523d1c6066825bcf315e3",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/blip2-opt-2.7b/model.safetensors.index.json",
+    "bytes": 121654,
+    "sha256": "1f2648af0e35c2d781c029503b9e49827850ae9174409a20ec252975ea1dd2b1"
+  },
+  {
+    "repository": "Salesforce/blip2-opt-2.7b",
+    "revision": "59a1ef6c1e5117b3f65523d1c6066825bcf315e3",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/blip2-opt-2.7b/preprocessor_config.json",
+    "bytes": 432,
+    "sha256": "231d39b9cf3312f5ea2d82b6ea0a2da82cb5b1bd492ccb9feb7dde1303b2dfb5"
+  },
+  {
+    "repository": "Salesforce/blip2-opt-2.7b",
+    "revision": "59a1ef6c1e5117b3f65523d1c6066825bcf315e3",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/blip2-opt-2.7b/processor_config.json",
+    "bytes": 68,
+    "sha256": "5d33768c38eb7d1963c10c78f2753f6de714ff96744217cf9b2647d83abd016a"
+  },
+  {
+    "repository": "Salesforce/blip2-opt-2.7b",
+    "revision": "59a1ef6c1e5117b3f65523d1c6066825bcf315e3",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/blip2-opt-2.7b/special_tokens_map.json",
+    "bytes": 548,
+    "sha256": "edbf5e1520a90884935090c0cfb0e50e7c9c138906936d43bee1496f3af22094"
+  },
+  {
+    "repository": "Salesforce/blip2-opt-2.7b",
+    "revision": "59a1ef6c1e5117b3f65523d1c6066825bcf315e3",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/blip2-opt-2.7b/tokenizer.json",
+    "bytes": 3558841,
+    "sha256": "677b7988b949e3f58c487cf72639bab6257fe350b9b8d984529ba1ab288ac58e"
+  },
+  {
+    "repository": "Salesforce/blip2-opt-2.7b",
+    "revision": "59a1ef6c1e5117b3f65523d1c6066825bcf315e3",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/blip2-opt-2.7b/tokenizer_config.json",
+    "bytes": 882,
+    "sha256": "94f138ffdd5c7a282b607267bfc04f60696507038981e48a239f3712fb9a5ec5"
+  },
+  {
+    "repository": "Salesforce/blip2-opt-2.7b",
+    "revision": "59a1ef6c1e5117b3f65523d1c6066825bcf315e3",
+    "path": "${PROJECT_ROOT}/weights/gsfixer_20261012/blip2-opt-2.7b/vocab.json",
+    "bytes": 798293,
+    "sha256": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e"
+  },
+  {
+    "path": "${PROJECT_ROOT}/weights/vggt/model.pt",
+    "bytes": 5026874952,
+    "sha256": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0"
+  }
+]

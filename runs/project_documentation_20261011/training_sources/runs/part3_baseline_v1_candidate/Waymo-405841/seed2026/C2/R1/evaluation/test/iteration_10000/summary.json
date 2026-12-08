@@ -1,0 +1,152 @@
+{
+  "status": "complete",
+  "schema_version": 1,
+  "scene": "Waymo-405841",
+  "split": "test",
+  "iteration": 10000,
+  "diagnostic": false,
+  "inputs": {
+    "schema_version": 2,
+    "plan_hash": "90de3e98d924332e3d7b335b9cad674281028c1269a8aea69050d6dd236690d7",
+    "ply_sha256": "150fdd64e3a7fe3ebf6919b521c6546e7d7fcde2016bb87e93b2560cbd9ac868",
+    "training_protocol_hash": "bfe007e8e73cd8e664f7aad8169fc6bc9387b55a13c3883cfe5f70c99aa37782",
+    "iteration": 10000,
+    "snapshot_metadata_hash": "719f6d3c107e15aa5a042beceb953cbeb0874b0634399ec5995001ba497d089b",
+    "run_config_hash": "1661ce3bfe9c8b9229078bae76c4e23b54dc2e5138930e2457ec7b004e124918",
+    "diagnostic": false,
+    "implementation_sha256": {
+      "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+      "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+      "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+      "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+    }
+  },
+  "data_protocol_hash": "c84634c8a78aace8009b3eef0de01f527fcbf0ec75365d2cee43ab8f4350f484",
+  "metrics": {
+    "frames": 25,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 15.539206516125297,
+    "psnr_infinite": false,
+    "ssim": 0.48517359018325806,
+    "lpips_alex": 0.4699117255210876
+  },
+  "per_frame_sha256": "58e9492f162ae413fe5513101034f24d2a09120f64952e05b316e4ad9117516f",
+  "pose_metrics": {
+    "common_frames": 10,
+    "estimated_frames": 10,
+    "reference_frames": 20,
+    "registration_rate": 0.5,
+    "ate_rmse": 0.8308580515794275,
+    "ate_mean": 0.749753116628341,
+    "ate_median": 0.690364481359218,
+    "rotation_mean_deg": 4.84376321768638,
+    "rotation_median_deg": 3.7004033358901154,
+    "frame_names": [
+      "000001.png",
+      "000021.png",
+      "000031.png",
+      "000041.png",
+      "000051.png",
+      "000061.png",
+      "000071.png",
+      "000081.png",
+      "000091.png",
+      "000131.png"
+    ],
+    "translation_errors": [
+      1.2048534264363544,
+      0.6476489501269017,
+      0.4273604091333801,
+      0.4674730596947957,
+      0.7521441391818642,
+      0.8631876284978176,
+      0.5900570312301969,
+      0.7330800125915344,
+      0.2760226674687644,
+      1.5357038419218003
+    ],
+    "rotation_errors_deg": [
+      9.872166230006538,
+      8.863826288424164,
+      7.385184141567223,
+      5.414990860524339,
+      3.922971964005159,
+      2.9434782740386023,
+      2.452191372267187,
+      3.4778347077750715,
+      2.138708390178245,
+      1.9662799480772717
+    ],
+    "reference_kind": "provided_camera_pose_reference",
+    "translation_units": "reference_trajectory_units",
+    "attempted_frames": 20,
+    "missing_names": [
+      "000011.png",
+      "000101.png",
+      "000111.png",
+      "000121.png",
+      "000141.png",
+      "000151.png",
+      "000161.png",
+      "000171.png",
+      "000181.png",
+      "000191.png"
+    ]
+  },
+  "alignment": {
+    "kind": "single_training_only_sim3",
+    "estimated_to_reference": {
+      "scale": 12.665086343005383,
+      "rotation": [
+        [
+          -0.9390655268534065,
+          -0.01407718012125851,
+          -0.34344980604939607
+        ],
+        [
+          0.3428233511792201,
+          0.03449256010436527,
+          -0.9387664316451115
+        ],
+        [
+          0.02506164722805074,
+          -0.9993058071968163,
+          -0.027564788062605247
+        ]
+      ],
+      "translation": [
+        0.405136677325169,
+        -1.313442948079949,
+        -0.2666870753578836
+      ]
+    },
+    "fit_image_names": [
+      "000001.png",
+      "000021.png",
+      "000031.png",
+      "000041.png",
+      "000051.png",
+      "000061.png",
+      "000071.png",
+      "000081.png",
+      "000091.png",
+      "000131.png"
+    ],
+    "test_rgb_used_for_fitting": false
+  },
+  "reference_provenance": {
+    "reference_sha256": "6a5b1befb1d2b5137bf89304f39449dd8f67acb4cacfcd8c04cf864cc15c57c7",
+    "verification_override": null
+  },
+  "training_elapsed_seconds": 64.40250715316506,
+  "evaluation_seconds": 7.529113083030097,
+  "metric_protocol": {
+    "rgb": "processed_RGB_float_0_to_1_no_extra_resize_no_mask_no_exposure_fit",
+    "psnr": "-10log10_RGB_MSE_per_image",
+    "ssim": "pinned_3DGS_Gaussian11_sigma1.5_zero_padding",
+    "lpips": "AlexNet_v0.1_RGB_minus1_to1",
+    "main_metrics_before_PNG_quantization": true
+  },
+  "per_frame_alignment": false,
+  "model_updated": false
+}

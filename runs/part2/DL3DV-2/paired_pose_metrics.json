@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "part": "part2",
+  "scene": "DL3DV-2",
+  "status": "complete",
+  "comparison": "same_original_sparse_frame_correspondences",
+  "requested_sparse_names": [
+    "frame_00002.png",
+    "frame_00032.png",
+    "frame_00062.png",
+    "frame_00092.png",
+    "frame_00122.png",
+    "frame_00152.png",
+    "frame_00182.png",
+    "frame_00212.png",
+    "frame_00242.png",
+    "frame_00272.png",
+    "frame_00302.png"
+  ],
+  "common_registered_names": [
+    "frame_00002.png"
+  ],
+  "common_coverage": 0.09090909090909091,
+  "provenance": {
+    "reference_sha256": "122f0ca69480aa126d4dd316788ba179b3960729adac681716ba6e5ce0049070",
+    "verification_override": null
+  },
+  "missing_by_setting": {
+    "full": [
+      "frame_00032.png",
+      "frame_00062.png",
+      "frame_00092.png",
+      "frame_00122.png",
+      "frame_00152.png",
+      "frame_00182.png",
+      "frame_00212.png",
+      "frame_00242.png",
+      "frame_00272.png",
+      "frame_00302.png"
+    ],
+    "sparse": []
+  },
+  "metrics": {
+    "full": {
+      "status": "unavailable",
+      "reason": "at least three common training poses are required",
+      "ate_rmse": null
+    },
+    "sparse": {
+      "status": "unavailable",
+      "reason": "at least three common training poses are required",
+      "ate_rmse": null
+    }
+  },
+  "translation_units": "reference_trajectory_units",
+  "alignment": "one_Sim3_per_setting_fit_on_identical_common_sparse_training_frames"
+}

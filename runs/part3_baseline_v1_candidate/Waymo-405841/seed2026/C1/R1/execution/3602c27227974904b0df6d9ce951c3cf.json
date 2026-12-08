@@ -1,0 +1,32 @@
+{
+  "status": "complete",
+  "action": "train",
+  "started_at": "2026-10-08T02:19:47.869801+00:00",
+  "slurm_job_id": "12942555",
+  "argv": [
+    "train",
+    "--dataset",
+    "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/_dataset",
+    "--parent",
+    "runs/part3/Waymo-405841/seed2026/R0/checkpoints/latest.pth",
+    "--origin",
+    "runs/part3/Waymo-405841/seed2026/R0/checkpoints/latest.pth",
+    "--output",
+    "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R1",
+    "--branch",
+    "C1",
+    "--round",
+    "1",
+    "--config",
+    "configs/part3.json",
+    "--seed",
+    "2026",
+    "--max-seconds",
+    "660",
+    "--generated",
+    "runs/baseline_foundation_20261007/fusion/shared_r1_v1/Waymo-405841/C1/generation",
+    "--allow-legacy-parent"
+  ],
+  "ended_at": "2026-10-08T02:21:13.659596+00:00",
+  "process_seconds": 85.7898282110109
+}

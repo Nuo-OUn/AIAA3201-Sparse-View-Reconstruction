@@ -1,0 +1,37 @@
+{
+  "job_id": "12942555",
+  "approval_receipt": "/hpc2ssd/JH_DATA/spooler/hyan904/Project_4/runs/baseline_foundation_20261007/selective_rerun/infra_recovery_v3/approval_receipt.json",
+  "approval_sha256": "3a5c2703dfb7cb3b1d3eef2bd52f12b3f6374d8b84b14fd70973f7a917268a07",
+  "plan_sha256": "700e254f67882bf57d245d9404a92a18325ac956133b1acc3ec975d08de7d87d",
+  "scene": "Waymo-405841",
+  "started_at": "2026-10-08T02:19:47.635286+00:00",
+  "deadline_seconds": 778,
+  "scheduler_job": {
+    "source": "scheduler_exported_epochs_cross_checked_with_durable_submit_ledger",
+    "job_id": "12942555",
+    "job_name": "p4_bf_selective_v3_Waymo_405841",
+    "partition": "debug",
+    "request_id": "305d56a8e30a4f1db209c9567c8c5662",
+    "command": [
+      "bash",
+      "scripts/run_python.sh",
+      "-B",
+      "scripts/baseline_foundation_20261007/selective_rerun_v3.py",
+      "--mode",
+      "run",
+      "--scene",
+      "Waymo-405841",
+      "--approval",
+      "runs/baseline_foundation_20261007/selective_rerun/infra_recovery_v3/approval_receipt.json"
+    ],
+    "cpus": 4,
+    "scheduler_start_epoch": 1791425986,
+    "scheduler_end_epoch": 1791426826,
+    "checked_epoch": 1791425987.6306124,
+    "submitted_walltime_seconds": 840,
+    "remaining_wall_seconds": 838.369387626648,
+    "deadline_seconds": 778,
+    "exit_margin_seconds": 60,
+    "compute_Slurm_CLI_used": false
+  }
+}

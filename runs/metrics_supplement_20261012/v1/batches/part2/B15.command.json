@@ -1,0 +1,14 @@
+{
+  "id": "B15",
+  "argv": [
+    "bash",
+    "scripts/part2_run.sh",
+    "-B",
+    "scripts/metrics_supplement_20261012/evaluate_case.py",
+    "--case",
+    "B15"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 12.534329693997279,
+  "log_sha256": "5eace05af333283ba8a098ba105fbbb2f45a16ca95aaa5ceba6bfa1d87f2425e"
+}

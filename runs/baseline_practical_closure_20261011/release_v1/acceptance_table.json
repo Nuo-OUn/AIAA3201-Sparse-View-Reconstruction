@@ -1,0 +1,257 @@
+{
+  "status": "READY_FOR_DECLARED_PROJECT_COMPARISONS",
+  "version": "baseline-practical-v1-20261011",
+  "published_beijing": "2026-10-11T03:54:49.046526+08:00",
+  "acceptance_basis": "User2026-10-11 practical reliability amendment; exact original/bitwise equality not required. Historical strict tests and official numeric-equivalence UNVERIFIED retained.",
+  "official_reproduction_column": "Retains strict official-reproduction claims; complete benchmark executions and measured deltas are disclosed separately. UNVERIFIED here does not mean a discovered implementation fault.",
+  "comparison_fairness_column": "PASS only for explicitly declared within-group question; no cross-protocol total ranking.",
+  "components": [
+    {
+      "method_or_component": "共享3DGS后端",
+      "implementation": "PASS",
+      "official_reproduction": "UNVERIFIED",
+      "project_adaptation": "PASS",
+      "comparison_fairness": "PASS",
+      "practical_readiness": "READY_WITH_DECLARED_SCOPE",
+      "valid_scope": "锁定官方代码的项目适配；room完整30k及已测项目设置",
+      "limitations": "原生31.640919与项目31.506592dB；已定位单视角伪影，原分数保留。严格rotation数值FAIL及训练统计等价UNVERIFIED保留；不再作为实用基线阻塞。",
+      "blocking_issues_in_scope": [],
+      "evidence_paths": [
+        "runs/baseline_foundation_20261007/followthrough_20261009/debug_closeout_20261010/results.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/room_outlier_closeout_20261011/results.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/gs_room/short_comparison.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/review/gs_room_rotation_review_20261009.json"
+      ],
+      "minimum_next_step": "冻结使用；改变输入/协议或提出更强结论时另行验证"
+    },
+    {
+      "method_or_component": "COLMAP+3DGS",
+      "implementation": "PASS",
+      "official_reproduction": "UNVERIFIED",
+      "project_adaptation": "PASS",
+      "comparison_fairness": "PASS",
+      "practical_readiness": "READY_WITH_DECLARED_SCOPE",
+      "valid_scope": "Part1三场景、同后端30k、整体初始化流程比较",
+      "limitations": "Re10k7.63219dB是保留的实际低分；原生注册/投影/导出/训练对齐通过。低视差支持困难场景解释，但没有唯一因果证明。",
+      "blocking_issues_in_scope": [],
+      "evidence_paths": [
+        "runs/baseline_foundation_20261007/colmap/summary.json",
+        "runs/baseline_foundation_20261007/colmap/raw_reference/summary.json",
+        "runs/baseline_foundation_20261007/closure_20261008/colmap_pairs/interpretation_v1.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/debug_closeout_20261010/results.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/room_outlier_closeout_20261011/results.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/gs_room/short_comparison.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/review/gs_room_rotation_review_20261009.json"
+      ],
+      "minimum_next_step": "冻结使用；改变输入/协议或提出更强结论时另行验证"
+    },
+    {
+      "method_or_component": "VGGT+3DGS",
+      "implementation": "PASS",
+      "official_reproduction": "UNVERIFIED",
+      "project_adaptation": "PASS",
+      "comparison_fairness": "PASS",
+      "practical_readiness": "READY_WITH_DECLARED_SCOPE",
+      "valid_scope": "Part1三场景；crop/global50/250k点上限的已声明初始化适配",
+      "limitations": "已完成官方41类399序列quick无BA验证；AUC差-0.238至+0.721个百分点。官方严格数值等价仍未声明。",
+      "blocking_issues_in_scope": [],
+      "evidence_paths": [
+        "runs/baseline_foundation_20261007/neural/vggt/summary.json",
+        "runs/baseline_foundation_20261007/neural_full_replay/replay/summary.json",
+        "runs/baseline_foundation_20261007/closure_20261009/vggt_full_acceptance.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/debug_closeout_20261010/results.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/room_outlier_closeout_20261011/results.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/gs_room/short_comparison.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/review/gs_room_rotation_review_20261009.json"
+      ],
+      "minimum_next_step": "冻结使用；改变输入/协议或提出更强结论时另行验证"
+    },
+    {
+      "method_or_component": "VGGT-Ω+3DGS",
+      "implementation": "PASS",
+      "official_reproduction": "UNVERIFIED",
+      "project_adaptation": "PASS",
+      "comparison_fairness": "PASS",
+      "practical_readiness": "READY_WITH_DECLARED_SCOPE",
+      "valid_scope": "官方416 Reproduction权重的Part1项目适配",
+      "limitations": "官方修复后Sintel入口max_size512已完成16场景；416文档差异有作者解释。AUC3差-0.5、AUC30差-1.937个百分点；不声称精确论文等价。",
+      "blocking_issues_in_scope": [],
+      "evidence_paths": [
+        "runs/baseline_foundation_20261007/neural/vggt_omega/summary.json",
+        "runs/baseline_foundation_20261007/official_omega_sintel_native_v2/full/summary.json",
+        "runs/baseline_foundation_20261007/closure_20261008/omega_protocol_resolution.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/debug_closeout_20261010/results.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/room_outlier_closeout_20261011/results.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/gs_room/short_comparison.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/review/gs_room_rotation_review_20261009.json"
+      ],
+      "minimum_next_step": "冻结使用；改变输入/协议或提出更强结论时另行验证"
+    },
+    {
+      "method_or_component": "i3dgs-online（full/sparse）",
+      "implementation": "PASS",
+      "official_reproduction": "UNVERIFIED",
+      "project_adaptation": "PASS",
+      "comparison_fairness": "PASS",
+      "practical_readiness": "READY_WITH_DECLARED_SCOPE",
+      "valid_scope": "相同原生默认即时流程下的输入密度比较；严格train-RGB协议",
+      "limitations": "Re10k各30次GS更新，不能称充分收敛或与30k离线训练混排质量优劣。full209/sparse10输入、保留6/5关键帧。共同帧不足时ATE为N/A；无真实几何时完整性仅能作代理/定性结论。",
+      "blocking_issues_in_scope": [],
+      "evidence_paths": [
+        "runs/baseline_foundation_20261007/i3dgs_trace_audit.json",
+        "runs/baseline_foundation_20261007/i3dgs_official_room/independent_acceptance.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/i3dgs/gpu_summary.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/i3dgs/interpretation.json"
+      ],
+      "minimum_next_step": "冻结使用；改变输入/协议或提出更强结论时另行验证"
+    },
+    {
+      "method_or_component": "GeoQuery项目适配版",
+      "implementation": "PASS",
+      "official_reproduction": "UNVERIFIED",
+      "project_adaptation": "PASS",
+      "comparison_fairness": "PASS",
+      "practical_readiness": "READY_WITH_DECLARED_SCOPE",
+      "valid_scope": "train-only参考、当前GS深度、两轮生成回灌的已声明流程",
+      "limitations": "官方推理接口与60k原生执行有证据；作者父模型/MVSFormer++深度/精确room参照缺失。不能将项目流程称为完整原论文等价复现。",
+      "blocking_issues_in_scope": [],
+      "evidence_paths": [
+        "runs/baseline_foundation_20261007/geoquery/verdict.json",
+        "runs/baseline_foundation_20261007/closure_20261009/geoquery_full_acceptance_v1/receipt.json",
+        "runs/baseline_foundation_20261007/remaining_20261009/acceptance_table.json"
+      ],
+      "minimum_next_step": "冻结使用；改变输入/协议或提出更强结论时另行验证"
+    },
+    {
+      "method_or_component": "C0/C1/C2配对对照",
+      "implementation": "PASS",
+      "official_reproduction": "N/A",
+      "project_adaptation": "PASS",
+      "comparison_fairness": "PASS",
+      "practical_readiness": "READY_WITH_DECLARED_SCOPE",
+      "valid_scope": "3场景seed2026、共享R0和R1生成图、独立pseudo RNG、两轮更新",
+      "limitations": "只使用已修复C1/C2与已校验C0；同轮同训练步数比较。后续生成允许随各自模型变化；单种子不证明显著性，C2优于C1不是验收条件。",
+      "blocking_issues_in_scope": [],
+      "evidence_paths": [
+        "runs/baseline_foundation_20261007/selective_rerun/postrun_v3/summary.json",
+        "runs/baseline_foundation_20261007/fusion/adam_corrected_v1/summary.json",
+        "runs/baseline_foundation_20261007/fusion/repeat_v1/summary.json"
+      ],
+      "minimum_next_step": "冻结使用；改变输入/协议或提出更强结论时另行验证"
+    },
+    {
+      "method_or_component": "指标、相机与内容隔离",
+      "implementation": "PASS",
+      "official_reproduction": "PASS",
+      "project_adaptation": "PASS",
+      "comparison_fairness": "PASS",
+      "practical_readiness": "READY_WITH_DECLARED_SCOPE",
+      "valid_scope": "已检查相机/指标路径与固定测试9/39/25、验证11/38/25",
+      "limitations": "项目表为float RGB的LPIPS-Alex；官方PNG/LPIPS-VGG或raw01诊断另列。场景已查看过，不能称新盲测。",
+      "blocking_issues_in_scope": [],
+      "evidence_paths": [
+        "runs/baseline_foundation_20261007/official_native_metrics/comparison.json",
+        "runs/validation_stage01_20261007/stage1_metrics/vgg_v1/summary.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/debug_closeout_20261010/results.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/room_outlier_closeout_20261011/results.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/gs_room/short_comparison.json",
+        "runs/baseline_foundation_20261007/followthrough_20261009/review/gs_room_rotation_review_20261009.json"
+      ],
+      "minimum_next_step": "冻结使用；改变输入/协议或提出更强结论时另行验证"
+    },
+    {
+      "method_or_component": "HI-SLAM2 / S3PO-GS",
+      "implementation": "N/A",
+      "official_reproduction": "N/A",
+      "project_adaptation": "N/A",
+      "comparison_fairness": "N/A",
+      "practical_readiness": "N/A",
+      "valid_scope": "未实际运行；作业Part2选Option A即可",
+      "limitations": "不列成已验证或已部署baseline。",
+      "blocking_issues_in_scope": [],
+      "evidence_paths": [],
+      "minimum_next_step": "无部署任务"
+    }
+  ],
+  "blocking_repairs": [],
+  "mandatory_new_GPU_experiments": [],
+  "disposition": {
+    "retain": "All36 approved content-disjoint project groups, native benchmark evidence and failure cases",
+    "historical_only": [
+      "LegacyRe10k35-test/35-validation metrics",
+      "Old mixed-RNG C1/C2 results",
+      "Diagnostic point-deletion renders"
+    ],
+    "reevaluate_now": [],
+    "retrain_now": [],
+    "confirmed_general_METHOD_FAILURE": [],
+    "observed_failure_cases": [
+      "NativeCOLMAP initialization has very poor Re10k rendering/pose agreement",
+      "room checkpoint has a confirmed view-dependent Gaussian artifact",
+      "i3dgs Re10k late bootstrap leaves30updates at default EOF"
+    ],
+    "not_claimed": [
+      "Universal correctness",
+      "Statistical identity with papers",
+      "Fully optimized i3dgs comparison",
+      "GeoQuery exact author-pipeline equivalence",
+      "Fresh blind test or multi-seed significance"
+    ]
+  },
+  "regression": {
+    "existing_suite_count": 10,
+    "existing_assertion_or_test_count": 94,
+    "release_contract_checks": [
+      "36 approved cases classified without dropping or substituting a row",
+      "reject legacy Re10k35 scope",
+      "reject Alex/VGG relabeling",
+      "reject superseded mixed-RNG C1/C2",
+      "reject online endpoint promoted to converged quality",
+      "reject held-out exposure fitting"
+    ]
+  },
+  "new_compute_this_publication": {
+    "GPU_seconds": 0,
+    "new_CNY": 0,
+    "new_jobs": 0
+  },
+  "preceding_CPU_batch_seconds": 49,
+  "scientific_source_sha256": {
+    "configs/evaluation_protocols/content_disjoint_v1.json": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+    "configs/evaluation_protocols/content_disjoint_validation_v1.json": "75819b584e9d83ee2f96794f10aa32ef7920c8969709b08e64fc559220f6348c",
+    "configs/later_assets.lock.json": "610680fe18ab1ae94a292f9b40f744a481fee3e4ebe60cd1ac94ca408a4450cc",
+    "configs/part1.json": "b23ff7d6958f9f8935076ae88e755212864aa401aabecc5e29a8018a3e81613c",
+    "configs/part2.json": "595dae04efb41298289a0d032d30284d28d5f7c73456ff566ba8a2108e206db1",
+    "configs/part3.json": "78c72f360ff7d8c0819234b00f8781f7902f3adf5d912a25e3b8e0b90dd21298",
+    "configs/vendor-lock.json": "7a05e7daa0f721b11fe0575b59550ca495f0edb2ee48cdfa1927e6dc02088509",
+    "p4/__init__.py": "0437621499065f9feca915b85492de00106d9375da8aad7a178d92e5687b4a79",
+    "p4/baseline_results.py": "e95512b2b04579a8411fa7e1fe1085c0cbeb1016d0fb7ff9dbe4d593412cbf29",
+    "p4/common.py": "c8c8de966c3acdcdb32656a7f385fdfa3e99821c45ec4934ab7acba56a172452",
+    "p4/data.py": "f042e23dc6c5adf5f7a52172ba9f88164092fba42439972471f492bf267a670d",
+    "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+    "p4/evaluation_protocol.py": "a6c36c030560be692692200e815ceff3c48b81d595a93f86fe71e56a03422d00",
+    "p4/extra_data.py": "c561d8e298e8068f4007a4374d8fd1f39392e9664acad18fa6f007fbb334f85a",
+    "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+    "p4/initialize.py": "047e2035677092a1a8949fc6d8dd4dbcbf99ee6fae69eb0e8d23c7a1080b6b30",
+    "p4/part1_extensions.py": "41500472c2f89a99d57f98ba12dfdb060db65ac100b3f1843ca49f64fff138bc",
+    "p4/part2/__init__.py": "6280d4c654795303e6010506d91b1a0fbbdaceb05b4a6ac642e76de576ba1e47",
+    "p4/part2/__main__.py": "5d097dcc99ada9ad191abd76a4289eaab699251a987684d5667f7c8f072de766",
+    "p4/part2/assets.py": "28e61b896e52896fe6fb9c35dce038eecb89fb2fcfff73a2c6b982697621bed0",
+    "p4/part2/compatibility.py": "6f650e683e96220c7d103551fefdc410ba59f95685fe853b3498f60c2ed27388",
+    "p4/part2/evaluation.py": "be8b9531881338307901a625ce09e878b4cb9b3d9f871fffd93f3a1cefa305ec",
+    "p4/part2/pipeline.py": "25afda5fc2b1d618124c86879715f5aca5841fda6f365747a943c44fb6acc486",
+    "p4/part3/__init__.py": "050cbe909a142373e0023f7059a45171d4a2cd1624a0460497c91f86d9530e71",
+    "p4/part3/__main__.py": "3fcdb696d51b4276ed2d7e381792b7278b2af15370bed79bf94567db388cc8b6",
+    "p4/part3/plan.py": "36a50ed7e54068e67c3a545b7cb9add2b360281dd545098ad66a65f9b726f9a9",
+    "p4/part3/trainer.py": "5bd7dbbd69ee4e166f8406eec0b178890b794fb8ec68fa5cecfad910f711be11",
+    "p4/part3/views.py": "dc54fcd86ec4c577f43b9a46a406c3fdd1ad6ec2ffed32697ae20cc6753ee8a4",
+    "p4/report.py": "36e78d0678c01c09aac7ec932a76e1ea756589798edca392d39cec2c1f1645fb",
+    "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+    "p4/validation_results.py": "93bf256d94d38f43d73a3ebc94ea564606a37fed242be371705472ee55080b5c",
+    "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+  },
+  "source_snapshot": "runs/baseline_practical_closure_20261011/integrity_retry_v2/integrity/source_snapshot.tar.gz",
+  "source_snapshot_sha256": "5c8c0c800c5947a63bc15cfce9232c6e8056ca90b4de806a23a6716dda84e163",
+  "protocols_changed": false,
+  "old_results_changed": false
+}

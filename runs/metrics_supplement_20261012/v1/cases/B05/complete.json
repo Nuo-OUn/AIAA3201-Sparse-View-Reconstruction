@@ -1,0 +1,64 @@
+{
+  "status": "complete",
+  "id": "B05",
+  "scene": "DL3DV-2",
+  "label": "vggt+3DGS",
+  "model_hashes": {
+    "point_cloud.ply": "5ee96a777d994a2d57b88545e729b251f4c95c9348db89949354050592fcff89"
+  },
+  "selection_unchanged": true,
+  "train_registered": {
+    "frames": 229,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 29.90666312966699,
+    "psnr_infinite": false,
+    "ssim": 0.9366940004856826,
+    "lpips_alex": 0.05307022754639778
+  },
+  "train_input_reference": {
+    "frames": 229,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 19.04396423940626,
+    "psnr_infinite": false,
+    "ssim": 0.5085244398710509,
+    "lpips_alex": 0.10908597580860796
+  },
+  "registered_frames": 229,
+  "attempted_training_frames": 229,
+  "coverage": 1.0,
+  "validation": {
+    "status": "AVAILABLE",
+    "iteration": 30000,
+    "metrics": {
+      "psnr_db": 19.03492000264181,
+      "ssim": 0.5067429973890907,
+      "lpips_alex": 0.11234430929547862,
+      "frames": 38,
+      "aggregation": "arithmetic_mean_per_image"
+    },
+    "coverage": {
+      "selected": 38,
+      "original_validation": 38
+    },
+    "source": "runs/part1/DL3DV-2/vggt/gs/evaluation/validation/iteration_30000",
+    "approved_summary": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt/gs/iteration_30000/summary.json",
+    "approved_summary_sha256": "87b4e0223a0cb1ae15579b9eb169b96a01b3946ca6d158bf7d9b40c89eb853a4",
+    "model_ply_sha256": "5ee96a777d994a2d57b88545e729b251f4c95c9348db89949354050592fcff89",
+    "same_model_as_test": true
+  },
+  "historical_loss": {
+    "status": "ALREADY_RECORDED",
+    "final_loss": {
+      "status": "AVAILABLE",
+      "kind": "raw_single_sampled_real_view_before_update_not_EMA",
+      "iteration": 30000,
+      "real_loss": 0.024982213973999023,
+      "l1": 0.0162355899810791,
+      "ssim": 0.9400312900543213,
+      "formula": "(1 - 0.2) * L1 + 0.2 * (1 - SSIM)",
+      "not_full_train_set_metric": true,
+      "source": "runs/part1/DL3DV-2/vggt/gs/training_trace.json"
+    }
+  },
+  "elapsed_seconds": 28.901895293034613
+}

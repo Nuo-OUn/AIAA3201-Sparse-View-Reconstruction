@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/hpc2hdd/home/hyan904/project/Project_4/envs/part1/bin/python",
+    "-B",
+    "-m",
+    "p4.baseline_results",
+    "--source",
+    "/hpc2hdd/home/hyan904/project/Project_4/runs/part2/DL3DV-2/full/evaluation/test",
+    "--output",
+    "/hpc2hdd/home/hyan904/project/Project_4/runs/baseline_practical_closure_20261011/results/tables/part2/DL3DV-2/full/evaluation/test"
+  ],
+  "returncode": 0,
+  "seconds": 0.09775495901703835,
+  "stdout": "{\"status\": \"complete\", \"scene\": \"DL3DV-2\", \"coverage\": {\"selected\": 39, \"original_test\": 39}, \"metrics\": {\"psnr_db\": 22.851507350076506, \"ssim\": 0.7633279256331615, \"lpips_alex\": 0.21316330822614524, \"frames\": 39, \"aggregation\": \"arithmetic_mean_per_image\"}}\n",
+  "stderr": ""
+}

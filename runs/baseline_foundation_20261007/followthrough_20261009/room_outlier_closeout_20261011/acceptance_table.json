@@ -1,0 +1,43 @@
+[
+  {
+    "component": "room checkpoint/PLY export and native replay",
+    "implementation": "PASS",
+    "official_reproduction": "N/A",
+    "project_adaptation": "PASS",
+    "comparison_fairness": "N/A",
+    "scope": "Six exact parameter arrays; one capture/PLY float render;39existing native PNG replays",
+    "blocking_issue": null,
+    "evidence": [
+      "../room_outlier_diagnosis_20261010/cpu/completed.json",
+      "../room_outlier_scope_20261011/frames.json"
+    ],
+    "minimal_next_step": "No repair required in this checked scope"
+  },
+  {
+    "component": "same-model camera path",
+    "implementation": "PASS",
+    "official_reproduction": "N/A",
+    "project_adaptation": "PASS",
+    "comparison_fairness": "PASS",
+    "scope": "311room cameras: geometry matrices exact; FP32 inverse-layout rounding explained, center-only intervention yields311exact renders",
+    "blocking_issue": "Original bitwise strict check remainsFAIL; this PASS is geometric/interface correctness, not bitwise identity or arbitrary data coverage",
+    "evidence": [
+      "../room_outlier_scope_20261011/completed.json"
+    ],
+    "minimal_next_step": "Preserve documented rounding behavior; do not merge an unneeded numerical change"
+  },
+  {
+    "component": "room30k quality difference",
+    "implementation": "UNVERIFIED",
+    "official_reproduction": "UNVERIFIED",
+    "project_adaptation": "UNVERIFIED",
+    "comparison_fairness": "PASS",
+    "scope": "Only frozen room official-reproduction pair; dominant floater directly verified, already present before continuation",
+    "blocking_issue": "Training formation cause and full-run variation not measured; no general METHOD_FAILURE claim",
+    "evidence": [
+      "../room_outlier_diagnosis_20261010/gpu/completed.json",
+      "../room_outlier_scope_20261011/frames.json"
+    ],
+    "minimal_next_step": "If statistical backend equivalence is required, prepare predeclared native/project repeat study; each >30minute experiment needs confirmation"
+  }
+]

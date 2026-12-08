@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "kind": "part2_bootstrap",
+  "parts": [
+    "part2"
+  ],
+  "protocol_config": "configs/core_continuation.json",
+  "protocol_config_sha256": "c0ab53e6e47c855eccb898d4ad2704702bb1bff6b10fe052bb1a7eb3127dd3cf",
+  "source_sha256": {
+    "configs/core_continuation.json": "c0ab53e6e47c855eccb898d4ad2704702bb1bff6b10fe052bb1a7eb3127dd3cf",
+    "configs/part1.json": "b23ff7d6958f9f8935076ae88e755212864aa401aabecc5e29a8018a3e81613c",
+    "configs/part2.json": "595dae04efb41298289a0d032d30284d28d5f7c73456ff566ba8a2108e206db1",
+    "configs/part3.json": "78c72f360ff7d8c0819234b00f8781f7902f3adf5d912a25e3b8e0b90dd21298",
+    "configs/part3_smoke.json": "fe800a02a9f2580d53285744c9e155a12c6312f26fb2ef6570f52b0c2ccb1b31",
+    "logs/part2_formal_allocations_20261007.json": "baaba770001b0d24ea97fa0afd932f499a20b1f8a4c263f487640090aa1731bf",
+    "p4/__init__.py": "0437621499065f9feca915b85492de00106d9375da8aad7a178d92e5687b4a79",
+    "p4/common.py": "c8c8de966c3acdcdb32656a7f385fdfa3e99821c45ec4934ab7acba56a172452",
+    "p4/data.py": "f042e23dc6c5adf5f7a52172ba9f88164092fba42439972471f492bf267a670d",
+    "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+    "p4/extra_data.py": "c561d8e298e8068f4007a4374d8fd1f39392e9664acad18fa6f007fbb334f85a",
+    "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+    "p4/initialize.py": "047e2035677092a1a8949fc6d8dd4dbcbf99ee6fae69eb0e8d23c7a1080b6b30",
+    "p4/part1_extensions.py": "41500472c2f89a99d57f98ba12dfdb060db65ac100b3f1843ca49f64fff138bc",
+    "p4/part2/__init__.py": "6280d4c654795303e6010506d91b1a0fbbdaceb05b4a6ac642e76de576ba1e47",
+    "p4/part2/__main__.py": "5d097dcc99ada9ad191abd76a4289eaab699251a987684d5667f7c8f072de766",
+    "p4/part2/assets.py": "28e61b896e52896fe6fb9c35dce038eecb89fb2fcfff73a2c6b982697621bed0",
+    "p4/part2/compatibility.py": "6f650e683e96220c7d103551fefdc410ba59f95685fe853b3498f60c2ed27388",
+    "p4/part2/evaluation.py": "be8b9531881338307901a625ce09e878b4cb9b3d9f871fffd93f3a1cefa305ec",
+    "p4/part2/pipeline.py": "25afda5fc2b1d618124c86879715f5aca5841fda6f365747a943c44fb6acc486",
+    "p4/part3/__init__.py": "050cbe909a142373e0023f7059a45171d4a2cd1624a0460497c91f86d9530e71",
+    "p4/part3/__main__.py": "353c529bcd250bbe8dfd7500cd334fedd9b0b67682f07a01501f1c8319e5cc08",
+    "p4/part3/plan.py": "36a50ed7e54068e67c3a545b7cb9add2b360281dd545098ad66a65f9b726f9a9",
+    "p4/part3/trainer.py": "df11cf277a5343f71aa3e92ae52f1d0bc0814d86e485693f31e090da057fa887",
+    "p4/part3/views.py": "dc54fcd86ec4c577f43b9a46a406c3fdd1ad6ec2ffed32697ae20cc6753ee8a4",
+    "p4/report.py": "36e78d0678c01c09aac7ec932a76e1ea756589798edca392d39cec2c1f1645fb",
+    "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+    "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5",
+    "scripts/assets_cpu.sh": "75310213ee7e0d20df2b03944e6d3202975b6083ba4a8a86e19413631d62ef2a",
+    "scripts/audit_part1.py": "cf46c76e7ed70e5c79cbd7c36717b8cc4019c3900da7c3436b93e99eaf8c3118",
+    "scripts/audit_renderer_parity.py": "57d9f7ed18ef43a68e4b080200569a4af0451b1f9a16fa5ecd4fc5d7459880f5",
+    "scripts/bootstrap_cpu.sh": "7a425bb179565e4f40c2dec64cb74ba0fc3ae42cdb5ea88a2d84e01565672307",
+    "scripts/build_core_continuation.py": "1b040474c9ac0708418da5ea56d3a230c2372b8688ae3d4491be2479ec890fab",
+    "scripts/build_pipeline.py": "f5b89285e1c33d5db9bfea9c1074b54d6c2835de98f9d2b9a0500a41f3b246ad",
+    "scripts/controller.py": "f9798be06f340059b6b9198411fd5fcc21a044249d36d2a5e4602264a6eb2ecc",
+    "scripts/core_controller.py": "c0984c5dc01a37df2cbb022a42fcf00300705f42d08e60a6eb4f736f8431901d",
+    "scripts/download_omega_local.py": "c327a79c0d9f659db031fa72c8168193812bc14268765809fb67bbb5a2420f24",
+    "scripts/download_omega_resumable.py": "6cccb527b8ca4e6bf0e5e7555158ff73d4f4cb2a3025d0dace204af8f1a23c7e",
+    "scripts/fetch_later_assets.py": "0acc81e5c02bdfac80c9cdf82fa364ed79bd055434ef98f16be00ecd698d2bcc",
+    "scripts/fetch_vendor.py": "d6f706f9409593e03214922d6f31e87d85e4941b1233bfd9d71a70b09fc843f4",
+    "scripts/finish_extra_data.py": "fe5e52857d17724e09a6f6d9dccce97be3c52b088ec5fd6eab07957719d90734",
+    "scripts/hf_login.py": "7a1856fdbd01fc0fd9dfdee4494b544efe386e817d63373afd79bd8ddbb9d758",
+    "scripts/login_huggingface.sh": "dfd5ea43acfdbd6bca9de8f384b4871ff859ea9af383517515e26ef68fbf8553",
+    "scripts/part1_qualitative.py": "17cb7f5592a1e1137de17099c9784631f55aaa9caf276cd96acaffbc4623eb1e",
+    "scripts/part2_assets.py": "f49fe9cc976766f09406d5257e779af9dd290db82428337c6cff7fea911ebb71",
+    "scripts/part2_native.py": "0c6277c763d087fa5987bc61dbf1cc3d6e7a6d9ba0ec9266b3ee9756c9d3e086",
+    "scripts/part2_run.sh": "db115d5c2760ae260c9eec6658f0820112532a9462fd24abe3e82696320ee4c1",
+    "scripts/part2_setup_cpu.sh": "e6a60a61342a20d9e218d374b7e2d378a94a266a85213fbbc214c117ecc57538",
+    "scripts/part3_assets.py": "6ab15c3d0e2226194f302ee1be972a3b803c26dbc06da8a4851516e44673af3f",
+    "scripts/part3_python.sh": "adee4ec6ca26fdc887cbd3073451c8e7f34bbf11bfa62856119b62393c392c64",
+    "scripts/part3_setup_cpu.sh": "4fb7b36cfcb554a02dadfa9b4ddc53e024d522e84df60e05a3598a72496a6e96",
+    "scripts/prepare_assets.py": "a38363e7fc40128e84fdc79e552364081a90f6d10ce5fbe2dd63c4bf6680cc33",
+    "scripts/prepared_controller.py": "20578824ff52153e9b08040df54747a989df996410cad0cfe8eaaf0bca06773d",
+    "scripts/prepared_suite.py": "0189e4deb2b55c39505bcc71ef15b6d2dbe512de6f953e5882dd6516bf405206",
+    "scripts/queue_ready.py": "7aed9238fc132cc1cc29183057bbdbf0f29bdbbceec779d5fcc5518b9e082101",
+    "scripts/recheck_part1_evaluation.py": "8d8bfbd0a39a855fcf582cd7a7fd81450cc3bbb9aaa905ecececeaf76737550d",
+    "scripts/refine_training_geometry.py": "739bbe96dff9cc6188e977a8b95b4f25525bb8e9e0d8fe1f0b4042e72c45e004",
+    "scripts/report_implementation_repair.py": "35a8ac796a4cc6697bf59b1ccf6588786323bb9b57df96c23c74e58f0ae315e0",
+    "scripts/run_python.sh": "169e33bc9fde104c06e43c660b4e94625ed22629ee6fc0854da816132817e5fa",
+    "scripts/runtime.sh": "c1dee52ed7c4ecc9feedb3be1b2c064382c67ea2fe47acd216b39a800c650dfe",
+    "scripts/smoke_train.py": "b1d184d67f20c071d9300d00d539650c1e1ebbd58c858febb271436058788d31",
+    "scripts/status.py": "cdee1efd1b591e4b75f5acff2865c60eaa53b32e2b0b2a97be45c93e8db32816",
+    "scripts/submit_job.py": "a0fd7ab0d376d042c609070713d0673d7728ddbd63840e379674b0235f89bb48",
+    "scripts/sync_omega_weight.py": "3a4e45019e6e10bda1999b34addc67025b75d2c0160d54dc3fcff34fc601c0ed",
+    "scripts/sync_prepared_assets.py": "77de2562e0243b4365eb10113c9a09d63ba78ebad138f9ff137cc71cf0c2a8b8",
+    "scripts/train_stage.py": "a1f29c8d193a83b09a1963a7aaeaec898b1a9a934e1dc4a9516c374ad69fd521",
+    "scripts/validate_cpu.sh": "88a0fe5f3038d27b8fe5e8bb738e1980fb1f84d2ef3b0b5481546490f071b28a"
+  },
+  "allocation_evidence": "logs/part2_formal_allocations_20261007.json",
+  "max_queue_retries": 0,
+  "stages": [
+    {
+      "name": "p2_prepare_dl3dv2_smoke",
+      "command": [
+        "bash",
+        "scripts/part2_run.sh",
+        "-m",
+        "p4.part2",
+        "prepare",
+        "--prepared",
+        "data/prepared/DL3DV-2",
+        "--output",
+        "runs/diagnostic/part2/DL3DV-2/smoke",
+        "--setting",
+        "smoke"
+      ],
+      "outputs": [
+        {
+          "path": "runs/diagnostic/part2/DL3DV-2/smoke/input_manifest.json"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/part2_environment_ready.json",
+          "field": "status",
+          "value": "cpu_prepared_gpu_validation_pending"
+        },
+        {
+          "path": "data/prepared/DL3DV-2/manifest.json"
+        }
+      ],
+      "depends": [],
+      "cpu_only": true,
+      "time": "00:15:00",
+      "cpus": 2,
+      "mem": "48G",
+      "max_attempts": 1,
+      "retry_statuses": [],
+      "part": "part2",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "smoke_p2_bootstrapfix_20261007",
+      "command": [
+        "bash",
+        "scripts/part2_run.sh",
+        "-m",
+        "p4.part2",
+        "run",
+        "--output",
+        "runs/diagnostic/part2/DL3DV-2/smoke"
+      ],
+      "outputs": [
+        {
+          "path": "runs/diagnostic/part2/DL3DV-2/smoke/part2_complete.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/part2_environment_ready.json",
+          "field": "status",
+          "value": "cpu_prepared_gpu_validation_pending"
+        },
+        {
+          "path": "weights/i3dgs/verified.json",
+          "field": "status",
+          "value": "verified"
+        }
+      ],
+      "depends": [
+        "p2_prepare_dl3dv2_smoke"
+      ],
+      "cpu_only": false,
+      "time": "00:25:00",
+      "cpus": 4,
+      "mem": "48G",
+      "max_attempts": 1,
+      "retry_statuses": [],
+      "prefer_debug": true,
+      "formal": false,
+      "resume_supported": false,
+      "part": "part2",
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "p2_eval_dl3dv2_smoke",
+      "command": [
+        "bash",
+        "scripts/part2_run.sh",
+        "-m",
+        "p4.part2",
+        "evaluate",
+        "--prepared",
+        "data/prepared/DL3DV-2",
+        "--output",
+        "runs/diagnostic/part2/DL3DV-2/smoke",
+        "--split",
+        "validation"
+      ],
+      "outputs": [
+        {
+          "path": "runs/diagnostic/part2/DL3DV-2/smoke/evaluation/validation/summary.json",
+          "field": "status",
+          "value": "complete"
+        },
+        {
+          "path": "runs/diagnostic/part2/DL3DV-2/smoke/gpu_smoke_verified.json",
+          "field": "status",
+          "value": "verified"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/part2_environment_ready.json",
+          "field": "status",
+          "value": "cpu_prepared_gpu_validation_pending"
+        },
+        {
+          "path": "weights/i3dgs/verified.json",
+          "field": "status",
+          "value": "verified"
+        }
+      ],
+      "depends": [
+        "smoke_p2_bootstrapfix_20261007"
+      ],
+      "cpu_only": false,
+      "time": "00:25:00",
+      "cpus": 4,
+      "mem": "48G",
+      "max_attempts": 1,
+      "retry_statuses": [],
+      "prefer_debug": true,
+      "formal": false,
+      "part": "part2",
+      "allow_paid_gpu_fallback": false
+    }
+  ],
+  "scope": {
+    "scenes": [
+      "Waymo-405841",
+      "DL3DV-2",
+      "Re10k-1"
+    ],
+    "seeds": [
+      2026
+    ],
+    "branches": [
+      "C0",
+      "C1",
+      "C2"
+    ],
+    "extension_graph_modified": false
+  }
+}

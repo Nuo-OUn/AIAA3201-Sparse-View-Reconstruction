@@ -1,0 +1,924 @@
+[
+  {
+    "scene": "2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78",
+    "view": 3,
+    "label": "Toy shop",
+    "role": "main",
+    "common_camera_count": 360,
+    "camera_key": [
+      "test",
+      "00182.png",
+      "12cddbf66a3ee7c514f33ea3de1170e902035260e8382cfb589ec452d278c5df"
+    ],
+    "selection_rule": "Median lexicographic common held-out camera; scenes chosen by content diversity from GT-only overview",
+    "methods": {
+      "W0_Normal": {
+        "scene": "2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78",
+        "view": 3,
+        "method": "W0_Normal",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/d1bfea93093a5e35131e7db85f5ef8b939b4f13e379c00f6be1c27d9152ac7d8.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78/3/W0_Normal/native/cases/2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78__W0/evaluation/30000/per_frame.json",
+          "sha256": "ed0dcfd81fe8fef21d9e41d5e46369d4ccf65cfc8b2f948cfa30e70e576f3e25",
+          "bytes": 349564
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu=1,mem=64G,node=1",
+          "cluster": "phase3",
+          "elapsed_seconds": 4838,
+          "exit_code": "0:0",
+          "job_id": "830680",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": null,
+        "image": {
+          "image_name": "00182.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/c7a7e4144ed5791cecbe.png",
+            "sha256": "c7a7e4144ed5791cecbe5337e6238054b16226ddf0920043d2f57cbd944102ad",
+            "bytes": 516916
+          },
+          "target": {
+            "path": "sources/assets/12cddbf66a3ee7c514f3.png",
+            "bytes": 573171,
+            "sha256": "12cddbf66a3ee7c514f33ea3de1170e902035260e8382cfb589ec452d278c5df"
+          }
+        }
+      },
+      "Random_Frame": {
+        "scene": "2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78",
+        "view": 3,
+        "method": "Random_Frame",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/c504f5853c45a858685ea61d502d9294455048e84a7fc073365bc19b3f0de6dc.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78/3/Random_Frame/native/cases/2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78__W0/evaluation/30000/per_frame.json",
+          "sha256": "ba68e7e451d0241dd35c0f2afbd2368065bc9050e351ce206d1b01d4336104e9",
+          "bytes": 350686
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu=1,mem=64G,node=1",
+          "cluster": "phase3",
+          "elapsed_seconds": 1109,
+          "exit_code": "0:0",
+          "job_id": "830476",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": null,
+        "image": {
+          "image_name": "00182.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/2905327121582f8d6a43.png",
+            "sha256": "2905327121582f8d6a43df79fb5c63c88b10cefed229dc244c796da79d37c360",
+            "bytes": 523589
+          },
+          "target": {
+            "path": "sources/assets/12cddbf66a3ee7c514f3.png",
+            "bytes": 573171,
+            "sha256": "12cddbf66a3ee7c514f33ea3de1170e902035260e8382cfb589ec452d278c5df"
+          }
+        }
+      },
+      "QSS_Frame": {
+        "scene": "2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78",
+        "view": 3,
+        "method": "QSS_Frame",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/988918b90ce487f11a659b87acd96536aa39766f8af08fe0e2aa2470b7986c68.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78/3/QSS_Frame/native/cases/2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78__W0/evaluation/30000/per_frame.json",
+          "sha256": "197cb616feeac6ec8bedc6d1c9913fc372ed4b2155db34ec81e202f715da70ac",
+          "bytes": 349573
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu:a800=1,gres/gpu=1,mem=128G,node=1",
+          "elapsed_seconds": 984.0,
+          "exit_code": "0:0",
+          "job_id": "13887158",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": "47cdb9a938f87fb2f764a80cf554bd3c39ac64e7362a9a91357cda330107bd61",
+        "image": {
+          "image_name": "00182.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/aa0c88919c4cf4802ef6.png",
+            "sha256": "aa0c88919c4cf4802ef6fe6aa641e1f73292d04e7a82a8c290719bfd2f70c077",
+            "bytes": 523893
+          },
+          "target": {
+            "path": "sources/assets/12cddbf66a3ee7c514f3.png",
+            "bytes": 573171,
+            "sha256": "12cddbf66a3ee7c514f33ea3de1170e902035260e8382cfb589ec452d278c5df"
+          }
+        }
+      },
+      "G1_Normal": {
+        "scene": "2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78",
+        "view": 3,
+        "method": "G1_Normal",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/8d3caf3d22120a4461fda61da09c67f97d2d687e14ab5b14b7c17883d83eab39.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78/3/G1_Normal/native/cases/2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78__G1/evaluation/30000/per_frame.json",
+          "sha256": "372437bf3a6ec14247c50f6d2b0d2f2e6e23704e0a0e9e91f00358d3a1b1019e",
+          "bytes": 349599
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu=1,mem=64G,node=1",
+          "cluster": "phase3",
+          "elapsed_seconds": 4843,
+          "exit_code": "0:0",
+          "job_id": "830458",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": null,
+        "image": {
+          "image_name": "00182.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/7468ff11e52b98bc6b13.png",
+            "sha256": "7468ff11e52b98bc6b1368330c8bf68c0c5b6d292873a8510547de52f21d6ee5",
+            "bytes": 520710
+          },
+          "target": {
+            "path": "sources/assets/12cddbf66a3ee7c514f3.png",
+            "bytes": 573171,
+            "sha256": "12cddbf66a3ee7c514f33ea3de1170e902035260e8382cfb589ec452d278c5df"
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": "df29c225863d0173e060b1f3fde4e6eb5a57a4e4edabd397026ba1a028aeb39e",
+    "view": 6,
+    "label": "Library",
+    "role": "main",
+    "common_camera_count": 311,
+    "camera_key": [
+      "test",
+      "00158.png",
+      "4d45a83819b435b9eb9456c74e29eca2e3a55a7b01a9e56d091f356108c09258"
+    ],
+    "selection_rule": "Median lexicographic common held-out camera; scenes chosen by content diversity from GT-only overview",
+    "methods": {
+      "Random_Frame": {
+        "scene": "df29c225863d0173e060b1f3fde4e6eb5a57a4e4edabd397026ba1a028aeb39e",
+        "view": 6,
+        "method": "Random_Frame",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/d64ac19772576111887ac74977760613c5dfaf61250e75f82dd0e563a74ba8bd.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/df29c225863d0173e060b1f3fde4e6eb5a57a4e4edabd397026ba1a028aeb39e/6/Random_Frame/native/cases/df29c225863d0173e060b1f3fde4e6eb5a57a4e4edabd397026ba1a028aeb39e__W0/evaluation/30000/per_frame.json",
+          "sha256": "0d8e03a466908c6f2f7ebbf31e602ccc1ed6c520155f864b832c142b4258de5e",
+          "bytes": 306633
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu=1,mem=64G,node=1",
+          "cluster": "phase3",
+          "elapsed_seconds": 1239,
+          "exit_code": "0:0",
+          "job_id": "826473",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": null,
+        "image": {
+          "image_name": "00158.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/db1ac5f96931b42e3945.png",
+            "sha256": "db1ac5f96931b42e394596d57f1f2563d2e200892380a3573f35ce65ebccdde8",
+            "bytes": 435137
+          },
+          "target": {
+            "path": "sources/assets/4d45a83819b435b9eb94.png",
+            "bytes": 538675,
+            "sha256": "4d45a83819b435b9eb9456c74e29eca2e3a55a7b01a9e56d091f356108c09258"
+          }
+        }
+      },
+      "QSS_Frame": {
+        "scene": "df29c225863d0173e060b1f3fde4e6eb5a57a4e4edabd397026ba1a028aeb39e",
+        "view": 6,
+        "method": "QSS_Frame",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/f597370c8d3da6ee86c3c9b9c026fc84706240508b58261f2235e41925b2299f.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/df29c225863d0173e060b1f3fde4e6eb5a57a4e4edabd397026ba1a028aeb39e/6/QSS_Frame/native/cases/df29c225863d0173e060b1f3fde4e6eb5a57a4e4edabd397026ba1a028aeb39e__W0/evaluation/30000/per_frame.json",
+          "sha256": "bbfef6efa89b040fa087213b75f7014789a12fef9329b652dae93298834974d1",
+          "bytes": 305662
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu=1,mem=64G,node=1",
+          "cluster": "phase3",
+          "elapsed_seconds": 1368,
+          "exit_code": "0:0",
+          "job_id": "829892",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": "47cdb9a938f87fb2f764a80cf554bd3c39ac64e7362a9a91357cda330107bd61",
+        "image": {
+          "image_name": "00158.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/4d0f742b1f2e46225c79.png",
+            "sha256": "4d0f742b1f2e46225c79933eceebbf341a5973c9a90ae9a562e3a3a40b0b5e12",
+            "bytes": 436477
+          },
+          "target": {
+            "path": "sources/assets/4d45a83819b435b9eb94.png",
+            "bytes": 538675,
+            "sha256": "4d45a83819b435b9eb9456c74e29eca2e3a55a7b01a9e56d091f356108c09258"
+          }
+        }
+      },
+      "W0_Normal": {
+        "scene": "df29c225863d0173e060b1f3fde4e6eb5a57a4e4edabd397026ba1a028aeb39e",
+        "view": 6,
+        "method": "W0_Normal",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/1ced17110024f983408758c78df4680fe2c13378715d71ea3765a52ca4322b85.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/df29c225863d0173e060b1f3fde4e6eb5a57a4e4edabd397026ba1a028aeb39e/6/W0_Normal/native/cases/df29c225863d0173e060b1f3fde4e6eb5a57a4e4edabd397026ba1a028aeb39e__W0/evaluation/30000/per_frame.json",
+          "sha256": "b974677f914dcdcae0d9231678815bc7b05f8189499ead9f29bd06b516143e4e",
+          "bytes": 305658
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu=1,mem=64G,node=1",
+          "cluster": "phase3",
+          "elapsed_seconds": 4967,
+          "exit_code": "0:0",
+          "job_id": "825281",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": null,
+        "image": {
+          "image_name": "00158.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/663a91a8e0f3cfe413dd.png",
+            "sha256": "663a91a8e0f3cfe413dda8407970328fc15bb9df4c7c48f1ca54c5809c9d0208",
+            "bytes": 413430
+          },
+          "target": {
+            "path": "sources/assets/4d45a83819b435b9eb94.png",
+            "bytes": 538675,
+            "sha256": "4d45a83819b435b9eb9456c74e29eca2e3a55a7b01a9e56d091f356108c09258"
+          }
+        }
+      },
+      "G1_Normal": {
+        "scene": "df29c225863d0173e060b1f3fde4e6eb5a57a4e4edabd397026ba1a028aeb39e",
+        "view": 6,
+        "method": "G1_Normal",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/aee334461804bb01851bc372ef99427163a6d792e500e2a860f7a9ae31da11d4.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/df29c225863d0173e060b1f3fde4e6eb5a57a4e4edabd397026ba1a028aeb39e/6/G1_Normal/native/cases/df29c225863d0173e060b1f3fde4e6eb5a57a4e4edabd397026ba1a028aeb39e__G1/evaluation/30000/per_frame.json",
+          "sha256": "2783d58e19c4e582de325832c235c6d9c2abfd8500b27437ed0f82a0631259a5",
+          "bytes": 305655
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu=1,mem=64G,node=1",
+          "cluster": "phase3",
+          "elapsed_seconds": 5079,
+          "exit_code": "0:0",
+          "job_id": "825644",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": null,
+        "image": {
+          "image_name": "00158.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/3a729fef9e3bab0e1552.png",
+            "sha256": "3a729fef9e3bab0e1552b7929f2640430b1ac2c0fcc5676e8a1ee689377f16c6",
+            "bytes": 439893
+          },
+          "target": {
+            "path": "sources/assets/4d45a83819b435b9eb94.png",
+            "bytes": 538675,
+            "sha256": "4d45a83819b435b9eb9456c74e29eca2e3a55a7b01a9e56d091f356108c09258"
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": "032dee9fb0a8bc1b90871dc5fe950080d0bcd3caf166447f44e60ca50ac04ec7",
+    "view": 9,
+    "label": "Stone facade",
+    "role": "main",
+    "common_camera_count": 310,
+    "camera_key": [
+      "test",
+      "00160.png",
+      "2afd8089a979210f6236908b4620512db02c9877f93db0f13cad613692dfdbd9"
+    ],
+    "selection_rule": "Median lexicographic common held-out camera; scenes chosen by content diversity from GT-only overview",
+    "methods": {
+      "W0_Normal": {
+        "scene": "032dee9fb0a8bc1b90871dc5fe950080d0bcd3caf166447f44e60ca50ac04ec7",
+        "view": 9,
+        "method": "W0_Normal",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_exchange_20261108/owner_b/results/verified/e1a5bf9eab158625a844d2df026379e12c9730083487731df542b0fc24583b14.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_exchange_20261108/owner_b/reconstruction/main/032dee9fb0a8bc1b90871dc5fe950080d0bcd3caf166447f44e60ca50ac04ec7/9/W0_Normal/native/cases/032dee9fb0a8bc1b90871dc5fe950080d0bcd3caf166447f44e60ca50ac04ec7__W0/evaluation/30000/per_frame.json",
+          "sha256": "532e15a0a45ebb56dcfc1a08c8688a4eecd6b44645df089442ff6937514d91a4",
+          "bytes": 319153
+        },
+        "accounting": {
+          "account": "owner_b",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu:a800=1,gres/gpu=1,mem=128G,node=1",
+          "elapsed_seconds": 7842.0,
+          "exit_code": "0:0",
+          "job_id": "13888985",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": null,
+        "image": {
+          "image_name": "00160.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/791222b593c7947e0fc2.png",
+            "sha256": "791222b593c7947e0fc23c5407449782f18896cc1bc0e12d34188588e1aa9010",
+            "bytes": 425102
+          },
+          "target": {
+            "path": "sources/assets/2afd8089a979210f6236.png",
+            "bytes": 454430,
+            "sha256": "2afd8089a979210f6236908b4620512db02c9877f93db0f13cad613692dfdbd9"
+          }
+        }
+      },
+      "QSS_Frame": {
+        "scene": "032dee9fb0a8bc1b90871dc5fe950080d0bcd3caf166447f44e60ca50ac04ec7",
+        "view": 9,
+        "method": "QSS_Frame",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_exchange_20261108/owner_b/results/verified/575ebd2cbd1c2e3ab64752bd72389a17241a5ceea462f4be03d8a202e60ed30e.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_exchange_20261108/owner_b/reconstruction/main/032dee9fb0a8bc1b90871dc5fe950080d0bcd3caf166447f44e60ca50ac04ec7/9/QSS_Frame/native/cases/032dee9fb0a8bc1b90871dc5fe950080d0bcd3caf166447f44e60ca50ac04ec7__W0/evaluation/30000/per_frame.json",
+          "sha256": "e9a86e5c2de8a8fe263ec60fd1ae04a859e5126697816c379f941360727a6952",
+          "bytes": 319128
+        },
+        "accounting": {
+          "account": "owner_b",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu:a800=1,gres/gpu=1,mem=128G,node=1",
+          "elapsed_seconds": 1095.0,
+          "exit_code": "0:0",
+          "job_id": "13900618",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": "47cdb9a938f87fb2f764a80cf554bd3c39ac64e7362a9a91357cda330107bd61",
+        "image": {
+          "image_name": "00160.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/19e11db9972418e419a3.png",
+            "sha256": "19e11db9972418e419a3dcb676950c036b290ff861283713b6a7ceef7019aebc",
+            "bytes": 423594
+          },
+          "target": {
+            "path": "sources/assets/2afd8089a979210f6236.png",
+            "bytes": 454430,
+            "sha256": "2afd8089a979210f6236908b4620512db02c9877f93db0f13cad613692dfdbd9"
+          }
+        }
+      },
+      "G1_Normal": {
+        "scene": "032dee9fb0a8bc1b90871dc5fe950080d0bcd3caf166447f44e60ca50ac04ec7",
+        "view": 9,
+        "method": "G1_Normal",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_exchange_20261108/owner_b/results/verified/1f5d2503dc3f56e0b2fca2f8cf8a3a5ab12f236c021e7b0e4bfda34e146ddb58.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_exchange_20261108/owner_b/reconstruction/main/032dee9fb0a8bc1b90871dc5fe950080d0bcd3caf166447f44e60ca50ac04ec7/9/G1_Normal/native/cases/032dee9fb0a8bc1b90871dc5fe950080d0bcd3caf166447f44e60ca50ac04ec7__G1/evaluation/30000/per_frame.json",
+          "sha256": "078cb42b76e709fee8ffae1d76a1e3541e7ba367be7340215bcc3984d53e1d24",
+          "bytes": 319109
+        },
+        "accounting": {
+          "account": "owner_b",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu:a800=1,gres/gpu=1,mem=128G,node=1",
+          "elapsed_seconds": 7775.0,
+          "exit_code": "0:0",
+          "job_id": "13888975",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": null,
+        "image": {
+          "image_name": "00160.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/325a062e0ac1578a26a4.png",
+            "sha256": "325a062e0ac1578a26a47bf0e3ab6ae8f96bff097ea3b2e8f6ade36e1afa0961",
+            "bytes": 424944
+          },
+          "target": {
+            "path": "sources/assets/2afd8089a979210f6236.png",
+            "bytes": 454430,
+            "sha256": "2afd8089a979210f6236908b4620512db02c9877f93db0f13cad613692dfdbd9"
+          }
+        }
+      },
+      "Random_Frame": {
+        "scene": "032dee9fb0a8bc1b90871dc5fe950080d0bcd3caf166447f44e60ca50ac04ec7",
+        "view": 9,
+        "method": "Random_Frame",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_exchange_20261108/owner_b/results/verified/9f9c5850c559ca2ced20f03f77950481ba1ed7eae2c577e75d0e7a0064b54bb9.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_exchange_20261108/owner_b/reconstruction/main/032dee9fb0a8bc1b90871dc5fe950080d0bcd3caf166447f44e60ca50ac04ec7/9/Random_Frame/native/cases/032dee9fb0a8bc1b90871dc5fe950080d0bcd3caf166447f44e60ca50ac04ec7__W0/evaluation/30000/per_frame.json",
+          "sha256": "1935210760110e0261794cadecbc4e5076c0907a05bdb6f929aafecdfe54dd19",
+          "bytes": 320065
+        },
+        "accounting": {
+          "account": "owner_b",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu:a800=1,gres/gpu=1,mem=128G,node=1",
+          "elapsed_seconds": 1143.0,
+          "exit_code": "0:0",
+          "job_id": "13889128",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": null,
+        "image": {
+          "image_name": "00160.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/deca4c39a1e97e713269.png",
+            "sha256": "deca4c39a1e97e71326906cf8b93d8178b6dd0abc92df0d32faf606136996978",
+            "bytes": 424258
+          },
+          "target": {
+            "path": "sources/assets/2afd8089a979210f6236.png",
+            "bytes": 454430,
+            "sha256": "2afd8089a979210f6236908b4620512db02c9877f93db0f13cad613692dfdbd9"
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": "669c36225b273e22ce08364f166dce910b708d7abd89e58463a15d2790b534d5",
+    "view": 3,
+    "label": "Coffee machines",
+    "role": "supplement",
+    "common_camera_count": 392,
+    "camera_key": [
+      "test",
+      "00198.png",
+      "12ca1a3cfbace76c4f17ab6edd8c2e31f4c4e6f468a40802a92d3f027a37b397"
+    ],
+    "selection_rule": "Median lexicographic common held-out camera; scenes chosen by content diversity from GT-only overview",
+    "methods": {
+      "Random_Frame": {
+        "scene": "669c36225b273e22ce08364f166dce910b708d7abd89e58463a15d2790b534d5",
+        "view": 3,
+        "method": "Random_Frame",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/8fe85fb08543f792222313ebc87193b05392e56036a2c685fc703aa671fd6a98.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/669c36225b273e22ce08364f166dce910b708d7abd89e58463a15d2790b534d5/3/Random_Frame/native/cases/669c36225b273e22ce08364f166dce910b708d7abd89e58463a15d2790b534d5__W0/evaluation/30000/per_frame.json",
+          "sha256": "49c5ea301e71f5c4ff0f1bac729fbf65077cb491774ed04f11205f624901dceb",
+          "bytes": 381429
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu=1,mem=64G,node=1",
+          "cluster": "phase3",
+          "elapsed_seconds": 1234,
+          "exit_code": "0:0",
+          "job_id": "830683",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": null,
+        "image": {
+          "image_name": "00198.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/9cbe6871d9d991a5cc37.png",
+            "sha256": "9cbe6871d9d991a5cc37a9424b1f7d85d2ef1f8598cc88303541b778a94ea986",
+            "bytes": 356363
+          },
+          "target": {
+            "path": "sources/assets/12ca1a3cfbace76c4f17.png",
+            "bytes": 390600,
+            "sha256": "12ca1a3cfbace76c4f17ab6edd8c2e31f4c4e6f468a40802a92d3f027a37b397"
+          }
+        }
+      },
+      "W0_Normal": {
+        "scene": "669c36225b273e22ce08364f166dce910b708d7abd89e58463a15d2790b534d5",
+        "view": 3,
+        "method": "W0_Normal",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/d8ec05fa3ae6619be87dace62e93fa2443d3cb367713c0f259ebd18d43a74534.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/669c36225b273e22ce08364f166dce910b708d7abd89e58463a15d2790b534d5/3/W0_Normal/native/cases/669c36225b273e22ce08364f166dce910b708d7abd89e58463a15d2790b534d5__W0/evaluation/30000/per_frame.json",
+          "sha256": "48c44b0fa7d1b3efe1b5419c89a93d11d3c7cfd801cb31c0efa6032e1253715f",
+          "bytes": 380184
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu=1,mem=64G,node=1",
+          "cluster": "phase3",
+          "elapsed_seconds": 5018,
+          "exit_code": "0:0",
+          "job_id": "830696",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": null,
+        "image": {
+          "image_name": "00198.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/55f94da4b08fdfb43108.png",
+            "sha256": "55f94da4b08fdfb4310824eb9611ed16fc0f5bd9ee62468c34bde0394cbb82a3",
+            "bytes": 315198
+          },
+          "target": {
+            "path": "sources/assets/12ca1a3cfbace76c4f17.png",
+            "bytes": 390600,
+            "sha256": "12ca1a3cfbace76c4f17ab6edd8c2e31f4c4e6f468a40802a92d3f027a37b397"
+          }
+        }
+      },
+      "G1_Normal": {
+        "scene": "669c36225b273e22ce08364f166dce910b708d7abd89e58463a15d2790b534d5",
+        "view": 3,
+        "method": "G1_Normal",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/00041aea533ec108ff5b1f7c18228ec0f19c94274662f8d418f2817592809382.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/669c36225b273e22ce08364f166dce910b708d7abd89e58463a15d2790b534d5/3/G1_Normal/native/cases/669c36225b273e22ce08364f166dce910b708d7abd89e58463a15d2790b534d5__G1/evaluation/30000/per_frame.json",
+          "sha256": "703f67d382a8fba4e8bd629f842cfc1b944a410d42c9a3d65d41ac00a17e4294",
+          "bytes": 380146
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu=1,mem=64G,node=1",
+          "cluster": "phase3",
+          "elapsed_seconds": 4890,
+          "exit_code": "0:0",
+          "job_id": "830607",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": null,
+        "image": {
+          "image_name": "00198.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/e689f455a8fb7d46a217.png",
+            "sha256": "e689f455a8fb7d46a217939745164bf39f025034cad24ed67552bce67a972002",
+            "bytes": 355488
+          },
+          "target": {
+            "path": "sources/assets/12ca1a3cfbace76c4f17.png",
+            "bytes": 390600,
+            "sha256": "12ca1a3cfbace76c4f17ab6edd8c2e31f4c4e6f468a40802a92d3f027a37b397"
+          }
+        }
+      },
+      "QSS_Frame": {
+        "scene": "669c36225b273e22ce08364f166dce910b708d7abd89e58463a15d2790b534d5",
+        "view": 3,
+        "method": "QSS_Frame",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/e436c27bcf19dac79cca4e1b29cc2d68900464257d0c079cefb81a4861d32a8c.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/669c36225b273e22ce08364f166dce910b708d7abd89e58463a15d2790b534d5/3/QSS_Frame/native/cases/669c36225b273e22ce08364f166dce910b708d7abd89e58463a15d2790b534d5__W0/evaluation/30000/per_frame.json",
+          "sha256": "7ba8a7dde4caaf9db4bd6ca857a709b1c166c3a1db8d7d29847890d462f8e235",
+          "bytes": 380142
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu=1,mem=64G,node=1",
+          "cluster": "phase3",
+          "elapsed_seconds": 203,
+          "exit_code": "0:0",
+          "job_id": "832169",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": "47cdb9a938f87fb2f764a80cf554bd3c39ac64e7362a9a91357cda330107bd61",
+        "image": {
+          "image_name": "00198.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/7381a81c05831973c7e7.png",
+            "sha256": "7381a81c05831973c7e7b71faf0a23c2b9d915a396ca9e745685e1c8703ebfda",
+            "bytes": 354746
+          },
+          "target": {
+            "path": "sources/assets/12ca1a3cfbace76c4f17.png",
+            "bytes": 390600,
+            "sha256": "12ca1a3cfbace76c4f17ab6edd8c2e31f4c4e6f468a40802a92d3f027a37b397"
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": "9c8c0e0fadd97abf60088f667eba058ef077a71a8c0f5a4eff2782aa97f1ceb8",
+    "view": 6,
+    "label": "Garden",
+    "role": "supplement",
+    "common_camera_count": 393,
+    "camera_key": [
+      "test",
+      "00199.png",
+      "a495d21dd964b3dbae51f3ac713851e6eb92d40c88e085970a5fb33a58cccae9"
+    ],
+    "selection_rule": "Median lexicographic common held-out camera; scenes chosen by content diversity from GT-only overview",
+    "methods": {
+      "G1_Normal": {
+        "scene": "9c8c0e0fadd97abf60088f667eba058ef077a71a8c0f5a4eff2782aa97f1ceb8",
+        "view": 6,
+        "method": "G1_Normal",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/d811187c9431768cfd1af891064751d0cfe183a1de37b811816c0cd41fd5217f.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/9c8c0e0fadd97abf60088f667eba058ef077a71a8c0f5a4eff2782aa97f1ceb8/6/G1_Normal/native/cases/9c8c0e0fadd97abf60088f667eba058ef077a71a8c0f5a4eff2782aa97f1ceb8__G1/evaluation/30000/per_frame.json",
+          "sha256": "d78bc8476dfc24a9427afe6cbbed8a9a1257654ce6c4506d75bbfea6cb299df2",
+          "bytes": 384415
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu:a800=1,gres/gpu=1,mem=128G,node=1",
+          "elapsed_seconds": 7735.0,
+          "exit_code": "0:0",
+          "job_id": "13853928",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": null,
+        "image": {
+          "image_name": "00199.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/1464d46f1ba96a0dc8e2.png",
+            "sha256": "1464d46f1ba96a0dc8e2be27117de248596eafbd9f9b9a49f37838fcbe841184",
+            "bytes": 566284
+          },
+          "target": {
+            "path": "sources/assets/a495d21dd964b3dbae51.png",
+            "bytes": 682884,
+            "sha256": "a495d21dd964b3dbae51f3ac713851e6eb92d40c88e085970a5fb33a58cccae9"
+          }
+        }
+      },
+      "Random_Frame": {
+        "scene": "9c8c0e0fadd97abf60088f667eba058ef077a71a8c0f5a4eff2782aa97f1ceb8",
+        "view": 6,
+        "method": "Random_Frame",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/98b086463d131d8450b043a4d8356cbb8904d287605648006be4e3012c1f60f3.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/9c8c0e0fadd97abf60088f667eba058ef077a71a8c0f5a4eff2782aa97f1ceb8/6/Random_Frame/native/cases/9c8c0e0fadd97abf60088f667eba058ef077a71a8c0f5a4eff2782aa97f1ceb8__W0/evaluation/30000/per_frame.json",
+          "sha256": "39c14b327dd69f103283cfe7286219c7f576cda9fe8716f977e49bcd4ed7d916",
+          "bytes": 385582
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu=1,mem=64G,node=1",
+          "cluster": "phase3",
+          "elapsed_seconds": 1253,
+          "exit_code": "0:0",
+          "job_id": "830350",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": null,
+        "image": {
+          "image_name": "00199.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/eca28472defb4a1ae345.png",
+            "sha256": "eca28472defb4a1ae34544a13b2f41ac5a165a5415d038c8dab354880ac41e66",
+            "bytes": 560948
+          },
+          "target": {
+            "path": "sources/assets/a495d21dd964b3dbae51.png",
+            "bytes": 682884,
+            "sha256": "a495d21dd964b3dbae51f3ac713851e6eb92d40c88e085970a5fb33a58cccae9"
+          }
+        }
+      },
+      "W0_Normal": {
+        "scene": "9c8c0e0fadd97abf60088f667eba058ef077a71a8c0f5a4eff2782aa97f1ceb8",
+        "view": 6,
+        "method": "W0_Normal",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/e7a396ec456edcc7d523048ec502c8b7927fcd4cd24c74bb12d6b2ae2fbd1b1b.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/9c8c0e0fadd97abf60088f667eba058ef077a71a8c0f5a4eff2782aa97f1ceb8/6/W0_Normal/native/cases/9c8c0e0fadd97abf60088f667eba058ef077a71a8c0f5a4eff2782aa97f1ceb8__W0/evaluation/30000/per_frame.json",
+          "sha256": "79050de91e4cb0663617be2aef99b71edf996b233d0b01555efa09bd7458157e",
+          "bytes": 384425
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu:a800=1,gres/gpu=1,mem=128G,node=1",
+          "elapsed_seconds": 7788.0,
+          "exit_code": "0:0",
+          "job_id": "13853951",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": null,
+        "image": {
+          "image_name": "00199.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/7d302abf6fb508a4e0c9.png",
+            "sha256": "7d302abf6fb508a4e0c97aba292ed3ac22d06d60217187891bba6abbafef6c09",
+            "bytes": 566805
+          },
+          "target": {
+            "path": "sources/assets/a495d21dd964b3dbae51.png",
+            "bytes": 682884,
+            "sha256": "a495d21dd964b3dbae51f3ac713851e6eb92d40c88e085970a5fb33a58cccae9"
+          }
+        }
+      },
+      "QSS_Frame": {
+        "scene": "9c8c0e0fadd97abf60088f667eba058ef077a71a8c0f5a4eff2782aa97f1ceb8",
+        "view": 6,
+        "method": "QSS_Frame",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/763056403d68ffa4f93b09f5c856bdb30e7d13f42ba203a0c788d42c653a73e0.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/9c8c0e0fadd97abf60088f667eba058ef077a71a8c0f5a4eff2782aa97f1ceb8/6/QSS_Frame/native/cases/9c8c0e0fadd97abf60088f667eba058ef077a71a8c0f5a4eff2782aa97f1ceb8__W0/evaluation/30000/per_frame.json",
+          "sha256": "4e5a0ce3414577c78cf93516297ff94f0b58f498ccbd8223d76196d40359f390",
+          "bytes": 384425
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu:a800=1,gres/gpu=1,mem=128G,node=1",
+          "elapsed_seconds": 1157.0,
+          "exit_code": "0:0",
+          "job_id": "13886940",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": "47cdb9a938f87fb2f764a80cf554bd3c39ac64e7362a9a91357cda330107bd61",
+        "image": {
+          "image_name": "00199.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/c826f139f338b81a02e7.png",
+            "sha256": "c826f139f338b81a02e7502dd6aa4ff77ffd900feddbadda224ce667fb36ac25",
+            "bytes": 560831
+          },
+          "target": {
+            "path": "sources/assets/a495d21dd964b3dbae51.png",
+            "bytes": 682884,
+            "sha256": "a495d21dd964b3dbae51f3ac713851e6eb92d40c88e085970a5fb33a58cccae9"
+          }
+        }
+      }
+    }
+  },
+  {
+    "scene": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e",
+    "view": 9,
+    "label": "Silverware",
+    "role": "supplement",
+    "common_camera_count": 372,
+    "camera_key": [
+      "test",
+      "00191.png",
+      "c5d558dcdd39d834aecc9227b4bbb1de1b3559c3e617591513e10d291b4d3aad"
+    ],
+    "selection_rule": "Median lexicographic common held-out camera; scenes chosen by content diversity from GT-only overview",
+    "methods": {
+      "QSS_Frame": {
+        "scene": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e",
+        "view": 9,
+        "method": "QSS_Frame",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/bbb116a8c303c6efa5a98ca82840752b54f6dfb2879692256fa893fe24b6dff6.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/9/QSS_Frame/native/cases/9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e__W0/evaluation/30000/per_frame.json",
+          "sha256": "af43a15194dc0691335f23c19d2f449a1418568a498656b98d099365c0230704",
+          "bytes": 367154
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu=1,mem=64G,node=1",
+          "cluster": "phase3",
+          "elapsed_seconds": 1334,
+          "exit_code": "0:0",
+          "job_id": "830046",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": "47cdb9a938f87fb2f764a80cf554bd3c39ac64e7362a9a91357cda330107bd61",
+        "image": {
+          "image_name": "00191.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/bd244711cda9dac9d4e7.png",
+            "sha256": "bd244711cda9dac9d4e72006bbdad00740f309599b192ae7f7405b240a20fa86",
+            "bytes": 397771
+          },
+          "target": {
+            "path": "sources/assets/c5d558dcdd39d834aecc.png",
+            "bytes": 432775,
+            "sha256": "c5d558dcdd39d834aecc9227b4bbb1de1b3559c3e617591513e10d291b4d3aad"
+          }
+        }
+      },
+      "W0_Normal": {
+        "scene": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e",
+        "view": 9,
+        "method": "W0_Normal",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/582386b04250db2f3a917bb4e202389fa55ccd0c0664ce03a818b4fcde377aa5.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/9/W0_Normal/native/cases/9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e__W0/evaluation/30000/per_frame.json",
+          "sha256": "847381ff7c566783b25ae0eed1fd97a8e45dfc448245d0d217a4e77feb0a4108",
+          "bytes": 367186
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu=1,mem=64G,node=1",
+          "cluster": "phase3",
+          "elapsed_seconds": 5011,
+          "exit_code": "0:0",
+          "job_id": "825600",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": null,
+        "image": {
+          "image_name": "00191.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/434f6345e1cc1b01b95c.png",
+            "sha256": "434f6345e1cc1b01b95cf911a041ff6f36fe5510cf87457fb2a2906a17adc45e",
+            "bytes": 398539
+          },
+          "target": {
+            "path": "sources/assets/c5d558dcdd39d834aecc.png",
+            "bytes": 432775,
+            "sha256": "c5d558dcdd39d834aecc9227b4bbb1de1b3559c3e617591513e10d291b4d3aad"
+          }
+        }
+      },
+      "G1_Normal": {
+        "scene": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e",
+        "view": 9,
+        "method": "G1_Normal",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/be95a8e752e6e949ffbcde5e487d9218678fff7d25d03ff4eac733967f31c961.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/9/G1_Normal/native/cases/9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e__G1/evaluation/30000/per_frame.json",
+          "sha256": "8f8e9cc2d56176f52a9e17ff48a2d4d650387a117f6b9a5b538a456da5221f36",
+          "bytes": 367146
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu=1,mem=64G,node=1",
+          "cluster": "phase3",
+          "elapsed_seconds": 5008,
+          "exit_code": "0:0",
+          "job_id": "827330",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": null,
+        "image": {
+          "image_name": "00191.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/ebb75f6a634dcfabfa33.png",
+            "sha256": "ebb75f6a634dcfabfa339d82a40b44cf9297e247cedcf36c4ef66805790629fe",
+            "bytes": 398241
+          },
+          "target": {
+            "path": "sources/assets/c5d558dcdd39d834aecc.png",
+            "bytes": 432775,
+            "sha256": "c5d558dcdd39d834aecc9227b4bbb1de1b3559c3e617591513e10d291b4d3aad"
+          }
+        }
+      },
+      "Random_Frame": {
+        "scene": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e",
+        "view": 9,
+        "method": "Random_Frame",
+        "verified": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/results/verified/d70b0696998d3740111bddc2f161230530107b7465097602afe15b5c34a5a899.json",
+        "rows_pointer": {
+          "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/reconstruction/main/9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e/9/Random_Frame/native/cases/9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e__W0/evaluation/30000/per_frame.json",
+          "sha256": "94ca23cce44e28021ca68294304a2aa1f3540bc71731656375c5fce787e007f9",
+          "bytes": 368326
+        },
+        "accounting": {
+          "account": "owner_a",
+          "alloc_tres": "billing=4,cpu=4,gres/gpu=1,mem=64G,node=1",
+          "cluster": "phase3",
+          "elapsed_seconds": 1625,
+          "exit_code": "0:0",
+          "job_id": "828550",
+          "state": "COMPLETED"
+        },
+        "scorer_sha256": null,
+        "image": {
+          "image_name": "00191.png",
+          "split": "test",
+          "render": {
+            "path": "sources/assets/24dc9e158098daeababe.png",
+            "sha256": "24dc9e158098daeababed58db3bc3d0065165dc9a7cae8532f16f61a2b8eb50a",
+            "bytes": 396241
+          },
+          "target": {
+            "path": "sources/assets/c5d558dcdd39d834aecc.png",
+            "bytes": 432775,
+            "sha256": "c5d558dcdd39d834aecc9227b4bbb1de1b3559c3e617591513e10d291b4d3aad"
+          }
+        }
+      }
+    }
+  }
+]

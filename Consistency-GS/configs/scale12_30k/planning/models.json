@@ -1,0 +1,83 @@
+{
+  "G0": {
+    "adapter": null,
+    "source": "original GSFixer, no LoRA",
+    "training_seed": null
+  },
+  "W0_A": {
+    "adapter": {
+      "path": "${ARTIFACT_ROOT}/consistency_gs_scale_20261025/run/training/W0_A/endpoints/adapter_960.pt",
+      "sha256": "1be7c4a999bd0d4477212e732522937e3c3b1fe8148a5e429578b07349da7b7a",
+      "bytes": 264454386
+    },
+    "endpoint": {
+      "path": "${ARTIFACT_ROOT}/consistency_gs_scale_20261025/run/training/W0_A/endpoint_960.json",
+      "sha256": "895c13437bbf8010d503bd72cc767893bff785cd453e51ed8844186af23cc8e6",
+      "bytes": 595
+    },
+    "source_protocol": {
+      "path": "${ARTIFACT_ROOT}/consistency_gs_scale_20261025/run/protocol.json",
+      "sha256": "a708dcda95df7d470b01af0f23d3e20453c5ea9fdc2e319e4b765a32fdb67e28",
+      "bytes": 3243
+    },
+    "training_seed": 20261023,
+    "initial_hash": "597946e5e618853acaa19533a7e9fbdc97c3f40fe28250859269d13edbd88ebf"
+  },
+  "W5_A": {
+    "adapter": {
+      "path": "${ARTIFACT_ROOT}/consistency_gs_scale_20261025/run/training/W5_A/endpoints/adapter_960.pt",
+      "sha256": "91add21bfb79b6dc5368fc2d5558abcdd5f19aa0a96f406678fcdd18844de125",
+      "bytes": 264454386
+    },
+    "endpoint": {
+      "path": "${ARTIFACT_ROOT}/consistency_gs_scale_20261025/run/training/W5_A/endpoint_960.json",
+      "sha256": "9ddba08c8b9d76296af75e02f35af1a0c8dbfaa30534a9e7b4afc4a513aea037",
+      "bytes": 595
+    },
+    "source_protocol": {
+      "path": "${ARTIFACT_ROOT}/consistency_gs_scale_20261025/run/protocol.json",
+      "sha256": "a708dcda95df7d470b01af0f23d3e20453c5ea9fdc2e319e4b765a32fdb67e28",
+      "bytes": 3243
+    },
+    "training_seed": 20261023,
+    "initial_hash": "597946e5e618853acaa19533a7e9fbdc97c3f40fe28250859269d13edbd88ebf"
+  },
+  "W0_B": {
+    "adapter": {
+      "path": "${ARTIFACT_ROOT}/consistency_gs_scale_20261025/run/training/W0_B/endpoints/adapter_960.pt",
+      "sha256": "6710c208e5ae3efe27459b81915022b5a38be5abe68e86e5bb2d56456fdc5e8b",
+      "bytes": 264454386
+    },
+    "endpoint": {
+      "path": "${ARTIFACT_ROOT}/consistency_gs_scale_20261025/run/training/W0_B/endpoint_960.json",
+      "sha256": "730e6a4ec14420983837616afd712955acc63b991341978e9cd62664ac1c4d5f",
+      "bytes": 595
+    },
+    "source_protocol": {
+      "path": "${ARTIFACT_ROOT}/consistency_gs_scale_20261025/run/protocol.json",
+      "sha256": "a708dcda95df7d470b01af0f23d3e20453c5ea9fdc2e319e4b765a32fdb67e28",
+      "bytes": 3243
+    },
+    "training_seed": 20261025,
+    "initial_hash": "185ab09e8a5bfd76d45daa3afe2edd2968f765fc66bbcd5760ab1327363d5586"
+  },
+  "W5_B": {
+    "adapter": {
+      "path": "${ARTIFACT_ROOT}/consistency_gs_scale_20261025/run/training/W5_B/endpoints/adapter_960.pt",
+      "sha256": "38338af9fcca2a37f9ec5dfbf1bf39b734046b680a9ed7f741527fda01b94198",
+      "bytes": 264454386
+    },
+    "endpoint": {
+      "path": "${ARTIFACT_ROOT}/consistency_gs_scale_20261025/run/training/W5_B/endpoint_960.json",
+      "sha256": "4260c52d4a61357f86d2a76364d0d597629b4a85b5a44b538fa27ce2801c42e3",
+      "bytes": 595
+    },
+    "source_protocol": {
+      "path": "${ARTIFACT_ROOT}/consistency_gs_scale_20261025/run/protocol.json",
+      "sha256": "a708dcda95df7d470b01af0f23d3e20453c5ea9fdc2e319e4b765a32fdb67e28",
+      "bytes": 3243
+    },
+    "training_seed": 20261025,
+    "initial_hash": "185ab09e8a5bfd76d45daa3afe2edd2968f765fc66bbcd5760ab1327363d5586"
+  }
+}

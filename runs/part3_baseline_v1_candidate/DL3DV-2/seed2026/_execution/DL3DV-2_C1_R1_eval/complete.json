@@ -1,0 +1,30 @@
+{
+  "action": "DL3DV-2/C1/R1/eval",
+  "argv": [
+    "bash",
+    "scripts/run_python.sh",
+    "-m",
+    "p4.evaluate",
+    "--prepared",
+    "data/prepared/DL3DV-2",
+    "--dataset",
+    "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/_dataset",
+    "--model",
+    "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R1",
+    "--iteration",
+    "10000",
+    "--split",
+    "test"
+  ],
+  "started_at": "2026-10-08T02:22:31.006226+00:00",
+  "job_id": "12942565",
+  "state": "COMPLETE",
+  "exit_code": 0,
+  "seconds": 6.57652927498566,
+  "outputs": [
+    {
+      "path": "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "1700d3a312b871063db9f6a8b1a3c0944431ba3a8d209f9148cf066b1bfefb8a"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "path": "vendor/gaussian-splatting",
+  "commit": "54c035f7834b564019656c3e3fcc3646292f727d",
+  "raw_git_diff": "diff --git a/submodules/simple-knn b/submodules/simple-knn\n--- a/submodules/simple-knn\n+++ b/submodules/simple-knn\n@@ -1 +1 @@\n-Subproject commit 86710c2d4b46680c02301765dd79e465819c8f19\n+Subproject commit 86710c2d4b46680c02301765dd79e465819c8f19-dirty\n",
+  "tracked_content_checked": 60,
+  "tracked_content_mismatches": [],
+  "submodules": [
+    {
+      "path": "SIBR_viewers",
+      "expected": "d8856f60c5384cc1975439193bb627d77d917d77",
+      "initialized": false
+    },
+    {
+      "path": "submodules/diff-gaussian-rasterization",
+      "head": "9c5c2028f6fbee2be239bc4c9421ff894fe4fbe0",
+      "expected": "9c5c2028f6fbee2be239bc4c9421ff894fe4fbe0",
+      "initialized": true
+    },
+    {
+      "path": "submodules/fused-ssim",
+      "expected": "1272e21a282342e89537159e4bad508b19b34157",
+      "initialized": false
+    },
+    {
+      "path": "submodules/simple-knn",
+      "head": "86710c2d4b46680c02301765dd79e465819c8f19",
+      "expected": "86710c2d4b46680c02301765dd79e465819c8f19",
+      "initialized": true
+    }
+  ],
+  "git_version": "git version 2.25.1"
+}

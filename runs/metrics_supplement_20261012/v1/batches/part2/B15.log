@@ -1,0 +1,11 @@
+/hpc2hdd/home/hyan904/project/Project_4/envs/part2/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/hpc2hdd/home/hyan904/project/Project_4/envs/part2/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/hpc2hdd/home/hyan904/project/Project_4/envs/part2/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/hpc2hdd/home/hyan904/project/Project_4/envs/part2/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loaded hierarchy with 31824 nodes from /hpc2hdd/home/hyan904/project/Project_4/runs/metrics_supplement_20261012/v1/cases/B15/native_readonly_view/model/hierarchy.ply, 31824 root nodes as initial active set
+Loaded hierarchy with 31824 nodes from /hpc2hdd/home/hyan904/project/Project_4/runs/part2/Re10k-1/sparse/model/hierarchy.ply, 31824 root nodes as initial active set
+B15 complete

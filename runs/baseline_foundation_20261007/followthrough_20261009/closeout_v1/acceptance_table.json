@@ -1,0 +1,1221 @@
+{
+  "schema_version": 2,
+  "recorded_utc": "2026-10-09T16:10:48.511859+00:00",
+  "release_status": "SCOPED_SHORT_VALIDATION_COMPLETE_LONG_AND_FAIRNESS_LIMITS_REMAIN",
+  "components": [
+    {
+      "component": "指标评估器",
+      "implementation": "PASS",
+      "official_reproduction": "PASS",
+      "project_adaptation": "PASS",
+      "comparison_fairness": "PASS",
+      "valid_scope": "108对项目PNG及2对作者room PNG；PSNR/SSIM/LPIPS各口径单列；官方复现PASS仅指2对保存图指标",
+      "blockers": "不包含训练复现；FP32控制与官方默认TF32设置必须分别标注；Alex/VGG不得混列",
+      "evidence": [
+        "official_metric_sample/results.json",
+        "official_native_metrics/comparison.json",
+        "../validation_stage01_20261007/stage1_metrics/vgg_v1/summary.json"
+      ],
+      "minimum_next_step": "冻结指标名称、输入范围、精度和PNG/float口径；现有结果无需因本轮检查重训"
+    },
+    {
+      "component": "COLMAP初始化 + GS公共组件",
+      "implementation": "PASS",
+      "official_reproduction": "UNVERIFIED",
+      "project_adaptation": "PASS",
+      "comparison_fairness": "PASS",
+      "valid_scope": "3场景COLMAP导出/解析/投影/训练对齐；GS限DL3DV一个固定训练图的状态恢复与非退化单步对照；公平性限定Part1整体初始化流程项目表；新增3场景原生SIFT对应检查，Re10k126共同非退化对独立测量；正式项目图片指标使用已批准内容隔离v1（Re10k9、DL3DV39、Waymo25），旧Re10k35帧不得作为严格未见RGB结果；锁定官方3DGS完整room30k、272训练/39测试、原生渲染指标已完成；新增训练匹配视差/单应性描述；P1/P3各两次原生及一次项目短重复，采样/LR/调度触发一致",
+      "blockers": "原生room单场景已完成；当前版本与作者2023参考不同，数值等价未预设阈值；Re10k原生自标定差异仍无唯一归因；增密后原生自身与项目均出现数值分叉，尚未证明项目长训练质量与原生等价",
+      "evidence": [
+        "colmap/summary.json",
+        "colmap/raw_reference/summary.json",
+        "gs_supplement_retry/comparison.json",
+        "gs_foundation/p1_comparison.json",
+        "gs_foundation/p3_comparison.json",
+        "gs_foundation/failure_cpu_diagnosis.json",
+        "../validation_stage01_20261007/stage1_camera_cpu/summary.json",
+        "../validation_stage01_20261007/stage1_camera_gpu_tracked_guard/summary.json",
+        "closure_20261008/colmap_pairs/interpretation_v1.json",
+        "closure_20261008/content_split/impact_and_candidate_metrics.json",
+        "closure_20261008/content_split/adoption_approval.json",
+        "../baseline_v1_evaluation_20261008/index.json",
+        "closure_20261008/native_cpu_room_closeout_v1/official_room_acceptance.json",
+        "remaining_20261009/colmap_geometry/summary.json",
+        "remaining_20261009/gs_repeats/comparison.json",
+        "remaining_20261009/gs_repeats/schedule_interpretation_v1.json"
+      ],
+      "minimum_next_step": "保留room完整原生参照并披露版本和数值差异；不以单场景完成替代项目所有配置验证",
+      "official_protocol_execution": "PASS_ROOM_ONLY",
+      "official_numeric_equivalence": "UNVERIFIED"
+    },
+    {
+      "component": "VGGT初始化",
+      "implementation": "PASS",
+      "official_reproduction": "UNVERIFIED",
+      "project_adaptation": "PASS",
+      "comparison_fairness": "PASS",
+      "valid_scope": "4视图原生预测/导出；Re10k209视图精确重放；另有官方evaluation分支6序列/60帧/270对Co3D检查通过；公平性限定项目crop/global50/250k协议；正式项目图片指标使用已批准内容隔离v1（Re10k9、DL3DV39、Waymo25），旧Re10k35帧不得作为严格未见RGB结果；完整官方FFQuick无BA：41类/399序列/3990帧/17955对，冻结seed0和10视图；原生返回数组与独立CDF统计核对通过",
+      "blockers": "完整官方基准执行与输入/统计一致性已通过；原生均值相对官方FFQuick差-0.238至+0.721个百分点。未预设论文数值等价阈值，不追加事后PASS阈值；仅限定当前版本和协议",
+      "evidence": [
+        "neural/vggt/summary.json",
+        "neural_full_replay/replay/summary.json",
+        "neural_official_plan.json",
+        "official_vggt_co3d/gpu_debug_v1/summary.json",
+        "official_vggt_co3d/strict_checkpoint.json",
+        "official_vggt_co3d_full/download_plan.json",
+        "official_vggt_co3d_full/offline_transport_regression.json",
+        "co3d_transfer_tests/continuation_v3_launch.json",
+        "co3d_transfer_tests/pre_submission_hardening/offline_windows_v1.json",
+        "co3d_transfer_tests/pre_submission_hardening/offline_hpc_v1.json",
+        "co3d_transfer_tests/pre_submission_hardening/live_ledger_gate.json",
+        "official_vggt_co3d_full/local_transfer/local_cpu_segmented2/hpc_import.json",
+        "closure_20261008/co3d_cap_amendment_plan.json",
+        "closure_20261008/content_split/adoption_approval.json",
+        "../baseline_v1_evaluation_20261008/index.json",
+        "closure_20261008/co3d_cap_amendment_approval.json",
+        "closure_20261008/co3d_cap5_hpc_resume_v1/forecast.json",
+        "closure_20261009/vggt_full_acceptance.json",
+        "official_vggt_co3d_full_native/v2/gpu/summary.json"
+      ],
+      "minimum_next_step": "本项无需重复GPU运行；保留官方完整参照、版本与差异，作为已锁定项目初始化流程的基础证据",
+      "official_protocol_execution": "PASS_FULL41_FF_QUICK_NO_BA",
+      "official_numeric_equivalence": "UNVERIFIED_NO_PREDECLARED_SCORE_THRESHOLD",
+      "official_metrics": [
+        {
+          "metric": "AUC@3",
+          "ours_percent": 57.37067148449262,
+          "official_FF_Quick_percent": 56.65,
+          "signed_delta_percentage_points": 0.7206714844926196
+        },
+        {
+          "metric": "AUC@5",
+          "ours_percent": 67.93170731707318,
+          "official_FF_Quick_percent": 67.45,
+          "signed_delta_percentage_points": 0.48170731707317316
+        },
+        {
+          "metric": "AUC@15",
+          "ours_percent": 83.7809093646492,
+          "official_FF_Quick_percent": 83.89,
+          "signed_delta_percentage_points": -0.1090906353507961
+        },
+        {
+          "metric": "AUC@30",
+          "ours_percent": 89.74218608852755,
+          "official_FF_Quick_percent": 89.98,
+          "signed_delta_percentage_points": -0.23781391147245756
+        }
+      ]
+    },
+    {
+      "component": "VGGT-Ω初始化",
+      "implementation": "PASS",
+      "official_reproduction": "UNVERIFIED",
+      "project_adaptation": "PASS",
+      "comparison_fairness": "PASS",
+      "valid_scope": "官方416 Reproduction权重；4训练视图适配；完整原生Sintel16场景160相机/720对与154有效深度帧、6原生合法跳过；正式项目图片指标使用已批准内容隔离v1（Re10k9、DL3DV39、Waymo25），旧Re10k35帧不得作为严格未见RGB结果",
+      "blockers": "作者已明确max_size512为修复后评估协议，当前锁定版本已执行；论文数值等价尚未建立验收容差，不能后设阈值宣称通过",
+      "evidence": [
+        "neural/vggt_omega/summary.json",
+        "neural/preflight.json",
+        "neural_official_plan.json",
+        "official_omega_sintel_native_v2/full/summary.json",
+        "official_omega_sintel_native/depth_gate_diagnosis.json",
+        "official_omega_sintel_doc416_observer/native512_repeat/summary.json",
+        "official_omega_sintel_doc416_observer/documented416/summary.json",
+        "official_omega_sintel_doc416_observer/comparison.json",
+        "official_omega_sintel_doc416_observer/launch_readiness.json",
+        "official_omega_sintel_doc416_observer/config_assessment.json",
+        "closure_20261008/omega_protocol_resolution.json",
+        "closure_20261008/content_split/adoption_approval.json",
+        "../baseline_v1_evaluation_20261008/index.json"
+      ],
+      "minimum_next_step": "以修复后原生512完整结果为官方参照，保留416对照及数值差；不再为已解决的resize协议问题重复跑GPU",
+      "official_protocol_execution": "PASS",
+      "official_numeric_equivalence": "UNVERIFIED"
+    },
+    {
+      "component": "i3dgs即时重建项目协议",
+      "implementation": "PASS",
+      "official_reproduction": "UNVERIFIED",
+      "project_adaptation": "PASS",
+      "comparison_fairness": "UNVERIFIED",
+      "valid_scope": "4个原生重放、6历史leaf渲染；原生room311输入/39测试/8459GS更新，逐帧指标与曝光独立通过；严格协议与官方含test定位协议分表；正式项目图片指标使用已批准内容隔离v1（Re10k9、DL3DV39、Waymo25），旧Re10k35帧不得作为严格未见RGB结果；Re10k两路额外原生100epoch诊断，600/500新增更新、有限loss/保存检查通过；未读取测试RGB或替换旧模型；8终态独立重载及88张批准验证图通过；0/1/10/100epoch全部保留，不按分数挑选终态",
+      "blockers": "Re10k full/sparse各仅30次GS更新；不能标充分收敛；公开MegaLoc与论文MixVPR不同；无room独立作者数字；DL3DV/Re10k仅1共同帧，配对ATE不可用；缺真实几何完整性证据；独立finetune诊断不能计入旧30次更新模型，也未证明收敛；默认30次更新不能代表充分优化；增加更新后部分指标/视图退化，收敛与充分优化公平性仍未验证",
+      "evidence": [
+        "i3dgs_trace_audit.json",
+        "i3dgs_paired_pose_scope.json",
+        "i3dgs_official_room/plan.json",
+        "i3dgs_official_room/independent_acceptance.json",
+        "i3dgs_official_room/per_frame_metrics.json",
+        "i3dgs_official_room/reference_assessment.json",
+        "../validation_stage01_20261007/stage1_i3dgs_gpu/summary.json",
+        "closure_20261008/content_split/adoption_approval.json",
+        "../baseline_v1_evaluation_20261008/index.json",
+        "remaining_20261009/i3dgs/summary.json",
+        "followthrough_20261009/i3dgs/gpu_summary.json",
+        "followthrough_20261009/i3dgs/interpretation.json"
+      ],
+      "minimum_next_step": "保留并标明默认即时终态；若需充分优化质量对照，先冻结独立finetune协议及模型/曝光导出规则，再批准选择性重跑。"
+    },
+    {
+      "component": "GeoQuery项目接口",
+      "implementation": "PASS",
+      "official_reproduction": "UNVERIFIED",
+      "project_adaptation": "PASS",
+      "comparison_fairness": "PASS",
+      "valid_scope": "三场景原生封装接口、双后端渲染及TRAIN-only深度坐标；修复后完整两轮生成/训练来源和配对关系通过；PASS仅指声明的项目改编流程；正式项目图片指标使用已批准内容隔离v1（Re10k9、DL3DV39、Waymo25），旧Re10k35帧不得作为严格未见RGB结果；新增原生room9的3100循环、39生成图与100后续循环及CPU图像/参考来源/loss/存档检查通过；原生room9/DA3/from-scratch完整60000循环、30轮1170生成、3评估点117图配对和全部训练参考来源、每项600条loss日志及3个有限checkpoint独立CPU验收通过；3场景固定首查询5变体组合验证通过，深度替换的变化大于仅后端替换",
+      "blockers": "本轮执行缺口已补齐；作者父GScheckpoint、论文MVSFormer++深度、作者room数值参照和精确环境仍未取得。原生协议含全源SfM/测试相机信息，项目GS深度替换也不等价于原生DA3；仅能按声明协议分别使用；该15次生成仅证明因素隔离与接口有效，不证明整个闭环等价",
+      "evidence": [
+        "geoquery/verdict.json",
+        "geoquery/repeat_v1/summary.json",
+        "geoquery_gsplat/renderer_gpu_v1/summary.json",
+        "geoquery_depth_control_v2/depth_gpu_v1/summary.json",
+        "geoquery_depth_control_v2/inference_gpu_v1/summary.json",
+        "geoquery_depth_control_v2/schedule_remaining_contract.json",
+        "selective_rerun/postrun_v3/summary.json",
+        "selective_rerun/postrun_v3/descriptive_metrics.json",
+        "geoquery/official_reference_gap.json",
+        "closure_20261008/geoquery_native/actual_hpc_inventory.json",
+        "closure_20261008/geoquery_native/room_split_verification.json",
+        "closure_20261008/geoquery_native/reconfusion_room_inventory.json",
+        "closure_20261008/content_split/adoption_approval.json",
+        "../baseline_v1_evaluation_20261008/index.json",
+        "closure_20261008/geoquery_native/dependency_metadata_plan_v4.json",
+        "closure_20261008/geoquery_native/native_assets_download_plan.json",
+        "closure_20261008/geoquery_native/native_assets_regression_windows.json",
+        "closure_20261008/native_cpu_room_closeout_v1/geoquery_cpu_acceptance.json",
+        "closure_20261008/native_progress_v2/receipt.json",
+        "closure_20261008/geoquery_native/native_short_acceptance_v1/receipt.json",
+        "closure_20261008/native_full_launch_v1/receipt.json",
+        "closure_20261009/geoquery_queue_recovery_v1/preflight.json",
+        "closure_20261009/geoquery_queue_recovery_v1/forecast.json",
+        "closure_20261009/geoquery_full_acceptance_v1/receipt.json",
+        "closure_20261009/geoquery_complete_v1/accounting.json",
+        "closure_20261008/geoquery_native/native_full_v1/execution/result.json",
+        "remaining_20261009/geoquery_factorial/gpu/summary.json"
+      ],
+      "minimum_next_step": "无需重跑本次原生60k；以锁定项目适配和修复后C0/C1/C2开展创新。若主张论文数值等价或原生/项目因果等价，须先取得对应参照并另定受控实验",
+      "official_native_execution": "PASS_SHORT_ROOM9_ONLY",
+      "official_protocol_execution": "PASS_RELEASED_NATIVE_ROOM9_60K_WITH_DISCLOSED_DA3_AND_FROM_SCRATCH",
+      "official_numeric_equivalence": "UNVERIFIED_NO_AUTHOR_ROOM_TARGET_OR_EXACT_PARENT_AND_DEPTH",
+      "native_full_metrics": [
+        {
+          "step_index": 9999,
+          "native_float_metrics": {
+            "psnr": 18.07316780090332,
+            "ssim": 0.6506169438362122,
+            "lpips": 0.36069726943969727,
+            "ellipse_time": 0.0020104738382192757,
+            "num_GS": 329985
+          },
+          "independent_png_psnr_mean": 18.066044022663014,
+          "quantization_derived_float_psnr_interval": [
+            17.979102900849792,
+            18.171322730313797
+          ]
+        },
+        {
+          "step_index": 19999,
+          "native_float_metrics": {
+            "psnr": 18.452585220336914,
+            "ssim": 0.6618345379829407,
+            "lpips": 0.337062805891037,
+            "ellipse_time": 0.0020307394174429085,
+            "num_GS": 365087
+          },
+          "independent_png_psnr_mean": 18.453784337064274,
+          "quantization_derived_float_psnr_interval": [
+            18.353405811769353,
+            18.55025482537109
+          ]
+        },
+        {
+          "step_index": 59999,
+          "native_float_metrics": {
+            "psnr": 18.234130859375,
+            "ssim": 0.6611238718032837,
+            "lpips": 0.3315522372722626,
+            "ellipse_time": 0.0021653603284786907,
+            "num_GS": 365087
+          },
+          "independent_png_psnr_mean": 18.25555673500851,
+          "quantization_derived_float_psnr_interval": [
+            18.138610716886205,
+            18.326673439868628
+          ]
+        }
+      ]
+    },
+    {
+      "component": "旧C0/C1/C2配对对照",
+      "implementation": "PASS",
+      "official_reproduction": "N/A",
+      "project_adaptation": "UNVERIFIED",
+      "comparison_fairness": "FAIL",
+      "valid_scope": "全一权重loss/像素梯度、零权重处理、9个R1→R2加载；FAIL仅针对固定真实批次/同生成图的严格配对主张",
+      "blockers": "旧结果存在pseudo消耗真实Python RNG及R1 RGB不一致的混杂；新命名空间已修复并完成12训练阶段，旧结果不覆盖",
+      "evidence": [
+        "fusion/verdict.json",
+        "fusion/repeat_v1/cpu_sampling_regression.json",
+        "fusion/shared_r1_v1/summary.json",
+        "fusion/adam_corrected_v1/summary.json"
+      ],
+      "minimum_next_step": "旧R1/R2仅保留为历史观察；严格配对表使用新C1/C2，复用已校验的旧C0"
+    },
+    {
+      "component": "已批准独立RNG修复",
+      "implementation": "PASS",
+      "official_reproduction": "N/A",
+      "project_adaptation": "PASS",
+      "comparison_fairness": "PASS",
+      "valid_scope": "3场景CPU完整6000次真实采样及GPU8步/4+4恢复；正式两轮36动作及12训练阶段验收通过；限定三个场景seed2026；正式项目图片指标使用已批准内容隔离v1（Re10k9、DL3DV39、Waymo25），旧Re10k35帧不得作为严格未见RGB结果",
+      "blockers": "36动作/12训练/2181证据检查通过；这是三个既定场景单种子验收，不证明创新优越性或所有配置通用性",
+      "evidence": [
+        "fusion/repeat_v1/summary.json",
+        "fusion/integration_mapping.json",
+        "candidate_branch_receipt.json",
+        "selective_rerun/plan.json",
+        "selective_rerun/read-only_review.json",
+        "selective_rerun/c0_reuse_receipt.json",
+        "selective_rerun/approved_integration_receipt.json",
+        "selective_rerun/approved_gate_check.json",
+        "selective_rerun/postrun_v3/summary.json",
+        "selective_rerun/postrun_v3/descriptive_metrics.json",
+        "closure_20261008/content_split/adoption_approval.json",
+        "../baseline_v1_evaluation_20261008/index.json"
+      ],
+      "minimum_next_step": "新C1/C2取代旧混杂对照用于项目配对表；保留C0；新增策略从此固定协议派生"
+    },
+    {
+      "component": "HI-SLAM2 / S3PO-GS",
+      "implementation": "N/A",
+      "official_reproduction": "N/A",
+      "project_adaptation": "N/A",
+      "comparison_fairness": "N/A",
+      "valid_scope": "当前没有实际运行",
+      "blockers": "本轮不新增方法部署",
+      "evidence": [],
+      "minimum_next_step": "无"
+    },
+    {
+      "component": "测试RGB内容隔离修复",
+      "implementation": "PASS",
+      "official_reproduction": "N/A",
+      "project_adaptation": "PASS",
+      "comparison_fairness": "PASS",
+      "valid_scope": "固定三场景精确像素相异；Re10k9/35覆盖；36组当前结果完成重汇总。不是时间独立性或全新盲测证明；验证范围已批准Re10k11/DL3DV38/Waymo25，测试9协议保持不变",
+      "blockers": "旧35帧测试/验证保留为历史；新9测试和11验证已分别批准，均非新盲测",
+      "minimum_next_step": "测试走p4.baseline_results，调参验证走p4.validation_results；改变数据需重新审计",
+      "evidence": [
+        "closure_20261008/content_split/summary.json",
+        "closure_20261008/content_split/regression_windows.json",
+        "../baseline_v1_evaluation_20261008/index.json",
+        "closure_20261008/content_split/validation_adoption_approval.json",
+        "closure_20261008/content_split/validation_regression_windows.json"
+      ]
+    },
+    {
+      "component": "GS长训练原生/项目等价（独立限制）",
+      "implementation": "PASS",
+      "official_reproduction": "UNVERIFIED",
+      "project_adaptation": "UNVERIFIED",
+      "comparison_fairness": "UNVERIFIED",
+      "valid_scope": "PASS限投影、非退化单步、精确恢复、采样/LR/调度；不包含长训练等价。；官方room三路1000步、272相机、112627点、四RNG初态、LR/采样/调度通过。首步旋转严格容差未通过，不能概括为全部更新等价。；独立CPU公式复现Adam放大近零旋转梯度的首步幅度，误差不超过2.81e-10；原非零梯度具体来源和长期影响未验证",
+      "blockers": "原生自身与项目均出现首步旋转超容差及增密后分叉；长期等价未验证。严格失败证据保留，不以重复差异重新定义容差。",
+      "evidence": [
+        "remaining_20261009/gs_repeats/comparison.json",
+        "remaining_20261009/gs_repeats/schedule_interpretation_v1.json",
+        "gs_supplement_retry/comparison.json",
+        "followthrough_20261009/gs_room/short_comparison.json",
+        "followthrough_20261009/review/gs_room_initial_rng_review_20261009.json",
+        "followthrough_20261009/review/gs_room_rotation_review_20261009.json"
+      ],
+      "minimum_next_step": "先准备/核对room原生有效相机、初始化与采样状态，再完整30k。原生实测33.5分钟，单项超过30分钟仍需确认。"
+    }
+  ],
+  "official_and_project_tables_separate": true,
+  "completed_this_closure": [
+    "AuthorOmega benchmark resize protocol resolved from primary source",
+    "Three-scene independent matched-feature epipolar geometry",
+    "Full source/processed/RGB cross-split identity check",
+    "Approved9-frame Re10k scope adopted;36current result groups validated without retraining",
+    "ReconFusion room3/6/9split metadata recovered and native split indexing verified",
+    "Co3D37complete categories exact cache imported; cap correctly stopped remainder",
+    "ApprovedRe10k11 validation scope enabled; test9 policy bytes and36published means unchanged",
+    "GeoQuery native dependency constraints resolved in isolated-overlay plan;265464643bytes planned including sources,300MB cap proposed; no installation or native full training",
+    "GeoQuery approved300MBassets downloaded,383files retained onHPC;271405050bytesreserved.",
+    "Independent72distributionoverlay, nativeCLI,311RGB/3-6-9splits, camera/point/depth-contractCPUchecks passed.",
+    "Complete native3DGSroom30000iterations plus39testframes; current-version metrics and older-author differences retained.",
+    "Native room TRAIN9 DA3 depth coordinate/scale gates passed;3.8475seconds inference; no test RGB used.",
+    "GeoQuery unmodified native3100loop+39refinements complete; independent39PNGpair/reference/loss/state CPUaudit passed.",
+    "Native60k CPUreadiness passed,16weightfiles verified; user approved65min0.63CNYsingleA40and5GBcumulativeCo3Dcap.",
+    "VGGTfull41native benchmark completed and all399sequences17955pairs independently reaggregated; maxAUCdifference3.33e-16.",
+    "Co3Ddownload completed at4204158993/5000000000reserved source bytes; no selection or protocol change.",
+    "GeoQuery native60000iterations30rounds1170generated images and three evaluation/checkpoint stages complete; independent CPU output acceptance PASS."
+  ],
+  "budget": {
+    "jobs": [
+      {
+        "id": "12959955",
+        "state": "COMPLETED",
+        "start_beijing": "2026-10-09T23:49:07",
+        "end_beijing": "2026-10-09T23:49:12",
+        "elapsed_seconds": "5",
+        "exit": "0:0",
+        "resources": "billing=2,cpu=2,mem=16G,node=1"
+      },
+      {
+        "id": "12959957",
+        "state": "COMPLETED",
+        "start_beijing": "2026-10-09T23:49:41",
+        "end_beijing": "2026-10-09T23:53:27",
+        "elapsed_seconds": "226",
+        "exit": "0:0",
+        "resources": "billing=4,cpu=4,gres/gpu:a40=1,gres/gpu=1,mem=32G,node=1"
+      },
+      {
+        "id": "12959959",
+        "state": "COMPLETED",
+        "start_beijing": "2026-10-09T23:50:55",
+        "end_beijing": "2026-10-09T23:50:58",
+        "elapsed_seconds": "3",
+        "exit": "0:0",
+        "resources": "billing=2,cpu=2,mem=24G,node=1"
+      },
+      {
+        "id": "12959964",
+        "state": "COMPLETED",
+        "start_beijing": "2026-10-09T23:52:31",
+        "end_beijing": "2026-10-09T23:52:47",
+        "elapsed_seconds": "16",
+        "exit": "0:0",
+        "resources": "billing=4,cpu=4,gres/gpu:a40=1,gres/gpu=1,mem=24G,node=1"
+      },
+      {
+        "id": "12959990",
+        "state": "COMPLETED",
+        "start_beijing": "2026-10-09T23:58:08",
+        "end_beijing": "2026-10-09T23:58:12",
+        "elapsed_seconds": "4",
+        "exit": "0:0",
+        "resources": "billing=2,cpu=2,mem=16G,node=1"
+      },
+      {
+        "id": "12960001",
+        "state": "COMPLETED",
+        "start_beijing": "2026-10-10T00:03:49",
+        "end_beijing": "2026-10-10T00:04:00",
+        "elapsed_seconds": "11",
+        "exit": "0:0",
+        "resources": "billing=2,cpu=2,mem=16G,node=1"
+      },
+      {
+        "id": "12960006",
+        "state": "COMPLETED",
+        "start_beijing": "2026-10-10T00:05:30",
+        "end_beijing": "2026-10-10T00:05:34",
+        "elapsed_seconds": "4",
+        "exit": "0:0",
+        "resources": "billing=2,cpu=2,mem=16G,node=1"
+      },
+      {
+        "id": "12960024",
+        "state": "COMPLETED",
+        "start_beijing": "2026-10-10T00:09:44",
+        "end_beijing": "2026-10-10T00:09:46",
+        "elapsed_seconds": "2",
+        "exit": "0:0",
+        "resources": "billing=2,cpu=2,mem=16G,node=1"
+      }
+    ],
+    "raw_sacct": "12959955|COMPLETED|2026-10-09T23:49:07|2026-10-09T23:49:12|5|0:0|billing=2,cpu=2,mem=16G,node=1\n12959957|COMPLETED|2026-10-09T23:49:41|2026-10-09T23:53:27|226|0:0|billing=4,cpu=4,gres/gpu:a40=1,gres/gpu=1,mem=32G,node=1\n12959959|COMPLETED|2026-10-09T23:50:55|2026-10-09T23:50:58|3|0:0|billing=2,cpu=2,mem=24G,node=1\n12959964|COMPLETED|2026-10-09T23:52:31|2026-10-09T23:52:47|16|0:0|billing=4,cpu=4,gres/gpu:a40=1,gres/gpu=1,mem=24G,node=1\n12959990|COMPLETED|2026-10-09T23:58:08|2026-10-09T23:58:12|4|0:0|billing=2,cpu=2,mem=16G,node=1\n12960001|COMPLETED|2026-10-10T00:03:49|2026-10-10T00:04:00|11|0:0|billing=2,cpu=2,mem=16G,node=1\n12960006|COMPLETED|2026-10-10T00:05:30|2026-10-10T00:05:34|4|0:0|billing=2,cpu=2,mem=16G,node=1\n12960024|COMPLETED|2026-10-10T00:09:44|2026-10-10T00:09:46|2|0:0|billing=2,cpu=2,mem=16G,node=1\n",
+    "new_GPU_seconds": 242,
+    "prior_validation_GPU_seconds": 9123,
+    "cumulative_validation_GPU_seconds": 9365,
+    "new_paid_CNY": 0,
+    "prior_project_paid_committed_CNY": 2.38,
+    "scope": "Completed short verification jobs only; future full training not included."
+  },
+  "pending_approvals": [],
+  "source_preservation": "49 frozen source/config hashes and formal36-result index remain unchanged.",
+  "project_publication_index": "runs/baseline_v1_evaluation_20261008/index.json",
+  "official_benchmark_remaining": [],
+  "result_disposition": {
+    "retain": [
+      "36组content-disjoint-v1项目结果及旧模型，按原协议与实际训练量使用",
+      "官方基准与诊断保留各自版本/输入/深度/指标口径",
+      "i3dgs默认即时终态保留；100epoch诊断不替换它"
+    ],
+    "reevaluate_only": [
+      "没有新发现图片指标错误；GS调度比较因函数名不同的误报已CPU修正解释，原文件保留"
+    ],
+    "must_retrain_confirmed_implementation_error": [],
+    "conditional_new_protocol_runs": [
+      "充分优化i3dgs质量对照需独立finetune协议；若改用新位姿/几何，须重建受影响Part3上游，不能混用旧R0"
+    ],
+    "confirmed_METHOD_FAILURE": [],
+    "unverified": [
+      "GS長训练配对等价",
+      "COLMAP Re10k差异唯一成因与绝对参考几何正确性",
+      "i3dgs充分优化后的跨方法公平性",
+      "GeoQuery原生与改编闭环数值等价及作者精确room参照",
+      "i3dgs100epoch是否收敛；终态之间的验证分数不构成协议选择批准"
+    ]
+  },
+  "co3d_import": {
+    "status": "EXACT_MEMBERS_IMPORTED",
+    "files": 22605,
+    "source_reserved_bytes": 3999482348,
+    "complete_inputs": false,
+    "raw_root_on_hpc": "/hpc2hdd/home/hyan904/project/Project_4/data/raw/official_validation/neural/co3dv2_full_quick",
+    "member_manifest_sha256": "9a8c16c87a7d5b23e87fd4f5b04e09f0896c810b684248389cda48b75b8e8093",
+    "archive": "/hpc2hdd/home/hyan904/project/Project_4/data/staging/co3d_full_transfer_local_cpu_segmented2.tar",
+    "gpu_seconds": 0
+  },
+  "evidence": [
+    {
+      "path": "../baseline_v1_evaluation_20261008/index.json",
+      "exists": true,
+      "sha256": "2d9cbeb0d556575d747e5e21356f77c2ad17fdeb1f4e81dd2b1b75a3084073a7"
+    },
+    {
+      "path": "../validation_stage01_20261007/stage1_camera_cpu/summary.json",
+      "exists": true,
+      "sha256": "5c8f33a8d44a1d0e84f32e488de04fa9796650a2c47f68e947abe14f743ee0d2"
+    },
+    {
+      "path": "../validation_stage01_20261007/stage1_camera_gpu_tracked_guard/summary.json",
+      "exists": true,
+      "sha256": "469331002177a28f0fea5f04212fd87094d81862b0b672b8acbd677337500e69"
+    },
+    {
+      "path": "../validation_stage01_20261007/stage1_i3dgs_gpu/summary.json",
+      "exists": true,
+      "sha256": "46e5f990fde84ac09d245a5a308b91c703a49322821e6e6ac4a9afb93673950d"
+    },
+    {
+      "path": "../validation_stage01_20261007/stage1_metrics/vgg_v1/summary.json",
+      "exists": true,
+      "sha256": "287ac38a7d6c3982d1f0eba546d36b3f091b04bca5bfb4c463f8bf2ed926d060"
+    },
+    {
+      "path": "candidate_branch_receipt.json",
+      "exists": true,
+      "sha256": "2e5d1f096500cfaa11887e8412683d516464eb797ddb27c6de147e4a3c005fac"
+    },
+    {
+      "path": "closure_20261008/co3d_cap_amendment_plan.json",
+      "exists": true,
+      "sha256": "6934e25f51a99c15c9c4bca1bad7831dbfe51100e6c80a66def3ec35cd60efd6"
+    },
+    {
+      "path": "closure_20261008/colmap_pairs/interpretation_v1.json",
+      "exists": true,
+      "sha256": "3a3e1a19866e23663d05f5180612de3c984d6d5d8e801ca6a9ab130a100a7b63"
+    },
+    {
+      "path": "closure_20261008/content_split/adoption_approval.json",
+      "exists": true,
+      "sha256": "35d004c0351006005df87471236ca72eb53012bcb30c122b731d0e0560fab76e"
+    },
+    {
+      "path": "closure_20261008/content_split/impact_and_candidate_metrics.json",
+      "exists": true,
+      "sha256": "6cb742ec559e111873c296c6770b445c494d28a706799d2833e9364db78d376d"
+    },
+    {
+      "path": "closure_20261008/content_split/regression_windows.json",
+      "exists": true,
+      "sha256": "086bb92ecfdc0ed94fc2aef150c1713c92b458939b8babe76f2800e2399e92f8"
+    },
+    {
+      "path": "closure_20261008/content_split/summary.json",
+      "exists": true,
+      "sha256": "4434411e14e92c0a8d5a8528d53aef614da662b099afce277217a50ffdc49f23"
+    },
+    {
+      "path": "closure_20261008/geoquery_native/actual_hpc_inventory.json",
+      "exists": true,
+      "sha256": "a5ab7a4e1b29321c09203e5e2dae168c7ae4ecb41eb51003ce5c3acbc826c2af"
+    },
+    {
+      "path": "closure_20261008/geoquery_native/reconfusion_room_inventory.json",
+      "exists": true,
+      "sha256": "7d7b7e79e47f615f13518dfbad134a42e78f8c64991c13df13ca8f062cd28285"
+    },
+    {
+      "path": "closure_20261008/geoquery_native/room_split_verification.json",
+      "exists": true,
+      "sha256": "711ad14d12ecfb517dbecbdc88cb47ed6e1c6f5c0b510b5229f941cca1dccdee"
+    },
+    {
+      "path": "closure_20261008/omega_protocol_resolution.json",
+      "exists": true,
+      "sha256": "f05d9ccb0654fdc7d44882143e07cd639dc0fab83eb1685a277d5f5664943858"
+    },
+    {
+      "path": "co3d_transfer_tests/continuation_v3_launch.json",
+      "exists": true,
+      "sha256": "1990935eb761817af0c41a3b71c5a478f1d78f044da2ab913ea6c6cab0948a53"
+    },
+    {
+      "path": "co3d_transfer_tests/pre_submission_hardening/live_ledger_gate.json",
+      "exists": true,
+      "sha256": "303c934059e64cef20ee5249006071c0cad9d12ceb69f69b346c9924084a708e"
+    },
+    {
+      "path": "co3d_transfer_tests/pre_submission_hardening/offline_hpc_v1.json",
+      "exists": true,
+      "sha256": "85fa2889cf206f94570ed801be7cbf9125bc9938569d93cee3099463ec6699fa"
+    },
+    {
+      "path": "co3d_transfer_tests/pre_submission_hardening/offline_windows_v1.json",
+      "exists": true,
+      "sha256": "66f17dd5f4e3dbf3cc5188d9e98df09c9037b33d136c69a8ac812292f4e41cc4"
+    },
+    {
+      "path": "colmap/raw_reference/summary.json",
+      "exists": true,
+      "sha256": "0ac1c149341941d0aa0e264a84fc7f277fcd226836ff9c3e12d7f8640aaced54"
+    },
+    {
+      "path": "colmap/summary.json",
+      "exists": true,
+      "sha256": "67f1c3df2e28f67b339c7229e74b4d3fa5435256aa9a155eacfa7ec5a85fd79c"
+    },
+    {
+      "path": "fusion/adam_corrected_v1/summary.json",
+      "exists": true,
+      "sha256": "15b461923cd6722328de67a7f4986eee5d68fbbd705c4cdd4b857dd9e2eb73d1"
+    },
+    {
+      "path": "fusion/integration_mapping.json",
+      "exists": true,
+      "sha256": "881403abca3dee487f73579427094f7b71f7a4c81f21f6be666fe5bef993cd55"
+    },
+    {
+      "path": "fusion/repeat_v1/cpu_sampling_regression.json",
+      "exists": true,
+      "sha256": "1f44243234b24c64b1b61029861e2e65cb39a0909b5f9f763b6315eacf645561"
+    },
+    {
+      "path": "fusion/repeat_v1/summary.json",
+      "exists": true,
+      "sha256": "9174ef13599415cd601df8b9870195c938945bf8ee3ad47379241e6f766bdd21"
+    },
+    {
+      "path": "fusion/shared_r1_v1/summary.json",
+      "exists": true,
+      "sha256": "38be034b102ee9dfa963b0048dec4839d787e53293ea1273952b996fc63fe54e"
+    },
+    {
+      "path": "fusion/verdict.json",
+      "exists": true,
+      "sha256": "65dbf75bc158931bb69920862c7ddda6270cce4502b66ded7b635b84cc3a368b"
+    },
+    {
+      "path": "geoquery/official_reference_gap.json",
+      "exists": true,
+      "sha256": "aca8a6603de94a75a84016a58c7daab656990ba35e397e7840983e70db3b7cf5"
+    },
+    {
+      "path": "geoquery/repeat_v1/summary.json",
+      "exists": true,
+      "sha256": "1942444a87c2491c2e92fdad36a3df0a544bf22868671ec4cb46911ad89e6aab"
+    },
+    {
+      "path": "geoquery/verdict.json",
+      "exists": true,
+      "sha256": "a7f2c55125e7daf08541c6513237fd4e93b68b80a6c747b3a2f1003873eba6f8"
+    },
+    {
+      "path": "geoquery_depth_control_v2/depth_gpu_v1/summary.json",
+      "exists": true,
+      "sha256": "9551e6cb1ceac598bf3d17e6d98aa37442a3b0a942dc79cbd330da79715f6d6d"
+    },
+    {
+      "path": "geoquery_depth_control_v2/inference_gpu_v1/summary.json",
+      "exists": true,
+      "sha256": "3a16727c878018594f6d272f92bfe4cc2b3ed74778b5a4d14fdf7f9b5672fa8c"
+    },
+    {
+      "path": "geoquery_depth_control_v2/schedule_remaining_contract.json",
+      "exists": true,
+      "sha256": "9ed643337a0515daddef43c38e6befe9df3f45cb1cf5a7dd5bccd3dda4be05e0"
+    },
+    {
+      "path": "geoquery_gsplat/renderer_gpu_v1/summary.json",
+      "exists": true,
+      "sha256": "80abb6b73aab23d7deeeb64da07db572093a0d142e32778532e4917d4c7d58db"
+    },
+    {
+      "path": "gs_foundation/failure_cpu_diagnosis.json",
+      "exists": true,
+      "sha256": "f4e06951d7be50627794d26088e1690ba7fab23519757498354ef9c3abd70fd3"
+    },
+    {
+      "path": "gs_foundation/p1_comparison.json",
+      "exists": true,
+      "sha256": "c0b0a0831c412eb77a644f36f134e69605989688a3370facdbdb02ef74f61d09"
+    },
+    {
+      "path": "gs_foundation/p3_comparison.json",
+      "exists": true,
+      "sha256": "f74a5c87fb649b124a2db3cc92d101363c9f657eda886b6802141f54589d1aef"
+    },
+    {
+      "path": "gs_supplement_retry/comparison.json",
+      "exists": true,
+      "sha256": "71bdcf30781e7f4c512e646ca7eed437621c9f7e997cde8bafd22b81ad2e6c2b"
+    },
+    {
+      "path": "i3dgs_official_room/independent_acceptance.json",
+      "exists": true,
+      "sha256": "00cfe46233d4bae18e77ecda7a0315d1a823a1353e276736cbb7dc80147160a4"
+    },
+    {
+      "path": "i3dgs_official_room/per_frame_metrics.json",
+      "exists": true,
+      "sha256": "f065321110811411343e8fed6af01b007cc5e0cd0ac6518e88c868872e64b1a2"
+    },
+    {
+      "path": "i3dgs_official_room/plan.json",
+      "exists": true,
+      "sha256": "5b590c5af26573b958147e56371e14a99571db2f7cfac48c99a6cdca0c64dfd2"
+    },
+    {
+      "path": "i3dgs_official_room/reference_assessment.json",
+      "exists": true,
+      "sha256": "7f64473a75821f58716c599e1443f033c89bcd35e71342b87198d2c43dac7eae"
+    },
+    {
+      "path": "i3dgs_paired_pose_scope.json",
+      "exists": true,
+      "sha256": "bcc21fca65f7b3bb61427a14b517cacc0e1b65a5a3da90b5b01977be4c805bfd"
+    },
+    {
+      "path": "i3dgs_trace_audit.json",
+      "exists": true,
+      "sha256": "fd87c23101f56ffc5d7a955f5557dd229c9a0088d25c886716504648c7cd4de8"
+    },
+    {
+      "path": "neural/preflight.json",
+      "exists": true,
+      "sha256": "572e2c22c3249ba1ff08d0c33072d35ad4263f09fb6b5b83f77ec98e70ce4b74"
+    },
+    {
+      "path": "neural/vggt/summary.json",
+      "exists": true,
+      "sha256": "d513938f03f87e0a1ff3de775c9dcd3500d2ce32ecf51f09a71cad5a3ac15569"
+    },
+    {
+      "path": "neural/vggt_omega/summary.json",
+      "exists": true,
+      "sha256": "e5bec93d0d16297633bd08f25537529b8dbf71ebd71b1400ab5263dd9147bf72"
+    },
+    {
+      "path": "neural_full_replay/replay/summary.json",
+      "exists": true,
+      "sha256": "9e40a83751e9942be809acca57f2e432652d5cf537f66c7708ca4dd0e2f3909a"
+    },
+    {
+      "path": "neural_official_plan.json",
+      "exists": true,
+      "sha256": "171d78b91699d28bcc565747fe6c7fd188d4f9f92d92a678eed98288ebeac9fc"
+    },
+    {
+      "path": "official_metric_sample/results.json",
+      "exists": true,
+      "sha256": "e99d690e452eb61b263405abda74f252e11815fe37d2eae7f570f1a7dc044a14"
+    },
+    {
+      "path": "official_native_metrics/comparison.json",
+      "exists": true,
+      "sha256": "3e5f0021fa07bb6e5ceef59dcf6ec1b6854dcccca430b71bdd60ac4d1f944e84"
+    },
+    {
+      "path": "official_omega_sintel_doc416_observer/comparison.json",
+      "exists": true,
+      "sha256": "55a6d22a40a71d88c63e08e5efa1a5ec1e506d6abb18f55a99c8d6e71f2c30a2"
+    },
+    {
+      "path": "official_omega_sintel_doc416_observer/config_assessment.json",
+      "exists": true,
+      "sha256": "11d5c6615b9e5bcbd3a232b8fc71f3a5c538f326f7339936ef9ae5a7a01e0c18"
+    },
+    {
+      "path": "official_omega_sintel_doc416_observer/documented416/summary.json",
+      "exists": true,
+      "sha256": "71ab56ea45947bc46b978224d1dcc899ed8c5b2c48c162d6a36677efdc2299c0"
+    },
+    {
+      "path": "official_omega_sintel_doc416_observer/launch_readiness.json",
+      "exists": true,
+      "sha256": "c4225795cb39cef291d380dcf38131e97c3657272252ddc2324459ab78d77b98"
+    },
+    {
+      "path": "official_omega_sintel_doc416_observer/native512_repeat/summary.json",
+      "exists": true,
+      "sha256": "1b7f51246a6515d529e4ea8ef23124b2e15d560919ea3cb5bf201ccb6b5023cb"
+    },
+    {
+      "path": "official_omega_sintel_native/depth_gate_diagnosis.json",
+      "exists": true,
+      "sha256": "4af602a9b31fbba8e5e0959a023a88bf61127a535142ef3e79409b6c3362fdb7"
+    },
+    {
+      "path": "official_omega_sintel_native_v2/full/summary.json",
+      "exists": true,
+      "sha256": "f1aa763f31c43a9130843629920d8e712f51ef6d8884d3854b0b5ff7aae4b46b"
+    },
+    {
+      "path": "official_vggt_co3d/gpu_debug_v1/summary.json",
+      "exists": true,
+      "sha256": "eaa694b080b22f5ebc08bef7b6c70e3eba69a1e2e5dbc44312254a78bce46083"
+    },
+    {
+      "path": "official_vggt_co3d/strict_checkpoint.json",
+      "exists": true,
+      "sha256": "0feb87124901935a7f0fcaebae7384a9fd2061c6a5d19a87ec82df24e4ee79bd"
+    },
+    {
+      "path": "official_vggt_co3d_full/download_plan.json",
+      "exists": true,
+      "sha256": "814e195858079b6b23bbdcb113e68eaa9e28d7634b056e9c9d0f9109e92c58a2"
+    },
+    {
+      "path": "official_vggt_co3d_full/local_transfer/local_cpu_segmented2/hpc_import.json",
+      "exists": true,
+      "sha256": "e55615fb4ea3cc6ece63d9e80b2d94955234b0ecc1c676debc810cc69d8bd7ff"
+    },
+    {
+      "path": "official_vggt_co3d_full/offline_transport_regression.json",
+      "exists": true,
+      "sha256": "32a3a64a11e7038847c13848739c3358f6ae3925b9f375357f6cd0b5499b4b14"
+    },
+    {
+      "path": "selective_rerun/approved_gate_check.json",
+      "exists": true,
+      "sha256": "1af396b24c9042ff8cb3a8313fcf412cf2cd8f9b562ce0b7fe870bfaad2b1d80"
+    },
+    {
+      "path": "selective_rerun/approved_integration_receipt.json",
+      "exists": true,
+      "sha256": "79904bd13743cd5a0d21cbb0609604eee448e3bf99611920b56c8059fc7a5194"
+    },
+    {
+      "path": "selective_rerun/c0_reuse_receipt.json",
+      "exists": true,
+      "sha256": "de39aeddbcefa7a8ea83d4631e4f30a8edc45be4c7e98961cc229840d13014d4"
+    },
+    {
+      "path": "selective_rerun/plan.json",
+      "exists": true,
+      "sha256": "700e254f67882bf57d245d9404a92a18325ac956133b1acc3ec975d08de7d87d"
+    },
+    {
+      "path": "selective_rerun/postrun_v3/descriptive_metrics.json",
+      "exists": true,
+      "sha256": "1a4b0d7cac37259e740cad7803a6b807a669e71c28542b5e852900b2fd1b4f38"
+    },
+    {
+      "path": "selective_rerun/postrun_v3/summary.json",
+      "exists": true,
+      "sha256": "86affa4d7581c494d30911756c25ab6dad6bc904b4cb023a8979f1ea203b4da0"
+    },
+    {
+      "path": "selective_rerun/read-only_review.json",
+      "exists": true,
+      "sha256": "60599cf6aaa391be9c0d7a05516027db1d73259a004bbdf371906a9ce648565a"
+    },
+    {
+      "path": "closure_20261008/native_cpu_room_closeout_v1/official_room_acceptance.json",
+      "exists": true,
+      "sha256": "d4f967ec739ccefec667eeb0d8ea98a5e18e05f43c6ad3efe5b65aa253b61a98"
+    },
+    {
+      "path": "closure_20261008/native_cpu_room_closeout_v1/geoquery_cpu_acceptance.json",
+      "exists": true,
+      "sha256": "bd65e84e3c01f31c27f10586ef80774f6b82c3a90d6e0971e9acc598bef3805c"
+    },
+    {
+      "path": "closure_20261008/native_progress_v2/receipt.json",
+      "exists": true,
+      "sha256": "d2249446a764d7d7513abbc3e23e9b8883448d8bdf659850d60b916a84b149a2"
+    },
+    {
+      "path": "closure_20261008/native_full_launch_v1/receipt.json",
+      "exists": true,
+      "sha256": "2b4a973a62d7db06a83e7a8c13c9baa67c3cdb6c2ab96a19922c9742b243079e"
+    },
+    {
+      "path": "closure_20261009/vggt_full_acceptance.json",
+      "exists": true,
+      "sha256": "81c390e459c9381555d4d9d0192e74ca16b412e97a5855a0432c5f56e2b7d618"
+    },
+    {
+      "path": "closure_20261009/geoquery_queue_recovery_v1/preflight.json",
+      "exists": true,
+      "sha256": "aaa79a6bed8e738d7ecdb713ca22edb3f587903fe31e1402e16d5878d9c56fec"
+    },
+    {
+      "path": "closure_20261009/geoquery_full_acceptance_v1/receipt.json",
+      "exists": true,
+      "sha256": "6fa921214d14dea7355eed1ae14219397c4b10f5c74502f0c83b117c1ad0bf4d"
+    }
+  ],
+  "validation_scope": {
+    "status": "APPROVED_IMPLEMENTED",
+    "counts": {
+      "Re10k-1": 11,
+      "DL3DV-2": 38,
+      "Waymo-405841": 25
+    },
+    "policy": "configs/evaluation_protocols/content_disjoint_validation_v1.json",
+    "policy_sha256": "75819b584e9d83ee2f96794f10aa32ef7920c8969709b08e64fc559220f6348c",
+    "entry": "python -m p4.validation_results",
+    "existing_test_cases_unchanged": 36,
+    "validation_scores_generated_this_action": false,
+    "gpu_seconds": 0
+  },
+  "resolved_approval_actions": [
+    {
+      "scope": "GeoQuery300MBCPUassetdownload",
+      "status": "APPROVED_EXECUTED_WITHIN_CAP",
+      "receipt": "closure_20261008/native_cpu_room_closeout_v1/geoquery_cpu_acceptance.json"
+    },
+    {
+      "scope": "Optional room emergency queue price change",
+      "status": "OBSOLETE_ORIGINAL_JOB_COMPLETED_NO_ACTION_TAKEN"
+    },
+    {
+      "scope": "Co3D cumulative source cap4to5GB",
+      "status": "APPROVED_DOWNLOAD_AND_FULL41_NATIVE_VALIDATION_COMPLETED",
+      "job_id": "12946485",
+      "receipt": "closure_20261008/co3d_cap_amendment_approval.json"
+    },
+    {
+      "scope": "GeoQuery native65minute0.63CNYrun",
+      "status": "APPROVED_GPU_JOB_SUBMITTED",
+      "job_id": "12946476",
+      "receipt": "closure_20261008/geoquery_native/native_full_v1/approval.json"
+    }
+  ],
+  "native_cpu_room_evidence": {
+    "room": {
+      "status": "COMPLETE_PINNED_NATIVE_ROOM_PROTOCOL_NUMERIC_EQUIVALENCE_UNVERIFIED",
+      "official_commit": "54c035f7834b564019656c3e3fcc3646292f727d",
+      "resolution": [
+        1557,
+        1038
+      ],
+      "train_count": 272,
+      "test_count": 39,
+      "iterations": 30000,
+      "train_wall_seconds": 2008.439341166988,
+      "render_wall_seconds": 73.9052672679536,
+      "metric_wall_seconds": 64.15409910399467,
+      "native_metrics": {
+        "SSIM": 0.9206987023353577,
+        "PSNR": 31.640918731689453,
+        "LPIPS": 0.21685467660427094
+      },
+      "metric_aggregation_checks": {
+        "SSIM": {
+          "python_float64_mean": 0.9206987206752484,
+          "native_float32_mean": 0.9206987023353577,
+          "absolute_difference": 1.8339890717200547e-08,
+          "rounding_bound": 9.5367431640625e-07
+        },
+        "PSNR": {
+          "python_float64_mean": 31.640918291532078,
+          "native_float32_mean": 31.640918731689453,
+          "absolute_difference": 4.401573754364563e-07,
+          "rounding_bound": 3.0175131122142866e-05
+        },
+        "LPIPS": {
+          "python_float64_mean": 0.21685467354762247,
+          "native_float32_mean": 0.21685467660427094,
+          "absolute_difference": 3.0566484621186163e-09,
+          "rounding_bound": 9.5367431640625e-07
+        }
+      },
+      "author_2023_reference": {
+        "SSIM": 0.9137272834777832,
+        "PSNR": 30.63298797607422,
+        "LPIPS": 0.22072303295135498
+      },
+      "ours_minus_author_reference": {
+        "SSIM": 0.006971418857574463,
+        "PSNR": 1.0079307556152344,
+        "LPIPS": -0.0038683563470840454
+      },
+      "author_reference_version": "2023 published reference, not identical to pinned current-version implementation",
+      "predeclared_numeric_margin": null,
+      "numeric_equivalence": "UNVERIFIED; full native execution passes the frozen structural criteria, not an invented after-the-fact score threshold.",
+      "GPU_jobs": [
+        "12942499",
+        "12942574"
+      ],
+      "result_and_original_checkpoints_retained": true,
+      "evidence_sha256": {
+        "runs\\baseline_foundation_20261007\\official_gs_room\\plan.json": "a89a1a908c6b872de27ffa809ffc1058181fd362c58846a433f4f0fd5d60d5ef",
+        "runs\\baseline_foundation_20261007\\official_gs_room\\input_manifest.json": "fb32de8d3c2f8bf7463e963eb78351fe867f5a4c491d910d06ccedcad85aa42f",
+        "runs\\baseline_foundation_20261007\\official_gs_room\\full\\completed.json": "c08d139ed1a2b85922e1f242ca3b5ee50691a4a8fc743172f3c43249af621d36",
+        "runs\\baseline_foundation_20261007\\official_gs_room\\full\\started.json": "afba885265f86c4f5d983c669bde4b165cf60ec2722fe070c9b70b99a029d91d",
+        "runs\\baseline_foundation_20261007\\official_gs_room\\full\\observer.jsonl": "7aa18bf341643bd7bd75a8259b7e0a1570d234cfe182518958bdf747d151295e",
+        "runs\\baseline_foundation_20261007\\official_gs_room\\render\\completed.json": "74168e23b8408660d681ac30d04729d64182ef50400ff427976beb13d7081bff",
+        "runs\\baseline_foundation_20261007\\official_gs_room\\metrics\\completed.json": "39359b636808f01c471e877319e5fc38831bc5f0d03bd4c009f2b0df1c82fb71",
+        "runs\\baseline_foundation_20261007\\official_gs_room\\full\\model\\results.json": "e764804f8f8abb2619590d16e8016f366f070df3f77b1aac3c3a6f9285c96fb2",
+        "runs\\baseline_foundation_20261007\\official_gs_room\\full\\model\\per_view.json": "f7ea56a86b779025e6ce3d88e029f22675c73e01f7a6f6b728c32d84337c2606"
+      }
+    },
+    "geoquery": {
+      "status": "APPROVED_CPU_ASSETS_INSTALL_NATIVE_DATA_VALIDATED_GPU_PROBE_SUBMITTED",
+      "source_requests_reserved_bytes": 271405050,
+      "approved_cap_bytes": 300000000,
+      "asset_files": 383,
+      "room_images": 311,
+      "new_overlay_distributions": 72,
+      "pose_max_error": 2.6645352591003757e-15,
+      "author_train_splits": [
+        3,
+        6,
+        9
+      ],
+      "source_points": 112627,
+      "native_train9_points": 26340,
+      "retained_duplicate_geometry_and_color": 181,
+      "intrinsic_differences": [
+        {
+          "camera_id": 1,
+          "source_dimensions": [
+            3114,
+            2075
+          ],
+          "actual_dimensions": [
+            779,
+            519
+          ],
+          "native_K": [
+            [
+              794.1518096883748,
+              0.0,
+              389.7503213367609
+            ],
+            [
+              0.0,
+              795.0200870359012,
+              259.875723938224
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "source_K_over4": [
+            [
+              793.1323593550136,
+              0.0,
+              389.25
+            ],
+            [
+              0.0,
+              793.4882564250419,
+              259.375
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "extent_resized_K": [
+            [
+              793.6417571452224,
+              0.0,
+              389.50000000000006
+            ],
+            [
+              0.0,
+              793.8706604040419,
+              259.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "native_minus_over4_max_abs": 1.5318306108592878,
+          "native_minus_extent_max_abs": 1.149426631859228,
+          "exact_original_resampling_equivalence": "UNVERIFIED"
+        }
+      ],
+      "baseline_codes_or_old_environments_changed": false,
+      "validation_harness_fixes": [
+        "Separate launcher.command.json from child result.json; reproduced then4testsPASS on both hosts.",
+        "Compare point/color multiplicities instead of requiring unique coordinates; native source has legitimate duplicates,4testsPASS on both hosts."
+      ],
+      "actual_reference_depth_and_training": "Submitted separate bounded probe12945330; not assumed complete from CPU fixture checks.",
+      "official_reproduction": "UNVERIFIED_FULL_RUN_AND_PAPER_DEPTH",
+      "evidence_sha256": {
+        "runs\\baseline_foundation_20261007\\closure_20261008\\geoquery_native\\native_assets_download_approval.json": "f0b3270df051b1dfd30e8ba49cd78954a70f5d5429d64e63a970c8da557e048e",
+        "runs\\baseline_foundation_20261007\\closure_20261008\\geoquery_native\\transport_recovery_v1\\local_receipt.json": "812aa251abbecff6659622aca76a706d162678058ca8f211f1f820add260ec75",
+        "runs\\baseline_foundation_20261007\\closure_20261008\\geoquery_native\\transport_recovery_v1\\hpc_import.json": "9fa7da78c958d9887576ce497faed67601d2b8ffa397c799f33a93261b25e985",
+        "runs\\baseline_foundation_20261007\\closure_20261008\\geoquery_native\\installation_v1\\receipt.json": "d8bb3594569360ca3ea6d0febf5618fb97edc61e0bfc71b5ed03cfbe205f21b7",
+        "runs\\baseline_foundation_20261007\\closure_20261008\\geoquery_native\\installation_finalize_v2\\receipt.json": "b0f46a37d0ca305de801d8aeaeb86de92f0989e2c9e3b5d282d42a75c687260d",
+        "runs\\baseline_foundation_20261007\\closure_20261008\\geoquery_native\\installation_finalize_v2\\parser\\room_native_parser.json": "acd9f830a18604526f58ad5e8cd3c93e6de2597d343f7499cb56dabdaec55651",
+        "runs\\baseline_foundation_20261007\\closure_20261008\\geoquery_native\\depth_contract_cpu_v2\\receipt.json": "1fb3c0b0f9faf461cba40ef001bfab0b2a86db27e51a2597cddac879242fc6b7",
+        "runs\\baseline_foundation_20261007\\closure_20261008\\geoquery_native\\native_probe_v1\\criteria.json": "37acbf8e94f99e63e6a92148e7f314ff345d76771be8fe192c3932ecb94b879f",
+        "runs\\baseline_foundation_20261007\\closure_20261008\\geoquery_native\\native_probe_v1\\depth_criteria.json": "4fab8b46b49efee50529e7f05676460d17471c52ca861ceba3d565de9d8c63ea",
+        "runs\\baseline_foundation_20261007\\closure_20261008\\geoquery_native\\native_probe_submission_v1\\gpu_forecast.json": "1c61a8eccce40871ff0ef24bda80cbddc61b081d06cb2ce7c1d70c52298c75dd"
+      }
+    }
+  },
+  "native_probe_latest": {
+    "recorded_utc": "2026-10-08T10:13:34.374026+00:00",
+    "status": "SHORT_NATIVE_ACCEPTED_FULL_AND_CO3D_SUBMITTED",
+    "short_native": {
+      "job_id": "12945480",
+      "allocated_GPU_seconds": 180,
+      "CPU_output_audit_job": "12945911",
+      "test_pairs_verified": 39,
+      "generation_reference_images_train_only": 39,
+      "train_reference_members": 9,
+      "loop_iterations": 3100,
+      "checkpoint_finite_gaussians": 265496,
+      "native_float_metrics": {
+        "psnr": 16.694135665893555,
+        "ssim": 0.5918906331062317,
+        "lpips": 0.4673370122909546,
+        "ellipse_time": 0.0018107218620104666,
+        "num_GS": 265496
+      },
+      "saved_PNG_PSNR": 16.679432687845733,
+      "native_float_PSNR_quantization_interval": [
+        16.61638477655769,
+        16.77875252764608
+      ],
+      "metric_scope": "9trainingviews,3100iterations,nativeTorchmetricsLPIPS-Alex normalizeTrue; not full3DGSroom272train/30kcomparison"
+    },
+    "native_full_CPU_preparation": {
+      "job_id": "12945960",
+      "status": "READY_WITHOUT_GPU_SUBMISSION",
+      "weight_files_verified": 16
+    },
+    "jobs": [
+      {
+        "job_id": "12946476",
+        "submitted_beijing": "2026-10-08T18:05:04.846775+08:00",
+        "queue_wait": "UNKNOWN",
+        "computation_minutes": [
+          44,
+          63
+        ],
+        "evaluation_export_minutes": [
+          1,
+          2
+        ],
+        "duration_after_resources_minutes": [
+          45,
+          65
+        ],
+        "if_immediate_resources_finish_beijing": [
+          "2026-10-08T18:50:04.846775+08:00",
+          "2026-10-08T19:10:04.846775+08:00"
+        ],
+        "hard_wall_minutes": 65,
+        "GPU_seconds_reserved": 3900,
+        "maximum_new_cost_cny": 0.63,
+        "automatic_retry": false,
+        "remaining_scope": "Independent CPU output audit after full run; paper equivalence remains scoped"
+      },
+      {
+        "job_id": "12946485",
+        "submitted_beijing": "2026-10-08T18:07:24.682725+08:00",
+        "queue_wait": "UNKNOWN",
+        "download_compute_minutes": [
+          5,
+          25
+        ],
+        "download_export_minutes": [
+          0,
+          1
+        ],
+        "if_immediate_resources_download_finish_beijing": [
+          "2026-10-08T18:12:24.682725+08:00",
+          "2026-10-08T18:33:24.682725+08:00"
+        ],
+        "independent_cpu_audit_minutes": [
+          5,
+          20
+        ],
+        "gpu_validation_minutes": [
+          10,
+          28
+        ],
+        "gpu_export_minutes": [
+          0,
+          1
+        ],
+        "whole_branch_if_no_queues_minutes": [
+          20,
+          75
+        ],
+        "GPU_download_seconds": 0,
+        "paid_cny": 0,
+        "cap_bytes": 5000000000,
+        "planning_assumptions": "Remaining4categories finish in one bounded window; reuse all existing HPC cache. Actual HPC network throughput unknown.",
+        "automatic_GPU_condition": "All41categories399sequences3990frames complete; independent CPU replay passes;3GPUhour budget gate permits"
+      }
+    ],
+    "pending_approval": false,
+    "budget": {
+      "actual_validation_gpu_seconds": 4949,
+      "future_VGGT_reservation_seconds": 1800,
+      "new_full_reservation_seconds": 3900,
+      "total_reserved_seconds": 10649,
+      "limit_seconds": 10800,
+      "paid_committed_cny": 1.82,
+      "paid_cap_cny": 10,
+      "must_reconcile_before_submission": true
+    },
+    "protocol_notes": {
+      "checkpoint_before_current_update": true,
+      "inline_evaluation_after_current_update": true,
+      "full_refinement_rounds": 30,
+      "full_generation_calls": 1170,
+      "rounds_with_subsequent_training": 29,
+      "debug_continuation_not_equivalent": "Official saved splats do not include optimizer/RNG/strategy/loader state.",
+      "does_not_change_project_protocol": true
+    },
+    "evidence_sha256": {
+      "runs/baseline_foundation_20261007/closure_20261008/geoquery_native/native_short_acceptance_v1/receipt.json": "185352d5fced1720938931814883ac5169ff4fa56e9011fb16e35b5d07732dda",
+      "runs/baseline_foundation_20261007/closure_20261008/geoquery_native/native_probe_path_fixed_v2/native_result.json": "8739a7eb6b7f55ef41ce6b91ee2e14742585d1a3b06438e018da67110621d3d0",
+      "runs/baseline_foundation_20261007/closure_20261008/geoquery_native/native_full_v1/execution_plan.json": "6f66d5f64e40a29e6a72acfa9ee109bf80332ca767d1404853ce71da2448e94b",
+      "runs/baseline_foundation_20261007/closure_20261008/geoquery_native/native_full_v1/cpu_readiness.json": "7b138d74b0bcfe5ef3aed7983d86a3d9a509c77b9721611fc920e3a57b0a9ec0",
+      "runs/baseline_foundation_20261007/closure_20261008/geoquery_native/native_full_v1/approval.json": "27a10c256b8e6017229a2a95c6c622451db112407f64bd83d8b5f6d39aa7eb0c",
+      "runs/baseline_foundation_20261007/closure_20261008/geoquery_native/native_full_v1/gpu_forecast.json": "1a85267d1fee3ff1a48f253eb245605ecb2021b57fab2c6f7dba6ebff6c1cf7e",
+      "runs/baseline_foundation_20261007/closure_20261008/geoquery_native/native_full_v1/regression_hpc.json": "add10e01a6797488b8a2051a83462a3375e17c97ad26466f4e814e679b240c83",
+      "runs/baseline_foundation_20261007/closure_20261008/co3d_cap_amendment_approval.json": "09e10a1f8ffef286c987d703ebd0c00eae95340dd152c003fe6f50e00785b936",
+      "runs/baseline_foundation_20261007/closure_20261008/co3d_cap5_hpc_resume_v1/forecast.json": "ef3c4c20653eedff598489bd355ae27fc92a4d3714d58a15b059bbb44abd5528"
+    },
+    "release_status": "NOT_FROZEN"
+  },
+  "active_executions": [],
+  "native_full_latest": {
+    "job_id": "12954709",
+    "audit_job_id": "12959083",
+    "receipt": "closure_20261009/geoquery_full_acceptance_v1/receipt.json",
+    "status": "NATIVE_60K_OUTPUT_PAIRING_REFERENCE_LOSS_CHECKPOINT_PASS"
+  },
+  "unresolved_reference_or_protocol_limits": [
+    "Exact author numerical/environment equivalence remains UNVERIFIED where no predeclared tolerance or exact reference exists.",
+    "GeoQuery DA3/from-scratch native run and project GS-depth adaptation remain different protocols.",
+    "i3dgs Re10k30GSupdates is an immediate EOF endpoint, not a converged quality upper bound; common-frame ATE and true geometric completeness remain limited.",
+    "COLMAP Re10k self-calibration discrepancy has no uniquely established root cause; low scores alone do not establish implementation failure."
+  ]
+}

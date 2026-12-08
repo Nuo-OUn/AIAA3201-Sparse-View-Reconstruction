@@ -1,0 +1,24 @@
+{
+  "status": "SUBMITTED",
+  "account": "owner_a",
+  "controller": "13682360",
+  "retired": "13681822",
+  "dispatcher": "4a7e42296501d5a07696c18825e82245db7991de",
+  "worker_release": "/workspace/owner_a/code/ConsistencyGS-medium32-releases/5d8aa2d2f01c399f4aec621f54a68b94c1d61fc5",
+  "proof": {
+    "admission/train/06da796666297fe4c683c231edf56ec00148a6a52ab5bb159fe1be31f53a58df/3": {
+      "failed_job_id": "13681516",
+      "spec_sha256": "20f1bd93ba42bece48031dacad91ace7f3eb7bddefb274c73c23c5456b3df3fd",
+      "sibling_task_id": "admission/train/06da796666297fe4c683c231edf56ec00148a6a52ab5bb159fe1be31f53a58df/9",
+      "sibling_completion_sha256": "884b00a30cf2c11201c217371c1e7b2ea16cb43696e2242daef667e5d2454125",
+      "verified_frames": 318
+    },
+    "admission/train/06da796666297fe4c683c231edf56ec00148a6a52ab5bb159fe1be31f53a58df/6": {
+      "failed_job_id": "13681517",
+      "spec_sha256": "5828b41b0cc3266491154311017ae11e043364ec4d56e92d88306b51f9d4eb4e",
+      "sibling_task_id": "admission/train/06da796666297fe4c683c231edf56ec00148a6a52ab5bb159fe1be31f53a58df/9",
+      "sibling_completion_sha256": "884b00a30cf2c11201c217371c1e7b2ea16cb43696e2242daef667e5d2454125",
+      "verified_frames": 318
+    }
+  }
+}

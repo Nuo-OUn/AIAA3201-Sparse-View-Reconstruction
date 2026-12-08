@@ -1,0 +1,30 @@
+{
+  "G1_A": {
+    "initial_hash": "597946e5e618853acaa19533a7e9fbdc97c3f40fe28250859269d13edbd88ebf",
+    "paired_models": [
+      "W0_A",
+      "W5_A"
+    ],
+    "schedule_sha256": "e98c01a944522e23a9c85440da68a58f62d387e72038a381ac42c5db24d8805b",
+    "training_seed": 20261023,
+    "source": {
+      "path": "${ARTIFACT_ROOT}/consistency_gs_scale_20261025/run/checks/W0_A/initialization.json",
+      "sha256": "41254ecbfeee9326ee136ed2b4ff41b556b803bef57ab8afaf498b0a4d937fe5",
+      "bytes": 15669
+    }
+  },
+  "G1_B": {
+    "initial_hash": "185ab09e8a5bfd76d45daa3afe2edd2968f765fc66bbcd5760ab1327363d5586",
+    "paired_models": [
+      "W0_B",
+      "W5_B"
+    ],
+    "schedule_sha256": "50a66a40f9c4901bccad8a89a2cc5023d9f162d96add385b1fcb638808c5c49c",
+    "training_seed": 20261025,
+    "source": {
+      "path": "${ARTIFACT_ROOT}/consistency_gs_scale_20261025/run/checks/W0_B/initialization.json",
+      "sha256": "ced950c63a3f8e373efc986c58c4dd311f0c90e5ee29c6bbec8c16d608715afd",
+      "bytes": 15669
+    }
+  }
+}

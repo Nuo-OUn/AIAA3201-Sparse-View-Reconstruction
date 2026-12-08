@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "actions": [
+    "Re10k-1/C1/R1/fit",
+    "Re10k-1/C1/R1/eval",
+    "Re10k-1/C2/R1/fit",
+    "Re10k-1/C2/R1/eval",
+    "Re10k-1/C1/R2/render",
+    "Re10k-1/C1/R2/gen",
+    "Re10k-1/C1/R2/fit",
+    "Re10k-1/C1/R2/eval",
+    "Re10k-1/C2/R2/render",
+    "Re10k-1/C2/R2/gen",
+    "Re10k-1/C2/R2/fit",
+    "Re10k-1/C2/R2/eval"
+  ],
+  "job_id": "12942567",
+  "seconds": 319.1705372300348,
+  "old_results_modified": false
+}

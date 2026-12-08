@@ -1,0 +1,743 @@
+[
+  {
+    "native_png": "00000.png",
+    "source_image": "DSCF4667.JPG",
+    "PSNR": {
+      "official": 30.238605499267578,
+      "project": 30.19646644592285,
+      "project_minus_official": -0.04213905334472656
+    },
+    "SSIM": {
+      "official": 0.8889575600624084,
+      "project": 0.8884605765342712,
+      "project_minus_official": -0.000496983528137207
+    },
+    "LPIPS": {
+      "official": 0.20592987537384033,
+      "project": 0.2063296139240265,
+      "project_minus_official": 0.0003997385501861572
+    }
+  },
+  {
+    "native_png": "00001.png",
+    "source_image": "DSCF4675.JPG",
+    "PSNR": {
+      "official": 33.56449890136719,
+      "project": 33.56156539916992,
+      "project_minus_official": -0.002933502197265625
+    },
+    "SSIM": {
+      "official": 0.9047507047653198,
+      "project": 0.9050396680831909,
+      "project_minus_official": 0.00028896331787109375
+    },
+    "LPIPS": {
+      "official": 0.18782177567481995,
+      "project": 0.1871967613697052,
+      "project_minus_official": -0.0006250143051147461
+    }
+  },
+  {
+    "native_png": "00002.png",
+    "source_image": "DSCF4683.JPG",
+    "PSNR": {
+      "official": 33.907188415527344,
+      "project": 33.94761276245117,
+      "project_minus_official": 0.040424346923828125
+    },
+    "SSIM": {
+      "official": 0.9002672433853149,
+      "project": 0.9004244208335876,
+      "project_minus_official": 0.00015717744827270508
+    },
+    "LPIPS": {
+      "official": 0.20504820346832275,
+      "project": 0.20452886819839478,
+      "project_minus_official": -0.0005193352699279785
+    }
+  },
+  {
+    "native_png": "00003.png",
+    "source_image": "DSCF4691.JPG",
+    "PSNR": {
+      "official": 34.96418762207031,
+      "project": 34.780364990234375,
+      "project_minus_official": -0.1838226318359375
+    },
+    "SSIM": {
+      "official": 0.9316617250442505,
+      "project": 0.9307084083557129,
+      "project_minus_official": -0.0009533166885375977
+    },
+    "LPIPS": {
+      "official": 0.17778658866882324,
+      "project": 0.18001574277877808,
+      "project_minus_official": 0.002229154109954834
+    }
+  },
+  {
+    "native_png": "00004.png",
+    "source_image": "DSCF4699.JPG",
+    "PSNR": {
+      "official": 33.624691009521484,
+      "project": 33.34505844116211,
+      "project_minus_official": -0.279632568359375
+    },
+    "SSIM": {
+      "official": 0.9491650462150574,
+      "project": 0.9479479789733887,
+      "project_minus_official": -0.0012170672416687012
+    },
+    "LPIPS": {
+      "official": 0.18684294819831848,
+      "project": 0.18804001808166504,
+      "project_minus_official": 0.0011970698833465576
+    }
+  },
+  {
+    "native_png": "00005.png",
+    "source_image": "DSCF4707.JPG",
+    "PSNR": {
+      "official": 30.555906295776367,
+      "project": 30.384464263916016,
+      "project_minus_official": -0.17144203186035156
+    },
+    "SSIM": {
+      "official": 0.9273052215576172,
+      "project": 0.9310755729675293,
+      "project_minus_official": 0.0037703514099121094
+    },
+    "LPIPS": {
+      "official": 0.17952758073806763,
+      "project": 0.18112868070602417,
+      "project_minus_official": 0.001601099967956543
+    }
+  },
+  {
+    "native_png": "00006.png",
+    "source_image": "DSCF4715.JPG",
+    "PSNR": {
+      "official": 33.284278869628906,
+      "project": 33.37065505981445,
+      "project_minus_official": 0.08637619018554688
+    },
+    "SSIM": {
+      "official": 0.9214986562728882,
+      "project": 0.9217084050178528,
+      "project_minus_official": 0.0002097487449645996
+    },
+    "LPIPS": {
+      "official": 0.18882539868354797,
+      "project": 0.19045105576515198,
+      "project_minus_official": 0.001625657081604004
+    }
+  },
+  {
+    "native_png": "00007.png",
+    "source_image": "DSCF4723.JPG",
+    "PSNR": {
+      "official": 34.28550720214844,
+      "project": 33.89634323120117,
+      "project_minus_official": -0.3891639709472656
+    },
+    "SSIM": {
+      "official": 0.9597012996673584,
+      "project": 0.9585450887680054,
+      "project_minus_official": -0.0011562108993530273
+    },
+    "LPIPS": {
+      "official": 0.1557154506444931,
+      "project": 0.15687775611877441,
+      "project_minus_official": 0.001162305474281311
+    }
+  },
+  {
+    "native_png": "00008.png",
+    "source_image": "DSCF4731.JPG",
+    "PSNR": {
+      "official": 31.23223304748535,
+      "project": 31.235843658447266,
+      "project_minus_official": 0.0036106109619140625
+    },
+    "SSIM": {
+      "official": 0.929992139339447,
+      "project": 0.928955078125,
+      "project_minus_official": -0.0010370612144470215
+    },
+    "LPIPS": {
+      "official": 0.18907490372657776,
+      "project": 0.18983572721481323,
+      "project_minus_official": 0.0007608234882354736
+    }
+  },
+  {
+    "native_png": "00009.png",
+    "source_image": "DSCF4739.JPG",
+    "PSNR": {
+      "official": 34.031898498535156,
+      "project": 34.177085876464844,
+      "project_minus_official": 0.1451873779296875
+    },
+    "SSIM": {
+      "official": 0.946708619594574,
+      "project": 0.9468279480934143,
+      "project_minus_official": 0.00011932849884033203
+    },
+    "LPIPS": {
+      "official": 0.16353300213813782,
+      "project": 0.16294927895069122,
+      "project_minus_official": -0.0005837231874465942
+    }
+  },
+  {
+    "native_png": "00010.png",
+    "source_image": "DSCF4747.JPG",
+    "PSNR": {
+      "official": 33.746177673339844,
+      "project": 33.7281379699707,
+      "project_minus_official": -0.018039703369140625
+    },
+    "SSIM": {
+      "official": 0.934501588344574,
+      "project": 0.9342138171195984,
+      "project_minus_official": -0.00028777122497558594
+    },
+    "LPIPS": {
+      "official": 0.17734649777412415,
+      "project": 0.17835718393325806,
+      "project_minus_official": 0.0010106861591339111
+    }
+  },
+  {
+    "native_png": "00011.png",
+    "source_image": "DSCF4755.JPG",
+    "PSNR": {
+      "official": 36.08292770385742,
+      "project": 35.946834564208984,
+      "project_minus_official": -0.1360931396484375
+    },
+    "SSIM": {
+      "official": 0.9453797936439514,
+      "project": 0.9450334906578064,
+      "project_minus_official": -0.00034630298614501953
+    },
+    "LPIPS": {
+      "official": 0.1698814332485199,
+      "project": 0.1707204431295395,
+      "project_minus_official": 0.0008390098810195923
+    }
+  },
+  {
+    "native_png": "00012.png",
+    "source_image": "DSCF4763.JPG",
+    "PSNR": {
+      "official": 35.03494644165039,
+      "project": 34.99503707885742,
+      "project_minus_official": -0.03990936279296875
+    },
+    "SSIM": {
+      "official": 0.9453945159912109,
+      "project": 0.9451588988304138,
+      "project_minus_official": -0.00023561716079711914
+    },
+    "LPIPS": {
+      "official": 0.16599220037460327,
+      "project": 0.1663362681865692,
+      "project_minus_official": 0.0003440678119659424
+    }
+  },
+  {
+    "native_png": "00013.png",
+    "source_image": "DSCF4771.JPG",
+    "PSNR": {
+      "official": 32.34767532348633,
+      "project": 26.67905044555664,
+      "project_minus_official": -5.6686248779296875
+    },
+    "SSIM": {
+      "official": 0.9241618514060974,
+      "project": 0.8957085013389587,
+      "project_minus_official": -0.028453350067138672
+    },
+    "LPIPS": {
+      "official": 0.19143812358379364,
+      "project": 0.20004577934741974,
+      "project_minus_official": 0.008607655763626099
+    }
+  },
+  {
+    "native_png": "00014.png",
+    "source_image": "DSCF4779.JPG",
+    "PSNR": {
+      "official": 30.427701950073242,
+      "project": 31.40689468383789,
+      "project_minus_official": 0.9791927337646484
+    },
+    "SSIM": {
+      "official": 0.9413265585899353,
+      "project": 0.9430177807807922,
+      "project_minus_official": 0.0016912221908569336
+    },
+    "LPIPS": {
+      "official": 0.16713044047355652,
+      "project": 0.1652548611164093,
+      "project_minus_official": -0.0018755793571472168
+    }
+  },
+  {
+    "native_png": "00015.png",
+    "source_image": "DSCF4787.JPG",
+    "PSNR": {
+      "official": 32.77303695678711,
+      "project": 32.73017501831055,
+      "project_minus_official": -0.0428619384765625
+    },
+    "SSIM": {
+      "official": 0.8836115598678589,
+      "project": 0.8836693167686462,
+      "project_minus_official": 5.7756900787353516e-05
+    },
+    "LPIPS": {
+      "official": 0.24283196032047272,
+      "project": 0.24284020066261292,
+      "project_minus_official": 8.240342140197754e-06
+    }
+  },
+  {
+    "native_png": "00016.png",
+    "source_image": "DSCF4795.JPG",
+    "PSNR": {
+      "official": 32.99638748168945,
+      "project": 31.885475158691406,
+      "project_minus_official": -1.1109123229980469
+    },
+    "SSIM": {
+      "official": 0.9231250286102295,
+      "project": 0.9213830828666687,
+      "project_minus_official": -0.001741945743560791
+    },
+    "LPIPS": {
+      "official": 0.20715168118476868,
+      "project": 0.20761211216449738,
+      "project_minus_official": 0.00046043097972869873
+    }
+  },
+  {
+    "native_png": "00017.png",
+    "source_image": "DSCF4803.JPG",
+    "PSNR": {
+      "official": 34.815574645996094,
+      "project": 34.887611389160156,
+      "project_minus_official": 0.0720367431640625
+    },
+    "SSIM": {
+      "official": 0.9479110836982727,
+      "project": 0.9479865431785583,
+      "project_minus_official": 7.545948028564453e-05
+    },
+    "LPIPS": {
+      "official": 0.1605142503976822,
+      "project": 0.15953722596168518,
+      "project_minus_official": -0.0009770244359970093
+    }
+  },
+  {
+    "native_png": "00018.png",
+    "source_image": "DSCF4811.JPG",
+    "PSNR": {
+      "official": 32.72419357299805,
+      "project": 32.845699310302734,
+      "project_minus_official": 0.1215057373046875
+    },
+    "SSIM": {
+      "official": 0.9255596995353699,
+      "project": 0.9261072278022766,
+      "project_minus_official": 0.0005475282669067383
+    },
+    "LPIPS": {
+      "official": 0.24517449736595154,
+      "project": 0.24479328095912933,
+      "project_minus_official": -0.0003812164068222046
+    }
+  },
+  {
+    "native_png": "00019.png",
+    "source_image": "DSCF4819.JPG",
+    "PSNR": {
+      "official": 29.889972686767578,
+      "project": 30.04939079284668,
+      "project_minus_official": 0.15941810607910156
+    },
+    "SSIM": {
+      "official": 0.9354346394538879,
+      "project": 0.9351776242256165,
+      "project_minus_official": -0.0002570152282714844
+    },
+    "LPIPS": {
+      "official": 0.17296122014522552,
+      "project": 0.17328229546546936,
+      "project_minus_official": 0.00032107532024383545
+    }
+  },
+  {
+    "native_png": "00020.png",
+    "source_image": "DSCF4827.JPG",
+    "PSNR": {
+      "official": 31.599414825439453,
+      "project": 31.68825340270996,
+      "project_minus_official": 0.08883857727050781
+    },
+    "SSIM": {
+      "official": 0.9313095211982727,
+      "project": 0.9315934181213379,
+      "project_minus_official": 0.00028389692306518555
+    },
+    "LPIPS": {
+      "official": 0.17134377360343933,
+      "project": 0.17065219581127167,
+      "project_minus_official": -0.0006915777921676636
+    }
+  },
+  {
+    "native_png": "00021.png",
+    "source_image": "DSCF4835.JPG",
+    "PSNR": {
+      "official": 30.691741943359375,
+      "project": 30.8347110748291,
+      "project_minus_official": 0.14296913146972656
+    },
+    "SSIM": {
+      "official": 0.8715431094169617,
+      "project": 0.8727573752403259,
+      "project_minus_official": 0.0012142658233642578
+    },
+    "LPIPS": {
+      "official": 0.30660346150398254,
+      "project": 0.30652862787246704,
+      "project_minus_official": -7.483363151550293e-05
+    }
+  },
+  {
+    "native_png": "00022.png",
+    "source_image": "DSCF4843.JPG",
+    "PSNR": {
+      "official": 33.91630554199219,
+      "project": 33.79179382324219,
+      "project_minus_official": -0.12451171875
+    },
+    "SSIM": {
+      "official": 0.9322336316108704,
+      "project": 0.9316363334655762,
+      "project_minus_official": -0.0005972981452941895
+    },
+    "LPIPS": {
+      "official": 0.15356165170669556,
+      "project": 0.15352949500083923,
+      "project_minus_official": -3.215670585632324e-05
+    }
+  },
+  {
+    "native_png": "00023.png",
+    "source_image": "DSCF4851.JPG",
+    "PSNR": {
+      "official": 27.500621795654297,
+      "project": 27.52415657043457,
+      "project_minus_official": 0.023534774780273438
+    },
+    "SSIM": {
+      "official": 0.8926303386688232,
+      "project": 0.8931726813316345,
+      "project_minus_official": 0.0005423426628112793
+    },
+    "LPIPS": {
+      "official": 0.20294299721717834,
+      "project": 0.2019834816455841,
+      "project_minus_official": -0.0009595155715942383
+    }
+  },
+  {
+    "native_png": "00024.png",
+    "source_image": "DSCF4859.JPG",
+    "PSNR": {
+      "official": 31.216175079345703,
+      "project": 31.386211395263672,
+      "project_minus_official": 0.17003631591796875
+    },
+    "SSIM": {
+      "official": 0.9222643971443176,
+      "project": 0.9228846430778503,
+      "project_minus_official": 0.0006202459335327148
+    },
+    "LPIPS": {
+      "official": 0.24454616010189056,
+      "project": 0.24244335293769836,
+      "project_minus_official": -0.0021028071641921997
+    }
+  },
+  {
+    "native_png": "00025.png",
+    "source_image": "DSCF4867.JPG",
+    "PSNR": {
+      "official": 32.25080490112305,
+      "project": 32.59369659423828,
+      "project_minus_official": 0.3428916931152344
+    },
+    "SSIM": {
+      "official": 0.9239692091941833,
+      "project": 0.9238540530204773,
+      "project_minus_official": -0.00011515617370605469
+    },
+    "LPIPS": {
+      "official": 0.2250618040561676,
+      "project": 0.22457103431224823,
+      "project_minus_official": -0.0004907697439193726
+    }
+  },
+  {
+    "native_png": "00026.png",
+    "source_image": "DSCF4875.JPG",
+    "PSNR": {
+      "official": 31.052993774414062,
+      "project": 31.742952346801758,
+      "project_minus_official": 0.6899585723876953
+    },
+    "SSIM": {
+      "official": 0.9349716901779175,
+      "project": 0.9414276480674744,
+      "project_minus_official": 0.006455957889556885
+    },
+    "LPIPS": {
+      "official": 0.19104382395744324,
+      "project": 0.18870887160301208,
+      "project_minus_official": -0.0023349523544311523
+    }
+  },
+  {
+    "native_png": "00027.png",
+    "source_image": "DSCF4883.JPG",
+    "PSNR": {
+      "official": 31.62590217590332,
+      "project": 31.618555068969727,
+      "project_minus_official": -0.00734710693359375
+    },
+    "SSIM": {
+      "official": 0.9106556177139282,
+      "project": 0.91068035364151,
+      "project_minus_official": 2.473592758178711e-05
+    },
+    "LPIPS": {
+      "official": 0.2538065016269684,
+      "project": 0.2521032691001892,
+      "project_minus_official": -0.0017032325267791748
+    }
+  },
+  {
+    "native_png": "00028.png",
+    "source_image": "DSCF4891.JPG",
+    "PSNR": {
+      "official": 30.251853942871094,
+      "project": 30.519756317138672,
+      "project_minus_official": 0.2679023742675781
+    },
+    "SSIM": {
+      "official": 0.9109342694282532,
+      "project": 0.9083535671234131,
+      "project_minus_official": -0.002580702304840088
+    },
+    "LPIPS": {
+      "official": 0.2367357462644577,
+      "project": 0.24017146229743958,
+      "project_minus_official": 0.0034357160329818726
+    }
+  },
+  {
+    "native_png": "00029.png",
+    "source_image": "DSCF4899.JPG",
+    "PSNR": {
+      "official": 28.52403450012207,
+      "project": 28.793132781982422,
+      "project_minus_official": 0.26909828186035156
+    },
+    "SSIM": {
+      "official": 0.9106463193893433,
+      "project": 0.9110067486763,
+      "project_minus_official": 0.0003604292869567871
+    },
+    "LPIPS": {
+      "official": 0.24924582242965698,
+      "project": 0.2507307529449463,
+      "project_minus_official": 0.0014849305152893066
+    }
+  },
+  {
+    "native_png": "00030.png",
+    "source_image": "DSCF4907.JPG",
+    "PSNR": {
+      "official": 31.180862426757812,
+      "project": 31.230669021606445,
+      "project_minus_official": 0.04980659484863281
+    },
+    "SSIM": {
+      "official": 0.8901693820953369,
+      "project": 0.8897355198860168,
+      "project_minus_official": -0.00043386220932006836
+    },
+    "LPIPS": {
+      "official": 0.29715442657470703,
+      "project": 0.29682958126068115,
+      "project_minus_official": -0.0003248453140258789
+    }
+  },
+  {
+    "native_png": "00031.png",
+    "source_image": "DSCF4915.JPG",
+    "PSNR": {
+      "official": 32.08802795410156,
+      "project": 32.06398391723633,
+      "project_minus_official": -0.024044036865234375
+    },
+    "SSIM": {
+      "official": 0.8539047241210938,
+      "project": 0.8535637855529785,
+      "project_minus_official": -0.0003409385681152344
+    },
+    "LPIPS": {
+      "official": 0.29298651218414307,
+      "project": 0.2958798408508301,
+      "project_minus_official": 0.0028933286666870117
+    }
+  },
+  {
+    "native_png": "00032.png",
+    "source_image": "DSCF4923.JPG",
+    "PSNR": {
+      "official": 29.210203170776367,
+      "project": 30.10626983642578,
+      "project_minus_official": 0.8960666656494141
+    },
+    "SSIM": {
+      "official": 0.9318845868110657,
+      "project": 0.9333304762840271,
+      "project_minus_official": 0.0014458894729614258
+    },
+    "LPIPS": {
+      "official": 0.18680638074874878,
+      "project": 0.18551507592201233,
+      "project_minus_official": -0.0012913048267364502
+    }
+  },
+  {
+    "native_png": "00033.png",
+    "source_image": "DSCF4931.JPG",
+    "PSNR": {
+      "official": 29.88854217529297,
+      "project": 30.00153350830078,
+      "project_minus_official": 0.1129913330078125
+    },
+    "SSIM": {
+      "official": 0.9242538809776306,
+      "project": 0.9228864312171936,
+      "project_minus_official": -0.0013674497604370117
+    },
+    "LPIPS": {
+      "official": 0.2212798297405243,
+      "project": 0.22201134264469147,
+      "project_minus_official": 0.0007315129041671753
+    }
+  },
+  {
+    "native_png": "00034.png",
+    "source_image": "DSCF4939.JPG",
+    "PSNR": {
+      "official": 25.134750366210938,
+      "project": 24.027708053588867,
+      "project_minus_official": -1.1070423126220703
+    },
+    "SSIM": {
+      "official": 0.9432403445243835,
+      "project": 0.9380500912666321,
+      "project_minus_official": -0.005190253257751465
+    },
+    "LPIPS": {
+      "official": 0.28800398111343384,
+      "project": 0.28921735286712646,
+      "project_minus_official": 0.001213371753692627
+    }
+  },
+  {
+    "native_png": "00035.png",
+    "source_image": "DSCF4947.JPG",
+    "PSNR": {
+      "official": 29.304676055908203,
+      "project": 29.423215866088867,
+      "project_minus_official": 0.11853981018066406
+    },
+    "SSIM": {
+      "official": 0.9548062086105347,
+      "project": 0.958224356174469,
+      "project_minus_official": 0.003418147563934326
+    },
+    "LPIPS": {
+      "official": 0.2552075982093811,
+      "project": 0.2509550154209137,
+      "project_minus_official": -0.004252582788467407
+    }
+  },
+  {
+    "native_png": "00036.png",
+    "source_image": "DSCF4955.JPG",
+    "PSNR": {
+      "official": 23.55118751525879,
+      "project": 23.29935073852539,
+      "project_minus_official": -0.25183677673339844
+    },
+    "SSIM": {
+      "official": 0.87586909532547,
+      "project": 0.8726503252983093,
+      "project_minus_official": -0.0032187700271606445
+    },
+    "LPIPS": {
+      "official": 0.36887913942337036,
+      "project": 0.3719818890094757,
+      "project_minus_official": 0.0031027495861053467
+    }
+  },
+  {
+    "native_png": "00037.png",
+    "source_image": "DSCF4963.JPG",
+    "PSNR": {
+      "official": 32.891075134277344,
+      "project": 32.807498931884766,
+      "project_minus_official": -0.08357620239257812
+    },
+    "SSIM": {
+      "official": 0.9324815273284912,
+      "project": 0.9335697293281555,
+      "project_minus_official": 0.0010882019996643066
+    },
+    "LPIPS": {
+      "official": 0.270389586687088,
+      "project": 0.2690155804157257,
+      "project_minus_official": -0.0013740062713623047
+    }
+  },
+  {
+    "native_png": "00038.png",
+    "source_image": "DSCF4971.JPG",
+    "PSNR": {
+      "official": 31.58905029296875,
+      "project": 31.253870010375977,
+      "project_minus_official": -0.33518028259277344
+    },
+    "SSIM": {
+      "official": 0.8930677175521851,
+      "project": 0.8916699290275574,
+      "project_minus_official": -0.0013977885246276855
+    },
+    "LPIPS": {
+      "official": 0.301205039024353,
+      "project": 0.30105000734329224,
+      "project_minus_official": -0.00015503168106079102
+    }
+  }
+]

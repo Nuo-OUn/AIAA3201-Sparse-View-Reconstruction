@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "description": "Diagnostic only: bounded R0, two true generated update rounds; no benchmark evidence.",
+  "scenes": [
+    "Re10k-1"
+  ],
+  "extra_scenes": [
+    "room",
+    "garden"
+  ],
+  "optional_unprepared_scenes": [
+    "truck"
+  ],
+  "seeds": [
+    2026
+  ],
+  "extra_scene_seeds": [2026],
+  "branches": [
+    "C0",
+    "C2"
+  ],
+  "optional_branches": [
+    "C4"
+  ],
+  "ablation_scenes": [
+    "Waymo-405841",
+    "Re10k-1"
+  ],
+  "r0_iterations": 40,
+  "rounds": 2,
+  "round_iterations": 30,
+  "queries_per_round": 1,
+  "query_limit_policy": "min_requested_and_available; record_actual_count",
+  "pseudo_lambda": 0.3,
+  "pseudo_every": 4,
+  "real_supervision": "every_optimizer_iteration",
+  "old_pseudo_policy": "replace_each_round",
+  "confidence": {
+    "depth_tolerance": 0.05,
+    "color_sigma": 0.15,
+    "minimum_alpha": 0.5,
+    "minimum_mean": 0.02,
+    "minimum_supported_fraction": 0.05
+  },
+  "geoquery": {
+    "vendor": "vendor/geoquery",
+    "commit": "8439c4ffdf87783c9dbc29329c72df77ab13e01d",
+    "checkpoint": "weights/geoquery/geoquery_window_size3_down1.pkl",
+    "checkpoint_sha256": "3ac78edb35ba267a19855b4041c8c07eef44f4c8df1cc5bd486843f86ae17ce1",
+    "revision": "78862f07c9711f6b384215073838a90be457365e",
+    "sd_turbo_revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+    "neighborhood_size": 3,
+    "low_res_only": true,
+    "timestep": 199,
+    "prompt": "remove degradation",
+    "reference_count": 1
+  },
+  "checkpoint_every": 100,
+  "max_seconds": 780,
+  "max_attempts": 3,
+  "gpu_time": "00:15:00",
+  "formal": false,
+  "training_diagnostic": true,
+  "evaluation_split": "validation",
+  "smoke_gate": null
+}

@@ -1,0 +1,58 @@
+{
+  "pdf": "output/pdf/Project_4_Reproduction_Report.zh-CN.pdf",
+  "pdf_sha256": "15b0ce05713fe22a22887a8ff7438d7ea713d969323d2a763d99de2f8c2a7f00",
+  "source_sha256_unchanged": "f20b7af95a6a32bdbed310a228dfc63881f7fd1e3f1291dee4bd392b5fe01d28",
+  "pages": 22,
+  "visual_review": {
+    "all_pages_contact_sheets": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "full_page_detail_review": [
+      3,
+      4,
+      14,
+      15
+    ],
+    "issues_found": []
+  },
+  "embedded_fonts": {
+    "/AAAAAA+MicrosoftYaHei-0": true,
+    "/AAAAAB+MicrosoftYaHei-0": true,
+    "/AAAAAC+MicrosoftYaHei-0": true,
+    "/AAAAAA+MicrosoftYaHei-Bold-0": true,
+    "/AAAAAB+MicrosoftYaHei-Bold-0": true
+  },
+  "characters_outside_page": [],
+  "model_ids_present": true,
+  "figures": 8,
+  "tables": 10,
+  "references": 84,
+  "new_gpu_seconds": 0,
+  "retained_review_images": [
+    "runs/project_documentation_20261011/pdf_export/qa/contact-1.png",
+    "runs/project_documentation_20261011/pdf_export/qa/contact-2.png",
+    "runs/project_documentation_20261011/pdf_export/qa/contact-3.png",
+    "runs/project_documentation_20261011/pdf_export/qa/contact-4.png"
+  ]
+}

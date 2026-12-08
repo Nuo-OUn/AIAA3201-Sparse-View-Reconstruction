@@ -1,0 +1,15 @@
+{
+  "command": [
+    "envs/part1/bin/python",
+    "-B",
+    "scripts/baseline_foundation_20261007/finalize_practical_baselines_20261011.py",
+    "verify"
+  ],
+  "returncode": 0,
+  "stdout": "{\"status\": \"PASS_RELEASE_EVIDENCE_AND_SCIENTIFIC_SOURCE\", \"evidence_files\": 124, \"source_files\": 32, \"cases\": 36, \"contract_checks\": 6}\n",
+  "stderr": "",
+  "beijing": "2026-10-11T03:58:19.592199+08:00",
+  "release_manifest_sha256": "b312353504a20cdf85033eb82e54a731c7eadb9eb750834c4ee9c0cfdcbf59c7",
+  "new_GPU_seconds": 0,
+  "new_CNY": 0
+}

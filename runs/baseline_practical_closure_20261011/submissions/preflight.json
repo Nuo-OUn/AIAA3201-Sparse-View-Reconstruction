@@ -1,0 +1,12 @@
+{
+  "time_beijing": "2026-10-11T03:40:46.576327+08:00",
+  "jobs": [],
+  "storage": {
+    "used_kb": 177630128,
+    "in_doubt_kb": 40960
+  },
+  "qos": "debug||cpu=16,gres/gpu=2|10|8\n",
+  "scheduling_sha256": "f4d3d0b3b66ed30670f4de1405cd9e41dc6dabfeba2272244912e55a92a6fb67",
+  "new_CNY": 0,
+  "new_GPU_seconds": 0
+}

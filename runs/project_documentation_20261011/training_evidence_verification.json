@@ -1,0 +1,301 @@
+{
+  "status": "PASS",
+  "created_utc": "2026-10-11T05:32:45.278112+00:00",
+  "training_evidence_sha256": "cba8f9af10ab91e1be1d9b0a1b53c8d81d1c178659d030a5c912eb64cabc507e",
+  "source_artifact_hashes_checked": 349,
+  "validation_summary_hashes_checked": 45,
+  "cases": 36,
+  "final_models": 24,
+  "pseudo_loss_formula": {
+    "status": "PASS",
+    "explanation": "pseudo_loss stores weighted_loss before multiplication by pseudo_lambda; total is real_loss + 0.3*pseudo_loss when present. Python reconstruction may differ from GPU float32 addition by rounding and is not a separately recorded scalar.",
+    "source_path": "p4/part3/trainer.py",
+    "source_sha256": "5bd7dbbd69ee4e166f8406eec0b178890b794fb8ec68fa5cecfad910f711be11",
+    "lines": [
+      263,
+      264,
+      287
+    ],
+    "cases": [
+      {
+        "model_directory": "runs/part3/Waymo-405841/seed2026/R0",
+        "real_loss": 0.01056499220430851,
+        "pseudo_loss_unscaled": null,
+        "lambda": 0.3,
+        "reconstructed_total": 0.01056499220430851
+      },
+      {
+        "model_directory": "runs/part3/Waymo-405841/seed2026/C0/R1",
+        "real_loss": 0.007246202789247036,
+        "pseudo_loss_unscaled": null,
+        "lambda": 0.3,
+        "reconstructed_total": 0.007246202789247036
+      },
+      {
+        "model_directory": "runs/part3/Waymo-405841/seed2026/C0/R2",
+        "real_loss": 0.007307769265025854,
+        "pseudo_loss_unscaled": null,
+        "lambda": 0.3,
+        "reconstructed_total": 0.007307769265025854
+      },
+      {
+        "model_directory": "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R1",
+        "real_loss": 0.008179061114788055,
+        "pseudo_loss_unscaled": 0.018208635970950127,
+        "lambda": 0.3,
+        "reconstructed_total": 0.013641651906073093
+      },
+      {
+        "model_directory": "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2",
+        "real_loss": 0.007517769932746887,
+        "pseudo_loss_unscaled": 0.030052505433559418,
+        "lambda": 0.3,
+        "reconstructed_total": 0.016533521562814714
+      },
+      {
+        "model_directory": "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R1",
+        "real_loss": 0.007364217191934586,
+        "pseudo_loss_unscaled": 0.01164971198886633,
+        "lambda": 0.3,
+        "reconstructed_total": 0.010859130788594485
+      },
+      {
+        "model_directory": "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2",
+        "real_loss": 0.007261778227984905,
+        "pseudo_loss_unscaled": 0.014363464899361134,
+        "lambda": 0.3,
+        "reconstructed_total": 0.011570817697793244
+      },
+      {
+        "model_directory": "runs/part3/DL3DV-2/seed2026/R0",
+        "real_loss": 0.005927364807575941,
+        "pseudo_loss_unscaled": null,
+        "lambda": 0.3,
+        "reconstructed_total": 0.005927364807575941
+      },
+      {
+        "model_directory": "runs/part3/DL3DV-2/seed2026/C0/R1",
+        "real_loss": 0.004334642551839352,
+        "pseudo_loss_unscaled": null,
+        "lambda": 0.3,
+        "reconstructed_total": 0.004334642551839352
+      },
+      {
+        "model_directory": "runs/part3/DL3DV-2/seed2026/C0/R2",
+        "real_loss": 0.004454714246094227,
+        "pseudo_loss_unscaled": null,
+        "lambda": 0.3,
+        "reconstructed_total": 0.004454714246094227
+      },
+      {
+        "model_directory": "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R1",
+        "real_loss": 0.004675831645727158,
+        "pseudo_loss_unscaled": 0.03384775668382645,
+        "lambda": 0.3,
+        "reconstructed_total": 0.014830158650875091
+      },
+      {
+        "model_directory": "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2",
+        "real_loss": 0.004713531583547592,
+        "pseudo_loss_unscaled": 0.0375157967209816,
+        "lambda": 0.3,
+        "reconstructed_total": 0.01596827059984207
+      },
+      {
+        "model_directory": "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R1",
+        "real_loss": 0.0044966815039515495,
+        "pseudo_loss_unscaled": 0.015961579978466034,
+        "lambda": 0.3,
+        "reconstructed_total": 0.00928515549749136
+      },
+      {
+        "model_directory": "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2",
+        "real_loss": 0.004600703250616789,
+        "pseudo_loss_unscaled": 0.018212677910923958,
+        "lambda": 0.3,
+        "reconstructed_total": 0.010064506623893976
+      },
+      {
+        "model_directory": "runs/part3/Re10k-1/seed2026/R0",
+        "real_loss": 0.002971579087898135,
+        "pseudo_loss_unscaled": null,
+        "lambda": 0.3,
+        "reconstructed_total": 0.002971579087898135
+      },
+      {
+        "model_directory": "runs/part3/Re10k-1/seed2026/C0/R1",
+        "real_loss": 0.0026669076178222895,
+        "pseudo_loss_unscaled": null,
+        "lambda": 0.3,
+        "reconstructed_total": 0.0026669076178222895
+      },
+      {
+        "model_directory": "runs/part3/Re10k-1/seed2026/C0/R2",
+        "real_loss": 0.0022936726454645395,
+        "pseudo_loss_unscaled": null,
+        "lambda": 0.3,
+        "reconstructed_total": 0.0022936726454645395
+      },
+      {
+        "model_directory": "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R1",
+        "real_loss": 0.0034348107874393463,
+        "pseudo_loss_unscaled": 0.023257577791810036,
+        "lambda": 0.3,
+        "reconstructed_total": 0.010412084124982356
+      },
+      {
+        "model_directory": "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2",
+        "real_loss": 0.0025790988001972437,
+        "pseudo_loss_unscaled": 0.02764436975121498,
+        "lambda": 0.3,
+        "reconstructed_total": 0.010872409725561737
+      },
+      {
+        "model_directory": "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R1",
+        "real_loss": 0.003221973078325391,
+        "pseudo_loss_unscaled": 0.020556900650262833,
+        "lambda": 0.3,
+        "reconstructed_total": 0.00938904327340424
+      },
+      {
+        "model_directory": "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2",
+        "real_loss": 0.0025626944843679667,
+        "pseudo_loss_unscaled": 0.02036520093679428,
+        "lambda": 0.3,
+        "reconstructed_total": 0.00867225476540625
+      }
+    ]
+  },
+  "model_selection_scope": "Current frozen registry endpoints only; no claim that historical test observation never influenced project decisions.",
+  "source_script_sha256": "ce902b2866b42059ee9df045effda0455a9b754e7a677eef11d6817e57eefae2",
+  "cpu_only": true,
+  "gpu_seconds": 0,
+  "same_model_validation_test_checks": [
+    {
+      "model_directory": "runs/part1/Waymo-405841/colmap/gs",
+      "validation_model_ply_sha256": "d8b6efba34b47aaeb7bc1d7783b46e3a58f3a2d96d78d2438730cbf1c3d7c088",
+      "test_model_ply_sha256": "d8b6efba34b47aaeb7bc1d7783b46e3a58f3a2d96d78d2438730cbf1c3d7c088",
+      "equal": true,
+      "final_sampled_loss": 0.013034513220191002,
+      "validation_metrics": {
+        "psnr_db": 16.84131258105042,
+        "ssim": 0.541526665687561,
+        "lpips_alex": 0.3399238979816437,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      }
+    },
+    {
+      "model_directory": "runs/part1/Waymo-405841/vggt/gs",
+      "validation_model_ply_sha256": "11078dd52340c4423e9e2aa72fd0895b80f668c42f7e9e5e2672605f45dda8db",
+      "test_model_ply_sha256": "11078dd52340c4423e9e2aa72fd0895b80f668c42f7e9e5e2672605f45dda8db",
+      "equal": true,
+      "final_sampled_loss": 0.01818257011473179,
+      "validation_metrics": {
+        "psnr_db": 17.243835813745285,
+        "ssim": 0.5592207849025727,
+        "lpips_alex": 0.36101154088973997,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      }
+    },
+    {
+      "model_directory": "runs/part1/Waymo-405841/vggt_omega/gs",
+      "validation_model_ply_sha256": "ae81a83dabdfe8c919de16ac72aaa4fee5fd768fd975d6a3ad2d20ffd888e3aa",
+      "test_model_ply_sha256": "ae81a83dabdfe8c919de16ac72aaa4fee5fd768fd975d6a3ad2d20ffd888e3aa",
+      "equal": true,
+      "final_sampled_loss": 0.019615624099969864,
+      "validation_metrics": {
+        "psnr_db": 16.779123718581317,
+        "ssim": 0.5582131242752075,
+        "lpips_alex": 0.3619616138935089,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      }
+    },
+    {
+      "model_directory": "runs/part1/DL3DV-2/colmap/gs",
+      "validation_model_ply_sha256": "2271bcce465b799309962fdf10ab88844a67f5b533b3175002884e7636b52d31",
+      "test_model_ply_sha256": "2271bcce465b799309962fdf10ab88844a67f5b533b3175002884e7636b52d31",
+      "equal": true,
+      "final_sampled_loss": 0.015513565391302109,
+      "validation_metrics": {
+        "psnr_db": 25.629872900831828,
+        "ssim": 0.8429425076434487,
+        "lpips_alex": 0.04145638007474573,
+        "frames": 38,
+        "aggregation": "arithmetic_mean_per_image"
+      }
+    },
+    {
+      "model_directory": "runs/part1/DL3DV-2/vggt/gs",
+      "validation_model_ply_sha256": "5ee96a777d994a2d57b88545e729b251f4c95c9348db89949354050592fcff89",
+      "test_model_ply_sha256": "5ee96a777d994a2d57b88545e729b251f4c95c9348db89949354050592fcff89",
+      "equal": true,
+      "final_sampled_loss": 0.024982213973999023,
+      "validation_metrics": {
+        "psnr_db": 19.03492000264181,
+        "ssim": 0.5067429973890907,
+        "lpips_alex": 0.11234430929547862,
+        "frames": 38,
+        "aggregation": "arithmetic_mean_per_image"
+      }
+    },
+    {
+      "model_directory": "runs/part1/DL3DV-2/vggt_omega/gs",
+      "validation_model_ply_sha256": "5630ed8d1de69328c748ec121640bee3dc0452eecb0d7b6791d85efb2e2f4150",
+      "test_model_ply_sha256": "5630ed8d1de69328c748ec121640bee3dc0452eecb0d7b6791d85efb2e2f4150",
+      "equal": true,
+      "final_sampled_loss": 0.03213714063167572,
+      "validation_metrics": {
+        "psnr_db": 21.732940392111153,
+        "ssim": 0.6872920707652443,
+        "lpips_alex": 0.12734182473076017,
+        "frames": 38,
+        "aggregation": "arithmetic_mean_per_image"
+      }
+    },
+    {
+      "model_directory": "runs/part1/Re10k-1/colmap/gs",
+      "validation_model_ply_sha256": "76e11ca0eac1144c57c023471451f0f61f34bf71a2ebf8b796752cf0e5e7a330",
+      "test_model_ply_sha256": "76e11ca0eac1144c57c023471451f0f61f34bf71a2ebf8b796752cf0e5e7a330",
+      "equal": true,
+      "final_sampled_loss": 0.018094051629304886,
+      "validation_metrics": {
+        "psnr_db": 7.201082275810453,
+        "ssim": 0.15716431899504227,
+        "lpips_alex": 0.7638866251165216,
+        "frames": 11,
+        "aggregation": "arithmetic_mean_per_image"
+      }
+    },
+    {
+      "model_directory": "runs/part1/Re10k-1/vggt/gs",
+      "validation_model_ply_sha256": "892fb0025c0dc5aa2957c169cfe7ccbd42a804b9a8334811e7ddb957bb8a56c4",
+      "test_model_ply_sha256": "892fb0025c0dc5aa2957c169cfe7ccbd42a804b9a8334811e7ddb957bb8a56c4",
+      "equal": true,
+      "final_sampled_loss": 0.028479455038905144,
+      "validation_metrics": {
+        "psnr_db": 11.351724584864849,
+        "ssim": 0.32080898501656274,
+        "lpips_alex": 0.40251560373739764,
+        "frames": 11,
+        "aggregation": "arithmetic_mean_per_image"
+      }
+    },
+    {
+      "model_directory": "runs/part1/Re10k-1/vggt_omega/gs",
+      "validation_model_ply_sha256": "5769156cae8a74c7e75f64c3ade544578808df6bb151d8cf3d0334a416b7a784",
+      "test_model_ply_sha256": "5769156cae8a74c7e75f64c3ade544578808df6bb151d8cf3d0334a416b7a784",
+      "equal": true,
+      "final_sampled_loss": 0.013882908970117569,
+      "validation_metrics": {
+        "psnr_db": 19.16523675846214,
+        "ssim": 0.7033249519088052,
+        "lpips_alex": 0.057430370626124466,
+        "frames": 11,
+        "aggregation": "arithmetic_mean_per_image"
+      }
+    }
+  ]
+}

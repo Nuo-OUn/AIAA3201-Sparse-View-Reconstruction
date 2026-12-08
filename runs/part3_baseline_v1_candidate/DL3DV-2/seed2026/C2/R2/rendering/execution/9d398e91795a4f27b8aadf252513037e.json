@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "action": "render",
+  "started_at": "2026-10-08T02:25:20.929006+00:00",
+  "slurm_job_id": "12942565",
+  "argv": [
+    "render",
+    "--dataset",
+    "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/_dataset",
+    "--parent",
+    "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R1/checkpoints/latest.pth",
+    "--output",
+    "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/rendering",
+    "--branch",
+    "C2",
+    "--round",
+    "2",
+    "--config",
+    "configs/part3.json",
+    "--seed",
+    "2026",
+    "--max-seconds",
+    "520"
+  ],
+  "ended_at": "2026-10-08T02:25:24.419174+00:00",
+  "process_seconds": 3.49020203697728
+}

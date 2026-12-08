@@ -1,0 +1,64 @@
+{
+  "status": "complete",
+  "id": "B07",
+  "scene": "Re10k-1",
+  "label": "colmap+3DGS",
+  "model_hashes": {
+    "point_cloud.ply": "76e11ca0eac1144c57c023471451f0f61f34bf71a2ebf8b796752cf0e5e7a330"
+  },
+  "selection_unchanged": true,
+  "train_registered": {
+    "frames": 209,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 30.3014862775648,
+    "psnr_infinite": false,
+    "ssim": 0.9693854342807423,
+    "lpips_alex": 0.021995284269300943
+  },
+  "train_input_reference": {
+    "frames": 209,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 7.476010010520782,
+    "psnr_infinite": false,
+    "ssim": 0.16434697421829095,
+    "lpips_alex": 0.748605328028282
+  },
+  "registered_frames": 209,
+  "attempted_training_frames": 209,
+  "coverage": 1.0,
+  "validation": {
+    "status": "AVAILABLE",
+    "iteration": 30000,
+    "metrics": {
+      "psnr_db": 7.201082275810453,
+      "ssim": 0.15716431899504227,
+      "lpips_alex": 0.7638866251165216,
+      "frames": 11,
+      "aggregation": "arithmetic_mean_per_image"
+    },
+    "coverage": {
+      "selected": 11,
+      "original_validation": 35
+    },
+    "source": "runs/part1/Re10k-1/colmap/gs/evaluation/validation/iteration_30000",
+    "approved_summary": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/colmap/gs/iteration_30000/summary.json",
+    "approved_summary_sha256": "55fcdcd434a7d0faf7fdbf0f5c8236ce4bc95351204b130a0a3db50d53b1948b",
+    "model_ply_sha256": "76e11ca0eac1144c57c023471451f0f61f34bf71a2ebf8b796752cf0e5e7a330",
+    "same_model_as_test": true
+  },
+  "historical_loss": {
+    "status": "ALREADY_RECORDED",
+    "final_loss": {
+      "status": "AVAILABLE",
+      "kind": "raw_single_sampled_real_view_before_update_not_EMA",
+      "iteration": 30000,
+      "real_loss": 0.018094051629304886,
+      "l1": 0.015457900241017342,
+      "ssim": 0.9713613390922546,
+      "formula": "(1 - 0.2) * L1 + 0.2 * (1 - SSIM)",
+      "not_full_train_set_metric": true,
+      "source": "runs/part1/Re10k-1/colmap/gs/training_trace.json"
+    }
+  },
+  "elapsed_seconds": 20.646499995025806
+}

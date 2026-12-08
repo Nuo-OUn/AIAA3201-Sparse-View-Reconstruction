@@ -1,0 +1,57 @@
+{
+  "status": "synchronized",
+  "files": [
+    {
+      "path": "README.md",
+      "before_sha256": "c6ed03d93bdf5437ffb7a3ad978a89d10f1440961834c60f640833c0ad7d214d",
+      "after_sha256": "75428eaff03b09859e69c8f6f6417f432fc92273fe347fee8b6cfe2370576e76"
+    },
+    {
+      "path": "docs/REPRODUCTION_RESULTS.zh-CN.md",
+      "before_sha256": "d5ab29dc960714462ecaa61ab745ff7b4a6a1a3e6a964258472c4a2ae4846054",
+      "after_sha256": "09531ef84a078da9639b3518efc8e25af1fa32f33a3f679a9c4bbcc7c39c05c7"
+    },
+    {
+      "path": "docs/BASELINE_FOUNDATION.zh-CN.md",
+      "before_sha256": "96948886c5912c8c2bab025596f0fee1e244d2d51b345c9244b36839ad01a028",
+      "after_sha256": "b98ca9dd74e87827f828a29214089f56fcaf241df35832de4e5399333746407c"
+    },
+    {
+      "path": "docs/CODE_GUIDE.zh-CN.md",
+      "before_sha256": "2b06dc9834e83b6139d0e12a67b43e7c64c31a716224c7abc1de855f72a18ba9",
+      "after_sha256": "95985f6f333f26840a488e9af907d2ac677e19efe6ea380b9d8c915dc9c90f41"
+    },
+    {
+      "path": "docs/GITHUB_SYNC.zh-CN.md",
+      "before_sha256": null,
+      "after_sha256": "251e5d42508a3c4ea825e3aea93fb2d56c7aed214b149ca7194024c5fc3611c5"
+    },
+    {
+      "path": "output/pdf/Project_4_Reproduction_Report.zh-CN.pdf",
+      "before_sha256": "15b0ce05713fe22a22887a8ff7438d7ea713d969323d2a763d99de2f8c2a7f00",
+      "after_sha256": "0e3aa61b2e1457b03cb1dd043ba9be92515a4eb2777b10ede3c53b3056ff0fe0"
+    },
+    {
+      "path": "scripts/documentation_20261011/export_report_pdf.py",
+      "before_sha256": "30c91ce74db9ab9e712887903a61b01bcf3e0117b5ca9cedde924b48b5e64cdc",
+      "after_sha256": "6fb15ce39277433fb8d1aefc34deccd192809b05dffc464b6f5d62f69cc0be7b"
+    },
+    {
+      "path": "scripts/metrics_supplement_20261012/prepare_publication.py",
+      "before_sha256": null,
+      "after_sha256": "03463c3077c59c2c323bae788428d84a5b489255efa5471ed5689b58469feb78"
+    },
+    {
+      "path": "scripts/metrics_supplement_20261012/check_publication.py",
+      "before_sha256": null,
+      "after_sha256": "fe936feed5f7395baf99be3c5bca4f4a3108adba6fdb1ba5da48e99a3f890136"
+    },
+    {
+      "path": "scripts/metrics_supplement_20261012/stage_publication.py",
+      "before_sha256": null,
+      "after_sha256": "a4a8016b4a70c6a6a75ab184a1cdd52dc60ef9964cbeddba4f8d169a83876444"
+    }
+  ],
+  "old_versions_backed_up": true,
+  "training_or_evaluation_modified": false
+}

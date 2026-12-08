@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/hpc2hdd/home/hyan904/project/Project_4/envs/part1/bin/python",
+    "-B",
+    "/hpc2hdd/home/hyan904/project/Project_4/scripts/baseline_foundation_20261007/test_validation_protocol.py"
+  ],
+  "returncode": 0,
+  "seconds": 0.05290381610393524,
+  "stdout": "{\"status\": \"PASS\", \"count\": 13, \"tests\": [\"approved test policy bytes unchanged\", \"old validation35 fails24 content checks; new11 passes\", \"Re10k-1 exact validation count and independent content\", \"DL3DV-2 exact validation count and independent content\", \"Waymo-405841 exact validation count and independent content\", \"no metric-dependent validation selection\", \"reject test policy used for validation\", \"reject validation policy used for test\", \"reject duplicate source\", \"reject missing required target\", \"reject changed target bytes\", \"reject unapproved policy\", \"all36 published test cases retain exact rows and means\"], \"gpu_seconds\": 0, \"validation_counts\": {\"Re10k-1\": 11, \"DL3DV-2\": 38, \"Waymo-405841\": 25}, \"prior_test_results_changed\": false}\n",
+  "stderr": ""
+}

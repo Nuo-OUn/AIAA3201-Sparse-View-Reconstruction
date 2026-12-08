@@ -1,0 +1,12 @@
+{
+  "reconciliation": [
+    {
+      "job_id": "12967764",
+      "status": "COMPLETED",
+      "cost_actual_cny": "0.00"
+    }
+  ],
+  "jobs": "12967756|FAILED|0|2026-10-11T03:40:48|2026-10-11T03:40:48|billing=2,cpu=2,mem=8G,node=1\n12967757|COMPLETED|16|2026-10-11T03:40:51|2026-10-11T03:41:07|billing=2,cpu=2,mem=8G,node=1\n12967764|COMPLETED|33|2026-10-11T03:43:11|2026-10-11T03:43:44|billing=2,cpu=2,mem=8G,node=1\n",
+  "new_CNY": 0,
+  "committed_CNY": "2.38"
+}

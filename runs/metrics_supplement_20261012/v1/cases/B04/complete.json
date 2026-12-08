@@ -1,0 +1,64 @@
+{
+  "status": "complete",
+  "id": "B04",
+  "scene": "DL3DV-2",
+  "label": "colmap+3DGS",
+  "model_hashes": {
+    "point_cloud.ply": "2271bcce465b799309962fdf10ab88844a67f5b533b3175002884e7636b52d31"
+  },
+  "selection_unchanged": true,
+  "train_registered": {
+    "frames": 229,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 34.06603780271253,
+    "psnr_infinite": false,
+    "ssim": 0.9726169491959451,
+    "lpips_alex": 0.018828256446136137
+  },
+  "train_input_reference": {
+    "frames": 229,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 25.672240114876576,
+    "psnr_infinite": false,
+    "ssim": 0.8446842853679407,
+    "lpips_alex": 0.039853406004510074
+  },
+  "registered_frames": 229,
+  "attempted_training_frames": 229,
+  "coverage": 1.0,
+  "validation": {
+    "status": "AVAILABLE",
+    "iteration": 30000,
+    "metrics": {
+      "psnr_db": 25.629872900831828,
+      "ssim": 0.8429425076434487,
+      "lpips_alex": 0.04145638007474573,
+      "frames": 38,
+      "aggregation": "arithmetic_mean_per_image"
+    },
+    "coverage": {
+      "selected": 38,
+      "original_validation": 38
+    },
+    "source": "runs/part1/DL3DV-2/colmap/gs/evaluation/validation/iteration_30000",
+    "approved_summary": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/colmap/gs/iteration_30000/summary.json",
+    "approved_summary_sha256": "ac6c5a3e0bf128d152f09008b216413f8a9af6cb4c16cf9f4339a1c48c71803c",
+    "model_ply_sha256": "2271bcce465b799309962fdf10ab88844a67f5b533b3175002884e7636b52d31",
+    "same_model_as_test": true
+  },
+  "historical_loss": {
+    "status": "ALREADY_RECORDED",
+    "final_loss": {
+      "status": "AVAILABLE",
+      "kind": "raw_single_sampled_real_view_before_update_not_EMA",
+      "iteration": 30000,
+      "real_loss": 0.015513565391302109,
+      "l1": 0.011968362145125866,
+      "ssim": 0.9703056216239929,
+      "formula": "(1 - 0.2) * L1 + 0.2 * (1 - SSIM)",
+      "not_full_train_set_metric": true,
+      "source": "runs/part1/DL3DV-2/colmap/gs/training_trace.json"
+    }
+  },
+  "elapsed_seconds": 23.94700131099671
+}

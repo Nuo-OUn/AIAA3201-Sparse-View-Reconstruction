@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "actions": [
+    "Waymo-405841/C1/R1/fit",
+    "Waymo-405841/C1/R1/eval",
+    "Waymo-405841/C2/R1/fit",
+    "Waymo-405841/C2/R1/eval",
+    "Waymo-405841/C1/R2/render",
+    "Waymo-405841/C1/R2/gen",
+    "Waymo-405841/C1/R2/fit",
+    "Waymo-405841/C1/R2/eval",
+    "Waymo-405841/C2/R2/render",
+    "Waymo-405841/C2/R2/gen",
+    "Waymo-405841/C2/R2/fit",
+    "Waymo-405841/C2/R2/eval"
+  ],
+  "job_id": "12942555",
+  "seconds": 465.1807677629986,
+  "old_results_modified": false
+}

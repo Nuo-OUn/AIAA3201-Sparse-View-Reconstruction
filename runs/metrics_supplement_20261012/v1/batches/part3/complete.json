@@ -1,0 +1,133 @@
+{
+  "status": "complete",
+  "results": [
+    {
+      "id": "B16",
+      "argv": [
+        "bash",
+        "scripts/run_python.sh",
+        "-B",
+        "scripts/metrics_supplement_20261012/evaluate_case.py",
+        "--case",
+        "B16"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 14.687288139015436,
+      "log_sha256": "52748ea772209b2d91de8c8e79d7adf99777bf6d2e121ece55663bbb6c608ae7"
+    },
+    {
+      "id": "B17",
+      "argv": [
+        "bash",
+        "scripts/run_python.sh",
+        "-B",
+        "scripts/metrics_supplement_20261012/evaluate_case.py",
+        "--case",
+        "B17"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 13.686094257980585,
+      "log_sha256": "1d1d0ce898a1ecf2c1af821891e75bd4cb7fbdc868dbc2a869a47763e84417df"
+    },
+    {
+      "id": "B18",
+      "argv": [
+        "bash",
+        "scripts/run_python.sh",
+        "-B",
+        "scripts/metrics_supplement_20261012/evaluate_case.py",
+        "--case",
+        "B18"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 14.437611646950245,
+      "log_sha256": "6310c78889e3afd9de63737fa5afac894076ce4b00b94c895e0b405c8fa06494"
+    },
+    {
+      "id": "B19",
+      "argv": [
+        "bash",
+        "scripts/run_python.sh",
+        "-B",
+        "scripts/metrics_supplement_20261012/evaluate_case.py",
+        "--case",
+        "B19"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 9.138172603910789,
+      "log_sha256": "828d00f6831ed379f1c7a42ed0f3fee5ce3628d0b440249f8db9e48f12af328c"
+    },
+    {
+      "id": "B20",
+      "argv": [
+        "bash",
+        "scripts/run_python.sh",
+        "-B",
+        "scripts/metrics_supplement_20261012/evaluate_case.py",
+        "--case",
+        "B20"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 9.078519096947275,
+      "log_sha256": "931ed431ec1802de2ac2af488496df7351df5a2a38b1522ba40fd3a8def2f10c"
+    },
+    {
+      "id": "B21",
+      "argv": [
+        "bash",
+        "scripts/run_python.sh",
+        "-B",
+        "scripts/metrics_supplement_20261012/evaluate_case.py",
+        "--case",
+        "B21"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 9.740521657979116,
+      "log_sha256": "545d90eb354ee0cfed4b31415c231f56d6e1619c1c05e39044fda5e6116b70b6"
+    },
+    {
+      "id": "B22",
+      "argv": [
+        "bash",
+        "scripts/run_python.sh",
+        "-B",
+        "scripts/metrics_supplement_20261012/evaluate_case.py",
+        "--case",
+        "B22"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 8.190673304954544,
+      "log_sha256": "ae9af572ec70350f90e4dcce7e96dc0600b0a6591f9d8d6eb868b4466dec7dd3"
+    },
+    {
+      "id": "B23",
+      "argv": [
+        "bash",
+        "scripts/run_python.sh",
+        "-B",
+        "scripts/metrics_supplement_20261012/evaluate_case.py",
+        "--case",
+        "B23"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 8.277148677967489,
+      "log_sha256": "d40337994992be81b0df9e1f2fc6b8b308d50e56392295e521f493ed228eae51"
+    },
+    {
+      "id": "B24",
+      "argv": [
+        "bash",
+        "scripts/run_python.sh",
+        "-B",
+        "scripts/metrics_supplement_20261012/evaluate_case.py",
+        "--case",
+        "B24"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 9.029177518095821,
+      "log_sha256": "61dcbfc8ca12e65cceac140b21a6739e80e72ae6d0566d618c504cada19848a5"
+    }
+  ],
+  "elapsed_seconds": 97.0914494820172,
+  "completed_utc": "2026-10-12T06:15:14.241247+00:00"
+}

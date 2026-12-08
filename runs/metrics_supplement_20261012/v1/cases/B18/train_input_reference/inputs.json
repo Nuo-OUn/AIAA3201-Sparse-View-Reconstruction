@@ -1,0 +1,55 @@
+{
+  "plan_sha256": "e9d76760523ffde79436b633852a47f52c5f6df42ba69a1ec19a9200b89c5f2e",
+  "model_hashes": {
+    "point_cloud.ply": "63f9e39a0d4c52b4ee9f69bafec4aa938008a2f3a870bcf313163a09839ef72c"
+  },
+  "script_sha256": "d8b2d3787bfa42592e8365139f79c7fa89be8b804dd8a739bf3f6995ec8318f3",
+  "dataset_fingerprint": "55455b8f7dc0c7d935972a3f996f579afd74b74d5f83a488930eb9d62a0594f4",
+  "scene": "Waymo-405841",
+  "case": "B18",
+  "metric_protocol": "Unchanged pinned project renderers: float RGB PSNR, 3DGS SSIM, LPIPS-Alex v0.1",
+  "alignment": {
+    "kind": "single_training_only_sim3",
+    "estimated_to_reference": {
+      "scale": 12.665086343005383,
+      "rotation": [
+        [
+          -0.9390655268534065,
+          -0.01407718012125851,
+          -0.34344980604939607
+        ],
+        [
+          0.3428233511792201,
+          0.03449256010436527,
+          -0.9387664316451115
+        ],
+        [
+          0.02506164722805074,
+          -0.9993058071968163,
+          -0.027564788062605247
+        ]
+      ],
+      "translation": [
+        0.405136677325169,
+        -1.313442948079949,
+        -0.2666870753578836
+      ]
+    },
+    "fit_image_names": [
+      "000001.png",
+      "000021.png",
+      "000031.png",
+      "000041.png",
+      "000051.png",
+      "000061.png",
+      "000071.png",
+      "000081.png",
+      "000091.png",
+      "000131.png"
+    ],
+    "test_rgb_used_for_fitting": false
+  },
+  "reference_sha256": "6a5b1befb1d2b5137bf89304f39449dd8f67acb4cacfcd8c04cf864cc15c57c7",
+  "targets_sha256": "738c8cae08cf45a4e5c6d3195f3630c767f4b99d700b577cd54d6320eb110345",
+  "scope": "all_input_reference_cameras"
+}

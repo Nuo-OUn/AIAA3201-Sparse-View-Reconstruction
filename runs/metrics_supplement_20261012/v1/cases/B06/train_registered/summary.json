@@ -1,0 +1,33 @@
+{
+  "status": "complete",
+  "split": "train",
+  "diagnostic": true,
+  "inputs": {
+    "plan_sha256": "e9d76760523ffde79436b633852a47f52c5f6df42ba69a1ec19a9200b89c5f2e",
+    "model_hashes": {
+      "point_cloud.ply": "5630ed8d1de69328c748ec121640bee3dc0452eecb0d7b6791d85efb2e2f4150"
+    },
+    "script_sha256": "d8b2d3787bfa42592e8365139f79c7fa89be8b804dd8a739bf3f6995ec8318f3",
+    "dataset_fingerprint": "a41e20a8a6255e7ca8dbff52ce0bd4c71896d73dfbc8a97fed83f2244ebcbe21",
+    "scene": "DL3DV-2",
+    "case": "B06",
+    "metric_protocol": "Unchanged pinned project renderers: float RGB PSNR, 3DGS SSIM, LPIPS-Alex v0.1",
+    "targets_sha256": "dd50646272a7e73273fbc36ad01f526215146dcfbc8d201a1074414d2c0b7568",
+    "scope": "registered_estimated_cameras"
+  },
+  "metrics": {
+    "frames": 229,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 28.005474134461277,
+    "psnr_infinite": false,
+    "ssim": 0.909790342551652,
+    "lpips_alex": 0.08797192516610612
+  },
+  "per_frame_sha256": "fb4add78cbf69d8344777709d902b1293f702004a13674c7c8ef5ad38d5a080a",
+  "evaluation_seconds_this_attempt": 9.848191972938366,
+  "reference_poses_used_only_for_render_evaluation": false,
+  "model_updated": false,
+  "exposure_fit": false,
+  "not_historical_loss": true,
+  "not_a_generalization_score": true
+}

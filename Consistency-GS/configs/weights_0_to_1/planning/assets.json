@@ -1,0 +1,3971 @@
+{
+  "scenes": {
+    "Re10k-1": {
+      "role": "train",
+      "parent": {
+        "path": "${ARTIFACT_ROOT}/gsfixer_20261012/runs/formal_v2/Re10k-1__GSFixer30k/checkpoints/checkpoint_000003_iter007000.pt",
+        "sha256": "50855ff8c8d180f0e5da62f508cc1bee87ec566393234b1ddee8dbb6c9b8c14a",
+        "bytes": 174326076
+      },
+      "backend": "native",
+      "sparse_ply": null,
+      "dataset": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/Re10k-1",
+      "dense_dataset": "${PROJECT_ROOT}/runs/part1/Re10k-1/vggt_omega/dataset",
+      "alignment": {
+        "status": "COMPUTED_NOT_RENDER_VERIFIED",
+        "uses_reference_poses": false,
+        "fit_input": "common registered TRAIN camera centers only",
+        "common_names": [
+          "00001.png",
+          "00121.png",
+          "00211.png",
+          "00241.png",
+          "00271.png"
+        ],
+        "dense_to_sparse": {
+          "scale": 2.1747683466079835,
+          "rotation": [
+            [
+              0.9485717175962833,
+              0.004592747822933123,
+              -0.31652899273822
+            ],
+            [
+              -0.0005473399495028587,
+              0.9999170507811718,
+              0.012868254584970026
+            ],
+            [
+              0.3165618375537661,
+              -0.012033213391229593,
+              0.9484955481076677
+            ]
+          ],
+          "translation": [
+            0.29227575065391365,
+            0.042492936975464454,
+            -1.3991524210823685
+          ]
+        },
+        "dense_center_singular_values": [
+          0.5841977967280608,
+          0.037873971998005546,
+          0.0027655048035062956
+        ],
+        "sparse_center_singular_values": [
+          1.2705997133851301,
+          0.08075886505177612,
+          0.007744542554625139
+        ],
+        "sparse_camera_rms_radius": 0.5693866180159496,
+        "normalized_center_rmse": 0.004145615367760358,
+        "rotation_degrees_median": 0.7336907904472376,
+        "rotation_degrees_max": 0.7704539203437178,
+        "per_camera": [
+          {
+            "name": "00001.png",
+            "normalized_center_error": 0.0018009748087808768,
+            "rotation_degrees": 0.7704539203437178,
+            "dense_vs_sparse_focal_relative": [
+              -0.01873177055246633,
+              -0.017173804752424915
+            ]
+          },
+          {
+            "name": "00121.png",
+            "normalized_center_error": 0.0022956129889649003,
+            "rotation_degrees": 0.6998852383458503,
+            "dense_vs_sparse_focal_relative": [
+              -0.020679039632297003,
+              -0.020091112230166353
+            ]
+          },
+          {
+            "name": "00211.png",
+            "normalized_center_error": 0.005997419514020403,
+            "rotation_degrees": 0.6731270579265177,
+            "dense_vs_sparse_focal_relative": [
+              -0.0210795494941467,
+              -0.020739504996698188
+            ]
+          },
+          {
+            "name": "00241.png",
+            "normalized_center_error": 0.0026522365083707965,
+            "rotation_degrees": 0.7336907904472376,
+            "dense_vs_sparse_focal_relative": [
+              -0.021172798292635298,
+              -0.02113023000704728
+            ]
+          },
+          {
+            "name": "00271.png",
+            "normalized_center_error": 0.005866334912583743,
+            "rotation_degrees": 0.7560285331212292,
+            "dense_vs_sparse_focal_relative": [
+              -0.027954703957070226,
+              -0.028813847371307433
+            ]
+          }
+        ],
+        "leave_one_out": [
+          {
+            "name": "00001.png",
+            "normalized_center_error": 0.013783085270949519
+          },
+          {
+            "name": "00121.png",
+            "normalized_center_error": 0.003490454734692155
+          },
+          {
+            "name": "00211.png",
+            "normalized_center_error": 0.007954402254152013
+          },
+          {
+            "name": "00241.png",
+            "normalized_center_error": 0.0038159226763938518
+          },
+          {
+            "name": "00271.png",
+            "normalized_center_error": 0.011687515716837038
+          }
+        ],
+        "render_rule": "inverse-transform target cameras; keep dense model/SH unchanged; use target K",
+        "remaining_checks": [
+          "ProjectParser normalization composition",
+          "identical target pixels/intrinsics",
+          "real sparse/dense render correspondence",
+          "dense target generation"
+        ]
+      },
+      "dense_to_model": {
+        "scale": 13.372513027014302,
+        "rotation": [
+          [
+            0.6999376963689108,
+            -0.28542513565298944,
+            0.654690547617158
+          ],
+          [
+            -0.7128492786076288,
+            -0.3356247542000177,
+            0.6157937401084551
+          ],
+          [
+            0.04396734231636564,
+            -0.8977129364700331,
+            -0.43838151934586095
+          ]
+        ],
+        "translation": [
+          -12.678144629557348,
+          -5.966429520295688,
+          6.446423849406878
+        ]
+      },
+      "sparse_cameras": {
+        "00001.png": {
+          "uid": 1,
+          "colmapid": 1,
+          "K": [
+            [
+              224.55789184570312,
+              0.0,
+              128.0
+            ],
+            [
+              0.0,
+              224.55789184570312,
+              128.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9477625438022442,
+              -0.013805784407547065,
+              0.31867783243016984,
+              0.16962052881717682
+            ],
+            [
+              0.016215153883706396,
+              0.9998564761373047,
+              -0.004908758582283372,
+              -0.0538228377699852
+            ],
+            [
+              -0.3185643252940084,
+              0.009819747613037192,
+              0.9478503801796935,
+              1.4191502332687378
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00001.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/Re10k-1/images/00001.png",
+          "width": 256,
+          "height": 256
+        },
+        "00121.png": {
+          "uid": 2,
+          "colmapid": 2,
+          "K": [
+            [
+              224.55789184570312,
+              0.0,
+              128.0
+            ],
+            [
+              0.0,
+              224.55789184570312,
+              128.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9732446768988106,
+              -0.008069028350000552,
+              0.22962946167601567,
+              0.05356064438819885
+            ],
+            [
+              0.007727288642063397,
+              0.9999672940838001,
+              0.002387419729530049,
+              -0.029847992584109306
+            ],
+            [
+              -0.22964121559156603,
+              -0.0005491304121961102,
+              0.9732751977510874,
+              0.6211589574813843
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00121.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/Re10k-1/images/00121.png",
+          "width": 256,
+          "height": 256
+        },
+        "00211.png": {
+          "uid": 3,
+          "colmapid": 3,
+          "K": [
+            [
+              224.55789184570312,
+              0.0,
+              128.0
+            ],
+            [
+              0.0,
+              224.55789184570312,
+              128.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9900165805167704,
+              -0.00407207818157093,
+              0.14089211646207916,
+              0.03235724940896034
+            ],
+            [
+              0.0034853064531433072,
+              0.9999841968722545,
+              0.004411195379924202,
+              -0.01075428631156683
+            ],
+            [
+              -0.1409078526584256,
+              -0.003876104363321632,
+              0.9900151275986423,
+              0.14639165997505188
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00211.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/Re10k-1/images/00211.png",
+          "width": 256,
+          "height": 256
+        },
+        "00241.png": {
+          "uid": 4,
+          "colmapid": 4,
+          "K": [
+            [
+              224.55789184570312,
+              0.0,
+              128.0
+            ],
+            [
+              0.0,
+              224.55789184570312,
+              128.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9999985444378547,
+              0.0011818110539689826,
+              0.001230627809141847,
+              -0.005630672909319401
+            ],
+            [
+              -0.0011840405063445877,
+              0.9999976564643133,
+              0.001812488333902539,
+              -0.005918385460972786
+            ],
+            [
+              -0.0012284829063734636,
+              -0.0018139428088873896,
+              0.999997600217738,
+              0.006190033629536629
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00241.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/Re10k-1/images/00241.png",
+          "width": 256,
+          "height": 256
+        },
+        "00271.png": {
+          "uid": 5,
+          "colmapid": 5,
+          "K": [
+            [
+              224.55789184570312,
+              0.0,
+              128.0
+            ],
+            [
+              0.0,
+              224.55789184570312,
+              128.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.982710520651566,
+              0.008636420376966015,
+              -0.18494714067484327,
+              -0.008306585252285004
+            ],
+            [
+              -0.00801607734428123,
+              0.9999594587023202,
+              0.004101640619729655,
+              -0.008567417971789837
+            ],
+            [
+              0.18497506617038537,
+              -0.002548174804686937,
+              0.9827399105055347,
+              -0.1475275754928589
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00271.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/Re10k-1/images/00271.png",
+          "width": 256,
+          "height": 256
+        }
+      },
+      "eligible_real_frames": 157,
+      "pairs": [
+        "Re10k-1__p0",
+        "Re10k-1__p1",
+        "Re10k-1__p2",
+        "Re10k-1__p3"
+      ],
+      "source_plan": {
+        "path": "${ARTIFACT_ROOT}/tracegs_continue_20261023/run/planning/assets/Re10k-1.json",
+        "sha256": "cabdc980d5a99e5ede5f19f7d86f651905b0e8f8da918e78ad358a57ed492552",
+        "bytes": 218539
+      },
+      "manifest": {
+        "path": "${PROJECT_ROOT}/data/prepared/Re10k-1/manifest.json",
+        "sha256": "1e96e31ef27ac7c6945caec6fc6d9f99af481a79f4f2e666a314116ba60266ea",
+        "bytes": 248118
+      },
+      "camera_quality": "Estimated cameras associated with exact photos; pose error remains a data limitation"
+    },
+    "DL3DV-2": {
+      "role": "train",
+      "parent": {
+        "path": "${ARTIFACT_ROOT}/gsfixer_20261012/runs/formal_v2/DL3DV-2__GSFixer30k/checkpoints/checkpoint_000003_iter007000.pt",
+        "sha256": "6495659488af3e397cfb2f493ab16da9811fb2a625765f76180f0e35ac3ce984",
+        "bytes": 212412348
+      },
+      "backend": "native",
+      "sparse_ply": null,
+      "dataset": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/DL3DV-2",
+      "dense_dataset": "${PROJECT_ROOT}/runs/part1/DL3DV-2/vggt_omega/dataset",
+      "alignment": {
+        "status": "COMPUTED_NOT_RENDER_VERIFIED",
+        "uses_reference_poses": false,
+        "fit_input": "common registered TRAIN camera centers only",
+        "common_names": [
+          "frame_00002.png",
+          "frame_00032.png",
+          "frame_00062.png",
+          "frame_00092.png",
+          "frame_00122.png",
+          "frame_00152.png",
+          "frame_00182.png",
+          "frame_00212.png",
+          "frame_00242.png",
+          "frame_00272.png",
+          "frame_00302.png"
+        ],
+        "dense_to_sparse": {
+          "scale": 2.674714602695064,
+          "rotation": [
+            [
+              0.8797372793394493,
+              0.028850897107144922,
+              0.4745839705221173
+            ],
+            [
+              0.040997555730891914,
+              0.9898366311735639,
+              -0.136171377356122
+            ],
+            [
+              -0.47368926498762576,
+              0.13925181981964935,
+              0.8696133686371199
+            ]
+          ],
+          "translation": [
+            -1.4551033627483456,
+            -0.14154912272764705,
+            -0.005179533264316638
+          ]
+        },
+        "dense_center_singular_values": [
+          1.0290209113534807,
+          0.2470803840077663,
+          0.06769060511949358
+        ],
+        "sparse_center_singular_values": [
+          2.7518848566683127,
+          0.6633382322931766,
+          0.17918866052029347
+        ],
+        "sparse_camera_rms_radius": 0.8551978213915439,
+        "normalized_center_rmse": 0.0036529193338441096,
+        "rotation_degrees_median": 0.23216117365831387,
+        "rotation_degrees_max": 0.32051207473142745,
+        "per_camera": [
+          {
+            "name": "frame_00002.png",
+            "normalized_center_error": 0.003611992724133691,
+            "rotation_degrees": 0.20527235662268428,
+            "dense_vs_sparse_focal_relative": [
+              0.0011270070495659201,
+              0.0018218056237999658
+            ]
+          },
+          {
+            "name": "frame_00032.png",
+            "normalized_center_error": 0.0023097189669086175,
+            "rotation_degrees": 0.20119084026025597,
+            "dense_vs_sparse_focal_relative": [
+              0.0012264207721133236,
+              0.0020862991708163747
+            ]
+          },
+          {
+            "name": "frame_00062.png",
+            "normalized_center_error": 0.0038855974555183034,
+            "rotation_degrees": 0.23408500833388032,
+            "dense_vs_sparse_focal_relative": [
+              0.0016286485106258297,
+              0.001453691333778595
+            ]
+          },
+          {
+            "name": "frame_00092.png",
+            "normalized_center_error": 0.0023788945565425723,
+            "rotation_degrees": 0.32051207473142745,
+            "dense_vs_sparse_focal_relative": [
+              0.0025399257244822504,
+              0.0031057699760006496
+            ]
+          },
+          {
+            "name": "frame_00122.png",
+            "normalized_center_error": 0.005075549502370884,
+            "rotation_degrees": 0.3105976328931462,
+            "dense_vs_sparse_focal_relative": [
+              0.0023327756954392154,
+              0.003325083781583471
+            ]
+          },
+          {
+            "name": "frame_00152.png",
+            "normalized_center_error": 0.00587375617251847,
+            "rotation_degrees": 0.26879306716541873,
+            "dense_vs_sparse_focal_relative": [
+              0.004060031964095545,
+              0.004361657039496869
+            ]
+          },
+          {
+            "name": "frame_00182.png",
+            "normalized_center_error": 0.002845830727765507,
+            "rotation_degrees": 0.29240780007330175,
+            "dense_vs_sparse_focal_relative": [
+              0.0021640375923115407,
+              0.0020456922777059017
+            ]
+          },
+          {
+            "name": "frame_00212.png",
+            "normalized_center_error": 0.004168373021955581,
+            "rotation_degrees": 0.23216117365831387,
+            "dense_vs_sparse_focal_relative": [
+              0.0020772449311363683,
+              0.0018966174223680188
+            ]
+          },
+          {
+            "name": "frame_00242.png",
+            "normalized_center_error": 0.002375373092227628,
+            "rotation_degrees": 0.17768982011888387,
+            "dense_vs_sparse_focal_relative": [
+              0.001165510432447725,
+              0.001329126945453396
+            ]
+          },
+          {
+            "name": "frame_00272.png",
+            "normalized_center_error": 0.0025478186287844237,
+            "rotation_degrees": 0.1052085230878365,
+            "dense_vs_sparse_focal_relative": [
+              0.0009373253011177862,
+              0.0008057187263745824
+            ]
+          },
+          {
+            "name": "frame_00302.png",
+            "normalized_center_error": 0.0031262819152445445,
+            "rotation_degrees": 0.15881348228889655,
+            "dense_vs_sparse_focal_relative": [
+              0.0011196904922488038,
+              0.001128561817995699
+            ]
+          }
+        ],
+        "leave_one_out": [
+          {
+            "name": "frame_00002.png",
+            "normalized_center_error": 0.004770108832786815
+          },
+          {
+            "name": "frame_00032.png",
+            "normalized_center_error": 0.002711259478192168
+          },
+          {
+            "name": "frame_00062.png",
+            "normalized_center_error": 0.004342576127226652
+          },
+          {
+            "name": "frame_00092.png",
+            "normalized_center_error": 0.0027981697575695024
+          },
+          {
+            "name": "frame_00122.png",
+            "normalized_center_error": 0.006473598714779398
+          },
+          {
+            "name": "frame_00152.png",
+            "normalized_center_error": 0.008259584377249836
+          },
+          {
+            "name": "frame_00182.png",
+            "normalized_center_error": 0.003586912207608005
+          },
+          {
+            "name": "frame_00212.png",
+            "normalized_center_error": 0.004804962146617837
+          },
+          {
+            "name": "frame_00242.png",
+            "normalized_center_error": 0.0026943214352491084
+          },
+          {
+            "name": "frame_00272.png",
+            "normalized_center_error": 0.0031241266615245978
+          },
+          {
+            "name": "frame_00302.png",
+            "normalized_center_error": 0.00465382929820765
+          }
+        ],
+        "render_rule": "inverse-transform target cameras; keep dense model/SH unchanged; use target K",
+        "remaining_checks": [
+          "ProjectParser normalization composition",
+          "identical target pixels/intrinsics",
+          "real sparse/dense render correspondence",
+          "dense target generation"
+        ]
+      },
+      "dense_to_model": {
+        "scale": 3.158908324705326,
+        "rotation": [
+          [
+            0.5100153878703697,
+            0.07441194136354405,
+            -0.8569405855238412
+          ],
+          [
+            -0.7092406936208332,
+            -0.527303067832683,
+            -0.4678986141959395
+          ],
+          [
+            -0.4866846439406895,
+            0.8464126284719228,
+            -0.2161567017595685
+          ]
+        ],
+        "translation": [
+          1.375592439833698,
+          1.3798307538308379,
+          0.6258964885836722
+        ]
+      },
+      "sparse_cameras": {
+        "frame_00002.png": {
+          "uid": 1,
+          "colmapid": 1,
+          "K": [
+            [
+              205.34300231933594,
+              0.0,
+              128.0
+            ],
+            [
+              0.0,
+              205.34300231933594,
+              128.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.8804633647958232,
+              0.03846216466243518,
+              -0.4725515052794742,
+              1.2838510274887085
+            ],
+            [
+              0.03211102325192196,
+              0.989577718270243,
+              0.14037386398035118,
+              0.1861291527748108
+            ],
+            [
+              0.4730255230303453,
+              -0.13876815698329115,
+              0.8700518680913966,
+              0.669952929019928
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "frame_00002.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/DL3DV-2/images/frame_00002.png",
+          "width": 256,
+          "height": 256
+        },
+        "frame_00032.png": {
+          "uid": 2,
+          "colmapid": 2,
+          "K": [
+            [
+              205.34300231933594,
+              0.0,
+              128.0
+            ],
+            [
+              0.0,
+              205.34300231933594,
+              128.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9397725966625682,
+              0.026831671613934807,
+              -0.34074554723502387,
+              0.8703151941299438
+            ],
+            [
+              0.017247442258917618,
+              0.991921385744381,
+              0.12567613233415553,
+              0.14597657322883606
+            ],
+            [
+              0.3413648961120918,
+              -0.12398397437309724,
+              0.9317177586592583,
+              0.3548165261745453
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "frame_00032.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/DL3DV-2/images/frame_00032.png",
+          "width": 256,
+          "height": 256
+        },
+        "frame_00062.png": {
+          "uid": 3,
+          "colmapid": 3,
+          "K": [
+            [
+              205.34300231933594,
+              0.0,
+              128.0
+            ],
+            [
+              0.0,
+              205.34300231933594,
+              128.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9982785857539526,
+              -0.021282045498689065,
+              -0.054652902617154775,
+              0.3214226961135864
+            ],
+            [
+              0.027796094310360026,
+              0.9922213775859824,
+              0.12134296437150738,
+              0.13968612253665924
+            ],
+            [
+              0.05164535183516562,
+              -0.122653220099462,
+              0.991104911315172,
+              0.07649338990449905
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "frame_00062.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/DL3DV-2/images/frame_00062.png",
+          "width": 256,
+          "height": 256
+        },
+        "frame_00092.png": {
+          "uid": 4,
+          "colmapid": 4,
+          "K": [
+            [
+              205.34300231933594,
+              0.0,
+              128.0
+            ],
+            [
+              0.0,
+              205.34300231933594,
+              128.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9694604779662485,
+              -0.06823965185373448,
+              0.23556258526415902,
+              -0.2450161874294281
+            ],
+            [
+              0.028289322519477012,
+              0.9852135023026892,
+              0.16897949316960909,
+              0.09868297725915909
+            ],
+            [
+              -0.2436105414238926,
+              -0.15715503426664407,
+              0.9570560063610739,
+              -0.055812589824199677
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "frame_00092.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/DL3DV-2/images/frame_00092.png",
+          "width": 256,
+          "height": 256
+        },
+        "frame_00122.png": {
+          "uid": 5,
+          "colmapid": 5,
+          "K": [
+            [
+              205.34300231933594,
+              0.0,
+              128.0
+            ],
+            [
+              0.0,
+              205.34300231933594,
+              128.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.8699392470382283,
+              -0.09923592654547501,
+              0.48307135844015975,
+              -0.7018659114837646
+            ],
+            [
+              0.02208310510399794,
+              0.9864011804627237,
+              0.16286512103796474,
+              0.057921748608350754
+            ],
+            [
+              -0.4926642294012485,
+              -0.13101504518339185,
+              0.8603005376053579,
+              -0.16163370013237
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "frame_00122.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/DL3DV-2/images/frame_00122.png",
+          "width": 256,
+          "height": 256
+        },
+        "frame_00152.png": {
+          "uid": 6,
+          "colmapid": 6,
+          "K": [
+            [
+              205.34300231933594,
+              0.0,
+              128.0
+            ],
+            [
+              0.0,
+              205.34300231933594,
+              128.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.7124906144949821,
+              -0.07640543894361261,
+              0.6975093785436844,
+              -1.0598989725112915
+            ],
+            [
+              0.002677925944295473,
+              0.9943427600074028,
+              0.1061852359487767,
+              0.0878487154841423
+            ],
+            [
+              -0.7016765301541729,
+              -0.07378810555024702,
+              0.7086644922035432,
+              -0.06942020356655121
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "frame_00152.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/DL3DV-2/images/frame_00152.png",
+          "width": 256,
+          "height": 256
+        },
+        "frame_00182.png": {
+          "uid": 7,
+          "colmapid": 7,
+          "K": [
+            [
+              205.34300231933594,
+              0.0,
+              128.0
+            ],
+            [
+              0.0,
+              205.34300231933594,
+              128.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9291201819167181,
+              -0.0011374659825675155,
+              0.3697761400174208,
+              -0.606834352016449
+            ],
+            [
+              0.002193648257282533,
+              0.9999946273634255,
+              -0.0024358061513894045,
+              0.03760899603366852
+            ],
+            [
+              -0.3697713826979692,
+              0.0030743154396266612,
+              0.929117685291917,
+              -0.13095343112945557
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "frame_00182.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/DL3DV-2/images/frame_00182.png",
+          "width": 256,
+          "height": 256
+        },
+        "frame_00212.png": {
+          "uid": 8,
+          "colmapid": 8,
+          "K": [
+            [
+              205.34300231933594,
+              0.0,
+              128.0
+            ],
+            [
+              0.0,
+              205.34300231933594,
+              128.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9999929538222343,
+              -0.0029073135198250054,
+              0.00237483346368913,
+              -0.0013652649940922856
+            ],
+            [
+              0.002909081906035269,
+              0.9999954936841663,
+              -0.0007415212906047597,
+              0.003754393197596073
+            ],
+            [
+              -0.002372666927066077,
+              0.0007484246507729941,
+              0.9999969051513086,
+              -0.03416068106889725
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "frame_00212.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/DL3DV-2/images/frame_00212.png",
+          "width": 256,
+          "height": 256
+        },
+        "frame_00242.png": {
+          "uid": 9,
+          "colmapid": 9,
+          "K": [
+            [
+              205.34300231933594,
+              0.0,
+              128.0
+            ],
+            [
+              0.0,
+              205.34300231933594,
+              128.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9989411862710065,
+              0.0053887334929315234,
+              -0.045688816167816594,
+              0.6444480419158936
+            ],
+            [
+              -0.007076034443938801,
+              0.9992957792616078,
+              -0.03684935937684752,
+              -0.0028678816743195057
+            ],
+            [
+              0.045458069778891545,
+              0.03713363840614096,
+              0.9982758420350055,
+              0.08119858801364899
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "frame_00242.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/DL3DV-2/images/frame_00242.png",
+          "width": 256,
+          "height": 256
+        },
+        "frame_00272.png": {
+          "uid": 10,
+          "colmapid": 10,
+          "K": [
+            [
+              205.34300231933594,
+              0.0,
+              128.0
+            ],
+            [
+              0.0,
+              205.34300231933594,
+              128.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9285608806449399,
+              0.05294254280346687,
+              -0.36738505426513574,
+              1.1944127082824707
+            ],
+            [
+              -0.06691947151173518,
+              0.9974349894507406,
+              -0.025401302171167324,
+              -0.04936003312468529
+            ],
+            [
+              0.3650978981978446,
+              0.04817186918632039,
+              0.9297219991753515,
+              0.35060158371925354
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "frame_00272.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/DL3DV-2/images/frame_00272.png",
+          "width": 256,
+          "height": 256
+        },
+        "frame_00302.png": {
+          "uid": 11,
+          "colmapid": 11,
+          "K": [
+            [
+              205.34300231933594,
+              0.0,
+              128.0
+            ],
+            [
+              0.0,
+              205.34300231933594,
+              128.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.75811204929162,
+              0.1490849690643961,
+              -0.6348541507448213,
+              1.4105265140533447
+            ],
+            [
+              -0.056498177855547685,
+              0.9848721202471171,
+              0.16381349962366032,
+              -0.07373986393213272
+            ],
+            [
+              0.649672284015459,
+              -0.08832088518021153,
+              0.7550664504685138,
+              0.9412227272987366
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "frame_00302.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/DL3DV-2/images/frame_00302.png",
+          "width": 256,
+          "height": 256
+        }
+      },
+      "eligible_real_frames": 229,
+      "pairs": [
+        "DL3DV-2__p0",
+        "DL3DV-2__p1",
+        "DL3DV-2__p2",
+        "DL3DV-2__p3"
+      ],
+      "source_plan": {
+        "path": "${ARTIFACT_ROOT}/tracegs_continue_20261023/run/planning/assets/DL3DV-2.json",
+        "sha256": "9634365ccf058c1043a325b5f16911542ffe6bf14d350c7bb4ca106a5db16034",
+        "bytes": 228049
+      },
+      "manifest": {
+        "path": "${PROJECT_ROOT}/data/prepared/DL3DV-2/manifest.json",
+        "sha256": "cb4b2111bac33dd5b896e9210e23d6b1747449add4fb9408f4d1eaa5ab654391",
+        "bytes": 276619
+      },
+      "camera_quality": "Estimated cameras associated with exact photos; pose error remains a data limitation"
+    },
+    "Waymo-405841": {
+      "role": "train",
+      "parent": {
+        "path": "${ARTIFACT_ROOT}/gsfixer_20261012/runs/formal_v2/Waymo-405841__GSFixer30k/checkpoints/checkpoint_000003_iter007000.pt",
+        "sha256": "7907ab44d6a82ea9a6f605e6a9816a753229c788642b045c45d8c44fbcedf735",
+        "bytes": 402150076
+      },
+      "backend": "native",
+      "sparse_ply": null,
+      "dataset": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/Waymo-405841",
+      "dense_dataset": "${PROJECT_ROOT}/runs/part1/Waymo-405841/vggt_omega/dataset",
+      "alignment": {
+        "status": "COMPUTED_NOT_RENDER_VERIFIED",
+        "uses_reference_poses": false,
+        "fit_input": "common registered TRAIN camera centers only",
+        "common_names": [
+          "000001.png",
+          "000021.png",
+          "000031.png",
+          "000041.png",
+          "000051.png",
+          "000061.png",
+          "000071.png",
+          "000081.png",
+          "000091.png",
+          "000131.png"
+        ],
+        "dense_to_sparse": {
+          "scale": 3.821414552163495,
+          "rotation": [
+            [
+              0.9941177532400952,
+              0.0017198458457752391,
+              -0.10829097295311516
+            ],
+            [
+              0.0002746504781190131,
+              0.9998306618928005,
+              0.018400328967695112
+            ],
+            [
+              0.10830428089406435,
+              -0.01832183585974095,
+              0.9939489388649438
+            ]
+          ],
+          "translation": [
+            0.07916070635675942,
+            -0.01754535159697749,
+            -0.03924937387446914
+          ]
+        },
+        "dense_center_singular_values": [
+          0.7811907116347846,
+          0.19726066154921149,
+          0.0019447537971739287
+        ],
+        "sparse_center_singular_values": [
+          2.957389211014394,
+          0.8847119251899356,
+          0.011807182489841998
+        ],
+        "sparse_camera_rms_radius": 0.976166253542703,
+        "normalized_center_rmse": 0.07169068419666043,
+        "rotation_degrees_median": 2.799556572027929,
+        "rotation_degrees_max": 5.072699487347786,
+        "per_camera": [
+          {
+            "name": "000001.png",
+            "normalized_center_error": 0.1335073977880976,
+            "rotation_degrees": 5.072699487347786,
+            "dense_vs_sparse_focal_relative": [
+              0.09611058353423374,
+              0.1118633729783225
+            ]
+          },
+          {
+            "name": "000021.png",
+            "normalized_center_error": 0.04862120626565176,
+            "rotation_degrees": 4.2513439180767625,
+            "dense_vs_sparse_focal_relative": [
+              0.09556147331587117,
+              0.10979303436513632
+            ]
+          },
+          {
+            "name": "000031.png",
+            "normalized_center_error": 0.022600442913276935,
+            "rotation_degrees": 2.9454376839785263,
+            "dense_vs_sparse_focal_relative": [
+              0.09315866513302251,
+              0.1070285959056263
+            ]
+          },
+          {
+            "name": "000041.png",
+            "normalized_center_error": 0.0526279909863135,
+            "rotation_degrees": 1.3934753208654047,
+            "dense_vs_sparse_focal_relative": [
+              0.09258911060079167,
+              0.10693632590671287
+            ]
+          },
+          {
+            "name": "000051.png",
+            "normalized_center_error": 0.0689996651287409,
+            "rotation_degrees": 1.0811072654900293,
+            "dense_vs_sparse_focal_relative": [
+              0.09265248797378267,
+              0.10666842557917988
+            ]
+          },
+          {
+            "name": "000061.png",
+            "normalized_center_error": 0.0700686869323509,
+            "rotation_degrees": 1.7595212200844128,
+            "dense_vs_sparse_focal_relative": [
+              0.09058352341033293,
+              0.10663534995787627
+            ]
+          },
+          {
+            "name": "000071.png",
+            "normalized_center_error": 0.05405589132790072,
+            "rotation_degrees": 2.653675460077331,
+            "dense_vs_sparse_focal_relative": [
+              0.0899214884230164,
+              0.10665914975918334
+            ]
+          },
+          {
+            "name": "000081.png",
+            "normalized_center_error": 0.0351331867973154,
+            "rotation_degrees": 1.5826225382619603,
+            "dense_vs_sparse_focal_relative": [
+              0.08907810034562313,
+              0.10573413081504968
+            ]
+          },
+          {
+            "name": "000091.png",
+            "normalized_center_error": 0.03165173381555049,
+            "rotation_degrees": 3.582220459820108,
+            "dense_vs_sparse_focal_relative": [
+              0.08842496464787275,
+              0.10559182020825975
+            ]
+          },
+          {
+            "name": "000131.png",
+            "normalized_center_error": 0.11444659215644343,
+            "rotation_degrees": 4.0685245327359585,
+            "dense_vs_sparse_focal_relative": [
+              0.08689981883331388,
+              0.10651378789581556
+            ]
+          }
+        ],
+        "leave_one_out": [
+          {
+            "name": "000001.png",
+            "normalized_center_error": 0.1794546414484539
+          },
+          {
+            "name": "000021.png",
+            "normalized_center_error": 0.062275519391537186
+          },
+          {
+            "name": "000031.png",
+            "normalized_center_error": 0.02768703950299787
+          },
+          {
+            "name": "000041.png",
+            "normalized_center_error": 0.06153999552612751
+          },
+          {
+            "name": "000051.png",
+            "normalized_center_error": 0.07789135751576354
+          },
+          {
+            "name": "000061.png",
+            "normalized_center_error": 0.07847610041518399
+          },
+          {
+            "name": "000071.png",
+            "normalized_center_error": 0.06144252604965449
+          },
+          {
+            "name": "000081.png",
+            "normalized_center_error": 0.04110333851060015
+          },
+          {
+            "name": "000091.png",
+            "normalized_center_error": 0.03856607870813326
+          },
+          {
+            "name": "000131.png",
+            "normalized_center_error": 0.24397872179558902
+          }
+        ],
+        "render_rule": "inverse-transform target cameras; keep dense model/SH unchanged; use target K",
+        "remaining_checks": [
+          "ProjectParser normalization composition",
+          "identical target pixels/intrinsics",
+          "real sparse/dense render correspondence",
+          "dense target generation"
+        ]
+      },
+      "dense_to_model": {
+        "scale": 3.7877193940434126,
+        "rotation": [
+          [
+            0.552045452405894,
+            -0.09828021341028116,
+            0.8280017017675751
+          ],
+          [
+            -0.8249002554905881,
+            -0.2091865814151432,
+            0.525148114961301
+          ],
+          [
+            0.12159517658827661,
+            -0.9729244440386289,
+            -0.1965518741263761
+          ]
+        ],
+        "translation": [
+          0.26696313974248503,
+          -2.5941289395914895,
+          0.543822973667406
+        ]
+      },
+      "sparse_cameras": {
+        "000001.png": {
+          "uid": 1,
+          "colmapid": 1,
+          "K": [
+            [
+              507.5238342285156,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              507.5238342285156,
+              170.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.999825928528062,
+              0.0004912840713839007,
+              0.018651307808302646,
+              -0.10305461287498474
+            ],
+            [
+              -0.00031770330283033044,
+              0.9999566249729007,
+              -0.009308449785914693,
+              0.01792750135064125
+            ],
+            [
+              -0.01865507190043012,
+              0.009300903868266193,
+              0.9997827171338896,
+              0.1705661118030548
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "000001.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/Waymo-405841/images/000001.png",
+          "width": 512,
+          "height": 341
+        },
+        "000021.png": {
+          "uid": 2,
+          "colmapid": 2,
+          "K": [
+            [
+              507.5238342285156,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              507.5238342285156,
+              170.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9747873423937093,
+              0.003477538560174971,
+              0.2231088161291966,
+              -0.08080504089593887
+            ],
+            [
+              -0.0003629953592501529,
+              0.999901939923417,
+              -0.013999241827916288,
+              0.01909922994673252
+            ],
+            [
+              -0.22313562096487047,
+              0.01356529627209868,
+              0.9746930170026211,
+              -0.16432122886180878
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "000021.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/Waymo-405841/images/000021.png",
+          "width": 512,
+          "height": 341
+        },
+        "000031.png": {
+          "uid": 3,
+          "colmapid": 3,
+          "K": [
+            [
+              507.5238342285156,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              507.5238342285156,
+              170.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.8508394362545748,
+              -0.0019521412797577021,
+              0.5254221568019577,
+              -0.13425558805465698
+            ],
+            [
+              0.004429937603456269,
+              0.9999842078631196,
+              -0.0034582766226532715,
+              0.014101891778409481
+            ],
+            [
+              -0.5254071082187857,
+              0.005270025502136773,
+              0.8508346475457967,
+              -0.42955487966537476
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "000031.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/Waymo-405841/images/000031.png",
+          "width": 512,
+          "height": 341
+        },
+        "000041.png": {
+          "uid": 4,
+          "colmapid": 4,
+          "K": [
+            [
+              507.5238342285156,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              507.5238342285156,
+              170.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.5765549323909469,
+              -0.02022999352694716,
+              0.816807907220278,
+              -0.3069190979003906
+            ],
+            [
+              0.017390306148105723,
+              0.9997708087986594,
+              0.012486277513714365,
+              0.007014050148427486
+            ],
+            [
+              -0.8168732993480358,
+              0.0070055146830199835,
+              0.5767745968541612,
+              -0.6872057318687439
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "000041.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/Waymo-405841/images/000041.png",
+          "width": 512,
+          "height": 341
+        },
+        "000051.png": {
+          "uid": 5,
+          "colmapid": 5,
+          "K": [
+            [
+              507.5238342285156,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              507.5238342285156,
+              170.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.24612937646189836,
+              -0.030960898644332345,
+              0.9687423562524831,
+              -0.5501923561096191
+            ],
+            [
+              0.02568052709369542,
+              0.999347097667376,
+              0.0254143446105153,
+              0.007382365874946117
+            ],
+            [
+              -0.9688967130559725,
+              0.018622597534378286,
+              0.24676377021436002,
+              -0.9278790354728699
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "000051.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/Waymo-405841/images/000051.png",
+          "width": 512,
+          "height": 341
+        },
+        "000061.png": {
+          "uid": 6,
+          "colmapid": 6,
+          "K": [
+            [
+              507.5238342285156,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              507.5238342285156,
+              170.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.029888063588682123,
+              -0.03359833555265688,
+              0.9989884161005126,
+              -0.7515029907226562
+            ],
+            [
+              0.03199082198535987,
+              0.9989550595822184,
+              0.03264010177354682,
+              0.014952730387449265
+            ],
+            [
+              -0.999041185819494,
+              0.030982911147559262,
+              0.03093167071469849,
+              -1.1579705476760864
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "000061.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/Waymo-405841/images/000061.png",
+          "width": 512,
+          "height": 341
+        },
+        "000071.png": {
+          "uid": 7,
+          "colmapid": 7,
+          "K": [
+            [
+              507.5238342285156,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              507.5238342285156,
+              170.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              -0.12762570191458633,
+              -0.0391903188667491,
+              0.9910478288750408,
+              -0.9256337285041809
+            ],
+            [
+              0.020797695289522827,
+              0.9988935872758193,
+              0.04217887113104398,
+              0.00043949607061222196
+            ],
+            [
+              -0.9916043243559671,
+              0.025994618796350615,
+              -0.12666942690396565,
+              -1.3236182928085327
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "000071.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/Waymo-405841/images/000071.png",
+          "width": 512,
+          "height": 341
+        },
+        "000081.png": {
+          "uid": 8,
+          "colmapid": 8,
+          "K": [
+            [
+              507.5238342285156,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              507.5238342285156,
+              170.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              -0.20715060317249367,
+              -0.04111437722500717,
+              0.9774447481012276,
+              -0.9659674167633057
+            ],
+            [
+              0.021790335536276323,
+              0.9986747476184618,
+              0.04662541953074688,
+              0.006521752569824457
+            ],
+            [
+              -0.9780663622078458,
+              0.030957332808261614,
+              -0.20598018026720433,
+              -1.4916181564331055
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "000081.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/Waymo-405841/images/000081.png",
+          "width": 512,
+          "height": 341
+        },
+        "000091.png": {
+          "uid": 9,
+          "colmapid": 9,
+          "K": [
+            [
+              507.5238342285156,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              507.5238342285156,
+              170.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              -0.29410883927977394,
+              -0.04741135642665209,
+              0.9545952827975265,
+              -1.150107979774475
+            ],
+            [
+              0.020611746602966125,
+              0.9982219944445327,
+              0.05592857685615078,
+              -0.0017354385927319527
+            ],
+            [
+              -0.9555496567732521,
+              0.03612496489914152,
+              -0.2926086812648534,
+              -1.6359223127365112
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "000091.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/Waymo-405841/images/000091.png",
+          "width": 512,
+          "height": 341
+        },
+        "000131.png": {
+          "uid": 10,
+          "colmapid": 10,
+          "K": [
+            [
+              507.5238342285156,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              507.5238342285156,
+              170.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              -0.3533437038345171,
+              -0.04816867846867561,
+              0.934252645366919,
+              -1.2719266414642334
+            ],
+            [
+              0.016202816520347947,
+              0.9982085827487714,
+              0.057594219011085995,
+              0.000656394986435771
+            ],
+            [
+              -0.9353532464782023,
+              0.03548807886136339,
+              -0.3519302495685994,
+              -2.635936737060547
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "000131.png",
+          "image_path": "${PROJECT_ROOT}/runs/gsfixer_reproduction_20261012/datasets/Waymo-405841/images/000131.png",
+          "width": 512,
+          "height": 341
+        }
+      },
+      "eligible_real_frames": 149,
+      "pairs": [
+        "Waymo-405841__p0",
+        "Waymo-405841__p1",
+        "Waymo-405841__p2",
+        "Waymo-405841__p3"
+      ],
+      "source_plan": {
+        "path": "${ARTIFACT_ROOT}/tracegs_continue_20261023/run/planning/assets/Waymo-405841.json",
+        "sha256": "9a988fc0a775b142b1973807e4c296ed8e34437e788404cf249291b3b394f388",
+        "bytes": 225947
+      },
+      "manifest": {
+        "path": "${PROJECT_ROOT}/data/prepared/Waymo-405841/manifest.json",
+        "sha256": "89035466d729adeb29701e75a2869d607f35abf6263f1f5874c8ce05581c0f84",
+        "bytes": 252760
+      },
+      "camera_quality": "Estimated cameras associated with exact photos; pose error remains a data limitation"
+    },
+    "S2-Barn": {
+      "role": "train",
+      "parent": {
+        "path": "${PROJECT_ROOT}/.storage/stage2_generalization_20261011/results/part3/S2-Barn/seed2026/R0/checkpoints/latest.pth",
+        "sha256": "f7b94d4865429353637dc8b8f6b3ae8f41db30d725b1eebd789b0652c57f2452",
+        "bytes": 227203263
+      },
+      "backend": "p4",
+      "sparse_ply": {
+        "path": "${PROJECT_ROOT}/.storage/stage2_generalization_20261011/results/part3/S2-Barn/seed2026/R0/point_cloud/iteration_7000/point_cloud.ply",
+        "sha256": "52b4394ce8f48766f995f678f07857e3f64fb9de78e63b4c7f4546f85538745e",
+        "bytes": 78249995
+      },
+      "dataset": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-Barn/sparse/dataset",
+      "dense_dataset": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part1/S2-Barn/vggt_omega/dataset",
+      "alignment": {
+        "status": "COMPUTED_NOT_RENDER_VERIFIED",
+        "uses_reference_poses": false,
+        "fit_input": "common registered TRAIN camera centers only",
+        "common_names": [
+          "00061.png",
+          "00091.png",
+          "00121.png",
+          "00151.png",
+          "00181.png",
+          "00271.png",
+          "00361.png",
+          "00391.png"
+        ],
+        "dense_to_sparse": {
+          "scale": 1.69883762653436,
+          "rotation": [
+            [
+              -0.5172284785761477,
+              -0.07236553919949423,
+              -0.8527824632848456
+            ],
+            [
+              -0.004365485529229403,
+              0.9966289906370126,
+              -0.08192434044862558
+            ],
+            [
+              0.8558362246866493,
+              -0.03865079246554665,
+              -0.5158008072462547
+            ]
+          ],
+          "translation": [
+            0.7065765320421994,
+            0.09323907607676003,
+            1.9565007440920081
+          ]
+        },
+        "dense_center_singular_values": [
+          2.4328466032347387,
+          1.526234110210528,
+          0.02595430565880255
+        ],
+        "sparse_center_singular_values": [
+          4.096948115013645,
+          2.788228820130033,
+          0.10216784477197181
+        ],
+        "sparse_camera_rms_radius": 1.7524854521158988,
+        "normalized_center_rmse": 0.1762437998359277,
+        "rotation_degrees_median": 11.342141326246026,
+        "rotation_degrees_max": 14.65746403505545,
+        "per_camera": [
+          {
+            "name": "00061.png",
+            "normalized_center_error": 0.30034353206856923,
+            "rotation_degrees": 9.96483472210484,
+            "dense_vs_sparse_focal_relative": [
+              0.018446597634985462,
+              0.003376938869579016
+            ]
+          },
+          {
+            "name": "00091.png",
+            "normalized_center_error": 0.32406854597317614,
+            "rotation_degrees": 14.65746403505545,
+            "dense_vs_sparse_focal_relative": [
+              0.02235716005370847,
+              0.00817503995393043
+            ]
+          },
+          {
+            "name": "00121.png",
+            "normalized_center_error": 0.045996169241812795,
+            "rotation_degrees": 4.020705484339739,
+            "dense_vs_sparse_focal_relative": [
+              0.012459496614753762,
+              -0.002261374318424103
+            ]
+          },
+          {
+            "name": "00151.png",
+            "normalized_center_error": 0.15436306279963366,
+            "rotation_degrees": 12.9350469631927,
+            "dense_vs_sparse_focal_relative": [
+              0.021049184079125594,
+              0.005188566824385177
+            ]
+          },
+          {
+            "name": "00181.png",
+            "normalized_center_error": 0.06601348589538618,
+            "rotation_degrees": 7.343534238520033,
+            "dense_vs_sparse_focal_relative": [
+              0.024161318880383087,
+              0.007672818140354698
+            ]
+          },
+          {
+            "name": "00271.png",
+            "normalized_center_error": 0.1060656342707726,
+            "rotation_degrees": 14.520973035228124,
+            "dense_vs_sparse_focal_relative": [
+              0.030315073921900693,
+              0.014561377826868949
+            ]
+          },
+          {
+            "name": "00361.png",
+            "normalized_center_error": 0.05164574048820025,
+            "rotation_degrees": 6.937900696455467,
+            "dense_vs_sparse_focal_relative": [
+              0.01856356884793442,
+              0.002684807344022211
+            ]
+          },
+          {
+            "name": "00391.png",
+            "normalized_center_error": 0.09513028831323324,
+            "rotation_degrees": 12.719447930387213,
+            "dense_vs_sparse_focal_relative": [
+              0.018291189073100345,
+              0.0015912613101984885
+            ]
+          }
+        ],
+        "leave_one_out": [
+          {
+            "name": "00061.png",
+            "normalized_center_error": 0.43389546135200036
+          },
+          {
+            "name": "00091.png",
+            "normalized_center_error": 0.4360329969604875
+          },
+          {
+            "name": "00121.png",
+            "normalized_center_error": 0.06098890612926002
+          },
+          {
+            "name": "00151.png",
+            "normalized_center_error": 0.2069746229837874
+          },
+          {
+            "name": "00181.png",
+            "normalized_center_error": 0.09260464826528794
+          },
+          {
+            "name": "00271.png",
+            "normalized_center_error": 0.1374763741163115
+          },
+          {
+            "name": "00361.png",
+            "normalized_center_error": 0.0680835834305554
+          },
+          {
+            "name": "00391.png",
+            "normalized_center_error": 0.12462953951733281
+          }
+        ],
+        "render_rule": "inverse-transform target cameras; keep dense model/SH unchanged; use target K",
+        "remaining_checks": [
+          "ProjectParser normalization composition",
+          "identical target pixels/intrinsics",
+          "real sparse/dense render correspondence",
+          "dense target generation"
+        ]
+      },
+      "dense_to_model": {
+        "scale": 1.69883762653436,
+        "rotation": [
+          [
+            -0.5172284785761477,
+            -0.07236553919949423,
+            -0.8527824632848456
+          ],
+          [
+            -0.004365485529229403,
+            0.9966289906370126,
+            -0.08192434044862558
+          ],
+          [
+            0.8558362246866493,
+            -0.03865079246554665,
+            -0.5158008072462547
+          ]
+        ],
+        "translation": [
+          0.7065765320421994,
+          0.09323907607676003,
+          1.9565007440920081
+        ]
+      },
+      "sparse_cameras": {
+        "00151.png": {
+          "uid": 1,
+          "colmapid": 1,
+          "K": [
+            [
+              302.7015380859375,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              302.7015380859375,
+              144.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9896750518455136,
+              -0.10610991182410913,
+              -0.09635340350636142,
+              0.37196511030197144
+            ],
+            [
+              0.11066406706887434,
+              0.9929183010963041,
+              0.04320545807887016,
+              -0.049168333411216736
+            ],
+            [
+              0.09108653036731389,
+              -0.053422223472157276,
+              0.9944090255146195,
+              -0.03518932685256004
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00151.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-Barn/sparse/dataset/images/00151.png",
+          "width": 512,
+          "height": 288
+        },
+        "00391.png": {
+          "uid": 2,
+          "colmapid": 2,
+          "K": [
+            [
+              302.7015380859375,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              302.7015380859375,
+              144.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9884084461248509,
+              -0.10918587953773659,
+              -0.10548548401855416,
+              0.07160741835832596
+            ],
+            [
+              0.11460078967478432,
+              0.9923135244351095,
+              0.046696126489113,
+              -0.036443907767534256
+            ],
+            [
+              0.0995761147814757,
+              -0.058243565590906814,
+              0.9933238567719412,
+              -0.21824966371059418
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00391.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-Barn/sparse/dataset/images/00391.png",
+          "width": 512,
+          "height": 288
+        },
+        "00121.png": {
+          "uid": 3,
+          "colmapid": 3,
+          "K": [
+            [
+              302.7015380859375,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              302.7015380859375,
+              144.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.7574059872822245,
+              0.013629069464911239,
+              -0.6528019752532612,
+              2.2982747554779053
+            ],
+            [
+              0.01050403686065252,
+              0.9993984201261771,
+              0.03305242894147604,
+              0.0433817021548748
+            ],
+            [
+              0.6528597365733844,
+              -0.03189116358526126,
+              0.7568071868359267,
+              0.8965757489204407
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00121.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-Barn/sparse/dataset/images/00121.png",
+          "width": 512,
+          "height": 288
+        },
+        "00061.png": {
+          "uid": 4,
+          "colmapid": 4,
+          "K": [
+            [
+              302.7015380859375,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              302.7015380859375,
+              144.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              -0.9604680746038965,
+              -0.10516864957845103,
+              -0.25776080542341745,
+              -0.06267547607421875
+            ],
+            [
+              -0.08493642235595032,
+              0.9924536385106125,
+              -0.08843969450658505,
+              0.19048939645290375
+            ],
+            [
+              0.265116732448285,
+              -0.06305022246504323,
+              -0.9621526841531198,
+              3.748210906982422
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00061.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-Barn/sparse/dataset/images/00061.png",
+          "width": 512,
+          "height": 288
+        },
+        "00091.png": {
+          "uid": 5,
+          "colmapid": 5,
+          "K": [
+            [
+              302.7015380859375,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              302.7015380859375,
+              144.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              -0.16783177507690916,
+              -0.2402941955788098,
+              -0.9560811654068219,
+              1.132912039756775
+            ],
+            [
+              -0.21928972815082073,
+              0.9546387023258973,
+              -0.2014372436990391,
+              -0.19844338297843933
+            ],
+            [
+              0.9611162834964732,
+              0.1758512086755722,
+              -0.21291275679316968,
+              3.249112844467163
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00091.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-Barn/sparse/dataset/images/00091.png",
+          "width": 512,
+          "height": 288
+        },
+        "00271.png": {
+          "uid": 6,
+          "colmapid": 6,
+          "K": [
+            [
+              302.7015380859375,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              302.7015380859375,
+              144.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              -0.31128456479877276,
+              -0.25340806527260884,
+              -0.9159073491204401,
+              1.3950691223144531
+            ],
+            [
+              -0.09200938228043451,
+              0.9673003184958117,
+              -0.2363564414401988,
+              0.43982186913490295
+            ],
+            [
+              0.9458520990569359,
+              0.0106979574075831,
+              -0.32442157822329576,
+              2.7618682384490967
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00271.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-Barn/sparse/dataset/images/00271.png",
+          "width": 512,
+          "height": 288
+        },
+        "00181.png": {
+          "uid": 7,
+          "colmapid": 7,
+          "K": [
+            [
+              302.7015380859375,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              302.7015380859375,
+              144.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.04676955981668418,
+              -0.07044734517824984,
+              0.9964184762597943,
+              -1.2767096757888794
+            ],
+            [
+              -0.0971186794569505,
+              0.9924635755482549,
+              0.07472625583094239,
+              -0.048351068049669266
+            ],
+            [
+              -0.99417331002954,
+              -0.10026576069282012,
+              0.039575331427524785,
+              1.0424716472625732
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00181.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-Barn/sparse/dataset/images/00181.png",
+          "width": 512,
+          "height": 288
+        },
+        "00361.png": {
+          "uid": 8,
+          "colmapid": 8,
+          "K": [
+            [
+              302.7015380859375,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              302.7015380859375,
+              144.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              -0.15399986372374364,
+              -0.08289630762676826,
+              0.9845873471434196,
+              -1.2612676620483398
+            ],
+            [
+              -0.1763639973624399,
+              0.9827783302806722,
+              0.05515880677711674,
+              0.0008008942822925746
+            ],
+            [
+              -0.9722035704560078,
+              -0.16515131156785345,
+              -0.16596765311351525,
+              0.8646645545959473
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00361.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-Barn/sparse/dataset/images/00361.png",
+          "width": 512,
+          "height": 288
+        }
+      },
+      "eligible_real_frames": 307,
+      "pairs": [
+        "S2-Barn__p0",
+        "S2-Barn__p1",
+        "S2-Barn__p2",
+        "S2-Barn__p3"
+      ],
+      "source_plan": {
+        "path": "${ARTIFACT_ROOT}/tracegs_continue_20261023/run/planning/assets/S2-Barn.json",
+        "sha256": "e76a94e49dd020fed052395ff596917b6e4e29100b8aacc670a9169c3de7744c",
+        "bytes": 224760
+      },
+      "manifest": {
+        "path": "${PROJECT_ROOT}/data/prepared/S2-Barn/manifest.json",
+        "sha256": "ec4606659db17e3811f86f38ea050c0f1aa0b79520c1942e1377cfaf6284d805",
+        "bytes": 518093
+      },
+      "camera_quality": "Estimated cameras associated with exact photos; pose error remains a data limitation"
+    },
+    "S2-kitchen": {
+      "role": "validation",
+      "parent": {
+        "path": "${PROJECT_ROOT}/.storage/stage2_generalization_20261011/results/part3/S2-kitchen/seed2026/R0/checkpoints/latest.pth",
+        "sha256": "d5fd02748a0bf70197e140460a1157670f5a5ad271ef4efb7fa13f9dfa4fbec1",
+        "bytes": 354750783
+      },
+      "backend": "p4",
+      "sparse_ply": {
+        "path": "${PROJECT_ROOT}/.storage/stage2_generalization_20261011/results/part3/S2-kitchen/seed2026/R0/point_cloud/iteration_7000/point_cloud.ply",
+        "sha256": "e5978a0b438bb1f00a4e49c2ddbda5c7b142f1237b2d4323e0c20578e0a3e14b",
+        "bytes": 122182947
+      },
+      "dataset": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-kitchen/sparse/dataset",
+      "dense_dataset": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part1/S2-kitchen/vggt_omega/dataset",
+      "alignment": {
+        "status": "COMPUTED_NOT_RENDER_VERIFIED",
+        "uses_reference_poses": false,
+        "fit_input": "common registered TRAIN camera centers only",
+        "common_names": [
+          "00001.png",
+          "00031.png",
+          "00061.png",
+          "00091.png",
+          "00181.png",
+          "00211.png",
+          "00241.png",
+          "00271.png"
+        ],
+        "dense_to_sparse": {
+          "scale": 1.1750853787553206,
+          "rotation": [
+            [
+              -0.8840562203212357,
+              0.14721352881385924,
+              -0.44359077565420857
+            ],
+            [
+              -0.2908606259213435,
+              0.56963043898882,
+              0.7687140295753998
+            ],
+            [
+              0.36584791320981375,
+              0.8086095101540516,
+              -0.46076671373749384
+            ]
+          ],
+          "translation": [
+            0.49675300290014623,
+            -0.7950794581329881,
+            1.6844672857589635
+          ]
+        },
+        "dense_center_singular_values": [
+          2.061593064784565,
+          1.2542862997830195,
+          0.26820938289994206
+        ],
+        "sparse_center_singular_values": [
+          2.4120317198406567,
+          1.4805940378292637,
+          0.37908997403877137
+        ],
+        "sparse_camera_rms_radius": 1.0095645676967466,
+        "normalized_center_rmse": 0.04043798401364277,
+        "rotation_degrees_median": 3.5410778886602507,
+        "rotation_degrees_max": 6.059656244051858,
+        "per_camera": [
+          {
+            "name": "00001.png",
+            "normalized_center_error": 0.019340341140169873,
+            "rotation_degrees": 3.4559166806752537,
+            "dense_vs_sparse_focal_relative": [
+              -0.025445239431234334,
+              -0.008647427089231274
+            ]
+          },
+          {
+            "name": "00031.png",
+            "normalized_center_error": 0.024241524315702145,
+            "rotation_degrees": 3.814996727814318,
+            "dense_vs_sparse_focal_relative": [
+              -0.02453802644962555,
+              -0.007281686410516519
+            ]
+          },
+          {
+            "name": "00061.png",
+            "normalized_center_error": 0.02935567391247581,
+            "rotation_degrees": 4.110536529000027,
+            "dense_vs_sparse_focal_relative": [
+              -0.024578816571229845,
+              -0.007493304334629136
+            ]
+          },
+          {
+            "name": "00091.png",
+            "normalized_center_error": 0.06794838986296003,
+            "rotation_degrees": 3.626239096645248,
+            "dense_vs_sparse_focal_relative": [
+              -0.023427314828101786,
+              -0.007716998281584786
+            ]
+          },
+          {
+            "name": "00181.png",
+            "normalized_center_error": 0.02480597763124148,
+            "rotation_degrees": 2.837640149774658,
+            "dense_vs_sparse_focal_relative": [
+              -0.022464170793323746,
+              -0.006388060720107003
+            ]
+          },
+          {
+            "name": "00211.png",
+            "normalized_center_error": 0.02375960719087035,
+            "rotation_degrees": 2.9569202537813033,
+            "dense_vs_sparse_focal_relative": [
+              -0.02108363421226822,
+              -0.006242688407021135
+            ]
+          },
+          {
+            "name": "00241.png",
+            "normalized_center_error": 0.016968318668665126,
+            "rotation_degrees": 2.973844855512217,
+            "dense_vs_sparse_focal_relative": [
+              -0.021957175569948695,
+              -0.006899394030217887
+            ]
+          },
+          {
+            "name": "00271.png",
+            "normalized_center_error": 0.07192791904234541,
+            "rotation_degrees": 6.059656244051858,
+            "dense_vs_sparse_focal_relative": [
+              -0.023102349759586915,
+              -0.00617529269858097
+            ]
+          }
+        ],
+        "leave_one_out": [
+          {
+            "name": "00001.png",
+            "normalized_center_error": 0.033997620121018736
+          },
+          {
+            "name": "00031.png",
+            "normalized_center_error": 0.0354581757910241
+          },
+          {
+            "name": "00061.png",
+            "normalized_center_error": 0.039984790327180546
+          },
+          {
+            "name": "00091.png",
+            "normalized_center_error": 0.09804432115141089
+          },
+          {
+            "name": "00181.png",
+            "normalized_center_error": 0.0350298221952301
+          },
+          {
+            "name": "00211.png",
+            "normalized_center_error": 0.03319856783565915
+          },
+          {
+            "name": "00241.png",
+            "normalized_center_error": 0.024502542603634454
+          },
+          {
+            "name": "00271.png",
+            "normalized_center_error": 0.127426173637339
+          }
+        ],
+        "render_rule": "inverse-transform target cameras; keep dense model/SH unchanged; use target K",
+        "remaining_checks": [
+          "ProjectParser normalization composition",
+          "identical target pixels/intrinsics",
+          "real sparse/dense render correspondence",
+          "dense target generation"
+        ]
+      },
+      "dense_to_model": {
+        "scale": 1.1750853787553206,
+        "rotation": [
+          [
+            -0.8840562203212357,
+            0.14721352881385924,
+            -0.44359077565420857
+          ],
+          [
+            -0.2908606259213435,
+            0.56963043898882,
+            0.7687140295753998
+          ],
+          [
+            0.36584791320981375,
+            0.8086095101540516,
+            -0.46076671373749384
+          ]
+        ],
+        "translation": [
+          0.49675300290014623,
+          -0.7950794581329881,
+          1.6844672857589635
+        ]
+      },
+      "sparse_cameras": {
+        "00211.png": {
+          "uid": 1,
+          "colmapid": 1,
+          "K": [
+            [
+              540.1722412109375,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              540.1722412109375,
+              171.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9802396095738348,
+              0.1388854447393122,
+              -0.1408585853333028,
+              0.21925915777683258
+            ],
+            [
+              -0.15181133539004726,
+              0.9846998758308145,
+              -0.08555391858862499,
+              0.09522078931331635
+            ],
+            [
+              0.12682123745503537,
+              0.10524726969542703,
+              0.9863262066639168,
+              0.05194609612226486
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00211.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-kitchen/sparse/dataset/images/00211.png",
+          "width": 512,
+          "height": 342
+        },
+        "00241.png": {
+          "uid": 2,
+          "colmapid": 2,
+          "K": [
+            [
+              540.1722412109375,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              540.1722412109375,
+              171.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9996143991211656,
+              0.02709659625098498,
+              0.006068569950350985,
+              -0.0009267602581530809
+            ],
+            [
+              -0.027092522478101334,
+              0.9996326470033781,
+              -0.000752509663290147,
+              0.0004961421363987029
+            ],
+            [
+              -0.0060867310935156516,
+              0.0005878066271128366,
+              0.9999813029191917,
+              -0.011346152983605862
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00241.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-kitchen/sparse/dataset/images/00241.png",
+          "width": 512,
+          "height": 342
+        },
+        "00181.png": {
+          "uid": 3,
+          "colmapid": 3,
+          "K": [
+            [
+              540.1722412109375,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              540.1722412109375,
+              171.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9213008678411618,
+              -0.2302791085525865,
+              0.31333088433690703,
+              -0.29451823234558105
+            ],
+            [
+              0.1701974736664807,
+              0.9633081793576855,
+              0.2075335431686378,
+              -0.16360102593898773
+            ],
+            [
+              -0.3496248430427531,
+              -0.1378727084915914,
+              0.9266895841545446,
+              0.042542409151792526
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00181.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-kitchen/sparse/dataset/images/00181.png",
+          "width": 512,
+          "height": 342
+        },
+        "00271.png": {
+          "uid": 4,
+          "colmapid": 4,
+          "K": [
+            [
+              540.1722412109375,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              540.1722412109375,
+              171.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.34237637338479454,
+              0.36916497424134953,
+              -0.8639997920956114,
+              1.1427072286605835
+            ],
+            [
+              -0.27100577995077046,
+              0.9192947173467019,
+              0.2853998771753802,
+              -0.33439430594444275
+            ],
+            [
+              0.8996300829680778,
+              0.13643476262240214,
+              0.4147906331717466,
+              0.6171801686286926
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00271.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-kitchen/sparse/dataset/images/00271.png",
+          "width": 512,
+          "height": 342
+        },
+        "00091.png": {
+          "uid": 5,
+          "colmapid": 5,
+          "K": [
+            [
+              540.1722412109375,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              540.1722412109375,
+              171.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              -0.544732384946597,
+              0.5266062482856888,
+              -0.6526503566664652,
+              0.8299956321716309
+            ],
+            [
+              -0.45096959707563644,
+              0.4721953489190306,
+              0.7574021223713815,
+              -0.9993851780891418
+            ],
+            [
+              0.7070311529938627,
+              0.7069069328601231,
+              -0.019736690970444615,
+              1.2781952619552612
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00091.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-kitchen/sparse/dataset/images/00091.png",
+          "width": 512,
+          "height": 342
+        },
+        "00061.png": {
+          "uid": 6,
+          "colmapid": 6,
+          "K": [
+            [
+              540.1722412109375,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              540.1722412109375,
+              171.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              -0.8837803588220619,
+              0.2617144778723323,
+              -0.387863132344851,
+              0.4578687250614166
+            ],
+            [
+              -0.25576119738523734,
+              0.42393593357634096,
+              0.8688294045063308,
+              -1.0937343835830688
+            ],
+            [
+              0.3918143530709621,
+              0.8670547020198717,
+              -0.3077298432599842,
+              1.5938488245010376
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00061.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-kitchen/sparse/dataset/images/00061.png",
+          "width": 512,
+          "height": 342
+        },
+        "00031.png": {
+          "uid": 7,
+          "colmapid": 7,
+          "K": [
+            [
+              540.1722412109375,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              540.1722412109375,
+              171.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              -0.9803613666241353,
+              -0.12820559469378157,
+              0.14984964571219983,
+              -0.23656025528907776
+            ],
+            [
+              0.0871868236816237,
+              0.39979266574846584,
+              0.9124496052879002,
+              -1.0908877849578857
+            ],
+            [
+              -0.17688993359478505,
+              0.9075952566551618,
+              -0.3807634455799076,
+              1.6817587614059448
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00031.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-kitchen/sparse/dataset/images/00031.png",
+          "width": 512,
+          "height": 342
+        },
+        "00001.png": {
+          "uid": 8,
+          "colmapid": 8,
+          "K": [
+            [
+              540.1722412109375,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              540.1722412109375,
+              171.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              -0.8906233330056499,
+              -0.29493175499430835,
+              0.3461290779490871,
+              -0.3742689788341522
+            ],
+            [
+              0.10525596731243687,
+              0.606784670703694,
+              0.7878664510842768,
+              -0.9162828922271729
+            ],
+            [
+              -0.44239265370373315,
+              0.7381243955425041,
+              -0.5093732586757793,
+              1.6679054498672485
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00001.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-kitchen/sparse/dataset/images/00001.png",
+          "width": 512,
+          "height": 342
+        }
+      },
+      "eligible_real_frames": 209,
+      "pairs": [
+        "S2-kitchen__p0"
+      ],
+      "source_plan": {
+        "path": "${ARTIFACT_ROOT}/tracegs_continue_20261023/run/planning/assets/S2-kitchen.json",
+        "sha256": "a6264966639b9dd67e517906ddca0dff2a52c17df74e8f7e6578436f5c7301bb",
+        "bytes": 143430
+      },
+      "manifest": {
+        "path": "${PROJECT_ROOT}/data/prepared/S2-kitchen/manifest.json",
+        "sha256": "5ca93984b2fc95076a5f4445cffbefc307979cd1c8594ce2dab7be1344ac50b3",
+        "bytes": 354865
+      },
+      "camera_quality": "Estimated cameras associated with exact photos; pose error remains a data limitation"
+    },
+    "S2-KITTI360-0000-0128-0367": {
+      "role": "validation",
+      "parent": {
+        "path": "${PROJECT_ROOT}/.storage/stage2_generalization_20261011/results/part3/S2-KITTI360-0000-0128-0367/seed2026/R0/checkpoints/latest.pth",
+        "sha256": "bb5c07d95174f83c3cfb5c74432ee8dcdea7eb0a5b323ea72f36930630ed4de9",
+        "bytes": 464284287
+      },
+      "backend": "p4",
+      "sparse_ply": {
+        "path": "${PROJECT_ROOT}/.storage/stage2_generalization_20261011/results/part3/S2-KITTI360-0000-0128-0367/seed2026/R0/point_cloud/iteration_7000/point_cloud.ply",
+        "sha256": "0e941aa663297e5fc65e004bcad4f9195e522fab2703e71279d5486a29a12a7c",
+        "bytes": 159911187
+      },
+      "dataset": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-KITTI360-0000-0128-0367/sparse/dataset",
+      "dense_dataset": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part1/S2-KITTI360-0000-0128-0367/vggt_omega/dataset",
+      "alignment": {
+        "status": "COMPUTED_NOT_RENDER_VERIFIED",
+        "uses_reference_poses": false,
+        "fit_input": "common registered TRAIN camera centers only",
+        "common_names": [
+          "00001.png",
+          "00031.png",
+          "00051.png",
+          "00071.png",
+          "00091.png",
+          "00101.png",
+          "00111.png",
+          "00121.png"
+        ],
+        "dense_to_sparse": {
+          "scale": 4.954424143764362,
+          "rotation": [
+            [
+              -0.329965256745239,
+              0.04888181774637666,
+              0.9427266291109309
+            ],
+            [
+              0.06165027260245326,
+              0.9976423021152417,
+              -0.030150968777870487
+            ],
+            [
+              -0.9419777986922471,
+              0.04817058152037362,
+              -0.33220087574673457
+            ]
+          ],
+          "translation": [
+            -4.114050322440252,
+            0.17422152234736452,
+            0.5738044813791903
+          ]
+        },
+        "dense_center_singular_values": [
+          0.8830192923178593,
+          0.14038176311114534,
+          0.001223565297558678
+        ],
+        "sparse_center_singular_values": [
+          5.53295609537366,
+          2.2330265188564997,
+          0.09694433888351095
+        ],
+        "sparse_camera_rms_radius": 2.10978105475694,
+        "normalized_center_rmse": 0.670026033631139,
+        "rotation_degrees_median": 32.51990650149958,
+        "rotation_degrees_max": 34.19415902516812,
+        "per_camera": [
+          {
+            "name": "00001.png",
+            "normalized_center_error": 1.0546606761654773,
+            "rotation_degrees": 9.340938808491913,
+            "dense_vs_sparse_focal_relative": [
+              -0.012413376065484094,
+              -0.016061461923924103
+            ]
+          },
+          {
+            "name": "00031.png",
+            "normalized_center_error": 1.290812883352226,
+            "rotation_degrees": 7.600490823371419,
+            "dense_vs_sparse_focal_relative": [
+              -0.012407184764281487,
+              -0.015773651419903945
+            ]
+          },
+          {
+            "name": "00051.png",
+            "normalized_center_error": 0.7203866579221748,
+            "rotation_degrees": 5.6409161062384445,
+            "dense_vs_sparse_focal_relative": [
+              -0.013717321030254914,
+              -0.015317908789522883
+            ]
+          },
+          {
+            "name": "00071.png",
+            "normalized_center_error": 0.41125975994559444,
+            "rotation_degrees": 32.8437721794777,
+            "dense_vs_sparse_focal_relative": [
+              -0.013762439248214187,
+              -0.01717042834373461
+            ]
+          },
+          {
+            "name": "00091.png",
+            "normalized_center_error": 0.23699057300563775,
+            "rotation_degrees": 34.19415902516812,
+            "dense_vs_sparse_focal_relative": [
+              -0.013942698626905559,
+              -0.01843101640899203
+            ]
+          },
+          {
+            "name": "00101.png",
+            "normalized_center_error": 0.07114488461447568,
+            "rotation_degrees": 33.873830349188836,
+            "dense_vs_sparse_focal_relative": [
+              -0.007175535248092224,
+              -0.012155357739121797
+            ]
+          },
+          {
+            "name": "00111.png",
+            "normalized_center_error": 0.11142905816681391,
+            "rotation_degrees": 33.497145036358695,
+            "dense_vs_sparse_focal_relative": [
+              -0.008418065351508797,
+              -0.013079935269317167
+            ]
+          },
+          {
+            "name": "00121.png",
+            "normalized_center_error": 0.22635802592976864,
+            "rotation_degrees": 32.19604082352144,
+            "dense_vs_sparse_focal_relative": [
+              -0.011109075278804892,
+              -0.013726430071104745
+            ]
+          }
+        ],
+        "leave_one_out": [
+          {
+            "name": "00001.png",
+            "normalized_center_error": 2.128162844057021
+          },
+          {
+            "name": "00031.png",
+            "normalized_center_error": 1.8242663307850695
+          },
+          {
+            "name": "00051.png",
+            "normalized_center_error": 0.8691842828226118
+          },
+          {
+            "name": "00071.png",
+            "normalized_center_error": 0.4717120867456677
+          },
+          {
+            "name": "00091.png",
+            "normalized_center_error": 0.2884502915538962
+          },
+          {
+            "name": "00101.png",
+            "normalized_center_error": 0.0905338298531588
+          },
+          {
+            "name": "00111.png",
+            "normalized_center_error": 0.14750405601881073
+          },
+          {
+            "name": "00121.png",
+            "normalized_center_error": 0.3090022729946317
+          }
+        ],
+        "render_rule": "inverse-transform target cameras; keep dense model/SH unchanged; use target K",
+        "remaining_checks": [
+          "ProjectParser normalization composition",
+          "identical target pixels/intrinsics",
+          "real sparse/dense render correspondence",
+          "dense target generation"
+        ]
+      },
+      "dense_to_model": {
+        "scale": 4.954424143764362,
+        "rotation": [
+          [
+            -0.329965256745239,
+            0.04888181774637666,
+            0.9427266291109309
+          ],
+          [
+            0.06165027260245326,
+            0.9976423021152417,
+            -0.030150968777870487
+          ],
+          [
+            -0.9419777986922471,
+            0.04817058152037362,
+            -0.33220087574673457
+          ]
+        ],
+        "translation": [
+          -4.114050322440252,
+          0.17422152234736452,
+          0.5738044813791903
+        ]
+      },
+      "sparse_cameras": {
+        "00001.png": {
+          "uid": 1,
+          "colmapid": 1,
+          "K": [
+            [
+              198.47976684570312,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              198.47976684570312,
+              68.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              -0.1787048870317416,
+              0.023278755625172055,
+              -0.9836272987709909,
+              -1.0122883319854736
+            ],
+            [
+              0.025745901330532662,
+              0.9994883872383535,
+              0.01897662615834088,
+              -0.016099179163575172
+            ],
+            [
+              0.983565814735166,
+              -0.0219331555463064,
+              -0.17921279187639083,
+              6.213034629821777
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00001.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-KITTI360-0000-0128-0367/sparse/dataset/images/00001.png",
+          "width": 512,
+          "height": 137
+        },
+        "00031.png": {
+          "uid": 2,
+          "colmapid": 2,
+          "K": [
+            [
+              198.47976684570312,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              198.47976684570312,
+              68.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              -0.16030081502356097,
+              -0.010431907946749707,
+              -0.9870130819798556,
+              0.3083174526691437
+            ],
+            [
+              0.02525449060601234,
+              0.9995734650427867,
+              -0.014666243097256193,
+              -0.11161951720714569
+            ],
+            [
+              0.9867450832950796,
+              -0.02727752332869538,
+              -0.15996898860103959,
+              0.5705933570861816
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00031.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-KITTI360-0000-0128-0367/sparse/dataset/images/00031.png",
+          "width": 512,
+          "height": 137
+        },
+        "00051.png": {
+          "uid": 3,
+          "colmapid": 3,
+          "K": [
+            [
+              198.47976684570312,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              198.47976684570312,
+              68.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              -0.18644692204709967,
+              0.04754088500799079,
+              -0.9813141237706811,
+              1.111995816230774
+            ],
+            [
+              0.019054461347500946,
+              0.9988156543429602,
+              0.04476847263645317,
+              -0.13906359672546387
+            ],
+            [
+              0.9822802414595944,
+              -0.010351468113328696,
+              -0.18713197040051543,
+              2.4591257572174072
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00051.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-KITTI360-0000-0128-0367/sparse/dataset/images/00051.png",
+          "width": 512,
+          "height": 137
+        },
+        "00071.png": {
+          "uid": 4,
+          "colmapid": 4,
+          "K": [
+            [
+              198.47976684570312,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              198.47976684570312,
+              68.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.27902154855174044,
+              0.022220058767550233,
+              -0.9600277310745539,
+              -0.6671940088272095
+            ],
+            [
+              -0.006533570009615516,
+              0.999753044203682,
+              0.02124059953014562,
+              -0.03752273693680763
+            ],
+            [
+              0.9602626140315568,
+              0.00034582341907932884,
+              0.27909781887260354,
+              1.6511369943618774
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00071.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-KITTI360-0000-0128-0367/sparse/dataset/images/00071.png",
+          "width": 512,
+          "height": 137
+        },
+        "00091.png": {
+          "uid": 5,
+          "colmapid": 5,
+          "K": [
+            [
+              198.47976684570312,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              198.47976684570312,
+              68.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.4999505132042793,
+              0.012836126456774679,
+              -0.8659588432508575,
+              -0.4957740604877472
+            ],
+            [
+              -0.017346336746823957,
+              0.9998379906992924,
+              0.00480592924080704,
+              -0.005389276891946793
+            ],
+            [
+              0.8658802393796982,
+              0.01261848691355459,
+              0.5000921763432906,
+              0.9996604919433594
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00091.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-KITTI360-0000-0128-0367/sparse/dataset/images/00091.png",
+          "width": 512,
+          "height": 137
+        },
+        "00101.png": {
+          "uid": 6,
+          "colmapid": 6,
+          "K": [
+            [
+              198.47976684570312,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              198.47976684570312,
+              68.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.8412130098470287,
+              0.012006953878348095,
+              -0.5405705366764506,
+              -0.07708556205034256
+            ],
+            [
+              -0.0208687983668698,
+              0.9997294785347473,
+              -0.010269518166167271,
+              -0.017381317913532257
+            ],
+            [
+              0.5403009951118225,
+              0.019919909819211754,
+              0.8412360143705029,
+              0.5309202075004578
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00101.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-KITTI360-0000-0128-0367/sparse/dataset/images/00101.png",
+          "width": 512,
+          "height": 137
+        },
+        "00111.png": {
+          "uid": 7,
+          "colmapid": 7,
+          "K": [
+            [
+              198.47976684570312,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              198.47976684570312,
+              68.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9980622650779908,
+              0.010569353437052993,
+              -0.061318869814382775,
+              0.11130861192941666
+            ],
+            [
+              -0.010776844393957158,
+              0.9999372642103772,
+              -0.0030540576901285973,
+              -0.00952321756631136
+            ],
+            [
+              0.06128274351152208,
+              0.0037089636542915238,
+              0.9981135551310343,
+              -0.03137620911002159
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00111.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-KITTI360-0000-0128-0367/sparse/dataset/images/00111.png",
+          "width": 512,
+          "height": 137
+        },
+        "00121.png": {
+          "uid": 8,
+          "colmapid": 8,
+          "K": [
+            [
+              198.47976684570312,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              198.47976684570312,
+              68.5
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "w2c": [
+            [
+              0.9496383471623142,
+              -0.0028019490440105224,
+              0.31333553689357146,
+              0.04764223098754883
+            ],
+            [
+              0.003978965599814395,
+              0.9999872260082442,
+              -0.0031169942400074823,
+              -0.005430640187114477
+            ],
+            [
+              -0.3133228006889754,
+              0.004206768580694055,
+              0.9496373653487552,
+              -0.5462365746498108
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "image_name": "00121.png",
+          "image_path": "${PROJECT_ROOT}/runs/stage2_generalization_20261011/v1/results/part2/S2-KITTI360-0000-0128-0367/sparse/dataset/images/00121.png",
+          "width": 512,
+          "height": 137
+        }
+      },
+      "eligible_real_frames": 180,
+      "pairs": [
+        "S2-KITTI360-0000-0128-0367__p0"
+      ],
+      "source_plan": {
+        "path": "${ARTIFACT_ROOT}/tracegs_continue_20261023/run/planning/assets/S2-KITTI360-0000-0128-0367.json",
+        "sha256": "8b036c308e97d595d815e681e0d2f9c9014055be995047c245658ed8d6466e39",
+        "bytes": 142112
+      },
+      "manifest": {
+        "path": "${PROJECT_ROOT}/data/prepared/S2-KITTI360-0000-0128-0367/manifest.json",
+        "sha256": "68f212c268c1f365732aebdd82fa9a624dd5e73ca19a16408ca5ed6037edbded",
+        "bytes": 309985
+      },
+      "camera_quality": "Estimated cameras associated with exact photos; pose error remains a data limitation"
+    }
+  },
+  "train_pairs": [
+    "Re10k-1__p0",
+    "Re10k-1__p1",
+    "Re10k-1__p2",
+    "Re10k-1__p3",
+    "DL3DV-2__p0",
+    "DL3DV-2__p1",
+    "DL3DV-2__p2",
+    "DL3DV-2__p3",
+    "Waymo-405841__p0",
+    "Waymo-405841__p1",
+    "Waymo-405841__p2",
+    "Waymo-405841__p3",
+    "S2-Barn__p0",
+    "S2-Barn__p1",
+    "S2-Barn__p2",
+    "S2-Barn__p3"
+  ],
+  "validation_pairs": [
+    "S2-kitchen__p0",
+    "S2-KITTI360-0000-0128-0367__p0"
+  ],
+  "training_source": "4 existing scene sources, 16 NEW real-camera sequences; not old16 virtual clips",
+  "target_source": "real photographs only",
+  "test_rgb_read": false,
+  "old_camera_path_files_used": false,
+  "validation_scope": "Two scenes excluded from THIS LoRA training; prior project development use disclosed"
+}

@@ -1,0 +1,10 @@
+{
+  "unit": "seconds",
+  "method": "colmap",
+  "status": "complete",
+  "feature_extraction_seconds": 5.94471750035882,
+  "matching_seconds": 36.06545280851424,
+  "mapping_seconds": 629.5270932968706,
+  "export_seconds": 0.6228316053748131,
+  "total_wall_seconds": 672.8693563304842
+}

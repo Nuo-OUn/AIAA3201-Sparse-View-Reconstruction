@@ -1,0 +1,166 @@
+{
+  "status": "complete",
+  "part": "part2",
+  "method": "i3dgs",
+  "setting": "sparse",
+  "scene": "DL3DV-2",
+  "split": "validation",
+  "diagnostic": false,
+  "inputs": {
+    "schema_version": 2,
+    "plan_hash": "c7045f3dde33c3ed4d4afb0f270e9ccd12f6ce5aae110c67788d3184e1021c33",
+    "native_model_sha256": {
+      "hierarchy.ply": "c92310146d12be624eec6cb6a6c53923b7444019c5ebe461790f1a5f5261acc2",
+      "metadata.json": "fc8dffc37686d61ac5734ee4d16c244c7e438a4ce96131c49b405121500a1be7",
+      "sparse/0/cameras.bin": "23441dbf04d40d8799b30e5eee2e84b2cf11af81a94cfcc06fd443afc86b0348",
+      "sparse/0/images.bin": "ec46aa57531d62b805f0e7c33d39f52a4016247d08db82d06c88aae24bef1e25"
+    },
+    "part2_protocol_hash": "499f8ecfb964742776635fdb7ed0e05521a4652eeb7b704393a32fa5262e644d",
+    "renderer": "native_i3dgs_hierarchy_full_K_v1",
+    "diagnostic": false,
+    "config_sha256": "595dae04efb41298289a0d032d30284d28d5f7c73456ff566ba8a2108e206db1",
+    "evaluation_config": {
+      "alignment": "single_training_only_sim3",
+      "target_projection": "full_fx_fy_cx_cy",
+      "render_tau": 1.0,
+      "shared_sparse_pose_comparison": true,
+      "lpips_network": "alex",
+      "reference_convention_must_be_verified": true
+    },
+    "implementation_sha256": {
+      "p4/part2/evaluation.py": "be8b9531881338307901a625ce09e878b4cb9b3d9f871fffd93f3a1cefa305ec",
+      "p4/part2/pipeline.py": "25afda5fc2b1d618124c86879715f5aca5841fda6f365747a943c44fb6acc486",
+      "p4/part2/assets.py": "28e61b896e52896fe6fb9c35dce038eecb89fb2fcfff73a2c6b982697621bed0",
+      "p4/part2/compatibility.py": "6f650e683e96220c7d103551fefdc410ba59f95685fe853b3498f60c2ed27388",
+      "scripts/part2_native.py": "0c6277c763d087fa5987bc61dbf1cc3d6e7a6d9ba0ec9266b3ee9756c9d3e086",
+      "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+      "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+      "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+      "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+    }
+  },
+  "metrics": {
+    "frames": 38,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 22.28022561922202,
+    "psnr_infinite": false,
+    "ssim": 0.7403490794332404,
+    "lpips_alex": 0.2956587268333686
+  },
+  "per_frame_sha256": "3edea59367ccaee6d1741c338c04cf87baa8a1d3d12b32a49f807d3562ca38ae",
+  "alignment": {
+    "kind": "single_training_only_sim3",
+    "estimated_to_reference": {
+      "scale": 4.75428846731006,
+      "rotation": [
+        [
+          0.8956653534735033,
+          0.010641003431620501,
+          -0.444601331119412
+        ],
+        [
+          0.03563486917705502,
+          0.9947821051653993,
+          0.09559664921653925
+        ],
+        [
+          0.4432986924026723,
+          -0.10146591688179858,
+          0.890612675086885
+        ]
+      ],
+      "translation": [
+        1.3676633316807534,
+        0.37968576293560846,
+        0.07614704694242466
+      ]
+    },
+    "fit_image_names": [
+      "frame_00002.png",
+      "frame_00032.png",
+      "frame_00062.png",
+      "frame_00092.png",
+      "frame_00122.png",
+      "frame_00152.png",
+      "frame_00182.png",
+      "frame_00212.png",
+      "frame_00242.png",
+      "frame_00272.png",
+      "frame_00302.png"
+    ],
+    "test_rgb_used_for_fitting": false
+  },
+  "pose_metrics": {
+    "common_frames": 11,
+    "estimated_frames": 11,
+    "reference_frames": 11,
+    "registration_rate": 1.0,
+    "ate_rmse": 0.00823226853527167,
+    "ate_mean": 0.007098616239551852,
+    "ate_median": 0.005708904498240489,
+    "rotation_mean_deg": 0.20306732965776275,
+    "rotation_median_deg": 0.206270831558435,
+    "frame_names": [
+      "frame_00002.png",
+      "frame_00032.png",
+      "frame_00062.png",
+      "frame_00092.png",
+      "frame_00122.png",
+      "frame_00152.png",
+      "frame_00182.png",
+      "frame_00212.png",
+      "frame_00242.png",
+      "frame_00272.png",
+      "frame_00302.png"
+    ],
+    "translation_errors": [
+      0.0065063106891840436,
+      0.004003256722997845,
+      0.008483186361346035,
+      0.005708904498240489,
+      0.010071816915831313,
+      0.018300204147340703,
+      0.0038487644240439876,
+      0.00884843089013311,
+      0.003213167229343236,
+      0.003721007181542573,
+      0.005379729575067018
+    ],
+    "rotation_errors_deg": [
+      0.27468916258559434,
+      0.2537292332665799,
+      0.20553918576674995,
+      0.1115846467567273,
+      0.1363058869295978,
+      0.2361227299241092,
+      0.10533080486369033,
+      0.15369806629766605,
+      0.206270831558435,
+      0.2515314046114683,
+      0.29893867367477206
+    ],
+    "reference_kind": "SfM_reference_nonmetric",
+    "translation_units": "reference_trajectory_units",
+    "attempted_frames": 11,
+    "missing_names": []
+  },
+  "reference_sha256": "122f0ca69480aa126d4dd316788ba179b3960729adac681716ba6e5ce0049070",
+  "reference_verification_override": null,
+  "evaluation_seconds": 8.191490876022726,
+  "reconstruction_seconds": 24.933043956989422,
+  "peak_allocated_bytes": 5181789184,
+  "registration": {
+    "attempted_frames": 11,
+    "registered_frames": 11,
+    "registration_rate": 1.0,
+    "missing_names": [],
+    "registration_definition": "exported_keyframes/input_RGB; redundant skipped frames are also absent; consult native.log for failure reasons"
+  },
+  "rendered_model": "original_i3dgs_hierarchy",
+  "part3_bridge_model_used": false,
+  "metric_protocol": "PSNR_float_RGB; standard_3DGS_SSIM_11_sigma1.5_zero_padding; LPIPS_AlexNet_v0.1",
+  "projection": "full_fx_fy_cx_cy_COLMAP_centers",
+  "per_frame_alignment": false,
+  "model_updated": false,
+  "held_out_exposure_fit": false
+}

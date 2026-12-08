@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "iteration": 10000,
+  "target_iterations": 10000,
+  "stage_initial_iteration": 7000,
+  "optimizer_updates": 3000,
+  "checkpoint_sha256": "6200c8bfbaedb780b45b16606a76897c74ae77778e0730ef8649ac19c344efed",
+  "checkpoint": "/hpc2ssd/JH_DATA/spooler/hyan904/Project_4/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R1/checkpoints/latest.pth",
+  "dataset_fingerprint": "20fbdbbb3409de60a370ffc3746d9c703635648adc4f74e0d1c53bf0d27f3d3f",
+  "protocol_hash": "da16828b7f5ca3835dfb64e57be9356bb69e95503b453c34dc88cce9d5462d1e",
+  "accepted_pseudo_views": 8,
+  "all_generated_rejected": false,
+  "training_seconds": 43.17744638386648,
+  "cumulative_process_seconds": 56.460071383044124,
+  "peak_gpu_bytes": 2575621632,
+  "reason": "complete"
+}

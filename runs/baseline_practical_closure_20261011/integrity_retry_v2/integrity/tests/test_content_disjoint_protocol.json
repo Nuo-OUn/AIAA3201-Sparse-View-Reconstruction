@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/hpc2hdd/home/hyan904/project/Project_4/envs/part1/bin/python",
+    "-B",
+    "/hpc2hdd/home/hyan904/project/Project_4/scripts/baseline_foundation_20261007/test_content_disjoint_protocol.py"
+  ],
+  "returncode": 0,
+  "seconds": 0.04250883124768734,
+  "stdout": "{\"status\": \"PASS\", \"count\": 10, \"tests\": [\"regression: old35 violates content isolation26 times; approved9 has zero\", \"Re10k-1 exact scope and content isolation\", \"DL3DV-2 exact scope and content isolation\", \"Waymo-405841 exact scope and content isolation\", \"score-independent membership\", \"reject duplicate source\", \"reject missing required target\", \"reject wrong target bytes\", \"reject unapproved protocol\", \"reject unaudited scene\"], \"gpu_seconds\": 0}\n",
+  "stderr": ""
+}

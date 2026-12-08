@@ -1,0 +1,2610 @@
+{
+  "scope": "Documentation/analysis only; no production-source or experiment replacement",
+  "files": [
+    {
+      "path": "docs/annotated_code/manifest.json",
+      "sha256": "3f3e40192b53ae0ba0c253586ab1c2f8606a294309dc924ba25241b0a08b12ea",
+      "bytes": 6338
+    },
+    {
+      "path": "docs/annotated_code/p4/baseline_results.py",
+      "sha256": "8d28566a3bb9bd1403fef305c99e474419d0d13226b575d2546954178dfa7f19",
+      "bytes": 5821
+    },
+    {
+      "path": "docs/annotated_code/p4/data.py",
+      "sha256": "896be2f53eb3a98b0c06466eed2c5b5a8fe7911038d5759f8c0e15b2300d0036",
+      "bytes": 28047
+    },
+    {
+      "path": "docs/annotated_code/p4/evaluate.py",
+      "sha256": "de4d7e6f369cee797950b71bea5e0cd7a76e3ca2fb7545fa61c54f172edb4e13",
+      "bytes": 26817
+    },
+    {
+      "path": "docs/annotated_code/p4/evaluation_protocol.py",
+      "sha256": "d2ce25c125d0a3b354c40e59ca3cb5e2bdbbd2b2c72bae8b363e5fab95b10f96",
+      "bytes": 3712
+    },
+    {
+      "path": "docs/annotated_code/p4/geometry.py",
+      "sha256": "bdff0b317406120b52f5a2bc8e6f4e879c7c51a7c6529f15aa53974bd1474d79",
+      "bytes": 23983
+    },
+    {
+      "path": "docs/annotated_code/p4/initialize.py",
+      "sha256": "c207726ec28c9c4b671c76f6ff38a8eec94f9455aeb3e1bba58e02d34b930d7a",
+      "bytes": 37021
+    },
+    {
+      "path": "docs/annotated_code/p4/part2/evaluation.py",
+      "sha256": "a17c2d05cbee47cbbc465d980c19177cc9fcc23c4d7168ddd859b6292c746da6",
+      "bytes": 15258
+    },
+    {
+      "path": "docs/annotated_code/p4/part2/pipeline.py",
+      "sha256": "93848019911606a6e7ccb653a35514b09b48d2037c90bab33c65144ba6a2c2dc",
+      "bytes": 23031
+    },
+    {
+      "path": "docs/annotated_code/p4/part3/__init__.py",
+      "sha256": "e588fbb819005f0f0d4cfba164a11618e1737fce7cf2405d2ebc894105a8c915",
+      "bytes": 10939
+    },
+    {
+      "path": "docs/annotated_code/p4/part3/plan.py",
+      "sha256": "9a06552c08a260abfd205ea423fd0783083afb4522a64bdd801a459090f32870",
+      "bytes": 8339
+    },
+    {
+      "path": "docs/annotated_code/p4/part3/trainer.py",
+      "sha256": "d7d9f84d41e8f4e5fb71cbb66ac8d6b4573512ca478abc5da8bdea379d2eaa31",
+      "bytes": 23652
+    },
+    {
+      "path": "docs/annotated_code/p4/part3/views.py",
+      "sha256": "91a705421be98f3374969b858a39d38e6fa41dbcc95350362bdf9515ad4af838",
+      "bytes": 22545
+    },
+    {
+      "path": "docs/annotated_code/p4/train.py",
+      "sha256": "de26f161c751a5de444642c0350631863ce2bc970799ef438c6377c64db1e078",
+      "bytes": 37783
+    },
+    {
+      "path": "docs/annotated_code/p4/validation_results.py",
+      "sha256": "3e69a1a643929601f7c5275fa69c88845ff3fff6818f33b52166cee1afbd9278",
+      "bytes": 1458
+    },
+    {
+      "path": "docs/annotated_code/README.zh-CN.md",
+      "sha256": "f01c510841515dd9113481c434179aa92e6bdc1be9794c002501f785cc3040c9",
+      "bytes": 5008
+    },
+    {
+      "path": "docs/CODE_GUIDE.zh-CN.md",
+      "sha256": "2b06dc9834e83b6139d0e12a67b43e7c64c31a716224c7abc1de855f72a18ba9",
+      "bytes": 18836
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part1_qualitative.png",
+      "sha256": "799c3f4f044d7e3d739eadc09581981d0588715e9e790914a3c97744abab772c",
+      "bytes": 2454843
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part1_test_metrics.png",
+      "sha256": "4febe4026b7e6ebacd9846cfb8fedd7692ca8d2e9c641b4325b7d17e0ea05ba8",
+      "bytes": 104977
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part1_test_metrics.svg",
+      "sha256": "c47af163d01d9d481804165a2e441c2b2ef2cb82bc2ead20906f80180f735ea9",
+      "bytes": 82648
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part1_training_loss.png",
+      "sha256": "4ace27e215c5d2a38f460cad4697f2e5d8522bdd71fe86f4e17b4605e9f77005",
+      "bytes": 422112
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part1_training_loss.svg",
+      "sha256": "14e6d2a14bca3eb516508eb1e73c0b5d65b5a0778340f157cf57d012ea96a889",
+      "bytes": 158434
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part1_validation_trajectory.png",
+      "sha256": "2f4b82ba790e4bce15080949f93dcd4f276962e8dc956a9b721f2561c6c1e9d4",
+      "bytes": 129413
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part1_validation_trajectory.svg",
+      "sha256": "f4b2b366e1fd4e58c54165ee64a67b523d496ae4046268ea38146c040ddcc3ff",
+      "bytes": 89964
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part2_qualitative.png",
+      "sha256": "06da913d822f5336bc500d1ae3928d4d6c89cfe7e6e93cabf8fd216143b13875",
+      "bytes": 1630849
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part3_qualitative.png",
+      "sha256": "6f4e1f4acdf04ec435b29bcc15f6bc416ae9efdbf8829bd709fdf3f2700e31c1",
+      "bytes": 2497927
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part3_test_trajectory.png",
+      "sha256": "c54623c99d8d570518d581a926712345114d71d67fabf310c8d19c75c9163b73",
+      "bytes": 152600
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part3_test_trajectory.svg",
+      "sha256": "774b1e7d76513911341fdd37962bfaf509d2857eed847fe32599a7108de81e20",
+      "bytes": 80503
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part3_training_loss.png",
+      "sha256": "4b1c716e01617a0cba3ab8e73d8d413dba63bf508ae170480a53384882690cf3",
+      "bytes": 458247
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part3_training_loss.svg",
+      "sha256": "e71dae2c8d5a82afe80be4277a1cc9e1fb519ea89eaef728824a0ce6fc561798",
+      "bytes": 160640
+    },
+    {
+      "path": "docs/REPRODUCTION_RESULTS.zh-CN.md",
+      "sha256": "f20b7af95a6a32bdbed310a228dfc63881f7fd1e3f1291dee4bd392b5fe01d28",
+      "bytes": 32834
+    },
+    {
+      "path": "LITERATURE_REVIEW.zh-CN.md",
+      "sha256": "b1d4cf72a42b2b2779cdf499ecaaa363e18a22a32c5a73b1bfa611815b754a3f",
+      "bytes": 28080
+    },
+    {
+      "path": "Project_4_new__Generative_Sparse_View_3D_Reconstruction.pdf",
+      "sha256": "951849f4fccfb3fc536f822ddcbef0eee3660d4601c0633a141c8795843d270d",
+      "bytes": 2369015
+    },
+    {
+      "path": "PROJECT_PLAN.zh-CN.md",
+      "sha256": "ed54318b7ab0ae0985fe30d35bbaafcb7f21bc013ed4667335acdef7b3fe8094",
+      "bytes": 30319
+    },
+    {
+      "path": "README.md",
+      "sha256": "c6ed03d93bdf5437ffb7a3ad978a89d10f1440961834c60f640833c0ad7d214d",
+      "bytes": 5581
+    },
+    {
+      "path": "runs/project_documentation_20261011/annotation_verification.json",
+      "sha256": "6502344d5b20e4fa586ff8d86fe706fb41c0ab80855c050a38e3cafec0a637d1",
+      "bytes": 14132
+    },
+    {
+      "path": "runs/project_documentation_20261011/cleanup_hpc.json",
+      "sha256": "2c22d310920a1647badd186cf625dc621b5bb1c98e9bce5350c1c7f9bcc7a2ef",
+      "bytes": 12343
+    },
+    {
+      "path": "runs/project_documentation_20261011/cleanup_local.json",
+      "sha256": "78243143be667a411b1dbcb7dc8e7ee1e9a569fb15b7d78b958fd424cabbfa4e",
+      "bytes": 512
+    },
+    {
+      "path": "runs/project_documentation_20261011/cleanup_manifest.json",
+      "sha256": "5d4188823e4286101b75f90f93034a394bfa9e81af08d89cd591ed55495b10a3",
+      "bytes": 190
+    },
+    {
+      "path": "runs/project_documentation_20261011/command_inventory.json",
+      "sha256": "5aac9048cc8d7e03c5a7ac4cb86601c7b5916920bc6a0ed9a2047623d5466a0a",
+      "bytes": 13170
+    },
+    {
+      "path": "runs/project_documentation_20261011/figure_manifest.json",
+      "sha256": "dcf5cd4422128b31c8b6524530dc1497d148b9c96199e5f9edf633521b736762",
+      "bytes": 2758
+    },
+    {
+      "path": "runs/project_documentation_20261011/final_model_summary.json",
+      "sha256": "7c048f3e3f3b548f86890dc7beb68bc9087e5a2738e3f6969a17b2321693455d",
+      "bytes": 1084839
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/DL3DV-2/C0_13000.png",
+      "sha256": "c1efea8ee97c4a3eaacbfc6cf27c6d4adfd448cb1beda41dadd121224eae262f",
+      "bytes": 108469
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/DL3DV-2/C1_13000.png",
+      "sha256": "6d4c5e38a56e38086283605a33766592fbe63751f82b281fb714560e5faf4e11",
+      "bytes": 107798
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/DL3DV-2/C2_13000.png",
+      "sha256": "12835e842040cbca417426c4d49c4b2831b316d730a862a242798dcca71992f3",
+      "bytes": 108121
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/DL3DV-2/colmap_3DGS.png",
+      "sha256": "b274cf23580a425dc8d8eac2e94083e5ff854a7868ae4c414948bea59e4998e2",
+      "bytes": 105483
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/DL3DV-2/i3dgs-online-full.png",
+      "sha256": "39b70c1e46afc3578e004e79f78ee7e2b356c05e5e92e07252c463a71495efbf",
+      "bytes": 90225
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/DL3DV-2/i3dgs-online-sparse.png",
+      "sha256": "3f5ea584bba72ec321cd4cea04fc0bb1f7b0364f13839f7f27c9c4931846e8ba",
+      "bytes": 81626
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/DL3DV-2/reference.png",
+      "sha256": "b61a66f368d0b119d03f337f676217132d05c6f4a707ccf01e469697ed601545",
+      "bytes": 110059
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/DL3DV-2/vggt_3DGS.png",
+      "sha256": "395923450f16a97db396e44bfef8aebfa3b213a7c8442af267071600f47606c8",
+      "bytes": 107822
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/DL3DV-2/vggt_omega_3DGS.png",
+      "sha256": "167bfc7f6115d9e9680c48871bd2cf035bb3b62657f2f89cff491d561e2c5196",
+      "bytes": 105503
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/Re10k-1/C0_13000.png",
+      "sha256": "e89f9e5b411727f7a848684b249c0bf447aca160f13ca8b1366ec1256163baaa",
+      "bytes": 102043
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/Re10k-1/C1_13000.png",
+      "sha256": "f219a6b81596bddce2bc1833720cc8c53f0a9aa356c011eee5afd07790b8a3c6",
+      "bytes": 102211
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/Re10k-1/C2_13000.png",
+      "sha256": "466bde2f6e83defb71e6e6da59021460adfe167df9415edf3ed60bfe49f6f567",
+      "bytes": 103247
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/Re10k-1/colmap_3DGS.png",
+      "sha256": "98a75095ba0129cd471e34a51ce4f19325937d13c1c10d140685b8b644b490d3",
+      "bytes": 130641
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/Re10k-1/i3dgs-online-full.png",
+      "sha256": "856d0f1cb34ba1de99f558eb714669c7f4f6d26105d8efe35adeffa2a00d47f3",
+      "bytes": 78550
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/Re10k-1/i3dgs-online-sparse.png",
+      "sha256": "a4734d6c76de9a1443b7416525d3b98d67ea91ac3c98741ab466435e092d4ed9",
+      "bytes": 77581
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/Re10k-1/reference.png",
+      "sha256": "f36ba7253e54c384c8bda31fc75c11031b24f222e82fd444570ad61fb4a97867",
+      "bytes": 100750
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/Re10k-1/vggt_3DGS.png",
+      "sha256": "20dff31c8e2b53b7c25e29ba507f5f816ae7425b4d4d77fbcc8911370a3079cd",
+      "bytes": 96697
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/Re10k-1/vggt_omega_3DGS.png",
+      "sha256": "12942b7241b2ab3d9c1c46c2b9a506d20a9141840ac0b91feaef43102119e45d",
+      "bytes": 94490
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/Waymo-405841/C0_13000.png",
+      "sha256": "4ff65eba0b6dd9fa875063b22eb7a6ca5b04f7ff33c5fd8e070093e9b7de89fd",
+      "bytes": 241251
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/Waymo-405841/C1_13000.png",
+      "sha256": "55ea240ad004b7f6178c3c5b9f093c1be57b926ff1841ba6f7d431259d0f1982",
+      "bytes": 237618
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/Waymo-405841/C2_13000.png",
+      "sha256": "eebd967228cf8198cfc78475e764bd2ea7343327dc27ead6502f244675eb4b88",
+      "bytes": 239298
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/Waymo-405841/colmap_3DGS.png",
+      "sha256": "b625fa6e133d08293c46869d6610303a99cad3760516d03e9b3f975fbf80219a",
+      "bytes": 229262
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/Waymo-405841/i3dgs-online-full.png",
+      "sha256": "52030f1cf2ba2404690c4fa9055c3330783aaa3cf0b6d59023af14f348c0b4b3",
+      "bytes": 161522
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/Waymo-405841/i3dgs-online-sparse.png",
+      "sha256": "5059ba4b9af07be2b5e99f683e1187b77c74b641c900f56fafb24018fd2e1ca6",
+      "bytes": 150414
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/Waymo-405841/reference.png",
+      "sha256": "b10a040570ac12879fd0153828d2651c9baf23b6834e2ad0a975ad8913fd9dfb",
+      "bytes": 271359
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/Waymo-405841/vggt_3DGS.png",
+      "sha256": "b2be0cd8553fec27faf3f4fb7755c44c4690201e48c3b4afed622d791ac93320",
+      "bytes": 199619
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/assets/Waymo-405841/vggt_omega_3DGS.png",
+      "sha256": "7b9a9605ea185f3d2f6b9c86aecc93719c63ac72cd3b9b2f157af5564d2452f5",
+      "bytes": 214173
+    },
+    {
+      "path": "runs/project_documentation_20261011/qualitative/manifest.json",
+      "sha256": "18f1d5968bfb0c1f554de27d87ae26a995f209140bcaffc797b7cf45a9b6e7c2",
+      "bytes": 30543
+    },
+    {
+      "path": "runs/project_documentation_20261011/report_manifest.json",
+      "sha256": "8737fd4db996216d668493701ec31b1df4e57a32feae2488d4a91dcfbf8f239e",
+      "bytes": 403
+    },
+    {
+      "path": "runs/project_documentation_20261011/storage_preservation.json",
+      "sha256": "4924db9b7acf517fe073aec3a58ed6e0e3e1b73b04fe48af0f2e1896ca6b3995",
+      "bytes": 2339
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_evidence.json",
+      "sha256": "cba8f9af10ab91e1be1d9b0a1b53c8d81d1c178659d030a5c912eb64cabc507e",
+      "bytes": 1410822
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_evidence_verification.json",
+      "sha256": "9a8d351c14ef1790ec1ddaf645d0d00c7c8cee89c8ff381d6fb96fc60f8d1c25",
+      "bytes": 12075
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/configs/evaluation_protocols/content_disjoint_v1.json",
+      "sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+      "bytes": 11400
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/configs/evaluation_protocols/content_disjoint_validation_v1.json",
+      "sha256": "75819b584e9d83ee2f96794f10aa32ef7920c8969709b08e64fc559220f6348c",
+      "bytes": 11490
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/configs/part1.json",
+      "sha256": "b23ff7d6958f9f8935076ae88e755212864aa401aabecc5e29a8018a3e81613c",
+      "bytes": 1106
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/configs/part1_extensions.json",
+      "sha256": "a627062cc4247ad8944fa93fb9fb341e99ab4fb90d0b25f458819253ef8c190b",
+      "bytes": 1528
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/configs/part2.json",
+      "sha256": "595dae04efb41298289a0d032d30284d28d5f7c73456ff566ba8a2108e206db1",
+      "bytes": 3399
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/configs/part3.json",
+      "sha256": "78c72f360ff7d8c0819234b00f8781f7902f3adf5d912a25e3b8e0b90dd21298",
+      "bytes": 1811
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_foundation_20261007/followthrough_20261009/i3dgs/re10k_full_strict/epoch_0/diagnostic_validation/summary.json",
+      "sha256": "3fe89a328ed87b5a5270681826b68e545414874d140184e4bc9934def727a5b9",
+      "bytes": 8515
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_foundation_20261007/followthrough_20261009/i3dgs/re10k_sparse_strict/epoch_0/diagnostic_validation/summary.json",
+      "sha256": "83c84387cd26e5a4753f8ef70578101a9b2f459d30e9e950123da3399012daf8",
+      "bytes": 4519
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_foundation_20261007/i3dgs_trace_audit.json",
+      "sha256": "fd87c23101f56ffc5d7a955f5557dd229c9a0088d25c886716504648c7cd4de8",
+      "bytes": 7268
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/release_v1/result_registry.json",
+      "sha256": "eefdeb9aea0c26010fc51f2ddfc65c82e22f4d6d8e738ff2bf570ed5a88e06e5",
+      "bytes": 56285
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part1/DL3DV-2/colmap/gs/evaluation/test/iteration_30000/summary.json",
+      "sha256": "3da36b03ff7865b3d91d22716875b63ff5b8bd4a1cd60ed6808f768ef77c9706",
+      "bytes": 21850
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part1/DL3DV-2/vggt/gs/evaluation/test/iteration_30000/summary.json",
+      "sha256": "167fb1c4f1e15af0d193f1b4a5570316229dd7f9a7f3cdff7056edd96f27e26a",
+      "bytes": 21608
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part1/DL3DV-2/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+      "sha256": "b935e858ad15576746efde614391fdeec77bef5f852bb20a209140cddbdc193f",
+      "bytes": 21775
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part1/Re10k-1/colmap/gs/evaluation/test/iteration_30000/summary.json",
+      "sha256": "99d61ab30c89e1b4ffc983d31bd943fd38a7b42d15baea154d3cf022cc903591",
+      "bytes": 17698
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part1/Re10k-1/vggt/gs/evaluation/test/iteration_30000/summary.json",
+      "sha256": "107b1e51311d10d5acf2b3f3439be0710b5f97cca022d75e5ce8bade9188137c",
+      "bytes": 17858
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part1/Re10k-1/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+      "sha256": "66f27eb08891e1683705da6d4f6385756a9f8d37a7e31feb1b9ab49610744c70",
+      "bytes": 18104
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part1/Waymo-405841/colmap/gs/evaluation/test/iteration_30000/summary.json",
+      "sha256": "13913c869b93396e21d06250eaf2a8c14636212bfd5e73615b4917cf43e2c351",
+      "bytes": 13877
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part1/Waymo-405841/vggt/gs/evaluation/test/iteration_30000/summary.json",
+      "sha256": "9a9b7b75982090b7cfa251bf1c1e1b8cd96adfde558f0701317a245eb55a9ab1",
+      "bytes": 13886
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part1/Waymo-405841/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+      "sha256": "e49afcd41962a3cbc3deab4b94eaf21ea0adc762ad9ceb5c39c586522e8fc0b0",
+      "bytes": 13872
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part2/DL3DV-2/full/evaluation/test/summary.json",
+      "sha256": "bff7f5293f29961bef3a4a3573df1ed29ee355928d3b42d28564fcb3bab69707",
+      "bytes": 11840
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part2/DL3DV-2/sparse/evaluation/test/summary.json",
+      "sha256": "6cac7ea439b59e8b7d0a682cdd19697be5539d5dcc6b3b43b2cb0010476f7685",
+      "bytes": 5925
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part2/Re10k-1/full/evaluation/test/summary.json",
+      "sha256": "447cf4c74dac33770d8f275b2006ec7bf6feed474f7846ea38d3e9334ddb7158",
+      "bytes": 8620
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part2/Re10k-1/sparse/evaluation/test/summary.json",
+      "sha256": "d3dd8824e250e7ce90254a112f673bbe95f4ce1630560651f6f634dc6d8da946",
+      "bytes": 4771
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part2/Waymo-405841/full/evaluation/test/summary.json",
+      "sha256": "5acc356561ea1bb738bbc226f863fc2b66d00972bf844aadb437af43d77eefef",
+      "bytes": 9212
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part2/Waymo-405841/sparse/evaluation/test/summary.json",
+      "sha256": "460fd3e778a4ea888bb283424d4bba3ce0f86e465764d860d3824530cd444191",
+      "bytes": 5534
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3/DL3DV-2/seed2026/C0/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "377add6c99ad52fab5dedcfdc9fae8cceb22b7a81de47e6917a79b7f7562f655",
+      "bytes": 5143
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3/DL3DV-2/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+      "sha256": "25d3b9c42bc5d4ccf9e3c3da1cefb319625aa04942030f75172b7dbce810ee66",
+      "bytes": 5142
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3/DL3DV-2/seed2026/R0/evaluation/test/iteration_7000/summary.json",
+      "sha256": "97474201954f25bb0fc91d535dd3d41ddf6e965262d7c36c866e904e4fdadb7d",
+      "bytes": 5134
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3/Re10k-1/seed2026/C0/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "1a54770a4e81bda4c1a8a8a28e11c76530fb9c882a0770de01c2dd99e574ec40",
+      "bytes": 3989
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3/Re10k-1/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+      "sha256": "e3f8bed9fd3da4e76d7598484633c39681ee4aef88f2e64ab8a9c293773bc182",
+      "bytes": 3988
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3/Re10k-1/seed2026/R0/evaluation/test/iteration_7000/summary.json",
+      "sha256": "e5d23b2572e96a44b452614950104747bccf67a084cb3d22383c81fcd645a29e",
+      "bytes": 3978
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3/Waymo-405841/seed2026/C0/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "e15bbedc52ff44f04467d223e51bd8fb4eb7c91524010557b433d61909f8709a",
+      "bytes": 4751
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3/Waymo-405841/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+      "sha256": "516a96e303d61562db0ce11d7277ad948bfe1bee821049b1a3bfa60cb06079d6",
+      "bytes": 4751
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3/Waymo-405841/seed2026/R0/evaluation/test/iteration_7000/summary.json",
+      "sha256": "cfd290442615dbd4e8e012f4088e753af1c046caba5e8b826981e440064cb1ef",
+      "bytes": 4743
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "e9e7fa66fbe22c1533f2acd5d7255b529ac4d29626d9ae2c1f6b3b19c3f8ca48",
+      "bytes": 5187
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+      "sha256": "613f3ff976aece3cc88a67d155b5cd1b014c7eb41070599dc61851d81ecbcbb1",
+      "bytes": 5185
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "d3fbdc1451af23f6931f2b6e617b7ca202c673f9be3fe5fcb3ed448bfccb16bb",
+      "bytes": 5187
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+      "sha256": "713f5e08f9ac3963875d8859c6e563d70c4692973e41025b0329fa1cb8594721",
+      "bytes": 5186
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "cd5569d456658b08fb788c009d9effcd9284a29c45e751aa19a8def09722722c",
+      "bytes": 4033
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+      "sha256": "741ed1eccbb9a43059616eb7f8f69f47bff9b43e5e65cddeeba51f0bf4c5b120",
+      "bytes": 4031
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "2ea85d7fbcde0d9197dac46c4ec6801feec3297a82155ffbd24c0cf2560ce438",
+      "bytes": 4033
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+      "sha256": "e47eebd8464a71ead1edadd27ef41fc122283dbc14fd0a2e2231e13a687f9add",
+      "bytes": 4031
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "4be72f71502301cf4a5b3d71dd3673565527c473aff0927034f6245a6553f0d0",
+      "bytes": 4794
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+      "sha256": "523a29ef02d593dadd46bb889d90852c02f35b91c2fceaa83ecceb4614ccd0ad",
+      "bytes": 4796
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "171220800413a3427993b686dc1aba6405171791a11cca00963af1350f53f147",
+      "bytes": 4796
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+      "sha256": "cf1f966dfc1473885d214f0ea4e85b582bf7e9e675a0035dbecb5efb2ad24572",
+      "bytes": 4796
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/colmap/gs/evaluation/test/iteration_30000/summary.json",
+      "sha256": "41fa6806e21395ff9f7294a3c257dc737c436012bf480db425bd269116c619b5",
+      "bytes": 26718
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/colmap/gs/evaluation/validation/iteration_1000/per_frame.json",
+      "sha256": "a004d84e4217aea143c49860625097c3243d27aa8d4bb0259265f456644f13a4",
+      "bytes": 19631
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/colmap/gs/evaluation/validation/iteration_1000/summary.json",
+      "sha256": "41f5e2bf9bba5ccbd3d818434a7db94b163188a8d8563f0d93786599c35756f1",
+      "bytes": 26722
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/colmap/gs/evaluation/validation/iteration_15000/per_frame.json",
+      "sha256": "781e10105cfaa9890b71782903519d5b6b4db7e67a57caf6efb79ec8960d2a53",
+      "bytes": 19650
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/colmap/gs/evaluation/validation/iteration_15000/summary.json",
+      "sha256": "2d047e43816e0a398c64391a96003cbd9c9b9bc3eb033e3ca5c7ce1a8fff6237",
+      "bytes": 26727
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/colmap/gs/evaluation/validation/iteration_3000/per_frame.json",
+      "sha256": "508ca3a8977d2a97207fb882ccac99e2918a2b3763fc36f71d8915c5fb04f758",
+      "bytes": 19662
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/colmap/gs/evaluation/validation/iteration_3000/summary.json",
+      "sha256": "e27e5f1a4176358b534eeef21cb712d9c475154b1e9f7673595def26e43cadc6",
+      "bytes": 26722
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/colmap/gs/evaluation/validation/iteration_30000/per_frame.json",
+      "sha256": "0834003111f13c6061de92d3b6290fd9d240d6b8abf1fd84b81ffd25e44b7580",
+      "bytes": 19659
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/colmap/gs/evaluation/validation/iteration_30000/summary.json",
+      "sha256": "c332bdb0ab56b0cd169e4ce9c5699fc239543e44dc3818c5912f0824ac9db6cf",
+      "bytes": 26725
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/colmap/gs/evaluation/validation/iteration_7000/per_frame.json",
+      "sha256": "e2ba6fc7f29c3fadbffd1489198800c3696440037ea50bd046c9cc7bdaa41e1f",
+      "bytes": 19648
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/colmap/gs/evaluation/validation/iteration_7000/summary.json",
+      "sha256": "978795d436037cc8048e54951a980b79ebf6b3c7b2b3e3cfc052f0bcf9c61bdb",
+      "bytes": 26722
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/colmap/gs/run_config.json",
+      "sha256": "1798d394996003449cb80ec7eb38a0caa2d2465453fba36f0217ee52b2c0eb0e",
+      "bytes": 7326
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/colmap/gs/training_protocol.json",
+      "sha256": "35a63d0b39acae9868093a4b7b74cda83d487a852e31f38f471a64306f4b65f0",
+      "bytes": 31736
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/colmap/gs/training_status.json",
+      "sha256": "c2ad9324c2f4dacfb5a01112e7109796ad1c3e246cf38ebcefe360690da7a9a3",
+      "bytes": 4017
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/colmap/gs/training_trace.json",
+      "sha256": "04bcdeefb786201426496be2757cdbf16c10b4035bbf2fd4e6a1a97c72008243",
+      "bytes": 74987
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt/gs/evaluation/test/iteration_30000/summary.json",
+      "sha256": "02856bf57d2a98803c01678851ef5e80541dbdde6a1573540861451447bbda63",
+      "bytes": 26477
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt/gs/evaluation/validation/iteration_1000/per_frame.json",
+      "sha256": "b257d44b196f40c89e394c1670fdf8b8314d9aa76fedfa9e6feee794cbd29677",
+      "bytes": 19610
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt/gs/evaluation/validation/iteration_1000/summary.json",
+      "sha256": "0302386052269cfb0146595683f026174cd2e4eee6d98fbb7892e06c96afbe6d",
+      "bytes": 26481
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt/gs/evaluation/validation/iteration_15000/per_frame.json",
+      "sha256": "b938ddc7e4f42f10566cd4b7cad1b8ababf7c107d47cae6c723b45f982c078df",
+      "bytes": 19617
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt/gs/evaluation/validation/iteration_15000/summary.json",
+      "sha256": "bf131f877a12883be5d948fe2dd5c167a61bb7a555079c51c5229f45cbe70795",
+      "bytes": 26484
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt/gs/evaluation/validation/iteration_3000/per_frame.json",
+      "sha256": "9ae6c7663ad81c63da8383bcbb67f1f19f33a3fc113b9d1abd58f8111b8549e7",
+      "bytes": 19622
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt/gs/evaluation/validation/iteration_3000/summary.json",
+      "sha256": "f14a752603996cfec486b504f1ba89ca273e8c72f8f8cdd85c914c3cbeca1d46",
+      "bytes": 26482
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt/gs/evaluation/validation/iteration_30000/per_frame.json",
+      "sha256": "e2cc8211c7b0777344d2da2b6a59656d6a3b701a433b13ac316a52dd0e3ab0b2",
+      "bytes": 19638
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt/gs/evaluation/validation/iteration_30000/summary.json",
+      "sha256": "62f7c5543d0ccec3f485e6c32c1de06aca230947e1c0f75c9ce62c077d241849",
+      "bytes": 26484
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt/gs/evaluation/validation/iteration_7000/per_frame.json",
+      "sha256": "d51e2bc1fe73f1bf015792a4a8ccfe81cf646ed074837a12f01a76fccd3f29a1",
+      "bytes": 19634
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt/gs/evaluation/validation/iteration_7000/summary.json",
+      "sha256": "b8f98d0561d5c42727bda026aef511c09d2374dbd002962fc0a5b81a70869423",
+      "bytes": 26482
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt/gs/run_config.json",
+      "sha256": "2415f772ba83ded8457a1ca1a2be5fe55a78a6c765f4bba98d859cdc93e23b5e",
+      "bytes": 7324
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt/gs/training_protocol.json",
+      "sha256": "8a8eea33790acbd91d7352d879261905c68beeee5af2e12c46faa268311c2c58",
+      "bytes": 31734
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt/gs/training_status.json",
+      "sha256": "1ae3b76e0c825c5fff5038a33a99d70a04b0a80f08c5c6e7b44c702ae541d5e0",
+      "bytes": 4009
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt/gs/training_trace.json",
+      "sha256": "b77b8e811a1ef4bdc9e1892f5be46b85b56ab452bab7f4bebbe967ad6c19c63a",
+      "bytes": 74849
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+      "sha256": "a997f31afcebe8441b292d00727dfca05dffe0dfeccd73fdec55a13c1c67e7da",
+      "bytes": 26627
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt_omega/gs/evaluation/validation/iteration_1000/per_frame.json",
+      "sha256": "0faa1a416a1cfef00baf653f422e9aa6469a6a2b4e5a52dffdea6d14d39dc247",
+      "bytes": 19606
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt_omega/gs/evaluation/validation/iteration_1000/summary.json",
+      "sha256": "eb6cc29173ef9063ed65635fa13b7db9898791a9931c755378237f7f1d9d73aa",
+      "bytes": 26632
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt_omega/gs/evaluation/validation/iteration_15000/per_frame.json",
+      "sha256": "0f7650fc19bc05371dfbdd02456d8e047bce5ea8316d7e98f49e4d940878ca4a",
+      "bytes": 19636
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt_omega/gs/evaluation/validation/iteration_15000/summary.json",
+      "sha256": "a14890fe56165bc38916017323b51dd5101d32c37e9f73ea2d5f4b4b6ba515be",
+      "bytes": 26632
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt_omega/gs/evaluation/validation/iteration_3000/per_frame.json",
+      "sha256": "9cc721725d50a97419ed3b374ecc200ce5ba11593d3e47580eba154e7d40f5eb",
+      "bytes": 19615
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt_omega/gs/evaluation/validation/iteration_3000/summary.json",
+      "sha256": "11515a5f0f871e4abf0c671dd279d503418ffff6a0911a32285763eeed95e5fa",
+      "bytes": 26633
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt_omega/gs/evaluation/validation/iteration_30000/per_frame.json",
+      "sha256": "3af54bf8dc326f7fecfcdaf25182cc5a0a17d59079b60118ffa87ebdccca34fb",
+      "bytes": 19621
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt_omega/gs/evaluation/validation/iteration_30000/summary.json",
+      "sha256": "f7a2bbe9925c656787e162e6d80c9c8d037edfa8711dca1083444f806da2adcd",
+      "bytes": 26632
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt_omega/gs/evaluation/validation/iteration_7000/per_frame.json",
+      "sha256": "a0398b53648524122bf5e878aeb3fb19abcb77335c54ae2392c58dea1d730fb9",
+      "bytes": 19617
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt_omega/gs/evaluation/validation/iteration_7000/summary.json",
+      "sha256": "4608fb1790aa4f55a3b071d3c03a61cd1a5c7cb7cfcfb8382c72faf24d8440f6",
+      "bytes": 26633
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt_omega/gs/run_config.json",
+      "sha256": "5d7598921d4f7f9e0920c5b79aef752d103a839baaf5fccc87acaeb95c9ee7d6",
+      "bytes": 7330
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt_omega/gs/training_protocol.json",
+      "sha256": "e016fbef1969eeb484b2c7ab4c904d88237e23ade7587e4242c9eace21b157cc",
+      "bytes": 31740
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt_omega/gs/training_status.json",
+      "sha256": "0165ce6aca84046550c39bc6744cdf14556bb289313fc99e93468b7df542c4f6",
+      "bytes": 4014
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt_omega/gs/training_trace.json",
+      "sha256": "bdbc8b176390cc6be7ab03088af2d2b63baacc2b588709b6c27214647bef009a",
+      "bytes": 74777
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/colmap/gs/evaluation/test/iteration_30000/summary.json",
+      "sha256": "6200c6e9a9ceb75e77d59150deae27d1b14e64bc3ed3eeb8a90e280f6a2669e5",
+      "bytes": 29623
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/colmap/gs/evaluation/validation/iteration_1000/per_frame.json",
+      "sha256": "8fb41ed13d984c50efa4295ad7e132dc24d56538773799790bfd58a51a55a987",
+      "bytes": 17607
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/colmap/gs/evaluation/validation/iteration_1000/summary.json",
+      "sha256": "0806eae66b52110346b2948d4a4dee5da5fd1c327948c09f93076af143af9d4c",
+      "bytes": 29628
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/colmap/gs/evaluation/validation/iteration_15000/per_frame.json",
+      "sha256": "96a4f3c4a0c39c9f1768271757db7598848b709a48ea163945c31e82569c4df2",
+      "bytes": 17589
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/colmap/gs/evaluation/validation/iteration_15000/summary.json",
+      "sha256": "bb6a6e0852ad47bdc1b169d65b18c0085fc9180cf568f6d8cf8205c9e44e6f99",
+      "bytes": 29629
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/colmap/gs/evaluation/validation/iteration_3000/per_frame.json",
+      "sha256": "6efb952d6aa4ee92d2d9f2709efec785cc122e85e15f95af18e61a4431eec1ee",
+      "bytes": 17590
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/colmap/gs/evaluation/validation/iteration_3000/summary.json",
+      "sha256": "99a8fd8309b498a677a45cf4ea07fe777b41ba3d2d24c6cc6a8c05110dacbe9f",
+      "bytes": 29628
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/colmap/gs/evaluation/validation/iteration_30000/per_frame.json",
+      "sha256": "d606e5a0ea09114f861fbe13de44ce3ea4284ba55fd1a2d5bc19ee04c72761dd",
+      "bytes": 17577
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/colmap/gs/evaluation/validation/iteration_30000/summary.json",
+      "sha256": "afba4d17d20086c7ee0fede4bd0b5dd5778cfca62f931674dfcf36be0585104d",
+      "bytes": 29632
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/colmap/gs/evaluation/validation/iteration_7000/per_frame.json",
+      "sha256": "a7ad91cf30a3bc891739be6c583cda6fa2a1878efb1956b490bcadc9010f356c",
+      "bytes": 17611
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/colmap/gs/evaluation/validation/iteration_7000/summary.json",
+      "sha256": "a3d517409a53de19005fcaf2d851dc7d449f14b53893c82d1ea2721a16a7151d",
+      "bytes": 29627
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/colmap/gs/run_config.json",
+      "sha256": "f097c344fbcd718199d32ec9ac97f6144f4114a5e3eb7e08ac1841a6046a7d56",
+      "bytes": 5612
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/colmap/gs/training_protocol.json",
+      "sha256": "7101ff3fc24a3f39d8cab3d8474f07933c3ad21c92720f7492ebb25280e890da",
+      "bytes": 27902
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/colmap/gs/training_status.json",
+      "sha256": "2b6c78bff225850631319a18cb353e202feca53fdaa066acfa78d0bd78f1266f",
+      "bytes": 4010
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/colmap/gs/training_trace.json",
+      "sha256": "e27e0fd76cc49e66cfb68e0d0618b99d7ca93b2fbe70029d38086bb40155c0a9",
+      "bytes": 74942
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt/gs/evaluation/test/iteration_30000/summary.json",
+      "sha256": "ba8c186ad4fc1062d45bb5e935850a385076cab6ec2bf40f1f03b1b92831cd05",
+      "bytes": 29795
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt/gs/evaluation/validation/iteration_1000/per_frame.json",
+      "sha256": "2886c2004b966c394e17b6c77409e553f4e53fa844e6868abd6997de454b74c9",
+      "bytes": 17619
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt/gs/evaluation/validation/iteration_1000/summary.json",
+      "sha256": "ca147c0d1315ff37f74011eaedb85e6079e8213b1562c66fa0e179579f6c732c",
+      "bytes": 29802
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt/gs/evaluation/validation/iteration_15000/per_frame.json",
+      "sha256": "154e37194dcf0eb27910b3b6725b0cb1cc8e8f4c975368e27708b833b741afae",
+      "bytes": 17632
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt/gs/evaluation/validation/iteration_15000/summary.json",
+      "sha256": "26c9a4eca8404d18cdfaf099eae963e9060fa4feb9c487180698620107d0096d",
+      "bytes": 29804
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt/gs/evaluation/validation/iteration_3000/per_frame.json",
+      "sha256": "2b6b50777e34d930a9324446e91a85633cbe7dc1d66575c6afc0d33765cf097a",
+      "bytes": 17632
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt/gs/evaluation/validation/iteration_3000/summary.json",
+      "sha256": "801066d0f92bf8c77e355113f1e26b5b951ee13a8c763d6f83038d104577eaf4",
+      "bytes": 29801
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt/gs/evaluation/validation/iteration_30000/per_frame.json",
+      "sha256": "b649f99a8f1dbe4cd351b77230bae7ae7c58f5a0322976128b8fd2dab95d83b4",
+      "bytes": 17626
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt/gs/evaluation/validation/iteration_30000/summary.json",
+      "sha256": "98b45237acd63dcd5fbc37d9011de9f05998401492c80c089be596e0237e7c5c",
+      "bytes": 29802
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt/gs/evaluation/validation/iteration_7000/per_frame.json",
+      "sha256": "ca8e88c92efbe28626686f4ac7e009e331db9c851616be15c8277c201e70ee00",
+      "bytes": 17617
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt/gs/evaluation/validation/iteration_7000/summary.json",
+      "sha256": "7cda6b0b6c346e7f87add5dc8a52b2a05abb93a241025baaad03108a7ff3ad69",
+      "bytes": 29799
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt/gs/run_config.json",
+      "sha256": "a3b4db25398cbc0a3615703d65cabaadc7f86c19237d23280174874eeb35c6f2",
+      "bytes": 5610
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt/gs/training_protocol.json",
+      "sha256": "4c0c13f888895d73f9a2036a48cb84ae7ae917c0745739eae01291b3af6ac56a",
+      "bytes": 27900
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt/gs/training_status.json",
+      "sha256": "16aa3026248f2033bc7ee68783caed4a395e963502b2ca42909c78307f87ba10",
+      "bytes": 4012
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt/gs/training_trace.json",
+      "sha256": "07e322f7eabfa97e72dbef3972fe03a32bb8f07ac528549c96c4d5cabc9d9a90",
+      "bytes": 74882
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+      "sha256": "c6342035de18bb46868d10d87b96b09b1b0fbbd4f1926b1438af17f05207567d",
+      "bytes": 30033
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt_omega/gs/evaluation/validation/iteration_1000/per_frame.json",
+      "sha256": "2aa18a5afa93c16909925688aeec5584cc0d2d2ef6ada829db9fffc8c07c4431",
+      "bytes": 17660
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt_omega/gs/evaluation/validation/iteration_1000/summary.json",
+      "sha256": "baa8c66fb5988d0649494546eaa86ef67e7b310f73b0069fe8e0f6db67456caf",
+      "bytes": 30039
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt_omega/gs/evaluation/validation/iteration_15000/per_frame.json",
+      "sha256": "947e2976b03670b7b0cec609389690fa2fee58093bbd77e2bec3eb29ef830b0b",
+      "bytes": 17667
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt_omega/gs/evaluation/validation/iteration_15000/summary.json",
+      "sha256": "ed6a3e262a033e2e9c4b545ca2956454d12f978818a78fb4af48d1c80e65eae7",
+      "bytes": 30040
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt_omega/gs/evaluation/validation/iteration_3000/per_frame.json",
+      "sha256": "687ba03acfc0a53717c2222f62fb2b799d6d20af6badf9d159193b97c5ee4f93",
+      "bytes": 17645
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt_omega/gs/evaluation/validation/iteration_3000/summary.json",
+      "sha256": "c6e1f94ca4d925420f8045960012c939d9d3573ab9daae861cfe112b84b1c81d",
+      "bytes": 30038
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt_omega/gs/evaluation/validation/iteration_30000/per_frame.json",
+      "sha256": "b91c99b89fcdad2ca24d7a8b737b0e9b4136ab37b459b9ae1de979f311b685e0",
+      "bytes": 17665
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt_omega/gs/evaluation/validation/iteration_30000/summary.json",
+      "sha256": "379a79de6f47c40e3c5aaa565194cfef8e0f6c0f77a63381fa6080e144ff8635",
+      "bytes": 30041
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt_omega/gs/evaluation/validation/iteration_7000/per_frame.json",
+      "sha256": "472a5d90a39454d51f7bf58d32b199aa3e47aaa44b04f106378f4bf89244bcd8",
+      "bytes": 17666
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt_omega/gs/evaluation/validation/iteration_7000/summary.json",
+      "sha256": "71fad173c664d5d1925b10623ef7c945a4e19366e2b51bd20d58994625ad6f1d",
+      "bytes": 30038
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt_omega/gs/run_config.json",
+      "sha256": "d094ed87789690c7990ca6e0510fd4718931baf487dd4e36b5962eea5d6f02d6",
+      "bytes": 5616
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt_omega/gs/training_protocol.json",
+      "sha256": "5cc9589785b45a8e63fa92b5fa51950d88d27fd6605608119e3a9b80f2d1f05f",
+      "bytes": 27906
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt_omega/gs/training_status.json",
+      "sha256": "23293e557f37e185fc004dc82b77483e1e481ed3159bf196bdd5500e4d692a85",
+      "bytes": 4016
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt_omega/gs/training_trace.json",
+      "sha256": "db3eb6ef077d9aef3aa7ebefe8b6e0684a3d2a6ca8917b847043fcacc63f678f",
+      "bytes": 75016
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/colmap/gs/evaluation/test/iteration_30000/summary.json",
+      "sha256": "72b429a9c5310452db0d6c32cdf4f047fa28e7ec83e3e0bc08d9814983f97468",
+      "bytes": 16427
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/colmap/gs/evaluation/validation/iteration_1000/per_frame.json",
+      "sha256": "60c5394f9ed728fdc98ed00c1204c2b39ad56bb0f480371d6b09a22c8462f52a",
+      "bytes": 12656
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/colmap/gs/evaluation/validation/iteration_1000/summary.json",
+      "sha256": "32677ad70f77d3604367d921adb4717b0e9a9db4ff5b65d3506237b2c0d9f1e4",
+      "bytes": 16435
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/colmap/gs/evaluation/validation/iteration_15000/per_frame.json",
+      "sha256": "01972c6fe5014f7a674d1b43049ded9a615ade566d538123f0f9da6206e1193c",
+      "bytes": 12639
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/colmap/gs/evaluation/validation/iteration_15000/summary.json",
+      "sha256": "d6627f989850579fb94b9fa6949e72424b9e3a6043b0c6a908a32246f892cbe4",
+      "bytes": 16437
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/colmap/gs/evaluation/validation/iteration_3000/per_frame.json",
+      "sha256": "43bda74995ac169002f132706ff58c2a0ede593f2f1a9d5065fa267099273829",
+      "bytes": 12645
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/colmap/gs/evaluation/validation/iteration_3000/summary.json",
+      "sha256": "db09e8f9dc7c73c4815b0c27539f9b28c611c5b553d2c9277dd4e8dc21dfc570",
+      "bytes": 16435
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/colmap/gs/evaluation/validation/iteration_30000/per_frame.json",
+      "sha256": "e0eb2d39182e0dd8dbb07fee8eb6edc602892fbc8bd23d0929450f990f5a3ca2",
+      "bytes": 12651
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/colmap/gs/evaluation/validation/iteration_30000/summary.json",
+      "sha256": "da23a8ca25dc2068daa22668d7e01096bcfa536b2123fbb9d38fab111a279c43",
+      "bytes": 16433
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/colmap/gs/evaluation/validation/iteration_7000/per_frame.json",
+      "sha256": "a9517fdc6047d047d28a1032d276c52f32e78bc34d849514acf86188f528b3be",
+      "bytes": 12639
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/colmap/gs/evaluation/validation/iteration_7000/summary.json",
+      "sha256": "0d4a21be00f5803a41009e873374063e197ec7fd9ffca4becc9fee914ee7c552",
+      "bytes": 16433
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/colmap/gs/run_config.json",
+      "sha256": "8b77ee8dcb9cab992bd5b18542adf90c157458e90f809a99f892e893eead28d8",
+      "bytes": 4746
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/colmap/gs/training_protocol.json",
+      "sha256": "2719395c7bcf3824a7e66a9dae0c547cc069617fdba05f8839784fc0fac1d832",
+      "bytes": 20676
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/colmap/gs/training_status.json",
+      "sha256": "5cc85fc171ac4c7e00262b8d7594b2dd1edafe5cfb00819bd205a96c910e1869",
+      "bytes": 4022
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/colmap/gs/training_trace.json",
+      "sha256": "2723d9df584170fb9cec9e7396119e58bff00b008e222ba69ed5a39159d3f695",
+      "bytes": 74960
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt/gs/evaluation/test/iteration_30000/summary.json",
+      "sha256": "1829d1eaefccca79b45accbebe2ad8a6d9f132e6e3b305458db54be8f0f91a1d",
+      "bytes": 16451
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt/gs/evaluation/validation/iteration_1000/per_frame.json",
+      "sha256": "6398c477b5171e51e94c362706de764018f5c95390cc0e926143a6eb6e42de21",
+      "bytes": 12642
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt/gs/evaluation/validation/iteration_1000/summary.json",
+      "sha256": "04f790a82bc0fa405ffbd16ae4bfc43491a20b2f30b681cfe7a8937d7c59e2f5",
+      "bytes": 16456
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt/gs/evaluation/validation/iteration_15000/per_frame.json",
+      "sha256": "77d9cba63b3252647236c176b97df68e64991fca8e065d333a1220d1570ee5c3",
+      "bytes": 12642
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt/gs/evaluation/validation/iteration_15000/summary.json",
+      "sha256": "038df98240617575a9e125b4ecc9756c1c5116752055663456ff94e02c4bbbf1",
+      "bytes": 16458
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt/gs/evaluation/validation/iteration_3000/per_frame.json",
+      "sha256": "2b81a5b5b66162785e7e5e649e6b8ecff11e05cbd81a20b1f232d876c8fd75be",
+      "bytes": 12650
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt/gs/evaluation/validation/iteration_3000/summary.json",
+      "sha256": "2cb7241980c01ced1c98462eaebab5a5890c31383917939dbfe14a38282b8d8e",
+      "bytes": 16456
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt/gs/evaluation/validation/iteration_30000/per_frame.json",
+      "sha256": "1f3517ade2eccc8a576231735e9e874924dbc495b223e6ec8cbfd19cc4dff36c",
+      "bytes": 12643
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt/gs/evaluation/validation/iteration_30000/summary.json",
+      "sha256": "6e830fe550a1e7ab7cb6effb0fe8133dc605c54da9d7f37fda2560b41a2df84b",
+      "bytes": 16459
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt/gs/evaluation/validation/iteration_7000/per_frame.json",
+      "sha256": "10f72469e193c8bf55245eaff9efd4f46e5118cfe4dbdaf0cdb3acb5bf2a3ec2",
+      "bytes": 12640
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt/gs/evaluation/validation/iteration_7000/summary.json",
+      "sha256": "f74ebaad63c407847869f5193f13e142dbcd7f1ce708dcd6e3fb4e064e196ccd",
+      "bytes": 16457
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt/gs/run_config.json",
+      "sha256": "757b52ad52dd6941c88737aa9a0dde62a3d8de0e2efce4d0aa658ad57c3a083f",
+      "bytes": 4744
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt/gs/training_protocol.json",
+      "sha256": "d796fb68713b391396096124cfd07f7d3369ea56282cc9efd731cf3008692413",
+      "bytes": 20674
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt/gs/training_status.json",
+      "sha256": "1e78c717ea5c93251c09fba68b16a75003ffbca314f89857581054fff5aa03ce",
+      "bytes": 4021
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt/gs/training_trace.json",
+      "sha256": "e5652ce77f1b89a9d8334d610cb0dbd00bfaf7107c0d06fc10bfdc239e963af2",
+      "bytes": 74990
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+      "sha256": "996e40ecf2d8ad56d226998f844ec2c7962a3c7b5f77a8bfacbabd69be4c9974",
+      "bytes": 16423
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt_omega/gs/evaluation/validation/iteration_1000/per_frame.json",
+      "sha256": "7e7736ed74b63aa886e2696023465cdbe0164299f02c01c5111d49e1a500ddf1",
+      "bytes": 12640
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt_omega/gs/evaluation/validation/iteration_1000/summary.json",
+      "sha256": "949b60de47691757e59ae8152b2a96bc2cfc3e03c6a2799a55f1b5a4a4aa8317",
+      "bytes": 16427
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt_omega/gs/evaluation/validation/iteration_15000/per_frame.json",
+      "sha256": "145c4f177a5e13d757aa3878c7e37b473e4e7d85fcb78e3912d05d1c8002a65c",
+      "bytes": 12636
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt_omega/gs/evaluation/validation/iteration_15000/summary.json",
+      "sha256": "a6ee3cf5e88f72078014ee11f36b566234ec2356f4ab2c522ddae3cafbc00c81",
+      "bytes": 16431
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt_omega/gs/evaluation/validation/iteration_3000/per_frame.json",
+      "sha256": "6007c968ab9b7c60c60b2d959be0e95d004b36e5d4ad5f372d46ff104b9d9fdf",
+      "bytes": 12648
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt_omega/gs/evaluation/validation/iteration_3000/summary.json",
+      "sha256": "b2072cce192546f45c68a27a7173c3649665cedfcc4baaba24cd8e092e804604",
+      "bytes": 16426
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt_omega/gs/evaluation/validation/iteration_30000/per_frame.json",
+      "sha256": "243a4c7ba7c1c1a1e86f1b01922fd3426808b17790ec6b42550ddb6dcba12635",
+      "bytes": 12644
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt_omega/gs/evaluation/validation/iteration_30000/summary.json",
+      "sha256": "7c25f26ae39d96c05c7d2b429a63581c503533a880bb7585360c6e61a7506b1e",
+      "bytes": 16430
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt_omega/gs/evaluation/validation/iteration_7000/per_frame.json",
+      "sha256": "2b789c32fcd6c0f255aeb433ed76ff4df44084f3f1b1f7b47345eef94fd69636",
+      "bytes": 12639
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt_omega/gs/evaluation/validation/iteration_7000/summary.json",
+      "sha256": "ca964707ab9be4f064c58e3a674787ecb54ba81288a0050a2d5455838523023f",
+      "bytes": 16428
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt_omega/gs/run_config.json",
+      "sha256": "ed0c5eaa359f21fe7bec78925a2bdd61ec8ae9e12501c5b584b97c399c2aa5c0",
+      "bytes": 4750
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt_omega/gs/training_protocol.json",
+      "sha256": "05fce7a51796b4c6967de708054c435e67487b5f4a90203b7ac423c46e8eb431",
+      "bytes": 20680
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt_omega/gs/training_status.json",
+      "sha256": "1b855dc1c2de2b31c873caab9d61e60b7292b336512518d565a251b6692fb1d4",
+      "bytes": 4028
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt_omega/gs/training_trace.json",
+      "sha256": "334d8a1a43b76f429ee913faadbb413f6ab4c0822801af632327993c12ef1aca",
+      "bytes": 75024
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/DL3DV-2/full/evaluation/test/summary.json",
+      "sha256": "a6311ceedaf7123398d7bedab29218475035498e0e16ab4f014e208ceffcef46",
+      "bytes": 17151
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/DL3DV-2/full/input_manifest.json",
+      "sha256": "c1574ec02f2a4584337e6f5923d3101f7754cf604a8859d63fee96fd6a405428",
+      "bytes": 53744
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/DL3DV-2/full/model/metadata.json",
+      "sha256": "a0bf12864eaf21ea283eaf442117c5741fa8acd2a7a55a33f6364d99bc57cc2a",
+      "bytes": 18170
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/DL3DV-2/full/native.log",
+      "sha256": "849131d40bb73bf92da7f9c31abb79f37cf0082cbbcfacf6286c2ca62578d9f6",
+      "bytes": 39370
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/DL3DV-2/full/native_command.json",
+      "sha256": "9f0626359a06a830e1ea00402e1c01d2df9930e039fa71f8fb646da2645d8b79",
+      "bytes": 2722
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/DL3DV-2/full/native_complete.json",
+      "sha256": "1897271ada62308d8bc52b316fb3837ac18cf40aa7e803d841829d339ad49891",
+      "bytes": 1882
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/DL3DV-2/full/part2_complete.json",
+      "sha256": "392423cf90d6c9792f433b9b9d0378a9f5aeef6b291b41c2cdb6a1a017e539ce",
+      "bytes": 5794
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/DL3DV-2/sparse/evaluation/test/summary.json",
+      "sha256": "83a2046d4eedd69d23aadf92b0a9d043d190f261263797a161dfc213356daf51",
+      "bytes": 5756
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/DL3DV-2/sparse/input_manifest.json",
+      "sha256": "ffb24b2ed70f71e7a75a26126bc7ce60bd48c29f0855dafc01e53c9f8330e82b",
+      "bytes": 3262
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/DL3DV-2/sparse/model/metadata.json",
+      "sha256": "fc8dffc37686d61ac5734ee4d16c244c7e438a4ce96131c49b405121500a1be7",
+      "bytes": 10633
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/DL3DV-2/sparse/native.log",
+      "sha256": "b62715a32158bb3219847a60d489e2aa9a575a725981bdcd94770b3e33e9977a",
+      "bytes": 7452
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/DL3DV-2/sparse/native_command.json",
+      "sha256": "3fcbc875437c01a663a7598e53599d579d115acef1ba063c2f58acfc50f6a84b",
+      "bytes": 2726
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/DL3DV-2/sparse/native_complete.json",
+      "sha256": "b18cb76e8d5829b5a86df7d002725b278251a7a49fea6910c50d054a924bb579",
+      "bytes": 1882
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/DL3DV-2/sparse/part2_complete.json",
+      "sha256": "b96cf0accb384ef5347e3dcaab11a1923c0245bd6c4529e3293cf191d3d684fa",
+      "bytes": 947
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Re10k-1/full/evaluation/test/summary.json",
+      "sha256": "422a20aaad2a1ea748e096d47859de64ffb8f7c2f06cb0ef16a165ea8c2e64de",
+      "bytes": 20396
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Re10k-1/full/input_manifest.json",
+      "sha256": "64741e026e316bd6ff9caa515e989a38e84a4c3a13b2c0d909804627153b6ca9",
+      "bytes": 47850
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Re10k-1/full/model/metadata.json",
+      "sha256": "5261eb11a7ea8a4c9e021ee9079cf954ad96c3af7a8727db69559f016b570da6",
+      "bytes": 5926
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Re10k-1/full/native.log",
+      "sha256": "7726f2764251bc256f8f142345977db0b4adba9facf2f5b1b54d3056d678aa79",
+      "bytes": 32118
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Re10k-1/full/native_command.json",
+      "sha256": "dd9e87db347b39136026a4b1079379f4d710594c93f5de5a7a49fce700878478",
+      "bytes": 2722
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Re10k-1/full/native_complete.json",
+      "sha256": "4d0d6e2d633a598f106d51db4eaf94eea4a1e905ee3fa489958577dc38e4a932",
+      "bytes": 1881
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Re10k-1/full/part2_complete.json",
+      "sha256": "923358c8ff8b27149b68c3357528e78f3d9d566f65a13593fe29a3a027f526e2",
+      "bytes": 4414
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Re10k-1/sparse/evaluation/test/summary.json",
+      "sha256": "2a8c3eb0c1b6d3ef17b79dd2f4cdd3303504ec635302fb17728e83ce1b3a28f1",
+      "bytes": 12749
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Re10k-1/sparse/input_manifest.json",
+      "sha256": "27534efa28ec3a4eb88a0ae509fc3b809a2872cd418057b486086ab0a998e67b",
+      "bytes": 2970
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Re10k-1/sparse/model/metadata.json",
+      "sha256": "53b73b79a82b4e0567a6118f735da7f48465259b2879ddb9fb55a71462fc3d5a",
+      "bytes": 4981
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Re10k-1/sparse/native.log",
+      "sha256": "dd3d2de1ebf78f44255283fac6d5110220c97aaaf5760a6ac02e243f1bb4be91",
+      "bytes": 7286
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Re10k-1/sparse/native_command.json",
+      "sha256": "883ff882d72ab8014d2457320c91d9475270b368e38878b4029471e165d5822d",
+      "bytes": 2726
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Re10k-1/sparse/native_complete.json",
+      "sha256": "3855b5cacd03aa7c788ac514bbacdf8bde84e7ad973f31c8801694af3fd18d46",
+      "bytes": 1882
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Re10k-1/sparse/part2_complete.json",
+      "sha256": "ea77c01de6d02a1cefa2196ce415f07aa61c2a18eae909d4e8770e6db0fd2592",
+      "bytes": 1033
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Waymo-405841/full/evaluation/test/summary.json",
+      "sha256": "e62896dfd8dd753e7515bf79c7dac1258cf94d0b7ec233ef3138235fe72f67cc",
+      "bytes": 12214
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Waymo-405841/full/input_manifest.json",
+      "sha256": "ec32e54df260d66f27bb5f278699e032c5c28c287755b8b41319c00fc758c53e",
+      "bytes": 34444
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Waymo-405841/full/model/metadata.json",
+      "sha256": "749d0b8b252197f9c4b6beadbf8d36dadfa78764b52a5190a0392f50d281d896",
+      "bytes": 29258
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Waymo-405841/full/native.log",
+      "sha256": "30e42cccd8a471b1aaa69e516cd3ca533cd11be864c834ee7478fdba095ba8ff",
+      "bytes": 25502
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Waymo-405841/full/native_command.json",
+      "sha256": "757d6ddd926f151bcc2f8584c0282728c1be5aadf08d3da230cabd70a8dc4b3a",
+      "bytes": 2732
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Waymo-405841/full/native_complete.json",
+      "sha256": "1a04883e9495d71449bbd8bbd96a5dd8c76c3b02f4cf1001af2e313b960e2c76",
+      "bytes": 1880
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Waymo-405841/full/part2_complete.json",
+      "sha256": "5f75fc67e47a5e987e664073f875d4e45ab612976d0b8c65e886fcf58add9995",
+      "bytes": 3086
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Waymo-405841/sparse/evaluation/test/summary.json",
+      "sha256": "411a03974df8692d5ff925952a87f0e366a17477ea36035d560b03fbfe549a93",
+      "bytes": 5937
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Waymo-405841/sparse/input_manifest.json",
+      "sha256": "59e16f6533abaa8926709cb5063fbd367f7de7993b5ad258feed704c49512549",
+      "bytes": 5249
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Waymo-405841/sparse/model/metadata.json",
+      "sha256": "03e3ecb92dae11d9be139a9de82381fa2d86d68ffd25b47f342f5097d2a174ef",
+      "bytes": 9653
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Waymo-405841/sparse/native.log",
+      "sha256": "4e75ed2e4371cb5ebd1f031d9d8f3056b61e68635c8cc0bad48e3c111fabe964",
+      "bytes": 9060
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Waymo-405841/sparse/native_command.json",
+      "sha256": "b462f6a98a4631b7d13af40c393b1c9bbea415ba24ae3226cd6a9330d48096d4",
+      "bytes": 2736
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Waymo-405841/sparse/native_complete.json",
+      "sha256": "86b16161f81c94ed38cb7e5097d4167a5e6d1d1df271eb3b49961c2ce70a7b98",
+      "bytes": 1882
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part2/Waymo-405841/sparse/part2_complete.json",
+      "sha256": "0e8e5103d16b9a7801ba8bd50a38a1e88a1f405dcf728e4e12f842cd912a0879",
+      "bytes": 1129
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/C0/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "96229de6807544195b8c60b823e5c3cf56f61b5eb6f48e8d837b6281c386f4c1",
+      "bytes": 4537
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/C0/R1/inputs.json",
+      "sha256": "1ceb8c82c121d54bb130a2e4543477e1c9434196478ea98b2093b8b5841ccfff",
+      "bytes": 916
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/C0/R1/run_config.json",
+      "sha256": "bb8051ce0a679a7f64b3be8ed671da1900a1b8f5fc70a9054322c909189f1065",
+      "bytes": 2555
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/C0/R1/training_protocol.json",
+      "sha256": "bb8051ce0a679a7f64b3be8ed671da1900a1b8f5fc70a9054322c909189f1065",
+      "bytes": 2555
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/C0/R1/training_status.json",
+      "sha256": "882c1a97090f1e813ea9b30b084b24b39a15aaeb74f45a823040e4a99ffdf205",
+      "bytes": 747
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/C0/R1/training_trace.json",
+      "sha256": "c7794cfaa7dd3e58035e6dc747315bad672954d1f9534bbdd21a6cdeeeb8b93b",
+      "bytes": 5071
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+      "sha256": "e983ed58de6badfdd74f53266cbb3de16c9286bc195ff4ec54ac480ea1d3ce5b",
+      "bytes": 4538
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/C0/R2/inputs.json",
+      "sha256": "96c003a8a2cf0edaaf56d887ce9099caa0b736ce0c8edc6ca1b1c138ec938d24",
+      "bytes": 917
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/C0/R2/run_config.json",
+      "sha256": "49a3c04f5894410af77784a3f93a0c6955138494cb8175e12a6daac25f1b68e6",
+      "bytes": 2556
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/C0/R2/training_protocol.json",
+      "sha256": "49a3c04f5894410af77784a3f93a0c6955138494cb8175e12a6daac25f1b68e6",
+      "bytes": 2556
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/C0/R2/training_status.json",
+      "sha256": "797eaeeb47702494e3073d5f4f49f3f36eb6060ca0f36dcfd89cb6049a25c0d5",
+      "bytes": 748
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/C0/R2/training_trace.json",
+      "sha256": "2c309b38b088ec67bc14a01ed6ea77557c8ac644d73af82a5cb026fbf2aecbf5",
+      "bytes": 5105
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/R0/evaluation/test/iteration_7000/summary.json",
+      "sha256": "485895d778151e6b29b0fa652f512e3a018037b338f436910fad3290630e8802",
+      "bytes": 4537
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/R0/inputs.json",
+      "sha256": "033c512b44a8e5f2b6fff30c758cdb46ec3c64e03d79421bea1e1c0bcdc818e0",
+      "bytes": 850
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/R0/run_config.json",
+      "sha256": "86f91bd4462f56f6b77ad2cfefe8fd12e91a4ab4a0e5b47525dcfc65239e8e9d",
+      "bytes": 2489
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/R0/training_protocol.json",
+      "sha256": "86f91bd4462f56f6b77ad2cfefe8fd12e91a4ab4a0e5b47525dcfc65239e8e9d",
+      "bytes": 2489
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/R0/training_status.json",
+      "sha256": "810cbe887af1683d31f5f61e778b104529c17fbb20de2042130e61e5f54d4a1c",
+      "bytes": 738
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/R0/training_trace.json",
+      "sha256": "52bc0d3afee7168229b4cdacf97370a3e190450345a5d1c9d0a2c3ed2f6884a7",
+      "bytes": 11542
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/C0/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "135bbcd96e1914563ffcb52cb5ec8943efd75eb724dbd38342dfb18ca595b69f",
+      "bytes": 12033
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/C0/R1/inputs.json",
+      "sha256": "137a6f1fb4948956b472533e1f6acc03c62253f010b290b898b7f914f111b448",
+      "bytes": 916
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/C0/R1/run_config.json",
+      "sha256": "cc7808b77df16df70dedb7eae1d44c9705a001601b32ba8131f71975ff7d1dc6",
+      "bytes": 2555
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/C0/R1/training_protocol.json",
+      "sha256": "cc7808b77df16df70dedb7eae1d44c9705a001601b32ba8131f71975ff7d1dc6",
+      "bytes": 2555
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/C0/R1/training_status.json",
+      "sha256": "48c5854e6e8e0b4a162d9d8af9abeb7e7d356519a8dec7f42433c15064e2819c",
+      "bytes": 746
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/C0/R1/training_trace.json",
+      "sha256": "99860f92b34f1e74052cfd84c6d4de56133de02edf1cdd6607aa67dbaaa6fd75",
+      "bytes": 5084
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+      "sha256": "2e42a0b7d286f9a40202fe6f34aa10d737071b1bc50985abda03d58aa7a97355",
+      "bytes": 12033
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/C0/R2/inputs.json",
+      "sha256": "a6c79ea7d3417f59c028e8cd42725681b6862db227d76030dcf5cbac35532aba",
+      "bytes": 917
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/C0/R2/run_config.json",
+      "sha256": "d3a3628aef401d12fe7e110ef91a0d4cb1521da48937be0c39f3314df66e9a48",
+      "bytes": 2556
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/C0/R2/training_protocol.json",
+      "sha256": "d3a3628aef401d12fe7e110ef91a0d4cb1521da48937be0c39f3314df66e9a48",
+      "bytes": 2556
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/C0/R2/training_status.json",
+      "sha256": "8c0892be7fa0010d223b47b2fff7173e781fe2af7cc5a2b6bb27b3331509be52",
+      "bytes": 749
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/C0/R2/training_trace.json",
+      "sha256": "4465863a6bac7eaa3692ae9f7a20b0f5fdf20b3f78382f78443935c8a370b899",
+      "bytes": 5120
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/R0/evaluation/test/iteration_7000/summary.json",
+      "sha256": "3ba51e7f32287694b33faddd0d9f265f80b3aa230739b03cf3ef73d5623b5047",
+      "bytes": 12031
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/R0/inputs.json",
+      "sha256": "b23fc53ac6737c756bebe756d461bb0489f3718e1d4dc832326ff182a80cf596",
+      "bytes": 850
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/R0/run_config.json",
+      "sha256": "754920eee7113db8feb545f6e822f573f03b190fef3514269fe5e99a66ebe930",
+      "bytes": 2489
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/R0/training_protocol.json",
+      "sha256": "754920eee7113db8feb545f6e822f573f03b190fef3514269fe5e99a66ebe930",
+      "bytes": 2489
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/R0/training_status.json",
+      "sha256": "3033f4e48601b9a1787d8e1149377f603fb02255529ad3b07a9ca0772e2132bb",
+      "bytes": 738
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/R0/training_trace.json",
+      "sha256": "7d8f6cbf0e83433a86de9e5a5895a419cd77b958ac1a36eb6ed75e5acbbb0409",
+      "bytes": 11563
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/C0/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "33414877680ab6458248e31d385e07ac4937f672be4e1cba197df2b33b4684df",
+      "bytes": 4516
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/C0/R1/inputs.json",
+      "sha256": "8fb3aeb8fe3878341388a6d12e3606646405b53e432e7bbd66577602a1565a62",
+      "bytes": 916
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/C0/R1/run_config.json",
+      "sha256": "9610b8a01f9de059590426738217707e982f3ccc1536e0aa9f41842cd07fc260",
+      "bytes": 2555
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/C0/R1/training_protocol.json",
+      "sha256": "9610b8a01f9de059590426738217707e982f3ccc1536e0aa9f41842cd07fc260",
+      "bytes": 2555
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/C0/R1/training_status.json",
+      "sha256": "a6666211415d0295a27fc4bee8de764d69f76b2aa365dec54bb367d158e80633",
+      "bytes": 752
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/C0/R1/training_trace.json",
+      "sha256": "c46887bbf8ed541da8926640393f17cb7642f62dd20b788963770ea68021e11d",
+      "bytes": 5066
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+      "sha256": "da81c12b3c83f9295ed1df7a2dcce141ff749f4df6da204d2fd0d036da4ed0f7",
+      "bytes": 4515
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/C0/R2/inputs.json",
+      "sha256": "781cf09ad5c1f7e6ae4522fae150b2c82e55b2bbc293e2bce9140e293a004761",
+      "bytes": 917
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/C0/R2/run_config.json",
+      "sha256": "0c1596e3901a0636ecb097a2a5a377ed4d92d5b7b414cb78f99c0ce07acbf938",
+      "bytes": 2556
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/C0/R2/training_protocol.json",
+      "sha256": "0c1596e3901a0636ecb097a2a5a377ed4d92d5b7b414cb78f99c0ce07acbf938",
+      "bytes": 2556
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/C0/R2/training_status.json",
+      "sha256": "ca98a44dba5ad96b4fe392022cf9fd981ef9da1296109da0bf52dfce8a72bc55",
+      "bytes": 752
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/C0/R2/training_trace.json",
+      "sha256": "88c6ee175e35789ddaa78e7a7036bc3267fbf89f609172702108c26909349d02",
+      "bytes": 5087
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/R0/evaluation/test/iteration_7000/summary.json",
+      "sha256": "85a7cce7a8f61d8ec5811b472f9bd6f31f2c763dd696ef90fd628e47e712294b",
+      "bytes": 4515
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/R0/inputs.json",
+      "sha256": "e3502d644154cb495b909c63561728d07c469634c484c6e95741e083e1d86b85",
+      "bytes": 850
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/R0/run_config.json",
+      "sha256": "cc7cde6a673f20ae9963d23db687eb83fa2e222f92d715b29400d121c20e82d6",
+      "bytes": 2489
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/R0/training_protocol.json",
+      "sha256": "cc7cde6a673f20ae9963d23db687eb83fa2e222f92d715b29400d121c20e82d6",
+      "bytes": 2489
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/R0/training_status.json",
+      "sha256": "82d570f6d5f0b98af2362ace63ba83dd715d498c1ce5b7404685330a523546c0",
+      "bytes": 745
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/R0/training_trace.json",
+      "sha256": "1222e54f65a3ee6582be1c511719d9620f28f48b9559257c2d2592eb177192c6",
+      "bytes": 11541
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "1700d3a312b871063db9f6a8b1a3c0944431ba3a8d209f9148cf066b1bfefb8a",
+      "bytes": 4538
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R1/inputs.json",
+      "sha256": "12406ef601c65bb68077d659fa091a95a21cb5b0d4d57e7661adfe75b4e5c929",
+      "bytes": 1177
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R1/run_config.json",
+      "sha256": "e52aed7a67406fcd0bcdcb9a0e05bd5ba2166e0437809efebb4a9164e972a847",
+      "bytes": 2816
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R1/training_protocol.json",
+      "sha256": "e52aed7a67406fcd0bcdcb9a0e05bd5ba2166e0437809efebb4a9164e972a847",
+      "bytes": 2816
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R1/training_status.json",
+      "sha256": "a19a56417ac5a4f902bab89f0fa52bb23487209d615e945a128c87496868b7a3",
+      "bytes": 769
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R1/training_trace.json",
+      "sha256": "891bcd5bdf4e431cd8e931a0b182f30c2479699617b0d077c9e1e0c693d9a1a3",
+      "bytes": 5521
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+      "sha256": "adaf45f151dd7bc836eae3988e0fc1b3984c787a1514eb3ee355d4a491533410",
+      "bytes": 4538
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/inputs.json",
+      "sha256": "79f2a909eb036b2d3b765762544331ccbc5722dedd34c6e5559ac5290e9e2fee",
+      "bytes": 1179
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/run_config.json",
+      "sha256": "ff2c6d38d95f6f3257636a7142ef9fe790470aab6f471f3f77e64aaad80b4b5b",
+      "bytes": 2818
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/training_protocol.json",
+      "sha256": "ff2c6d38d95f6f3257636a7142ef9fe790470aab6f471f3f77e64aaad80b4b5b",
+      "bytes": 2818
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/training_status.json",
+      "sha256": "1bb8dce415ecb5a916bec1f9f36a23426deff58cce8321b7a16b6899db89fe2a",
+      "bytes": 770
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/training_trace.json",
+      "sha256": "3c0b7209d3246fbbc0615d34bd3bfbdcc6796058b60ac8f23349b98b3f6274c5",
+      "bytes": 5564
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "a516b6c5939445221db64ae9625717b4a0b14a6c2e5f9fbf0149965aff9f03e8",
+      "bytes": 4538
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R1/inputs.json",
+      "sha256": "0240ea87882642549e0e49a382ebe4d00f6e186e6b9ec69fdd0c8c62a65fe5d3",
+      "bytes": 1177
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R1/run_config.json",
+      "sha256": "10de727305eec85826db46936d4d4a5124e0a390e3e8ec152f5990e77e2391be",
+      "bytes": 2816
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R1/training_protocol.json",
+      "sha256": "10de727305eec85826db46936d4d4a5124e0a390e3e8ec152f5990e77e2391be",
+      "bytes": 2816
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R1/training_status.json",
+      "sha256": "3a04516010a6a400d7cfa451586757e0e5885251c7da5d131d65a1b9bc16f70c",
+      "bytes": 769
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R1/training_trace.json",
+      "sha256": "cf378fdc08ff7e568cfd13d564eeb200e395f85695f7cd5a2dbb15c75ea84014",
+      "bytes": 5546
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+      "sha256": "c95b9cb63007e866fb2a0e819ee3f2885b6a39176a898e1ca53de62b0de2d4e1",
+      "bytes": 4537
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/inputs.json",
+      "sha256": "e9421b93538db943284f6f0e9d640c39d28dea49ef2104fa43f8d41fa017559a",
+      "bytes": 1179
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/run_config.json",
+      "sha256": "82a6dfdeed0cd0ce016a82fafde280d98ab1f637113e7d7be2077e298a4939f7",
+      "bytes": 2818
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/training_protocol.json",
+      "sha256": "82a6dfdeed0cd0ce016a82fafde280d98ab1f637113e7d7be2077e298a4939f7",
+      "bytes": 2818
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/training_status.json",
+      "sha256": "2d77c0fbff5e6a79c33629ca126c64050f658320056991ca3e93db63cbcd3e21",
+      "bytes": 770
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/training_trace.json",
+      "sha256": "56dae74f025f50efb851528ff85ef7449eb6d24335b8cf028350fc7af8b6237c",
+      "bytes": 5570
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "896efe4baa09009c82955ccba57ad49d2694e0db551590a501da85bc0106d941",
+      "bytes": 12031
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R1/inputs.json",
+      "sha256": "7a729c3f16eea505952ec1ef6a46c037eabcc5fb5fe80585e72c794d33c6c632",
+      "bytes": 1177
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R1/run_config.json",
+      "sha256": "3f0a05467f2850b63f61b395d3c8656ac54dc272c521bc9c11796121bf5e1267",
+      "bytes": 2816
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R1/training_protocol.json",
+      "sha256": "3f0a05467f2850b63f61b395d3c8656ac54dc272c521bc9c11796121bf5e1267",
+      "bytes": 2816
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R1/training_status.json",
+      "sha256": "59336ca34d061bbacf6c48d5d44e758c912658500f2f8917e3aa8c8d585e78bc",
+      "bytes": 768
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R1/training_trace.json",
+      "sha256": "f9875dc48989f1fbb6edd82c681679e2ef94394023166f13d086fde086b02e26",
+      "bytes": 5544
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+      "sha256": "d1df99103542e88dd9e45de3fa745c90d0fe4311dca8f2f2e46b2e0f2e41651d",
+      "bytes": 12031
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/inputs.json",
+      "sha256": "69fb8a3f6382633d7da179328911963c26926a792c9b4c8ebd9b675be4f42bb8",
+      "bytes": 1179
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/run_config.json",
+      "sha256": "309e7a8f59ea1489eff0f2ed83b5b67fd7686c47f4e826bfb27e2dd2a5ef38e2",
+      "bytes": 2818
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/training_protocol.json",
+      "sha256": "309e7a8f59ea1489eff0f2ed83b5b67fd7686c47f4e826bfb27e2dd2a5ef38e2",
+      "bytes": 2818
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/training_status.json",
+      "sha256": "07cf2285bc2fe3ad8b71717d9aa2439cf9ffd35782e07a8f9711a2dca6c96338",
+      "bytes": 768
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/training_trace.json",
+      "sha256": "80efbe90a9482be79ba98ebc7d47402ddb91fc4b521c7441087f99b2ed652c8e",
+      "bytes": 5577
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "dcf36df238c27e6394350bd8f0e3d40933c65f38249226b945b7419f0f8a6b7a",
+      "bytes": 12032
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R1/inputs.json",
+      "sha256": "1adc2485b34d4eb03a47a645d9ecbdf5446f65b41e3a59f52dfb40f6ca9a0877",
+      "bytes": 1177
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R1/run_config.json",
+      "sha256": "f0b59bbcb47844f3eb0414e02c4a48bbf0c2fbd23737601ae0bd63f484f07541",
+      "bytes": 2816
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R1/training_protocol.json",
+      "sha256": "f0b59bbcb47844f3eb0414e02c4a48bbf0c2fbd23737601ae0bd63f484f07541",
+      "bytes": 2816
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R1/training_status.json",
+      "sha256": "c49e9f3b50f887f81cbc67f1874fd70ddd0ba38c85c89f27bdb4683e87a43cf7",
+      "bytes": 768
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R1/training_trace.json",
+      "sha256": "9352467dea3e640ba51b024347127c4cd5f535d63a770b50d1c9b2d961fee80a",
+      "bytes": 5553
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+      "sha256": "9f28b8cdfc25c480e017131d2ef26358aac039014920f2ca575ea439c77c4fd4",
+      "bytes": 12030
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/inputs.json",
+      "sha256": "018f0f5771eb2da24168a8c8fd3952ace0d526ae6de15b4ceeecebe636975c36",
+      "bytes": 1179
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/run_config.json",
+      "sha256": "72f031c3c2f4365ee6874a7eb0242455f7e8c7d6dbbdf44842136cf0a17fbbd7",
+      "bytes": 2818
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/training_protocol.json",
+      "sha256": "72f031c3c2f4365ee6874a7eb0242455f7e8c7d6dbbdf44842136cf0a17fbbd7",
+      "bytes": 2818
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/training_status.json",
+      "sha256": "2e87306cde8ebd386915a016fa142a28d3a47fe90e5fe89a48db5574d587662a",
+      "bytes": 770
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/training_trace.json",
+      "sha256": "d325188eff8916cff44237f4742706761dfb1b2d405753211a0c4d23b05c0fbd",
+      "bytes": 5586
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "56e9fffdb816e58d28036dfba10dacae747955767aa12a7c746829d25f86d8aa",
+      "bytes": 4515
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R1/inputs.json",
+      "sha256": "b77ac6fdcfa4e4a391727efb65de62410e61a78018cd50b7fafed3d76cbe525d",
+      "bytes": 1177
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R1/run_config.json",
+      "sha256": "4386ece5ea43a5d9cc8fdd95dc549a0f38303a285e70dc6590c280a80fcf8d6a",
+      "bytes": 2816
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R1/training_protocol.json",
+      "sha256": "4386ece5ea43a5d9cc8fdd95dc549a0f38303a285e70dc6590c280a80fcf8d6a",
+      "bytes": 2816
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R1/training_status.json",
+      "sha256": "7f8bb14c7d305c9231c34f2fe5b11d491c4d301a2f342facf04b6da0796e8206",
+      "bytes": 773
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R1/training_trace.json",
+      "sha256": "76a9f1af821c3916763d06185f77f9506677aec97818cbb21981623d5d5c79cc",
+      "bytes": 5520
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+      "sha256": "2b808192295dcc3fbeea271c2f96f834fd4caa86e3cc4b19ff30e72119628474",
+      "bytes": 4515
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/inputs.json",
+      "sha256": "516c417110a8dd61c3454cdd6b8cf8c7c02e41ab89668b4221ff2cfdac980397",
+      "bytes": 1179
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/run_config.json",
+      "sha256": "cc898cd72dad709446d31c39ac7d80228b2025850793d880faf2532df33311dd",
+      "bytes": 2818
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/training_protocol.json",
+      "sha256": "cc898cd72dad709446d31c39ac7d80228b2025850793d880faf2532df33311dd",
+      "bytes": 2818
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/training_status.json",
+      "sha256": "b57f1e89ab274db6f91dab207ea0965578a1744e8e119f5c42232a977240c254",
+      "bytes": 773
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/training_trace.json",
+      "sha256": "ca2ea5b7f39dbcdc93b2731acb279d0b997040beb9420a5803b50fad56987b73",
+      "bytes": 5563
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R1/evaluation/test/iteration_10000/summary.json",
+      "sha256": "f6ab0c7eaa4cc35806a99dda627906f8dd2f3d217449b3cdc4463e2b6d5f8546",
+      "bytes": 4516
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R1/inputs.json",
+      "sha256": "6207a1871e412fecc6efdb9d3231d3c7903270a0445ae8f3ef4f5a516c48b688",
+      "bytes": 1177
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R1/run_config.json",
+      "sha256": "b66fac306c6ff74cae02ee4e395d8ef7dc671b9afb7c197f9e5181c928c4792c",
+      "bytes": 2816
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R1/training_protocol.json",
+      "sha256": "b66fac306c6ff74cae02ee4e395d8ef7dc671b9afb7c197f9e5181c928c4792c",
+      "bytes": 2816
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R1/training_status.json",
+      "sha256": "2e1e6ee14ba3ce838c6eb92286284f53abaf2f299d8882bf9167eaaf16629c48",
+      "bytes": 772
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R1/training_trace.json",
+      "sha256": "79503cc5311eef8720d260bb18cd746d3d3915c328c010a559504cdd4c9c0f26",
+      "bytes": 5537
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+      "sha256": "bd5d4074ef1370ce6bd9f1fa6b7c71c6f0437f0f3724ce9c23fd618e7f78ea43",
+      "bytes": 4516
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/inputs.json",
+      "sha256": "4fd02e43be5c4129faea325aca355c47fafc40367983d416759cdfdfde793368",
+      "bytes": 1179
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/run_config.json",
+      "sha256": "8f8aaacf63a9fc0f369aeaaca626a130c9694d20d288ec032446385d499ef3ac",
+      "bytes": 2818
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/training_protocol.json",
+      "sha256": "8f8aaacf63a9fc0f369aeaaca626a130c9694d20d288ec032446385d499ef3ac",
+      "bytes": 2818
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/training_status.json",
+      "sha256": "6a79f3b00dd2389ba723ec263743d174174434134eea3f1251c99888920c9b25",
+      "bytes": 774
+    },
+    {
+      "path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/training_trace.json",
+      "sha256": "7e04a21adb0006fcb228ec87154670f4ac9591d3f4ebb09f22e951f93ccdcbd7",
+      "bytes": 5572
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/colmap/gs/iteration_1000/per_frame.json",
+      "sha256": "a004d84e4217aea143c49860625097c3243d27aa8d4bb0259265f456644f13a4",
+      "bytes": 19631
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/colmap/gs/iteration_1000/summary.json",
+      "sha256": "e59cb031d0ac7d44940fb7e4a5bdbd8e17df4a715b3de2718d36010b57d1ff59",
+      "bytes": 21856
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/colmap/gs/iteration_15000/per_frame.json",
+      "sha256": "781e10105cfaa9890b71782903519d5b6b4db7e67a57caf6efb79ec8960d2a53",
+      "bytes": 19650
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/colmap/gs/iteration_15000/summary.json",
+      "sha256": "c9eb150cf6c4c3d2f36cf1be5d35779a728b54a2760d73cd38b2ffc2989a7a06",
+      "bytes": 21862
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/colmap/gs/iteration_3000/per_frame.json",
+      "sha256": "508ca3a8977d2a97207fb882ccac99e2918a2b3763fc36f71d8915c5fb04f758",
+      "bytes": 19662
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/colmap/gs/iteration_3000/summary.json",
+      "sha256": "e222dc9fad4e629042ad3510d14eba488c153d278ad6da8b84f8fa37bfe35cee",
+      "bytes": 21857
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/colmap/gs/iteration_30000/per_frame.json",
+      "sha256": "0834003111f13c6061de92d3b6290fd9d240d6b8abf1fd84b81ffd25e44b7580",
+      "bytes": 19659
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/colmap/gs/iteration_30000/summary.json",
+      "sha256": "ac6c5a3e0bf128d152f09008b216413f8a9af6cb4c16cf9f4339a1c48c71803c",
+      "bytes": 21861
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/colmap/gs/iteration_7000/per_frame.json",
+      "sha256": "e2ba6fc7f29c3fadbffd1489198800c3696440037ea50bd046c9cc7bdaa41e1f",
+      "bytes": 19648
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/colmap/gs/iteration_7000/summary.json",
+      "sha256": "d2a3bdc6d16e8322e0c8283a7f0ae9464508ec55520159821f0de1f48462b309",
+      "bytes": 21857
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt/gs/iteration_1000/per_frame.json",
+      "sha256": "b257d44b196f40c89e394c1670fdf8b8314d9aa76fedfa9e6feee794cbd29677",
+      "bytes": 19610
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt/gs/iteration_1000/summary.json",
+      "sha256": "7a5f8eb514b87de2cef5d609e30c8cd53d058e79cd26e8c98a3ebd570618f289",
+      "bytes": 21615
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt/gs/iteration_15000/per_frame.json",
+      "sha256": "b938ddc7e4f42f10566cd4b7cad1b8ababf7c107d47cae6c723b45f982c078df",
+      "bytes": 19617
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt/gs/iteration_15000/summary.json",
+      "sha256": "1476701b14094c66333260fbe8f6b5789b6568066c0c32f96ebe2462cb2718d7",
+      "bytes": 21619
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt/gs/iteration_3000/per_frame.json",
+      "sha256": "9ae6c7663ad81c63da8383bcbb67f1f19f33a3fc113b9d1abd58f8111b8549e7",
+      "bytes": 19622
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt/gs/iteration_3000/summary.json",
+      "sha256": "954ffcb3933de1f8573210d134b5d74524702c657b7158ee386dd569e79d62df",
+      "bytes": 21615
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt/gs/iteration_30000/per_frame.json",
+      "sha256": "e2cc8211c7b0777344d2da2b6a59656d6a3b701a433b13ac316a52dd0e3ab0b2",
+      "bytes": 19638
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt/gs/iteration_30000/summary.json",
+      "sha256": "87b4e0223a0cb1ae15579b9eb169b96a01b3946ca6d158bf7d9b40c89eb853a4",
+      "bytes": 21619
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt/gs/iteration_7000/per_frame.json",
+      "sha256": "d51e2bc1fe73f1bf015792a4a8ccfe81cf646ed074837a12f01a76fccd3f29a1",
+      "bytes": 19634
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt/gs/iteration_7000/summary.json",
+      "sha256": "c2b5fad6478d61c0c0135ad366ac606e21e23676330b65d15bc995ba01675246",
+      "bytes": 21617
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt_omega/gs/iteration_1000/per_frame.json",
+      "sha256": "0faa1a416a1cfef00baf653f422e9aa6469a6a2b4e5a52dffdea6d14d39dc247",
+      "bytes": 19606
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt_omega/gs/iteration_1000/summary.json",
+      "sha256": "f7a3316c415ee9c277e842bca048f434a2455bf790661d339c3ae9a8979f0f32",
+      "bytes": 21781
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt_omega/gs/iteration_15000/per_frame.json",
+      "sha256": "0f7650fc19bc05371dfbdd02456d8e047bce5ea8316d7e98f49e4d940878ca4a",
+      "bytes": 19636
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt_omega/gs/iteration_15000/summary.json",
+      "sha256": "dcd9bdb4c9c6cbee1dc4041dcf5ef6778e66054b0a22e1c6e44ae7ba39277149",
+      "bytes": 21784
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt_omega/gs/iteration_3000/per_frame.json",
+      "sha256": "9cc721725d50a97419ed3b374ecc200ce5ba11593d3e47580eba154e7d40f5eb",
+      "bytes": 19615
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt_omega/gs/iteration_3000/summary.json",
+      "sha256": "2f085c45976c88b0ae1dc5a22b09381819447a6c1ebffb69e35dbfd3cda0cbe2",
+      "bytes": 21780
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt_omega/gs/iteration_30000/per_frame.json",
+      "sha256": "3af54bf8dc326f7fecfcdaf25182cc5a0a17d59079b60118ffa87ebdccca34fb",
+      "bytes": 19621
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt_omega/gs/iteration_30000/summary.json",
+      "sha256": "4039d98586f5b8759ae983556155044fb52ef7ac5a6aab85e13b0f7af37c478e",
+      "bytes": 21785
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt_omega/gs/iteration_7000/per_frame.json",
+      "sha256": "a0398b53648524122bf5e878aeb3fb19abcb77335c54ae2392c58dea1d730fb9",
+      "bytes": 19617
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt_omega/gs/iteration_7000/summary.json",
+      "sha256": "3273ffe61bf6fa5df970678d50c2a15b44b46ddc6d52f0db60df02f1d20b8e57",
+      "bytes": 21782
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/colmap/gs/iteration_1000/per_frame.json",
+      "sha256": "17e77c8e5851ff5c55a874d08f7bb5779090c9af7272d0a3d0bae62ef458adec",
+      "bytes": 5536
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/colmap/gs/iteration_1000/summary.json",
+      "sha256": "89081d7c605510e97505cc63bb054483941c7e33ba492615b5ac6c68cd3597d9",
+      "bytes": 17763
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/colmap/gs/iteration_15000/per_frame.json",
+      "sha256": "4469e4f0fd9b9f7c61036ada43f798034da4fd0edf59f64e44bf279ff9d29549",
+      "bytes": 5527
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/colmap/gs/iteration_15000/summary.json",
+      "sha256": "08b53bfd4e50a06437c0bdcc5310ddc26acda988efde91eb67b62de3ab87fdc0",
+      "bytes": 17767
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/colmap/gs/iteration_3000/per_frame.json",
+      "sha256": "244de932496d5fba942837270935776058b1630d26b636fb537643743939d5aa",
+      "bytes": 5528
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/colmap/gs/iteration_3000/summary.json",
+      "sha256": "da307715631e22b87c4029b4453c562e11be0b644229fde48fdd6f1b20affb06",
+      "bytes": 17764
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/colmap/gs/iteration_30000/per_frame.json",
+      "sha256": "263b57a406757fcfe6172be0dcf7c4fe800bd40e29918648d052200f3437b722",
+      "bytes": 5525
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/colmap/gs/iteration_30000/summary.json",
+      "sha256": "55fcdcd434a7d0faf7fdbf0f5c8236ce4bc95351204b130a0a3db50d53b1948b",
+      "bytes": 17767
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/colmap/gs/iteration_7000/per_frame.json",
+      "sha256": "baf4123913b8447fb5e138984bab4616b70321b788878aa1b17a3b9886a3ab0d",
+      "bytes": 5539
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/colmap/gs/iteration_7000/summary.json",
+      "sha256": "9c219fb9894566bb4cd736a54486216a77a482777f1d60babf85b3165b011ca7",
+      "bytes": 17764
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt/gs/iteration_1000/per_frame.json",
+      "sha256": "1c2437c6e7499d1360d49a954904bcf721064c0859ea0ac8040e2d4d196dcf5c",
+      "bytes": 5538
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt/gs/iteration_1000/summary.json",
+      "sha256": "ba1e059cbe954645552c0859937a8e2e32dbce1fdf2849d75165483ac7c9c7a0",
+      "bytes": 17926
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt/gs/iteration_15000/per_frame.json",
+      "sha256": "3b33e67e891458626978ae84a4dc40740b10bfa36a2720ce7f8def5541d1914b",
+      "bytes": 5539
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt/gs/iteration_15000/summary.json",
+      "sha256": "2db2acc9caa0abb69b070199c8b712220f3e7c564f9b2f2bf029e6c8d233f824",
+      "bytes": 17927
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt/gs/iteration_3000/per_frame.json",
+      "sha256": "bb4ef0b7c887372bf4e23a2751b060d1d7b14c0df81c0e78531cd5db032f6b11",
+      "bytes": 5546
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt/gs/iteration_3000/summary.json",
+      "sha256": "73516bfe842930b37a0a086c0c2346ac49984e6ba024564fb3a789a2962b2622",
+      "bytes": 17924
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt/gs/iteration_30000/per_frame.json",
+      "sha256": "4ad5297bf48e62c2800faad33ebe2c5e6db03a7a255e593022da5c94a321f694",
+      "bytes": 5540
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt/gs/iteration_30000/summary.json",
+      "sha256": "5a68db60bdc73fc5487c8ff76b2f97bf5e473f833fff19722f91fb8aefd29726",
+      "bytes": 17929
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt/gs/iteration_7000/per_frame.json",
+      "sha256": "8a61f96592034eed5a29f7f68d54242e2c67bd4da7d974218eef4cd46b29572b",
+      "bytes": 5540
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt/gs/iteration_7000/summary.json",
+      "sha256": "c10f79027df7fb82da090817b9f0dcefeb01d13a778168f5029e564f6a2a22bf",
+      "bytes": 17925
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt_omega/gs/iteration_1000/per_frame.json",
+      "sha256": "eb88d608be22e1da7cb9e16796f05bbe2bb3c37abc9e6a4cd6be6b91ac32db6c",
+      "bytes": 5550
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt_omega/gs/iteration_1000/summary.json",
+      "sha256": "a5733ba1800e7898ca1d5649c29221dd3c26ee68be197ea7cdae861896b5ba79",
+      "bytes": 18169
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt_omega/gs/iteration_15000/per_frame.json",
+      "sha256": "17e3add8c26cbaf6fbb49bb76428a2a431ba11d2314a313f73e0d6c3643ce832",
+      "bytes": 5549
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt_omega/gs/iteration_15000/summary.json",
+      "sha256": "dbb42f974527c24c408690668f613e1f744a7e656e3f259e628febe1e18d2f68",
+      "bytes": 18172
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt_omega/gs/iteration_3000/per_frame.json",
+      "sha256": "9a61b95f8cb34918c5a4466474875f8a826e8dd605462dc49fcd5f98eb57b7f7",
+      "bytes": 5546
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt_omega/gs/iteration_3000/summary.json",
+      "sha256": "ef3e7e3daecce2f65d1c1a56151d7c68d6621335a133600df800010854f51ef5",
+      "bytes": 18171
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt_omega/gs/iteration_30000/per_frame.json",
+      "sha256": "b46258ad4c57e55973f0f6709ce83c8c9a782498c6f7a0119c8fab48de9002e9",
+      "bytes": 5555
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt_omega/gs/iteration_30000/summary.json",
+      "sha256": "a13435124df1a66a1dfbb9d794005b355993553538b44baba5232c30e540b11d",
+      "bytes": 18174
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt_omega/gs/iteration_7000/per_frame.json",
+      "sha256": "ad37568cc6b02aba98a213d0fe75a3582fce67e4c68ee3daa8142bd340486450",
+      "bytes": 5559
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt_omega/gs/iteration_7000/summary.json",
+      "sha256": "27fcc7d5427bb8c1b7fd14a77bcef688be1b7b2247760fed2b192b2d10a20966",
+      "bytes": 18171
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/colmap/gs/iteration_1000/per_frame.json",
+      "sha256": "60c5394f9ed728fdc98ed00c1204c2b39ad56bb0f480371d6b09a22c8462f52a",
+      "bytes": 12656
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/colmap/gs/iteration_1000/summary.json",
+      "sha256": "3a24e641e21ebe655a968a5edeb71b4ed6d058d203e34548d5a60e7956272bf2",
+      "bytes": 13908
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/colmap/gs/iteration_15000/per_frame.json",
+      "sha256": "01972c6fe5014f7a674d1b43049ded9a615ade566d538123f0f9da6206e1193c",
+      "bytes": 12639
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/colmap/gs/iteration_15000/summary.json",
+      "sha256": "871a8526d0973a5c18f4602e9e304cca9319dc6217724af7c965ce1d416a5652",
+      "bytes": 13911
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/colmap/gs/iteration_3000/per_frame.json",
+      "sha256": "43bda74995ac169002f132706ff58c2a0ede593f2f1a9d5065fa267099273829",
+      "bytes": 12645
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/colmap/gs/iteration_3000/summary.json",
+      "sha256": "c0ee9cd790e5fa4da0abd625234303a9f935cc91c5b6c1d11587416a6be5025e",
+      "bytes": 13908
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/colmap/gs/iteration_30000/per_frame.json",
+      "sha256": "e0eb2d39182e0dd8dbb07fee8eb6edc602892fbc8bd23d0929450f990f5a3ca2",
+      "bytes": 12651
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/colmap/gs/iteration_30000/summary.json",
+      "sha256": "17e2f627003e38b0fd29345318856322ba71d91ca3b0e97a9c3739a8d0034859",
+      "bytes": 13909
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/colmap/gs/iteration_7000/per_frame.json",
+      "sha256": "a9517fdc6047d047d28a1032d276c52f32e78bc34d849514acf86188f528b3be",
+      "bytes": 12639
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/colmap/gs/iteration_7000/summary.json",
+      "sha256": "58063b07b90b6de78b2fcf64e0a6f3c19beaf42f9781be1d8dcabb1e7c11369b",
+      "bytes": 13908
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt/gs/iteration_1000/per_frame.json",
+      "sha256": "6398c477b5171e51e94c362706de764018f5c95390cc0e926143a6eb6e42de21",
+      "bytes": 12642
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt/gs/iteration_1000/summary.json",
+      "sha256": "afaeb9407301fffb76d2b000535be129371a501c78786973d1a997cd7499617c",
+      "bytes": 13917
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt/gs/iteration_15000/per_frame.json",
+      "sha256": "77d9cba63b3252647236c176b97df68e64991fca8e065d333a1220d1570ee5c3",
+      "bytes": 12642
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt/gs/iteration_15000/summary.json",
+      "sha256": "2349c9501043a48f7ceb7dd337f87c477c69437883ef0affbeffc8305880643f",
+      "bytes": 13920
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt/gs/iteration_3000/per_frame.json",
+      "sha256": "2b81a5b5b66162785e7e5e649e6b8ecff11e05cbd81a20b1f232d876c8fd75be",
+      "bytes": 12650
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt/gs/iteration_3000/summary.json",
+      "sha256": "a79d05fb114164c6fe1821e7ba38dd0e4a19ac1b60842f7145f143ea2b6aa7d0",
+      "bytes": 13917
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt/gs/iteration_30000/per_frame.json",
+      "sha256": "1f3517ade2eccc8a576231735e9e874924dbc495b223e6ec8cbfd19cc4dff36c",
+      "bytes": 12643
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt/gs/iteration_30000/summary.json",
+      "sha256": "5d354ef701f1813212929c3242a34e9f96ecaaae23e3391efcd29b55762d5c76",
+      "bytes": 13921
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt/gs/iteration_7000/per_frame.json",
+      "sha256": "10f72469e193c8bf55245eaff9efd4f46e5118cfe4dbdaf0cdb3acb5bf2a3ec2",
+      "bytes": 12640
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt/gs/iteration_7000/summary.json",
+      "sha256": "2d0d071564f4b2279610b07613ee74e17d61b9d94194df3f2198ea1485115173",
+      "bytes": 13917
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt_omega/gs/iteration_1000/per_frame.json",
+      "sha256": "7e7736ed74b63aa886e2696023465cdbe0164299f02c01c5111d49e1a500ddf1",
+      "bytes": 12640
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt_omega/gs/iteration_1000/summary.json",
+      "sha256": "2459891d6eda37d18ef13772143b3fbd692d499aab3dab11313998f2c9017f7e",
+      "bytes": 13902
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt_omega/gs/iteration_15000/per_frame.json",
+      "sha256": "145c4f177a5e13d757aa3878c7e37b473e4e7d85fcb78e3912d05d1c8002a65c",
+      "bytes": 12636
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt_omega/gs/iteration_15000/summary.json",
+      "sha256": "809e73e2769b837e8176f52891d0af5b45ae7046396f8d5f8c54081c97d49b34",
+      "bytes": 13906
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt_omega/gs/iteration_3000/per_frame.json",
+      "sha256": "6007c968ab9b7c60c60b2d959be0e95d004b36e5d4ad5f372d46ff104b9d9fdf",
+      "bytes": 12648
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt_omega/gs/iteration_3000/summary.json",
+      "sha256": "c15ec08eba6cc2a15969134170b915e6776e1b1a6a9d7eac8a082f13df19852c",
+      "bytes": 13902
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt_omega/gs/iteration_30000/per_frame.json",
+      "sha256": "243a4c7ba7c1c1a1e86f1b01922fd3426808b17790ec6b42550ddb6dcba12635",
+      "bytes": 12644
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt_omega/gs/iteration_30000/summary.json",
+      "sha256": "e3e17e650a2d0ce532c1abc2d32de584c02b47dc4b2fb4caa5be295b5a38e085",
+      "bytes": 13906
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt_omega/gs/iteration_7000/per_frame.json",
+      "sha256": "2b789c32fcd6c0f255aeb433ed76ff4df44084f3f1b1f7b47345eef94fd69636",
+      "bytes": 12639
+    },
+    {
+      "path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt_omega/gs/iteration_7000/summary.json",
+      "sha256": "2e55b97a89d67238e4cf73bafa416a21c8394c4957250762e80a5815f2014fa0",
+      "bytes": 13904
+    },
+    {
+      "path": "runs/README.md",
+      "sha256": "38f1db673ee974d8941ae264759e0bfbddda1e9df3ff6ff2959133c6cec07840",
+      "bytes": 1674
+    },
+    {
+      "path": "scripts/documentation_20261011/build_figures.py",
+      "sha256": "c4077f053454fb0f22d00e9aa004dd1719d4b61d595f2bc6b999b8a2a9580e09",
+      "bytes": 9077
+    },
+    {
+      "path": "scripts/documentation_20261011/build_report.py",
+      "sha256": "2f6199e7e8fb591ca0b47fff4007fc2f7ddd552492fe66fe87e524a980ff810f",
+      "bytes": 27747
+    },
+    {
+      "path": "scripts/documentation_20261011/clean_bytecode.py",
+      "sha256": "0df012b3e66171f2b724d5c6d4b282d633f0a9493121bf4495c89b63da4bd809",
+      "bytes": 2974
+    },
+    {
+      "path": "scripts/documentation_20261011/collect_qualitative.py",
+      "sha256": "57b3482830c36a803d627b1045d376dc0e59517f1f82388e92ae99f67c840165",
+      "bytes": 3802
+    },
+    {
+      "path": "scripts/documentation_20261011/collect_training_evidence.py",
+      "sha256": "ce902b2866b42059ee9df045effda0455a9b754e7a677eef11d6817e57eefae2",
+      "bytes": 15320
+    },
+    {
+      "path": "scripts/documentation_20261011/verify_annotated_code.py",
+      "sha256": "ffee014b5b119699cace22039080037cc81940481bdd2ce0174c17d1c52874a5",
+      "bytes": 7024
+    },
+    {
+      "path": "scripts/documentation_20261011/verify_delivery.py",
+      "sha256": "0fd1ecc8309d87236e6a29767b25aa718b7369a5fe2b5613745b2f2b428835ae",
+      "bytes": 4749
+    }
+  ]
+}

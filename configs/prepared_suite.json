@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "parts": ["part1", "part2", "part3"],
+  "excluded_initializers": ["vggt_omega"],
+  "paid_extensions_authorized": false,
+  "budget_note": "Existing CNY 10 authorization covers Part 1. Part 2/3 are prepared only; obtain an explicit compute budget before enabling paid extension jobs.",
+  "max_gpu_jobs": 2,
+  "controller_max_hours": 23.5,
+  "controller_poll_seconds": 60,
+  "automatic_retry_on_oom": false,
+  "overwrite_completed_runs": false
+}

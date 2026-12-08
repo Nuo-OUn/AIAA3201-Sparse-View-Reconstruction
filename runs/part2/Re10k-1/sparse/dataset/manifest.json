@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "part": "part2",
+  "method": "i3dgs",
+  "setting": "sparse",
+  "scene": "Re10k-1",
+  "split": "train",
+  "frames": [
+    {
+      "name": "00001.png",
+      "original_index": 1,
+      "split": "train",
+      "sha256": "cc801434514a33dfd7d2fa56796ff004c45eb63e1c8ffeec7b56576f8221e2c1",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "00031.png",
+      "original_index": 31,
+      "split": "train",
+      "sha256": "8fc4ab69dd1562dda2bfd1953d8c6e8bc217cecf5b36e9085eae4ffc7133acd3",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "00061.png",
+      "original_index": 61,
+      "split": "train",
+      "sha256": "63cedd4b8e95b57653ab903c0b3491e34781b7cec7a2ee72a0cc47a5b0b8e8c8",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "00091.png",
+      "original_index": 91,
+      "split": "train",
+      "sha256": "e723e72ae46032161b2823f9dd29e9f8800eb1a2007e64611397c003c1666057",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "00121.png",
+      "original_index": 121,
+      "split": "train",
+      "sha256": "2799bd49621fd51a317276bce69f8c67347ce5082a4af90b56e3fe495348d0c2",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "00151.png",
+      "original_index": 151,
+      "split": "train",
+      "sha256": "377d189e44e81a80adee00392e2f708ca4103dbbf8dc68d30c81ac36302d21de",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "00181.png",
+      "original_index": 181,
+      "split": "train",
+      "sha256": "21a205877a24e26c723ad3260d1f333e2c5fab37f96441b7466e41f59f802b5b",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "00211.png",
+      "original_index": 211,
+      "split": "train",
+      "sha256": "2c5b26761afcc62c643bb72f7f797100c4d8ce9738d9961663309348a835b6e5",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "00241.png",
+      "original_index": 241,
+      "split": "train",
+      "sha256": "334f4c92ce0f5249cd9bfdbf13b990cdc63c2b0b0b5e081fc7de5f897e17f263",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "00271.png",
+      "original_index": 271,
+      "split": "train",
+      "sha256": "c9917d13b71e3def750606506e7a45cac2d7171a2fbecf91c67db6d77b4135c4",
+      "size": [
+        256,
+        256
+      ]
+    }
+  ],
+  "input_names": [
+    "00001.png",
+    "00031.png",
+    "00061.png",
+    "00091.png",
+    "00121.png",
+    "00151.png",
+    "00181.png",
+    "00211.png",
+    "00241.png",
+    "00271.png"
+  ],
+  "source_manifest_sha256": "1e96e31ef27ac7c6945caec6fc6d9f99af481a79f4f2e666a314116ba60266ea",
+  "source_part2_protocol_hash": "0938f1381151b0c8d3f754a0d873326a74892c3f58d778d0c1af2858456dc4dc",
+  "protocol_hash": "0938f1381151b0c8d3f754a0d873326a74892c3f58d778d0c1af2858456dc4dc",
+  "reference_poses_used": false,
+  "pose_source": "i3dgs_estimated",
+  "geometry_source": "i3dgs_hierarchy_leaf_centers",
+  "input_intrinsics": "estimated_shared_focal_centered_principal_point",
+  "pixel_coordinates": "colmap_first_center_0.5",
+  "coordinate_convention": "OpenCV_world_to_camera_x_right_y_down_z_forward",
+  "scale": "native_i3dgs_arbitrary_monocular",
+  "native_model_sha256": {
+    "hierarchy.ply": "dabc1517d59a1bc1d267ecc14e65f26a1c5accc847f7be6cfe39013d443a08a1",
+    "metadata.json": "53b73b79a82b4e0567a6118f735da7f48465259b2879ddb9fb55a71462fc3d5a",
+    "sparse/0/cameras.bin": "9d2a614f5ef6c512b7d3406ca6274568a816d52858f635ecd55d2486e0830f52",
+    "sparse/0/images.bin": "94b3a40e8c20594e5e836de6ee2cb678f81c9c32928ac2f813ed196cdd1fcae7"
+  },
+  "registered_names": [
+    "00001.png",
+    "00121.png",
+    "00211.png",
+    "00241.png",
+    "00271.png"
+  ],
+  "missing_names": [
+    "00031.png",
+    "00061.png",
+    "00091.png",
+    "00151.png",
+    "00181.png"
+  ],
+  "geometry": {
+    "hierarchy_nodes": 31824,
+    "eligible_leaf_points": 22302,
+    "exported_points": 22302,
+    "min_opacity": 0.05,
+    "max_points": 250000,
+    "seed": 2026,
+    "geometry_is_surface_ground_truth": false
+  },
+  "registration_definition": "exported_keyframes/input_RGB; redundant skipped frames are also absent; consult native.log for failure reasons",
+  "diagnostic": false
+}

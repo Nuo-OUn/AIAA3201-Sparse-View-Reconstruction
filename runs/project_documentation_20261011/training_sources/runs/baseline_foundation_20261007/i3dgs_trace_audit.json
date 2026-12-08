@@ -1,0 +1,205 @@
+{
+  "script_sha256": "02ccc11b238e51c07cc80a8dca7f76ee8f8844cc96e92caecbbf9c0e284c757e",
+  "criterion_sha256": "1e0da3087602244c784e2af8db8375d0c908387beaf7133b28c4a2991f1792a7",
+  "diagnostic_bug_only": true,
+  "scope": "No existing code, criteria, input, model or replay summary modified",
+  "cases": [
+    {
+      "case": "dl3dv_native_internal",
+      "status": "PASS",
+      "corrected_checks": {
+        "input_seen_exactly_once": true,
+        "no_reference_poses": true,
+        "no_gaussian_update_on_test": true,
+        "strict_no_test_frames": true,
+        "exposure_sidecar_regression": true,
+        "native_test_exposure_mean": true,
+        "excluded_internal_rgb_never_consumed": true
+      },
+      "prior_summary_preserved": true,
+      "prior_false_gate_root_cause": null,
+      "input_seen": 64,
+      "retained_keyframes": 9,
+      "bootstrap_at_eof": false,
+      "bootstrap_frame_names": [
+        [
+          "frame_00002.png",
+          "frame_00012.png",
+          "frame_00023.png",
+          "frame_00034.png",
+          "frame_00044.png",
+          "frame_00055.png",
+          "frame_00066.png",
+          "frame_00076.png"
+        ]
+      ],
+      "optimization_loop_count": 2,
+      "optimization_step_calls": 60,
+      "empty_gaussian_noop_calls": 30,
+      "actual_gaussian_updates": 30,
+      "per_frame_gradient_steps": {
+        "frame_00086.png": 30
+      },
+      "test_photometric_pose_steps": 0,
+      "actual_test_gaussian_steps": 0,
+      "old_to_replay_metadata": null,
+      "source_sha256": {
+        "events.json": "6c7ee19d23aa78467f4aca3440f26bf06b6898c04d8ad83ac3c4915d34a59ba9",
+        "summary.json": "350e75b30350b6c27bf462cdbfb1513c76234d63cff16524fb742cfb7d4184c8",
+        "input_manifest.json": "3eafc343a0202e1b57af7187645151a3bff4e0a578857c5c771692ef8f6bfae0",
+        "exposure_regression.json": "b86048bb6972ca621d7477f3d23300f8a7a156762947679aeae757282e629d64"
+      }
+    },
+    {
+      "case": "dl3dv_strict_internal",
+      "status": "PASS",
+      "corrected_checks": {
+        "input_seen_exactly_once": true,
+        "no_reference_poses": true,
+        "no_gaussian_update_on_test": true,
+        "strict_no_test_frames": true,
+        "exposure_sidecar_regression": true,
+        "native_test_exposure_mean": true,
+        "excluded_internal_rgb_never_consumed": true
+      },
+      "prior_summary_preserved": true,
+      "prior_false_gate_root_cause": "truthiness_of_nonempty_bootstrap_boolean_list",
+      "input_seen": 56,
+      "retained_keyframes": 5,
+      "bootstrap_at_eof": true,
+      "bootstrap_frame_names": [
+        [
+          "frame_00003.png",
+          "frame_00026.png",
+          "frame_00040.png",
+          "frame_00062.png",
+          "frame_00080.png"
+        ]
+      ],
+      "optimization_loop_count": 1,
+      "optimization_step_calls": 30,
+      "empty_gaussian_noop_calls": 0,
+      "actual_gaussian_updates": 30,
+      "per_frame_gradient_steps": {
+        "frame_00080.png": 8,
+        "frame_00040.png": 9,
+        "frame_00003.png": 3,
+        "frame_00062.png": 5,
+        "frame_00026.png": 5
+      },
+      "test_photometric_pose_steps": 0,
+      "actual_test_gaussian_steps": 0,
+      "old_to_replay_metadata": null,
+      "source_sha256": {
+        "events.json": "8438bf716d9b437161f356387e91a99d04a258d146b4ce9526103a58d4f795d1",
+        "summary.json": "45bb3172cd9b400508b27f6d27542b4fe97c80fbe411483773668f982944eee4",
+        "input_manifest.json": "8b8cc5c24c8af0415258b47c8e0a7cd3863b7d92d29a79440d5929d1bdea588e",
+        "exposure_regression.json": "dc94720b9ec1f7d75af5bbfe2c3e2fa63f5aac92ec546437fcd083c9f65a0aaf"
+      }
+    },
+    {
+      "case": "re10k_full_strict",
+      "status": "PASS",
+      "corrected_checks": {
+        "input_seen_exactly_once": true,
+        "no_reference_poses": true,
+        "no_gaussian_update_on_test": true,
+        "strict_no_test_frames": true,
+        "exposure_sidecar_regression": true,
+        "native_test_exposure_mean": true,
+        "excluded_internal_rgb_never_consumed": true
+      },
+      "prior_summary_preserved": true,
+      "prior_false_gate_root_cause": "truthiness_of_nonempty_bootstrap_boolean_list",
+      "input_seen": 209,
+      "retained_keyframes": 6,
+      "bootstrap_at_eof": true,
+      "bootstrap_frame_names": [
+        [
+          "00001.png",
+          "00105.png",
+          "00201.png",
+          "00225.png",
+          "00246.png",
+          "00263.png"
+        ]
+      ],
+      "optimization_loop_count": 1,
+      "optimization_step_calls": 30,
+      "empty_gaussian_noop_calls": 0,
+      "actual_gaussian_updates": 30,
+      "per_frame_gradient_steps": {
+        "00246.png": 6,
+        "00201.png": 9,
+        "00001.png": 3,
+        "00225.png": 4,
+        "00105.png": 4,
+        "00263.png": 4
+      },
+      "test_photometric_pose_steps": 0,
+      "actual_test_gaussian_steps": 0,
+      "old_to_replay_metadata": {
+        "retained_names_equal": true,
+        "metadata_focal_abs_delta": 0.0,
+        "max_pose_abs_delta": 1.0463874787092209e-05
+      },
+      "source_sha256": {
+        "events.json": "60974a38408bb3311d829fc1a5ce70bc7739b6a55f5cec41981a6b7b0a7c9df5",
+        "summary.json": "6ab3c67ee8321a7410653943c23b231fd625aaac81c3c4f784deef0c62e14220",
+        "input_manifest.json": "a5beb7ab1d4436bf9743b2df4ddce362aa1f165b0a0fef9bfbca0fa4118e07ab",
+        "exposure_regression.json": "250d00141eb2a87aeef8fac9b9f27dbb5d21d8e6742aef7e0df4bb416bb3342a"
+      }
+    },
+    {
+      "case": "re10k_sparse_strict",
+      "status": "PASS",
+      "corrected_checks": {
+        "input_seen_exactly_once": true,
+        "no_reference_poses": true,
+        "no_gaussian_update_on_test": true,
+        "strict_no_test_frames": true,
+        "exposure_sidecar_regression": true,
+        "native_test_exposure_mean": true,
+        "excluded_internal_rgb_never_consumed": true
+      },
+      "prior_summary_preserved": true,
+      "prior_false_gate_root_cause": "truthiness_of_nonempty_bootstrap_boolean_list",
+      "input_seen": 10,
+      "retained_keyframes": 5,
+      "bootstrap_at_eof": true,
+      "bootstrap_frame_names": [
+        [
+          "00001.png",
+          "00121.png",
+          "00211.png",
+          "00241.png",
+          "00271.png"
+        ]
+      ],
+      "optimization_loop_count": 1,
+      "optimization_step_calls": 30,
+      "empty_gaussian_noop_calls": 0,
+      "actual_gaussian_updates": 30,
+      "per_frame_gradient_steps": {
+        "00271.png": 8,
+        "00211.png": 9,
+        "00001.png": 3,
+        "00241.png": 5,
+        "00121.png": 5
+      },
+      "test_photometric_pose_steps": 0,
+      "actual_test_gaussian_steps": 0,
+      "old_to_replay_metadata": {
+        "retained_names_equal": true,
+        "metadata_focal_abs_delta": 0.0,
+        "max_pose_abs_delta": 2.2436492145061493e-05
+      },
+      "source_sha256": {
+        "events.json": "d443769143ef943cdd8c0133acd7fa42133e45d04dc622ce2ff091bdd3e153a1",
+        "summary.json": "8352b019da9df571a28097f14193b1c3c28e5a6585f0c6e850406dc9beae42da",
+        "input_manifest.json": "8c9fb456ce4bac3f54530145eeb1f985992756cfd5cba26707429ba0bd42f82a",
+        "exposure_regression.json": "25cd7e9cc70541a1cbd6169f9f94a2d1bd20d67d98007b514a66f56fe7ee4ef9"
+      }
+    }
+  ]
+}

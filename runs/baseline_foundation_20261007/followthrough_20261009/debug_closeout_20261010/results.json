@@ -1,0 +1,129 @@
+{
+  "scope": "Official-reproduction room/seed0 verification only; not a formal project baseline table",
+  "completed_beijing": "2026-10-10T18:45:31+08:00",
+  "iterations": 30000,
+  "frames": 39,
+  "official_native": {
+    "SSIM": 0.9206987023353577,
+    "PSNR": 31.640918731689453,
+    "LPIPS": 0.21685467660427094
+  },
+  "project_adapter_debug": {
+    "SSIM": 0.9199537634849548,
+    "PSNR": 31.506591796875,
+    "LPIPS": 0.21717976033687592
+  },
+  "project_minus_official": {
+    "SSIM": -0.000744938850402832,
+    "PSNR": -0.13432693481445312,
+    "LPIPS": 0.00032508373260498047
+  },
+  "independent_aggregation": {
+    "official": {
+      "PSNR": {
+        "mean": 31.640918291532078,
+        "saved_mean_difference": 4.401573754364563e-07
+      },
+      "SSIM": {
+        "mean": 0.9206987206752484,
+        "saved_mean_difference": -1.8339890717200547e-08
+      },
+      "LPIPS": {
+        "mean": 0.21685467354762247,
+        "saved_mean_difference": 3.0566484621186163e-09
+      }
+    },
+    "project": {
+      "PSNR": {
+        "mean": 31.506591943594124,
+        "saved_mean_difference": -1.4671912396124753e-07
+      },
+      "SSIM": {
+        "mean": 0.9199537665416033,
+        "saved_mean_difference": -3.056648489874192e-09
+      },
+      "LPIPS": {
+        "mean": 0.21717977905884767,
+        "saved_mean_difference": -1.8721971750679245e-08
+      }
+    }
+  },
+  "metric_convention": "Pinned official PNG PSNR/SSIM/LPIPS-VGG rawRGB[0,1]; no p4 evaluator.",
+  "training_continuity_and_evaluation": "PASS",
+  "implementation_overall": "UNVERIFIED; local recovery/schedule/evaluation checks PASS",
+  "official_endpoint_equivalence": "UNVERIFIED",
+  "project_adaptation": "PASS within this fixed input/execution scope",
+  "comparison_fairness": "PASS only for these two locked room runs; no strict project-protocol inference",
+  "prior_strict_rotation_numeric_check": "FAIL retained; official repeat also diverged, so this is not proof of a project-only implementation bug",
+  "outlier": {
+    "source_frame": "DSCF4771.JPG",
+    "native_png": "00013.png",
+    "same_reference_PNG_sha256": "eeb9d43bc3baa49cc56bc8fb120e6542eca6655c61f50c9dd7300f509fb6ac9f",
+    "shape": [
+      1038,
+      1557,
+      3
+    ],
+    "independent_PSNR": {
+      "official": {
+        "PSNR_from_RGB_PNG_float64": 32.347673171559464,
+        "MSE": 0.0005824151759658479,
+        "sha256": "5d303773658b85be935b996350d1bf0ebb3f9a45ee2a837c77bc4377a42efd8c"
+      },
+      "project": {
+        "PSNR_from_RGB_PNG_float64": 26.67905013958532,
+        "MSE": 0.002148300284903874,
+        "sha256": "baa07147eb4b637ed9a956262b3b56ad526a693a2d2e2cf13f11466f293c20e6"
+      }
+    },
+    "positive_extra_error_by_quadrant": {
+      "upper_left": {
+        "positive_extra_squared_error_fraction": 0.021995274748644118,
+        "pixels": 403782
+      },
+      "upper_right": {
+        "positive_extra_squared_error_fraction": 0.03433642752037183,
+        "pixels": 404301
+      },
+      "lower_left": {
+        "positive_extra_squared_error_fraction": 0.0197615045012835,
+        "pixels": 403782
+      },
+      "lower_right": {
+        "positive_extra_squared_error_fraction": 0.9239067932296999,
+        "pixels": 404301
+      }
+    },
+    "visual_observation": "Project render contains a broad translucent brown occlusion across lower-right floor/table/sofa that is absent from GT and the earlier native render. Mechanism not yet proven.",
+    "scope": "Diagnostic localization only. No pixels masked, no change to official metrics or39frame evaluation, no threshold widened.",
+    "cause_status": "UNVERIFIED: checkpoint/model divergence is visible; duplicate/incorrect GT and PSNR aggregation ruled out for this frame."
+  },
+  "worst_PSNR_delta_frame": {
+    "native_png": "00013.png",
+    "source_image": "DSCF4771.JPG",
+    "PSNR": {
+      "official": 32.34767532348633,
+      "project": 26.67905044555664,
+      "project_minus_official": -5.6686248779296875
+    },
+    "SSIM": {
+      "official": 0.9241618514060974,
+      "project": 0.8957085013389587,
+      "project_minus_official": -0.028453350067138672
+    },
+    "LPIPS": {
+      "official": 0.19143812358379364,
+      "project": 0.20004577934741974,
+      "project_minus_official": 0.008607655763626099
+    }
+  },
+  "PSNR_delta_median": 0.0036106109619140625,
+  "paid_CNY_this_batch": 0,
+  "GPU_seconds_full_training": 2181,
+  "GPU_seconds_probe_and_evaluation": 282,
+  "old_results": "Preserve all results as scoped evidence; formal project tables unchanged",
+  "reevaluation": "No metric error proven; re-aggregation alone cannot remove the visible frame artifact",
+  "must_retrain": "UNVERIFIED; do not retrain before root cause or a predeclared variance test",
+  "method_failure": "UNVERIFIED",
+  "minimum_next_step": "Locate Gaussians producing DSCF4771 lower-right occlusion and compare pinned rendering paths on saved checkpoints; preserve original metrics and no test-driven filtering."
+}

@@ -1,0 +1,10 @@
+{
+  "pdf_sha256": "15b0ce05713fe22a22887a8ff7438d7ea713d969323d2a763d99de2f8c2a7f00",
+  "hpc_pdf_sha256_verified": true,
+  "temporary_render_directories": [
+    "tmp/pdfs/project4-report",
+    "tmp/pdfs/project4-report-final"
+  ],
+  "cleanup_status": "Deletion rejected by automatic approval policy; render intermediates retained in designated tmp/pdfs directories. No deletion retried.",
+  "original_results_modified": false
+}

@@ -1,0 +1,10 @@
+{
+  "job_id": "12967764",
+  "beijing": "2026-10-11T03:43:11.971862+08:00",
+  "mode": "integrity",
+  "plan_sha256": "a93810e7623c9fe50b632cc66c3febe9a50c815d4732e79496ce668a0142ed08",
+  "command": [
+    "scripts/baseline_foundation_20261007/practical_integrity_retry_20261011.py",
+    "integrity"
+  ]
+}

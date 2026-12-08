@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/hpc2hdd/home/hyan904/project/Project_4/envs/part1/bin/python",
+    "-B",
+    "-m",
+    "p4.baseline_results",
+    "--source",
+    "/hpc2hdd/home/hyan904/project/Project_4/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/evaluation/test/iteration_13000",
+    "--output",
+    "/hpc2hdd/home/hyan904/project/Project_4/runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/evaluation/test/iteration_13000"
+  ],
+  "returncode": 0,
+  "seconds": 0.07176262699067593,
+  "stdout": "{\"status\": \"complete\", \"scene\": \"Waymo-405841\", \"coverage\": {\"selected\": 25, \"original_test\": 25}, \"metrics\": {\"psnr_db\": 15.599074663084117, \"ssim\": 0.4895140027999878, \"lpips_alex\": 0.46652939200401305, \"frames\": 25, \"aggregation\": \"arithmetic_mean_per_image\"}}\n",
+  "stderr": ""
+}

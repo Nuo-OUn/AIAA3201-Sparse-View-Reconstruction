@@ -1,0 +1,28 @@
+{
+  "path": "vendor/i3dgs",
+  "commit": "cf4d5b9762359a1d6de76fb9abf7b3dc764c1a42",
+  "raw_git_diff": "diff --git a/submodules/Depth-Anything-V2 b/submodules/Depth-Anything-V2\n--- a/submodules/Depth-Anything-V2\n+++ b/submodules/Depth-Anything-V2\n@@ -1 +1 @@\n-Subproject commit a561b849ebae10a6f5ef49e26c83cbbcd36c71bf\n+Subproject commit a561b849ebae10a6f5ef49e26c83cbbcd36c71bf-dirty\n",
+  "tracked_content_checked": 88,
+  "tracked_content_mismatches": [],
+  "submodules": [
+    {
+      "path": "submodules/Depth-Anything-V2",
+      "head": "a561b849ebae10a6f5ef49e26c83cbbcd36c71bf",
+      "expected": "a561b849ebae10a6f5ef49e26c83cbbcd36c71bf",
+      "initialized": true
+    },
+    {
+      "path": "submodules/diff-gaussian-rasterization/third_party/glm",
+      "head": "6f14f4792a0cde5d0cf2c910506724d61cb95834",
+      "expected": "6f14f4792a0cde5d0cf2c910506724d61cb95834",
+      "initialized": true
+    },
+    {
+      "path": "submodules/xfeat",
+      "head": "e92685f57f8318b18725c5c8c0bd28c7fe188d9a",
+      "expected": "e92685f57f8318b18725c5c8c0bd28c7fe188d9a",
+      "initialized": true
+    }
+  ],
+  "git_version": "git version 2.25.1"
+}

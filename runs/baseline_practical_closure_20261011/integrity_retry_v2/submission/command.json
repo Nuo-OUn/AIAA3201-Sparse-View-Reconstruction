@@ -1,0 +1,17 @@
+[
+  "--stage",
+  "bf_practical_integrity_v2_1011",
+  "--cpu-only",
+  "--time",
+  "00:15:00",
+  "--cpus",
+  "2",
+  "--mem",
+  "8G",
+  "--queue-wait-minutes",
+  "1440",
+  "--",
+  "bash",
+  "scripts/baseline_foundation_20261007/practical_integrity_retry_20261011.sh",
+  "integrity"
+]

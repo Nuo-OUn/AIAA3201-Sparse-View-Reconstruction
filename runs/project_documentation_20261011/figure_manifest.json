@@ -1,0 +1,61 @@
+{
+  "source_registry": "runs/baseline_practical_closure_20261011/release_v1/result_registry.json",
+  "source_registry_sha256": "eefdeb9aea0c26010fc51f2ddfc65c82e22f4d6d8e738ff2bf570ed5a88e06e5",
+  "training_evidence_sha256": "cba8f9af10ab91e1be1d9b0a1b53c8d81d1c178659d030a5c912eb64cabc507e",
+  "qualitative_manifest_sha256": "18f1d5968bfb0c1f554de27d87ae26a995f209140bcaffc797b7cf45a9b6e7c2",
+  "no_new_model_evaluation": true,
+  "figures": [
+    {
+      "path": "docs/figures/reproduction_20261011/part1_qualitative.png",
+      "sha256": "799c3f4f044d7e3d739eadc09581981d0588715e9e790914a3c97744abab772c"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part1_test_metrics.png",
+      "sha256": "4febe4026b7e6ebacd9846cfb8fedd7692ca8d2e9c641b4325b7d17e0ea05ba8"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part1_test_metrics.svg",
+      "sha256": "c47af163d01d9d481804165a2e441c2b2ef2cb82bc2ead20906f80180f735ea9"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part1_training_loss.png",
+      "sha256": "4ace27e215c5d2a38f460cad4697f2e5d8522bdd71fe86f4e17b4605e9f77005"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part1_training_loss.svg",
+      "sha256": "14e6d2a14bca3eb516508eb1e73c0b5d65b5a0778340f157cf57d012ea96a889"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part1_validation_trajectory.png",
+      "sha256": "2f4b82ba790e4bce15080949f93dcd4f276962e8dc956a9b721f2561c6c1e9d4"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part1_validation_trajectory.svg",
+      "sha256": "f4b2b366e1fd4e58c54165ee64a67b523d496ae4046268ea38146c040ddcc3ff"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part2_qualitative.png",
+      "sha256": "06da913d822f5336bc500d1ae3928d4d6c89cfe7e6e93cabf8fd216143b13875"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part3_qualitative.png",
+      "sha256": "6f4e1f4acdf04ec435b29bcc15f6bc416ae9efdbf8829bd709fdf3f2700e31c1"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part3_test_trajectory.png",
+      "sha256": "c54623c99d8d570518d581a926712345114d71d67fabf310c8d19c75c9163b73"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part3_test_trajectory.svg",
+      "sha256": "774b1e7d76513911341fdd37962bfaf509d2857eed847fe32599a7108de81e20"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part3_training_loss.png",
+      "sha256": "4b1c716e01617a0cba3ab8e73d8d413dba63bf508ae170480a53384882690cf3"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part3_training_loss.svg",
+      "sha256": "e71dae2c8d5a82afe80be4277a1cc9e1fb519ea89eaef728824a0ce6fc561798"
+    }
+  ]
+}

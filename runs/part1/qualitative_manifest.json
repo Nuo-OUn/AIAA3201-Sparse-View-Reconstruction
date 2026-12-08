@@ -1,0 +1,218 @@
+{
+  "selection": "first, middle and last test frame by original index; identical across methods",
+  "iteration": 30000,
+  "metric_split": "test",
+  "model_updated": false,
+  "scenes": [
+    {
+      "scene": "Waymo-405841",
+      "selected": [
+        {
+          "image_name": "000000.png",
+          "target_sha256": "5d8bd777a89fa05565f7844e121914ac5c1807b07c1fc664bd167c190474edad",
+          "renders": [
+            {
+              "method": "colmap",
+              "path": "runs/part1/Waymo-405841/colmap/gs/evaluation/test/iteration_30000/renders/000000.png",
+              "sha256": "c9648d66fcb51521002d5f58dd3b8f45e97880b69bdf7a2570359d467136d211"
+            },
+            {
+              "method": "vggt",
+              "path": "runs/part1/Waymo-405841/vggt/gs/evaluation/test/iteration_30000/renders/000000.png",
+              "sha256": "197acad8d75b5fd91a4bed1c7331c7f3a756db577618b40cd8a4d74aa542e37d"
+            },
+            {
+              "method": "vggt_omega",
+              "path": "runs/part1/Waymo-405841/vggt_omega/gs/evaluation/test/iteration_30000/renders/000000.png",
+              "sha256": "6afee5c72025c842926216fc719e310653030ee458f538b64d17bf5931431a47"
+            }
+          ]
+        },
+        {
+          "image_name": "000096.png",
+          "target_sha256": "b10a040570ac12879fd0153828d2651c9baf23b6834e2ad0a975ad8913fd9dfb",
+          "renders": [
+            {
+              "method": "colmap",
+              "path": "runs/part1/Waymo-405841/colmap/gs/evaluation/test/iteration_30000/renders/000096.png",
+              "sha256": "b625fa6e133d08293c46869d6610303a99cad3760516d03e9b3f975fbf80219a"
+            },
+            {
+              "method": "vggt",
+              "path": "runs/part1/Waymo-405841/vggt/gs/evaluation/test/iteration_30000/renders/000096.png",
+              "sha256": "b2be0cd8553fec27faf3f4fb7755c44c4690201e48c3b4afed622d791ac93320"
+            },
+            {
+              "method": "vggt_omega",
+              "path": "runs/part1/Waymo-405841/vggt_omega/gs/evaluation/test/iteration_30000/renders/000096.png",
+              "sha256": "7b9a9605ea185f3d2f6b9c86aecc93719c63ac72cd3b9b2f157af5564d2452f5"
+            }
+          ]
+        },
+        {
+          "image_name": "000192.png",
+          "target_sha256": "8f383126c221ff0532a0f526f247fb084dbf9bb241fa0b332558efec1ace1d2b",
+          "renders": [
+            {
+              "method": "colmap",
+              "path": "runs/part1/Waymo-405841/colmap/gs/evaluation/test/iteration_30000/renders/000192.png",
+              "sha256": "93881ac274e3942c9f652ec4ede2d17a4e55246063bc0a2d7a473871b104be2e"
+            },
+            {
+              "method": "vggt",
+              "path": "runs/part1/Waymo-405841/vggt/gs/evaluation/test/iteration_30000/renders/000192.png",
+              "sha256": "c7ae08481a90983ab014f4cdb10ae4c4ea4d5b9cc23c2c3ca7253b95a897a0f3"
+            },
+            {
+              "method": "vggt_omega",
+              "path": "runs/part1/Waymo-405841/vggt_omega/gs/evaluation/test/iteration_30000/renders/000192.png",
+              "sha256": "197f7bbf0421fe33ff3d2a20e2fab9b7571213b4cfc575f48b10b1f5d2575fdc"
+            }
+          ]
+        }
+      ],
+      "figure": "runs/part1/figures/qualitative_Waymo-405841.png",
+      "figure_sha256": "08acbfcf78fc16378814eeeca00ad1c75f35e1d94b404095f888f94080c6dce3"
+    },
+    {
+      "scene": "DL3DV-2",
+      "selected": [
+        {
+          "image_name": "frame_00001.png",
+          "target_sha256": "f731701097d2359589abca2d7f58cec1b7ba8b4f9c62532bb7365b26c4fc65be",
+          "renders": [
+            {
+              "method": "colmap",
+              "path": "runs/part1/DL3DV-2/colmap/gs/evaluation/test/iteration_30000/renders/frame_00001.png",
+              "sha256": "2ba0ad5d3af5a2d207a907015e1a09c3e0aa557b0c992d9a4cdabfb5369c132f"
+            },
+            {
+              "method": "vggt",
+              "path": "runs/part1/DL3DV-2/vggt/gs/evaluation/test/iteration_30000/renders/frame_00001.png",
+              "sha256": "017a0d5ee210a53e01c9165c5e49d14d765d0c21ff2046176151607671dd8990"
+            },
+            {
+              "method": "vggt_omega",
+              "path": "runs/part1/DL3DV-2/vggt_omega/gs/evaluation/test/iteration_30000/renders/frame_00001.png",
+              "sha256": "a6ce7a26ae790c7c98f4d8fa2cb17d6b6b00b03737900ce66d2a61a297962696"
+            }
+          ]
+        },
+        {
+          "image_name": "frame_00153.png",
+          "target_sha256": "b61a66f368d0b119d03f337f676217132d05c6f4a707ccf01e469697ed601545",
+          "renders": [
+            {
+              "method": "colmap",
+              "path": "runs/part1/DL3DV-2/colmap/gs/evaluation/test/iteration_30000/renders/frame_00153.png",
+              "sha256": "b274cf23580a425dc8d8eac2e94083e5ff854a7868ae4c414948bea59e4998e2"
+            },
+            {
+              "method": "vggt",
+              "path": "runs/part1/DL3DV-2/vggt/gs/evaluation/test/iteration_30000/renders/frame_00153.png",
+              "sha256": "395923450f16a97db396e44bfef8aebfa3b213a7c8442af267071600f47606c8"
+            },
+            {
+              "method": "vggt_omega",
+              "path": "runs/part1/DL3DV-2/vggt_omega/gs/evaluation/test/iteration_30000/renders/frame_00153.png",
+              "sha256": "167bfc7f6115d9e9680c48871bd2cf035bb3b62657f2f89cff491d561e2c5196"
+            }
+          ]
+        },
+        {
+          "image_name": "frame_00305.png",
+          "target_sha256": "8be3f14e91771b87de2a4056c4510a107ee6dd40b638ce664d67a8cb7ac7a152",
+          "renders": [
+            {
+              "method": "colmap",
+              "path": "runs/part1/DL3DV-2/colmap/gs/evaluation/test/iteration_30000/renders/frame_00305.png",
+              "sha256": "eb904c76bbda5045282803fa9f6915e414454a56cbab15f2d9284c1ba7de0656"
+            },
+            {
+              "method": "vggt",
+              "path": "runs/part1/DL3DV-2/vggt/gs/evaluation/test/iteration_30000/renders/frame_00305.png",
+              "sha256": "51a8b5de01bb5010d362a55a80229a47057cd0ac2f8a9a157248e88098617775"
+            },
+            {
+              "method": "vggt_omega",
+              "path": "runs/part1/DL3DV-2/vggt_omega/gs/evaluation/test/iteration_30000/renders/frame_00305.png",
+              "sha256": "4442b495e73a8a57455edaf5909b0b9587724e93cacbf624639c143c1e9062fa"
+            }
+          ]
+        }
+      ],
+      "figure": "runs/part1/figures/qualitative_DL3DV-2.png",
+      "figure_sha256": "7fda3fca8a5940c343baed429f9f0b17f77cb7aae910d282124b3b4989b3dd42"
+    },
+    {
+      "scene": "Re10k-1",
+      "selected": [
+        {
+          "image_name": "00000.png",
+          "target_sha256": "6d8d0274f68c0aaff84e5cec0680d8ec903117fdac26813492eecded9bb0e730",
+          "renders": [
+            {
+              "method": "colmap",
+              "path": "runs/part1/Re10k-1/colmap/gs/evaluation/test/iteration_30000/renders/00000.png",
+              "sha256": "6cfaca4497a55bf05e38a63bd19b96be3be682014a9d8577e5d2f2aa0a3d6724"
+            },
+            {
+              "method": "vggt",
+              "path": "runs/part1/Re10k-1/vggt/gs/evaluation/test/iteration_30000/renders/00000.png",
+              "sha256": "f7d78f268e711bead7a563e4b4d839155e3eb511d65bdf4831809234102b582c"
+            },
+            {
+              "method": "vggt_omega",
+              "path": "runs/part1/Re10k-1/vggt_omega/gs/evaluation/test/iteration_30000/renders/00000.png",
+              "sha256": "322ff9490fb16248b7c803c726e324c22bd60e3ace0c23f66f5b86b5ebb80985"
+            }
+          ]
+        },
+        {
+          "image_name": "00136.png",
+          "target_sha256": "647474ca011fa944e0f8169937ac51d8467d1164066e116c8a60788a809954d3",
+          "renders": [
+            {
+              "method": "colmap",
+              "path": "runs/part1/Re10k-1/colmap/gs/evaluation/test/iteration_30000/renders/00136.png",
+              "sha256": "c965fee5332efadfc41b5ed6296cff10e82d3d1d32155393d19c11678903bbdc"
+            },
+            {
+              "method": "vggt",
+              "path": "runs/part1/Re10k-1/vggt/gs/evaluation/test/iteration_30000/renders/00136.png",
+              "sha256": "fd98ad468a3b0442d15917332369a3017ee88716418fdfd9978271c8f609eabb"
+            },
+            {
+              "method": "vggt_omega",
+              "path": "runs/part1/Re10k-1/vggt_omega/gs/evaluation/test/iteration_30000/renders/00136.png",
+              "sha256": "e676eb6aed169b28ad408f7cb1b6aa282d7d4eb24cab6d07ed53ded3076888da"
+            }
+          ]
+        },
+        {
+          "image_name": "00272.png",
+          "target_sha256": "c9917d13b71e3def750606506e7a45cac2d7171a2fbecf91c67db6d77b4135c4",
+          "renders": [
+            {
+              "method": "colmap",
+              "path": "runs/part1/Re10k-1/colmap/gs/evaluation/test/iteration_30000/renders/00272.png",
+              "sha256": "ada492fde0ea3a2c0da6690d0647ba80e3045d6b7133f40f13e0b91bc7525670"
+            },
+            {
+              "method": "vggt",
+              "path": "runs/part1/Re10k-1/vggt/gs/evaluation/test/iteration_30000/renders/00272.png",
+              "sha256": "dfaa7da4951f1d22d5312663273c9a4bd69dfb756bd5f486a6f789ae7e69e182"
+            },
+            {
+              "method": "vggt_omega",
+              "path": "runs/part1/Re10k-1/vggt_omega/gs/evaluation/test/iteration_30000/renders/00272.png",
+              "sha256": "64098f884df2d6766689a87b24bb0dfe534411ea877a8a389fee5bec278a4957"
+            }
+          ]
+        }
+      ],
+      "figure": "runs/part1/figures/qualitative_Re10k-1.png",
+      "figure_sha256": "b20135c640d15c6a0f0407411128e2075eb4833a24a0ddc470c8393fdf2bd85a"
+    }
+  ]
+}

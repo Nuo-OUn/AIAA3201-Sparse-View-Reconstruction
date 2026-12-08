@@ -1,0 +1,26 @@
+[
+  {
+    "name": "PR-IQA",
+    "repository": "https://github.com/Kakaomacao/PR-IQA",
+    "revision": "0bf6622a3a92d16643f88df8b9f14be7287ddda6",
+    "files": 20
+  },
+  {
+    "name": "CrossScore",
+    "repository": "https://github.com/ActiveVisionLab/CrossScore",
+    "revision": "01cc66c8459b41ae86858e6663da267a39a319a5",
+    "files": 36
+  },
+  {
+    "name": "GSFixer official metrics",
+    "repository": "https://github.com/GVCLab/GSFixer",
+    "revision": "19e0216934b60cb167a3ddb3c16ba1b95fe68ff4"
+  },
+  {
+    "name": "DINOv2",
+    "repository": "https://github.com/facebookresearch/dinov2",
+    "revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+    "included": false,
+    "reason": "Fetch pinned upstream with tools/fetch_dependencies.py"
+  }
+]

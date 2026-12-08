@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "/hpc2hdd/home/hyan904/project/Project_4/envs/part1/bin/python",
+    "-B",
+    "-m",
+    "p4.validation_results",
+    "--source",
+    "/hpc2hdd/home/hyan904/project/Project_4/runs/metrics_supplement_20261012/v1/cases/B17/validation_raw",
+    "--output",
+    "/hpc2hdd/home/hyan904/project/Project_4/runs/metrics_supplement_20261012/v1/cases/B17/validation_approved"
+  ],
+  "returncode": 0,
+  "stdout": "{\"status\": \"complete\", \"scene\": \"Waymo-405841\", \"split\": \"validation\", \"coverage\": {\"selected\": 25, \"original_validation\": 25}, \"metrics\": {\"psnr_db\": 15.485750325108393, \"ssim\": 0.48484055638313295, \"lpips_alex\": 0.47151395320892336, \"frames\": 25, \"aggregation\": \"arithmetic_mean_per_image\"}}\n",
+  "stderr": ""
+}

@@ -1,0 +1,70 @@
+{
+  "status": "complete",
+  "split": "train",
+  "diagnostic": true,
+  "inputs": {
+    "plan_sha256": "e9d76760523ffde79436b633852a47f52c5f6df42ba69a1ec19a9200b89c5f2e",
+    "model_hashes": {
+      "point_cloud.ply": "153bd7ef3ad02f96e5cfd93701f4ab474aac59eb26dd390c52edd4678dcb784d"
+    },
+    "script_sha256": "d8b2d3787bfa42592e8365139f79c7fa89be8b804dd8a739bf3f6995ec8318f3",
+    "dataset_fingerprint": "77c38578f24e01254f57429e88ba24fa39caa3f2287f84da266d8a05da00d33d",
+    "scene": "Re10k-1",
+    "case": "B22",
+    "metric_protocol": "Unchanged pinned project renderers: float RGB PSNR, 3DGS SSIM, LPIPS-Alex v0.1",
+    "alignment": {
+      "kind": "single_training_only_sim3",
+      "estimated_to_reference": {
+        "scale": 2.5485599293026824,
+        "rotation": [
+          [
+            0.94432595664254,
+            -0.026325519059019798,
+            0.32795648287146917
+          ],
+          [
+            0.029851297570102308,
+            0.9995379825544967,
+            -0.0057202678493494035
+          ],
+          [
+            -0.3276543722347261,
+            0.015191723969328627,
+            0.9446755124794479
+          ]
+        ],
+        "translation": [
+          0.4957247030496445,
+          -0.16229614346512344,
+          3.974477121537209
+        ]
+      },
+      "fit_image_names": [
+        "00001.png",
+        "00121.png",
+        "00211.png",
+        "00241.png",
+        "00271.png"
+      ],
+      "test_rgb_used_for_fitting": false
+    },
+    "reference_sha256": "3ecea5a0c6b1b82527ad63e781472e2b196e40ddc7f7146b0bb536a46f53cb45",
+    "targets_sha256": "88eed46a9aa4ffb48026600bc41ab1f183f36485c480d042bb1933758d158c6f",
+    "scope": "all_input_reference_cameras"
+  },
+  "metrics": {
+    "frames": 10,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 14.873033001249846,
+    "psnr_infinite": false,
+    "ssim": 0.500723022222519,
+    "lpips_alex": 0.16354213133454323
+  },
+  "per_frame_sha256": "ebce0b55169cba399600ca41fa6a13a723ae239da2a43d547fce410f0f1259a5",
+  "evaluation_seconds_this_attempt": 0.3601959659717977,
+  "reference_poses_used_only_for_render_evaluation": true,
+  "model_updated": false,
+  "exposure_fit": false,
+  "not_historical_loss": true,
+  "not_a_generalization_score": true
+}

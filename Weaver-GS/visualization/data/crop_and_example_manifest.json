@@ -1,0 +1,234 @@
+[
+  {
+    "figure": "reconstruction_comparison",
+    "scene": "2beaca318994c25409dcbb6d0bdd96c3620f2f18aec44ea3f20edd302f18ca78",
+    "view": 3,
+    "camera": [
+      "test",
+      "00182.png",
+      "12cddbf66a3ee7c514f33ea3de1170e902035260e8382cfb589ec452d278c5df"
+    ],
+    "box_xywh": [
+      310,
+      230,
+      216,
+      86
+    ],
+    "selection": "GT-only content overview; structural region, same crop across methods"
+  },
+  {
+    "figure": "reconstruction_comparison",
+    "scene": "df29c225863d0173e060b1f3fde4e6eb5a57a4e4edabd397026ba1a028aeb39e",
+    "view": 6,
+    "camera": [
+      "test",
+      "00158.png",
+      "4d45a83819b435b9eb9456c74e29eca2e3a55a7b01a9e56d091f356108c09258"
+    ],
+    "box_xywh": [
+      223,
+      86,
+      216,
+      86
+    ],
+    "selection": "GT-only content overview; structural region, same crop across methods"
+  },
+  {
+    "figure": "reconstruction_comparison",
+    "scene": "032dee9fb0a8bc1b90871dc5fe950080d0bcd3caf166447f44e60ca50ac04ec7",
+    "view": 9,
+    "camera": [
+      "test",
+      "00160.png",
+      "2afd8089a979210f6236908b4620512db02c9877f93db0f13cad613692dfdbd9"
+    ],
+    "box_xywh": [
+      382,
+      168,
+      216,
+      86
+    ],
+    "selection": "GT-only content overview; structural region, same crop across methods"
+  },
+  {
+    "figure": "reconstruction_additional_scenes",
+    "scene": "669c36225b273e22ce08364f166dce910b708d7abd89e58463a15d2790b534d5",
+    "view": 3,
+    "camera": [
+      "test",
+      "00198.png",
+      "12ca1a3cfbace76c4f17ab6edd8c2e31f4c4e6f468a40802a92d3f027a37b397"
+    ],
+    "box_xywh": [
+      194,
+      134,
+      216,
+      86
+    ],
+    "selection": "GT-only content overview; structural region, same crop across methods"
+  },
+  {
+    "figure": "reconstruction_additional_scenes",
+    "scene": "9c8c0e0fadd97abf60088f667eba058ef077a71a8c0f5a4eff2782aa97f1ceb8",
+    "view": 6,
+    "camera": [
+      "test",
+      "00199.png",
+      "a495d21dd964b3dbae51f3ac713851e6eb92d40c88e085970a5fb33a58cccae9"
+    ],
+    "box_xywh": [
+      346,
+      130,
+      216,
+      86
+    ],
+    "selection": "GT-only content overview; structural region, same crop across methods"
+  },
+  {
+    "figure": "reconstruction_additional_scenes",
+    "scene": "9641a1ed7963ce5ca734cff3e6ccea3dfa8bcb0b0a3ff78f65d32a080de2d71e",
+    "view": 9,
+    "camera": [
+      "test",
+      "00191.png",
+      "c5d558dcdd39d834aecc9227b4bbb1de1b3559c3e617591513e10d291b4d3aad"
+    ],
+    "box_xywh": [
+      281,
+      182,
+      216,
+      86
+    ],
+    "selection": "GT-only content overview; structural region, same crop across methods"
+  },
+  {
+    "figure": "direct_repair_details",
+    "scene": "1264931635e127fb905c8953cbc2deadd0c763e633af7fbd9405a61ca849710c",
+    "index": 23,
+    "camera_id": "DL3DV:1264931635e127fb905c8953cbc2deadd0c763e633af7fbd9405a61ca849710c:34",
+    "box_xywh": [
+      216,
+      168,
+      230,
+      154
+    ],
+    "selection": "Same GT-anchored local region for every method; four scenes fixed before new scores"
+  },
+  {
+    "figure": "direct_repair_details",
+    "scene": "14eb48a50e37df548894ab6d8cd628a21dae14bbe6c462e894616fc5962e6c49",
+    "index": 23,
+    "camera_id": "DL3DV:14eb48a50e37df548894ab6d8cd628a21dae14bbe6c462e894616fc5962e6c49:78",
+    "box_xywh": [
+      252,
+      226,
+      230,
+      154
+    ],
+    "selection": "Same GT-anchored local region for every method; four scenes fixed before new scores"
+  },
+  {
+    "figure": "direct_repair_details",
+    "scene": "1d6a9ed47cce39fd1c4d18f776bcc97e507b81bde921ca596bd91b0b02b5e414",
+    "index": 38,
+    "camera_id": "DL3DV:1d6a9ed47cce39fd1c4d18f776bcc97e507b81bde921ca596bd91b0b02b5e414:178",
+    "box_xywh": [
+      158,
+      264,
+      230,
+      154
+    ],
+    "selection": "Same GT-anchored local region for every method; four scenes fixed before new scores"
+  },
+  {
+    "figure": "direct_repair_details",
+    "scene": "280abf7bd93b81b077af1db638229dbb09869052fa0b7b57c81c94d2db893829",
+    "index": 23,
+    "camera_id": "DL3DV:280abf7bd93b81b077af1db638229dbb09869052fa0b7b57c81c94d2db893829:100",
+    "box_xywh": [
+      360,
+      115,
+      230,
+      154
+    ],
+    "selection": "Same GT-anchored local region for every method; four scenes fixed before new scores"
+  },
+  {
+    "figure": "temporal_selection_1",
+    "scene": "1264931635e127fb905c8953cbc2deadd0c763e633af7fbd9405a61ca849710c",
+    "index": 9,
+    "camera_id": "DL3DV:1264931635e127fb905c8953cbc2deadd0c763e633af7fbd9405a61ca849710c:14",
+    "box_xywh": [
+      216,
+      178,
+      252,
+      91
+    ],
+    "selected": "normal"
+  },
+  {
+    "figure": "temporal_selection_1",
+    "scene": "1264931635e127fb905c8953cbc2deadd0c763e633af7fbd9405a61ca849710c",
+    "index": 21,
+    "camera_id": "DL3DV:1264931635e127fb905c8953cbc2deadd0c763e633af7fbd9405a61ca849710c:31",
+    "box_xywh": [
+      216,
+      178,
+      252,
+      91
+    ],
+    "selected": "reverse"
+  },
+  {
+    "figure": "temporal_selection_1",
+    "scene": "1264931635e127fb905c8953cbc2deadd0c763e633af7fbd9405a61ca849710c",
+    "index": 26,
+    "camera_id": "DL3DV:1264931635e127fb905c8953cbc2deadd0c763e633af7fbd9405a61ca849710c:38",
+    "box_xywh": [
+      216,
+      178,
+      252,
+      91
+    ],
+    "selected": "nonuniform"
+  },
+  {
+    "figure": "temporal_selection_2",
+    "scene": "14eb48a50e37df548894ab6d8cd628a21dae14bbe6c462e894616fc5962e6c49",
+    "index": 8,
+    "camera_id": "DL3DV:14eb48a50e37df548894ab6d8cd628a21dae14bbe6c462e894616fc5962e6c49:28",
+    "box_xywh": [
+      245,
+      216,
+      252,
+      91
+    ],
+    "selected": "normal"
+  },
+  {
+    "figure": "temporal_selection_2",
+    "scene": "14eb48a50e37df548894ab6d8cd628a21dae14bbe6c462e894616fc5962e6c49",
+    "index": 22,
+    "camera_id": "DL3DV:14eb48a50e37df548894ab6d8cd628a21dae14bbe6c462e894616fc5962e6c49:75",
+    "box_xywh": [
+      245,
+      216,
+      252,
+      91
+    ],
+    "selected": "reverse"
+  },
+  {
+    "figure": "temporal_selection_2",
+    "scene": "14eb48a50e37df548894ab6d8cd628a21dae14bbe6c462e894616fc5962e6c49",
+    "index": 21,
+    "camera_id": "DL3DV:14eb48a50e37df548894ab6d8cd628a21dae14bbe6c462e894616fc5962e6c49:71",
+    "box_xywh": [
+      245,
+      216,
+      252,
+      91
+    ],
+    "selected": "nonuniform"
+  }
+]

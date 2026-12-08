@@ -1,0 +1,46 @@
+{
+  "kind": "single_training_only_sim3",
+  "estimated_to_reference": {
+    "scale": 4.75428846731006,
+    "rotation": [
+      [
+        0.8956653534735033,
+        0.010641003431620501,
+        -0.444601331119412
+      ],
+      [
+        0.03563486917705502,
+        0.9947821051653993,
+        0.09559664921653925
+      ],
+      [
+        0.4432986924026723,
+        -0.10146591688179858,
+        0.890612675086885
+      ]
+    ],
+    "translation": [
+      1.3676633316807534,
+      0.37968576293560846,
+      0.07614704694242466
+    ]
+  },
+  "fit_image_names": [
+    "frame_00002.png",
+    "frame_00032.png",
+    "frame_00062.png",
+    "frame_00092.png",
+    "frame_00122.png",
+    "frame_00152.png",
+    "frame_00182.png",
+    "frame_00212.png",
+    "frame_00242.png",
+    "frame_00272.png",
+    "frame_00302.png"
+  ],
+  "test_rgb_used_for_fitting": false,
+  "provenance": {
+    "reference_sha256": "122f0ca69480aa126d4dd316788ba179b3960729adac681716ba6e5ce0049070",
+    "verification_override": null
+  }
+}

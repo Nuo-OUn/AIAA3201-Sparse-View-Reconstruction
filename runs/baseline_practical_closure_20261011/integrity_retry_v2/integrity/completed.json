@@ -1,0 +1,69 @@
+{
+  "status": "PASS_CPU_CLOSURE_CHECKS",
+  "mode": "integrity",
+  "job_id": "12967764",
+  "completed_beijing": "2026-10-11T03:43:44.160457+08:00",
+  "wall_seconds": 32.18863193877041,
+  "files_verified": 117,
+  "bytes_hashed": 21550179713,
+  "file_manifest_sha256": "e8a47784fcc25331d646cf134f4004892a43fa5d9830dc3ce85221c15c0ca23f",
+  "gpu_seconds": 0,
+  "new_CNY": 0,
+  "detail": {
+    "vendor_repositories": 12,
+    "regression_suites": 10,
+    "tests": [
+      {
+        "name": "test_geometry",
+        "seconds": 0.2098765019327402
+      },
+      {
+        "name": "test_data",
+        "seconds": 0.2919548824429512
+      },
+      {
+        "name": "test_initialize",
+        "seconds": 0.3789828307926655
+      },
+      {
+        "name": "test_evaluate",
+        "seconds": 0.5267403926700354
+      },
+      {
+        "name": "test_train_adapter",
+        "seconds": 3.5988877192139626
+      },
+      {
+        "name": "test_part2",
+        "seconds": 0.643814392387867
+      },
+      {
+        "name": "test_part2_runtime",
+        "seconds": 0.18813554383814335
+      },
+      {
+        "name": "test_part3",
+        "seconds": 1.8019664343446493
+      },
+      {
+        "name": "test_content_disjoint_protocol",
+        "seconds": 0.043085262179374695
+      },
+      {
+        "name": "test_validation_protocol",
+        "seconds": 0.0534399189054966
+      }
+    ],
+    "environment_snapshot": {
+      "name": "environment_packages",
+      "seconds": 0.4566297419369221
+    },
+    "part2_environment_snapshot": {
+      "name": "part2_environment_packages",
+      "seconds": 0.9184005428105593
+    },
+    "source_snapshot_sha256": "5c8c0c800c5947a63bc15cfce9232c6e8056ca90b4de806a23a6716dda84e163",
+    "historical_numerical_FAILs_overwritten": false
+  },
+  "requires_combined_interpretation": true
+}

@@ -1,0 +1,8 @@
+{
+  "status": "FAILED_INCOMPLETE_CLOSURE",
+  "mode": "integrity",
+  "job_id": "12967756",
+  "wall_seconds": 0.1308752279728651,
+  "traceback": "Traceback (most recent call last):\n  File \"/hpc2hdd/home/hyan904/project/Project_4/scripts/baseline_foundation_20261007/practical_closure_20261011.py\", line 287, in run\n    detail = integrity(folder, binder) if mode == 'integrity' else results(folder, binder)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/hpc2hdd/home/hyan904/project/Project_4/scripts/baseline_foundation_20261007/practical_closure_20261011.py\", line 141, in integrity\n    require(not diff.strip(), 'Tracked vendor changes need explicit review: ' + path)\n  File \"/hpc2hdd/home/hyan904/project/Project_4/scripts/baseline_foundation_20261007/practical_closure_20261011.py\", line 52, in require\n    raise RuntimeError(message)\nRuntimeError: Tracked vendor changes need explicit review: /hpc2hdd/home/hyan904/project/Project_4/vendor/gaussian-splatting\n",
+  "old_artifacts_modified": false
+}

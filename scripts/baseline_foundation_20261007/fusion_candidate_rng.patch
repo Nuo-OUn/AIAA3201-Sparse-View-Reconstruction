@@ -1,0 +1,77 @@
+--- p4/part3/trainer.py (UNCHANGED)
++++ scripts/baseline_foundation_20261007/fusion_candidate_trainer.py (ISOLATED CANDIDATE)
+@@ -98,6 +98,12 @@
+     return accepted, sha256(folder / "generated.json")
+ 
+ 
++def _pseudo_index(queue, count, rng):
++    if not queue:
++        queue.extend(range(count))
++    return queue.pop(rng.randint(0, len(queue) - 1))
++
++
+ def train_stage(args, cfg):
+     started = time.perf_counter()
+     output, dataset_path = Path(args.output), Path(args.dataset)
+@@ -121,8 +127,12 @@
+     inputs = {"dataset_fingerprint": fingerprint, "config_hash": digest(cfg), "seed": args.seed,
+               "branch": args.branch, "round": args.round, "initial_iteration": initial, "final_iteration": final,
+               "parent_checkpoint_sha256": parent_sha, "generated_manifest_sha256": pseudo_hash,
+-              "implementation_sha256": {name: sha256(Path(__file__).parent / name) for name in ("__init__.py", "trainer.py", "views.py")}}
+-    inputs["backend_adapter_sha256"] = {name: sha256(Path(__file__).parents[1] / name) for name in ("train.py", "geometry.py")}
++              "implementation_sha256": {name: sha256(Path(__file__).parents[2] / "p4/part3" / name) for name in ("__init__.py", "trainer.py", "views.py")},
++              "candidate_trainer_sha256": sha256(Path(__file__)),
++              "sampling_protocol": "independent_pseudo_rng_v1",
++              "pseudo_rng_round_policy": "reset_each_new_round_seed_plus_1000003_plus_round; restore_same_stage",
++              "legacy_parent_adoption_authorized": bool(getattr(args, "allow_legacy_parent", False))}
++    inputs["backend_adapter_sha256"] = {name: sha256(Path(__file__).parents[2] / "p4" / name) for name in ("train.py", "geometry.py")}
+     immutable_inputs(output, inputs)
+     latest = output / "checkpoints/latest.pth"
+     if (output / "training_status.json").exists():
+@@ -168,6 +178,7 @@
+     gaussians._exposure.requires_grad_(False)
+     order = [camera.image_name for camera in cameras]
+     remaining, pseudo_remaining = [], []
++    pseudo_rng = random.Random(args.seed + 1000003 + args.round)
+     iteration = initial
+     timing = {"training_seconds": 0., "prior_process_seconds": 0., "jobs": 1, "pseudo_updates": 0}
+     trace = []
+@@ -180,6 +191,9 @@
+             raise ValueError("Continuation changed the seed, fixed protocol, or sparse dataset")
+         if restore_path == latest and state["protocol_hash"] != protocol_hash:
+             raise ValueError("Debug resume changed its stage protocol")
++        if state.get("sampling_protocol") != "independent_pseudo_rng_v1":
++            if restore_path == latest or not getattr(args, "allow_legacy_parent", False):
++                raise ValueError("Legacy checkpoint requires explicit allow_legacy_parent adoption into a NEW candidate stage; same-stage legacy resume forbidden")
+         iteration = int(state["iteration"])
+         if not initial <= iteration <= final or (restore_path != latest and iteration != initial):
+             raise ValueError("Checkpoint iteration is outside this stage")
+@@ -190,6 +204,9 @@
+         if len(set(remaining)) != len(remaining) or any(not isinstance(i, int) or not 0 <= i < len(cameras) for i in remaining):
+             raise ValueError("Invalid real camera sampling recovery queue")
+         if restore_path == latest:
++            if state.get("sampling_protocol") != "independent_pseudo_rng_v1" or "pseudo_rng_state" not in state:
++                raise ValueError("Candidate resume requires saved independent pseudo RNG state")
++            pseudo_rng.setstate(state["pseudo_rng_state"])
+             pseudo_remaining = list(state["remaining_pseudo_indices"])
+             if len(set(pseudo_remaining)) != len(pseudo_remaining) or any(not isinstance(i, int) or not 0 <= i < len(pseudo) for i in pseudo_remaining):
+                 raise ValueError("Invalid pseudo camera sampling recovery queue")
+@@ -213,7 +230,8 @@
+                  "dataset_fingerprint": fingerprint, "seed": args.seed, "iteration": iteration,
+                  "gaussians": gaussians.capture(), "camera_order": order,
+                  "remaining_camera_indices": list(remaining), "remaining_pseudo_indices": list(pseudo_remaining),
+-                 "rng": capture_rng(torch), "timing": saved_timing, "trace": trace, "reason": reason}
++                 "rng": capture_rng(torch), "sampling_protocol": "independent_pseudo_rng_v1",
++                 "pseudo_rng_state": pseudo_rng.getstate(), "timing": saved_timing, "trace": trace, "reason": reason}
+         _atomic_torch_save(torch, state, latest)
+         atomic_json(output / "training_trace.json", trace)
+ 
+@@ -235,7 +253,7 @@
+             # Densification statistics are collected from real support only,
+             # preventing a generated hallucination from controlling topology.
+             if pseudo and step % cfg["pseudo_every"] == 0:
+-                chosen = pseudo[next_camera_index(pseudo_remaining, len(pseudo))]
++                chosen = pseudo[_pseudo_index(pseudo_remaining, len(pseudo), pseudo_rng)]
+                 camera = build_render_camera(chosen["w2c"], chosen["K"], chosen["width"], chosen["height"], torch)
+                 generated_package = backend.render(camera, gaussians, pipe, background, use_trained_exp=False)
+                 generated_target = torch.as_tensor(chosen["pixels"], device="cuda").permute(2, 0, 1)

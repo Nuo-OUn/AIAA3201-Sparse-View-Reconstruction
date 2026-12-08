@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "max_total_cny": 10.0,
+  "authorized_at": "2026-10-03",
+  "reason": "User explicitly approved a maximum of CNY 10 for Part 1 paid compute. Prefer free debug for eligible diagnostics."
+}

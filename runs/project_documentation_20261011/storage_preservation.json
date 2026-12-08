@@ -1,0 +1,89 @@
+{
+  "directories": [
+    {
+      "directory": "data",
+      "resolved": "/hpc2ssd/JH_DATA/spooler/hyan904/Project_4/data",
+      "symlink": true,
+      "preserved": true
+    },
+    {
+      "directory": "weights",
+      "resolved": "/hpc2ssd/JH_DATA/spooler/hyan904/Project_4/weights",
+      "symlink": true,
+      "preserved": true
+    },
+    {
+      "directory": "logs",
+      "resolved": "/hpc2ssd/JH_DATA/spooler/hyan904/Project_4/logs",
+      "symlink": true,
+      "preserved": true
+    },
+    {
+      "directory": "runs",
+      "resolved": "/hpc2ssd/JH_DATA/spooler/hyan904/Project_4/runs",
+      "symlink": true,
+      "preserved": true
+    },
+    {
+      "directory": "envs",
+      "resolved": "/hpc2ssd/JH_DATA/spooler/hyan904/Project_4/envs",
+      "symlink": true,
+      "preserved": true
+    },
+    {
+      "directory": "archive",
+      "resolved": "/hpc2ssd/JH_DATA/spooler/hyan904/Project_4/archive",
+      "symlink": true,
+      "preserved": true
+    },
+    {
+      "directory": ".cache",
+      "resolved": "/hpc2ssd/JH_DATA/spooler/hyan904/Project_4/.cache",
+      "symlink": true,
+      "preserved": true
+    }
+  ],
+  "weight_files": [
+    {
+      "path": "weights/geoquery/geoquery_window_size3_down1.pkl",
+      "bytes": 5227917490
+    },
+    {
+      "path": "weights/geoquery/sd-turbo/vae/diffusion_pytorch_model.safetensors",
+      "bytes": 334643268
+    },
+    {
+      "path": "weights/geoquery/sd-turbo/unet/diffusion_pytorch_model.safetensors",
+      "bytes": 3463726504
+    },
+    {
+      "path": "weights/geoquery/sd-turbo/tokenizer/vocab.json",
+      "bytes": 1059962
+    },
+    {
+      "path": "weights/geoquery/sd-turbo/text_encoder/model.safetensors",
+      "bytes": 1361596304
+    },
+    {
+      "path": "weights/i3dgs/da3-base/model.safetensors",
+      "bytes": 541518028
+    },
+    {
+      "path": "weights/i3dgs/megaloc/model.safetensors",
+      "bytes": 914577436
+    },
+    {
+      "path": "weights/i3dgs/dav2-small/depth_anything_v2_vits.pth",
+      "bytes": 99218434
+    },
+    {
+      "path": "weights/vggt/model.pt",
+      "bytes": 5026874952
+    },
+    {
+      "path": "weights/vggt_omega/vggt_omega_1b_416_reproduce.pt",
+      "bytes": 4576703488
+    }
+  ],
+  "note": "Read-only metadata; checksums retained in frozen release integrity/files.json; no model files transferred locally or deleted"
+}

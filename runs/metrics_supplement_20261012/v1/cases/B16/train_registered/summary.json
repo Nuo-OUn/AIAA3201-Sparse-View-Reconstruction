@@ -1,0 +1,33 @@
+{
+  "status": "complete",
+  "split": "train",
+  "diagnostic": true,
+  "inputs": {
+    "plan_sha256": "e9d76760523ffde79436b633852a47f52c5f6df42ba69a1ec19a9200b89c5f2e",
+    "model_hashes": {
+      "point_cloud.ply": "5ac1e6467f596aa296418c38bc22634164ec31eb1661f29fa0fb9e1c69cd1981"
+    },
+    "script_sha256": "d8b2d3787bfa42592e8365139f79c7fa89be8b804dd8a739bf3f6995ec8318f3",
+    "dataset_fingerprint": "55455b8f7dc0c7d935972a3f996f579afd74b74d5f83a488930eb9d62a0594f4",
+    "scene": "Waymo-405841",
+    "case": "B16",
+    "metric_protocol": "Unchanged pinned project renderers: float RGB PSNR, 3DGS SSIM, LPIPS-Alex v0.1",
+    "targets_sha256": "5fc382647b434efa346a916db570a25bef30f5f2cfcb83c6d0429959481e82ad",
+    "scope": "registered_estimated_cameras"
+  },
+  "metrics": {
+    "frames": 10,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 43.11225683164764,
+    "psnr_infinite": false,
+    "ssim": 0.986550509929657,
+    "lpips_alex": 0.01678626425564289
+  },
+  "per_frame_sha256": "69ee113a5c0f96d110581029dc6a41acc32775c163cd9dea9de37ea48c114009",
+  "evaluation_seconds_this_attempt": 0.9873174249660224,
+  "reference_poses_used_only_for_render_evaluation": false,
+  "model_updated": false,
+  "exposure_fit": false,
+  "not_historical_loss": true,
+  "not_a_generalization_score": true
+}

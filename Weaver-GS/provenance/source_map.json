@@ -1,0 +1,901 @@
+[
+  {
+    "file": "manuscript/cvpr.sty",
+    "source": "manuscript/cvpr.sty",
+    "source_sha256": "ae8e51adc7270b118833b2092310ca1151a19fab0c09b1ab35a485ac4004ac0f",
+    "export_sha256": "ae8e51adc7270b118833b2092310ca1151a19fab0c09b1ab35a485ac4004ac0f",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/figures/fig1_candidate_generation/figure.pdf",
+    "source": "manuscript/figure.pdf",
+    "source_sha256": "150e9c04e13ad9057cabd68de93c4ed60a3a683a915439010801db13e923109f",
+    "export_sha256": "150e9c04e13ad9057cabd68de93c4ed60a3a683a915439010801db13e923109f",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/figures/fig2_mpqs_architecture/figure.pdf",
+    "source": "manuscript/figure.pdf",
+    "source_sha256": "3e74bca8b8da37b18b849c943a4506ca195cfe91efd10975f199994f6691bd8d",
+    "export_sha256": "3e74bca8b8da37b18b849c943a4506ca195cfe91efd10975f199994f6691bd8d",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/figures/fig3_qualitative_results/figure.pdf",
+    "source": "manuscript/figure.pdf",
+    "source_sha256": "e7ea1db839829fef62857ae0cee946e5534761e892328c26fefb3c30da25d78f",
+    "export_sha256": "e7ea1db839829fef62857ae0cee946e5534761e892328c26fefb3c30da25d78f",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/ieeenat_fullname.bst",
+    "source": "manuscript/ieeenat_fullname.bst",
+    "source_sha256": "e38e6166bd7b1e6d23a1b79dcdb55c656e4fcdbe91bdf6b50d827e6b5d1aacfc",
+    "export_sha256": "e38e6166bd7b1e6d23a1b79dcdb55c656e4fcdbe91bdf6b50d827e6b5d1aacfc",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/main.tex",
+    "source": "manuscript/main.tex",
+    "source_sha256": "e1fa9fb16e5d81e9641a60d142ccd1fa1853c6a48d19c7347d584a20fb51755c",
+    "export_sha256": "e1fa9fb16e5d81e9641a60d142ccd1fa1853c6a48d19c7347d584a20fb51755c",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/preamble.tex",
+    "source": "manuscript/preamble.tex",
+    "source_sha256": "d27c215d09ed14c720bb3087f11e402ac52b178887ec53ebc59aa26a827409d3",
+    "export_sha256": "d27c215d09ed14c720bb3087f11e402ac52b178887ec53ebc59aa26a827409d3",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/README.md",
+    "source": "manuscript/README.md",
+    "source_sha256": "a7809b9cf61d4a192fb536a323a359eebe5ce6ebbf32824275fa033be8ee8b5c",
+    "export_sha256": "a7809b9cf61d4a192fb536a323a359eebe5ce6ebbf32824275fa033be8ee8b5c",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/references.bib",
+    "source": "manuscript/references.bib",
+    "source_sha256": "13fe4fb9e5b800c9b1a0421d0494f6c47efaca2a7798309362108ce47fb331a1",
+    "export_sha256": "13fe4fb9e5b800c9b1a0421d0494f6c47efaca2a7798309362108ce47fb331a1",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/sections/abstract.tex",
+    "source": "manuscript/abstract.tex",
+    "source_sha256": "2354c1dd7e99472bd851663eafffdeb958651fe4c282344c9a6af1b35ef529b1",
+    "export_sha256": "2354c1dd7e99472bd851663eafffdeb958651fe4c282344c9a6af1b35ef529b1",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/sections/conclusion.tex",
+    "source": "manuscript/conclusion.tex",
+    "source_sha256": "25b035e2ca35cca98894a65452ffa4587f9a1566c9aed609d3e7b3ba51668cb7",
+    "export_sha256": "25b035e2ca35cca98894a65452ffa4587f9a1566c9aed609d3e7b3ba51668cb7",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/sections/experiments.tex",
+    "source": "manuscript/experiments.tex",
+    "source_sha256": "e3a9f49ce2adc1d3c54e3886e0102aeaa13b277228b1d7d55387775de25aee0c",
+    "export_sha256": "e3a9f49ce2adc1d3c54e3886e0102aeaa13b277228b1d7d55387775de25aee0c",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/sections/introduction.tex",
+    "source": "manuscript/introduction.tex",
+    "source_sha256": "fa3954232945dc9d6535c2dc437986313a8276e59c06a5990ff47203e9b72d1d",
+    "export_sha256": "fa3954232945dc9d6535c2dc437986313a8276e59c06a5990ff47203e9b72d1d",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/sections/limitations.tex",
+    "source": "manuscript/limitations.tex",
+    "source_sha256": "ae6e703edb82e207df451cc937abb0b79fa77cdecd0ded2eb581af812c88b0d0",
+    "export_sha256": "ae6e703edb82e207df451cc937abb0b79fa77cdecd0ded2eb581af812c88b0d0",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/sections/llm_statement.tex",
+    "source": "manuscript/llm_statement.tex",
+    "source_sha256": "7045814f359e2349a28b9ec188fef83cb2c48694e0974bc570a0d12513ec8c6b",
+    "export_sha256": "7045814f359e2349a28b9ec188fef83cb2c48694e0974bc570a0d12513ec8c6b",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/sections/method.tex",
+    "source": "manuscript/method.tex",
+    "source_sha256": "0e4425b7cc3680420ebe51abe125c67448e4e77244fb518624195210f45daeb5",
+    "export_sha256": "0e4425b7cc3680420ebe51abe125c67448e4e77244fb518624195210f45daeb5",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/sections/related_work.tex",
+    "source": "manuscript/related_work.tex",
+    "source_sha256": "c83bbbd90b0a915647a60e24fdb00921cdc9c399ef351f2efc727bf01cf5bd22",
+    "export_sha256": "c83bbbd90b0a915647a60e24fdb00921cdc9c399ef351f2efc727bf01cf5bd22",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/sections/supplement_body.tex",
+    "source": "manuscript/supplement_body.tex",
+    "source_sha256": "cb941a2997d0e362773b3d38970b595a4cc84fa691ceb26ded457eadc9c9a033",
+    "export_sha256": "cb941a2997d0e362773b3d38970b595a4cc84fa691ceb26ded457eadc9c9a033",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/supplement.pdf",
+    "source": "manuscript/supplement.pdf",
+    "source_sha256": "3d16a729fe2ca0d8367f255f61a1ae7b7cf8dd16c874253f8bc5aa36f20ab93a",
+    "export_sha256": "3d16a729fe2ca0d8367f255f61a1ae7b7cf8dd16c874253f8bc5aa36f20ab93a",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/supplement.tex",
+    "source": "manuscript/supplement.tex",
+    "source_sha256": "3b1c92ec177e16d9e9e832246f53c03a33278d3ce06688180ad9a9811790f83a",
+    "export_sha256": "3b1c92ec177e16d9e9e832246f53c03a33278d3ce06688180ad9a9811790f83a",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/tables/compute_cost.tex",
+    "source": "manuscript/compute_cost.tex",
+    "source_sha256": "321eeee1ceed21e86b653a67249c6c89694546e6ff42199ac1620eff5a97cef8",
+    "export_sha256": "321eeee1ceed21e86b653a67249c6c89694546e6ff42199ac1620eff5a97cef8",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/tables/controlled_studies.tex",
+    "source": "manuscript/controlled_studies.tex",
+    "source_sha256": "d8fa292e2a89e648d242843e73f15d19391a2aa34337c46cf59f3490371e813f",
+    "export_sha256": "d8fa292e2a89e648d242843e73f15d19391a2aa34337c46cf59f3490371e813f",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/tables/main_results.tex",
+    "source": "manuscript/main_results.tex",
+    "source_sha256": "64d774da8f3f8ba63ba4b18fc4712707367beb18afc5654cab976745ff12b4d8",
+    "export_sha256": "64d774da8f3f8ba63ba4b18fc4712707367beb18afc5654cab976745ff12b4d8",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/tables/model_configuration.tex",
+    "source": "manuscript/model_configuration.tex",
+    "source_sha256": "b21a41c96a7445341f2624ebab3bacaa184dbaebb6cb7df65c32faa9a49c030c",
+    "export_sha256": "b21a41c96a7445341f2624ebab3bacaa184dbaebb6cb7df65c32faa9a49c030c",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/tables/ood_results.tex",
+    "source": "manuscript/ood_results.tex",
+    "source_sha256": "97114da105d36952cbbc278c50fbd2ad5c5b5b6f67d9dce6aecaf2be4547d781",
+    "export_sha256": "97114da105d36952cbbc278c50fbd2ad5c5b5b6f67d9dce6aecaf2be4547d781",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/tables/selection_rules.tex",
+    "source": "manuscript/selection_rules.tex",
+    "source_sha256": "780c343e39940817350b4b5340a497c3e67a56a5bd578a87741bb91ec1642657",
+    "export_sha256": "780c343e39940817350b4b5340a497c3e67a56a5bd578a87741bb91ec1642657",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "manuscript/Weaver-GS.pdf",
+    "source": "manuscript/Weaver-GS.pdf",
+    "source_sha256": "953210a2a7eadcd2b34d47abfd2c291796b015f54e695f5ae8b9b7e0652870c0",
+    "export_sha256": "953210a2a7eadcd2b34d47abfd2c291796b015f54e695f5ae8b9b7e0652870c0",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "results/official_active_per_scene.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/official_active_per_scene.csv",
+    "source_sha256": "dc32a5661d751b17dc709f26064d724da1e73493d18eced33fa4f5222f1d1a29",
+    "export_sha256": "dc32a5661d751b17dc709f26064d724da1e73493d18eced33fa4f5222f1d1a29",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "results/official_scene_equal_means.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/official_scene_equal_means.csv",
+    "source_sha256": "c0ebc4a1cedfbe8b5427c88edc41ef8aebb307ccbd6aa5a79510df33efe67adf",
+    "export_sha256": "d206ac8fd471ba61b75e1634e37102c31b2a8fe432f3533976a1917c7952c874",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "results/controls_per_scene.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/controls_per_scene.csv",
+    "source_sha256": "e0c4ab3bf7a899863addb6e6fc3342219ab95f7b8dc4a94792a1b1332c358279",
+    "export_sha256": "e0c4ab3bf7a899863addb6e6fc3342219ab95f7b8dc4a94792a1b1332c358279",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "results/official_gsfixer_ood_per_scene.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/official_gsfixer_ood_per_scene.csv",
+    "source_sha256": "2535160898dc6cc0452c711a5a78da79a59e9aaeab06600d00ed328ccdb5364e",
+    "export_sha256": "2535160898dc6cc0452c711a5a78da79a59e9aaeab06600d00ed328ccdb5364e",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "results/selector_scene_equal_means.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/selector_scene_equal_means.csv",
+    "source_sha256": "b086ecd9225b8a3aa3432c4065eb54008963b9cba0d7ab471acdb957398da38b",
+    "export_sha256": "b086ecd9225b8a3aa3432c4065eb54008963b9cba0d7ab471acdb957398da38b",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "results/selector_scene_view_stage_means.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/selector_scene_view_stage_means.csv",
+    "source_sha256": "a4ddf67212608716cf44511a8ef5c10b0ccef4228bf7078da9614accf5b3c44f",
+    "export_sha256": "a4ddf67212608716cf44511a8ef5c10b0ccef4228bf7078da9614accf5b3c44f",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "results/selector_paired_bootstrap.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/selector_paired_bootstrap.csv",
+    "source_sha256": "0075feb699c89af22b372ee7d15bdb4d0793183b1e8f5b282b284339df46ecd7",
+    "export_sha256": "0075feb699c89af22b372ee7d15bdb4d0793183b1e8f5b282b284339df46ecd7",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "results/paired_scene_gains.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/paired_scene_gains.csv",
+    "source_sha256": "894b55e5d89cf4f0bf8373b7f5a3d647ba33f18a332b0186bd192c42de68a5bb",
+    "export_sha256": "894b55e5d89cf4f0bf8373b7f5a3d647ba33f18a332b0186bd192c42de68a5bb",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "results/paired_scene_uncertainty.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/paired_scene_uncertainty.csv",
+    "source_sha256": "547b906f9d1ce6f16d8735d37f3694f3ae45be98f206666d93108ddef9307e3d",
+    "export_sha256": "547b906f9d1ce6f16d8735d37f3694f3ae45be98f206666d93108ddef9307e3d",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "provenance/experiment_closeout.json",
+    "source": "outputs/Weaver-GS_visualizations/data/experiment_closeout.json",
+    "source_sha256": "d04bfab1ce5cf8aa5ae60628b7afc91741c1f21d3675dbf3db0b330785e6e4a8",
+    "export_sha256": "d676a8005cff51640c24c6370bc8e178253c11ed914a5dd605e8dc29bfbb3c0d",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "provenance/provenance.json",
+    "source": "outputs/Weaver-GS_visualizations/data/provenance.json",
+    "source_sha256": "7bab4f813b0bedb5abe3ab0045e34581ed6213492a5f82a3bb9b531e26cc6798",
+    "export_sha256": "a246637d45af4208ac06ded83d074847da4688d890200d08e8aa26df992ac528",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "results/development/legacy_four_scene_results.json",
+    "source": "paper/internal/evidence/development_values_for_writing.json",
+    "source_sha256": "3edfbfb9e2360da0ef52a83297656c772661bddb84adf3dfd64e2b012abdb9e8",
+    "export_sha256": "3edfbfb9e2360da0ef52a83297656c772661bddb84adf3dfd64e2b012abdb9e8",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "configs/scale399_protocol.json",
+    "source": "results/qss_scale399_prepare_20261108/scale399_protocol.json",
+    "source_sha256": "b45897667576361b5941bf9c09f7d35867d86a89b7b5cb9f69911218da49a2d4",
+    "export_sha256": "460d3fc493d48c8b9efbea07265949ffcc2565c8f343e5bf75fafcf0a3c9b382",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "configs/qss_preprocessing.json",
+    "source": "results/qss_scale399_prepare_20261108/qss_preprocessing.json",
+    "source_sha256": "66427d7e9b6021d22801a491db9ad933c2efd0110f1b8ab32e86ecabd75c5ac4",
+    "export_sha256": "51b83b3f443eb9edce05c09f5aa269adf8ae83ecde9264de8e0d5cd92d6748a3",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "configs/scorer_split.json",
+    "source": "results/qss_scale399_prepare_20261108/scorer_split.json",
+    "source_sha256": "f9f1675c84e0cfceb17efe9dbca076f97a005d1912c5a118c8950286749043c8",
+    "export_sha256": "f9f1675c84e0cfceb17efe9dbca076f97a005d1912c5a118c8950286749043c8",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "configs/train_scene_ids.txt",
+    "source": "results/qss_scale399_prepare_20261108/train_scene_ids.txt",
+    "source_sha256": "b8f73c5200d70168678150dd80e2cf4e38979196acac74ceaabb97b1b7b6e8eb",
+    "export_sha256": "b8f73c5200d70168678150dd80e2cf4e38979196acac74ceaabb97b1b7b6e8eb",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "configs/test_scene_ids.txt",
+    "source": "results/qss_scale399_prepare_20261108/test_scene_ids.txt",
+    "source_sha256": "c0082ad36ee80ff2b000fa77dd115cf671d25d547f04aea3d6230d7cecad86e8",
+    "export_sha256": "c0082ad36ee80ff2b000fa77dd115cf671d25d547f04aea3d6230d7cecad86e8",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "configs/ood_scene_ids.txt",
+    "source": "results/qss_scale399_prepare_20261108/ood_scene_ids.txt",
+    "source_sha256": "51b83bab8bc4cc4d6ed4d3b81e3a8f8149f6a858b6ef224a144c2b79242ed60a",
+    "export_sha256": "51b83bab8bc4cc4d6ed4d3b81e3a8f8149f6a858b6ef224a144c2b79242ed60a",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "configs/official_weight_provenance.json",
+    "source": "results/qss_scale399_prepare_20261108/official_weight_provenance.json",
+    "source_sha256": "8c754b47aa4fd54a624ca6c9a87e2da5762e99a3de84d25f168b3bf52ee00a1b",
+    "export_sha256": "0568269d48ececf613b55f921fab4d40b206e1a210a74a1aaf6bd0d00766d5e1",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "configs/environment_readonly.json",
+    "source": "results/qss_scale399_prepare_20261108/environment_readonly.json",
+    "source_sha256": "e235faa03be9402ad0c1c1ab0b130819d3bb845005daf8f0a6c2cf8e13a2f971",
+    "export_sha256": "43fa41d27162bdfe7041aa676da7992cbf19dbb5862b1600c61c810ee85973bc",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "configs/catalog_readonly_sources.json",
+    "source": "results/qss_scale399_prepare_20261108/catalog_readonly_sources.json",
+    "source_sha256": "934e57b00a803aca2d23e071efe174606fafece8523512af0026e00cfd0793c4",
+    "export_sha256": "3b6bba3d4ec530ae5089dab04ea40332f51e1cd08db91f3e5d985a236716f70b",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "visualization/data/controls_per_scene.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/controls_per_scene.csv",
+    "source_sha256": "e0c4ab3bf7a899863addb6e6fc3342219ab95f7b8dc4a94792a1b1332c358279",
+    "export_sha256": "e0c4ab3bf7a899863addb6e6fc3342219ab95f7b8dc4a94792a1b1332c358279",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "visualization/data/official_active_per_scene.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/official_active_per_scene.csv",
+    "source_sha256": "dc32a5661d751b17dc709f26064d724da1e73493d18eced33fa4f5222f1d1a29",
+    "export_sha256": "dc32a5661d751b17dc709f26064d724da1e73493d18eced33fa4f5222f1d1a29",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "visualization/data/official_gsfixer_ood_per_scene.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/official_gsfixer_ood_per_scene.csv",
+    "source_sha256": "2535160898dc6cc0452c711a5a78da79a59e9aaeab06600d00ed328ccdb5364e",
+    "export_sha256": "2535160898dc6cc0452c711a5a78da79a59e9aaeab06600d00ed328ccdb5364e",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "visualization/data/official_scene_equal_means.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/official_scene_equal_means.csv",
+    "source_sha256": "c0ebc4a1cedfbe8b5427c88edc41ef8aebb307ccbd6aa5a79510df33efe67adf",
+    "export_sha256": "d206ac8fd471ba61b75e1634e37102c31b2a8fe432f3533976a1917c7952c874",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "visualization/data/paired_scene_gains.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/paired_scene_gains.csv",
+    "source_sha256": "894b55e5d89cf4f0bf8373b7f5a3d647ba33f18a332b0186bd192c42de68a5bb",
+    "export_sha256": "60ccdcdc9bd663a397d4929c3afd3348ab596d3cd02c97f1daa6506d4a2a9566",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "visualization/data/paired_scene_uncertainty.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/paired_scene_uncertainty.csv",
+    "source_sha256": "547b906f9d1ce6f16d8735d37f3694f3ae45be98f206666d93108ddef9307e3d",
+    "export_sha256": "63f1599a5671ed1fc01511ef4f2e1fd56938b4ac40eb7310c12fdd5643aff69b",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "visualization/data/selector_paired_bootstrap.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/selector_paired_bootstrap.csv",
+    "source_sha256": "0075feb699c89af22b372ee7d15bdb4d0793183b1e8f5b282b284339df46ecd7",
+    "export_sha256": "0075feb699c89af22b372ee7d15bdb4d0793183b1e8f5b282b284339df46ecd7",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "visualization/data/selector_scene_equal_means.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/selector_scene_equal_means.csv",
+    "source_sha256": "b086ecd9225b8a3aa3432c4065eb54008963b9cba0d7ab471acdb957398da38b",
+    "export_sha256": "b086ecd9225b8a3aa3432c4065eb54008963b9cba0d7ab471acdb957398da38b",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "visualization/data/selector_scene_view_stage_means.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/selector_scene_view_stage_means.csv",
+    "source_sha256": "a4ddf67212608716cf44511a8ef5c10b0ccef4228bf7078da9614accf5b3c44f",
+    "export_sha256": "a4ddf67212608716cf44511a8ef5c10b0ccef4228bf7078da9614accf5b3c44f",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "visualization/data/official_main_per_scene.csv",
+    "source": "outputs/Weaver-GS_visualizations/data/official_active_per_scene.csv",
+    "source_sha256": "dc32a5661d751b17dc709f26064d724da1e73493d18eced33fa4f5222f1d1a29",
+    "export_sha256": "dc32a5661d751b17dc709f26064d724da1e73493d18eced33fa4f5222f1d1a29",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "visualization/code/build_atlas.py",
+    "source": "outputs/Weaver-GS_visualizations/code/build_atlas.py",
+    "source_sha256": "d7fb97216f61843cbb101de1ab0fc409b9c21835ec84a45f226965a405819914",
+    "export_sha256": "d7fb97216f61843cbb101de1ab0fc409b9c21835ec84a45f226965a405819914",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "visualization/code/captions.json",
+    "source": "outputs/Weaver-GS_visualizations/code/captions.json",
+    "source_sha256": "a3d1800906acf323505232659436921d5af96ec9e744b2d6755d8ca427558168",
+    "export_sha256": "a3d1800906acf323505232659436921d5af96ec9e744b2d6755d8ca427558168",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "visualization/code/figure_common.py",
+    "source": "outputs/Weaver-GS_visualizations/code/figure_common.py",
+    "source_sha256": "fa043516949a3bb86c5e173e6d788a0a8b238295a781975ab1e32cd55a4d66ec",
+    "export_sha256": "67e3eafb73b3068af96163bd126487db52ad4227b2d0b445cd3839fad045dfde",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "visualization/code/plot_qualitative.py",
+    "source": "outputs/Weaver-GS_visualizations/code/plot_qualitative.py",
+    "source_sha256": "c909dd433e89ef5801568c0fd21173532f26b33443f48c27c1e180bc92534fa0",
+    "export_sha256": "c909dd433e89ef5801568c0fd21173532f26b33443f48c27c1e180bc92534fa0",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "visualization/code/plot_statistics.py",
+    "source": "outputs/Weaver-GS_visualizations/code/plot_statistics.py",
+    "source_sha256": "f30accac567faed3843f3f9651418698fef10c6961a25a626a0d418b719bcf55",
+    "export_sha256": "f30accac567faed3843f3f9651418698fef10c6961a25a626a0d418b719bcf55",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "visualization/code/requirements.txt",
+    "source": "outputs/Weaver-GS_visualizations/code/requirements.txt",
+    "source_sha256": "49ad58d7799162b19bd0b29b00a8569e6339288d91a3f02d158105de9964a23e",
+    "export_sha256": "49ad58d7799162b19bd0b29b00a8569e6339288d91a3f02d158105de9964a23e",
+    "transformation": "path anonymization; scientific values unchanged"
+  },
+  {
+    "file": "visualization/01_reconstruction_comparison/reconstruction_additional_scenes.pdf",
+    "source": "outputs/Weaver-GS_visualizations/01_reconstruction_comparison/reconstruction_additional_scenes.pdf",
+    "source_sha256": "ffc1b24fe424f44f8bdcc5ac3c36d5d4a7482215214d07069eee0c81ee845c15",
+    "export_sha256": "35abb595089d0b8208d0d8641dc3cf2ec5e3fd836ae96ffa0f8c581b253e35c0",
+    "transformation": "Portable export; source and exported content hashes recorded separately"
+  },
+  {
+    "file": "visualization/01_reconstruction_comparison/reconstruction_comparison.pdf",
+    "source": "outputs/Weaver-GS_visualizations/01_reconstruction_comparison/reconstruction_comparison.pdf",
+    "source_sha256": "b7887a0d4394e5a64371df4ecf9eae97e1e322f966045a612bfd1089974bccd7",
+    "export_sha256": "f9a7edbd70981cd1aa1847858e9222cbeaac28c1a3145e4587cf66f5bd037f51",
+    "transformation": "Portable export; source and exported content hashes recorded separately"
+  },
+  {
+    "file": "visualization/02_direct_repair/direct_repair_details.pdf",
+    "source": "outputs/Weaver-GS_visualizations/02_direct_repair/direct_repair_details.pdf",
+    "source_sha256": "61a9e7feb6075a9091cfece9d4ed04cd9734098d5ae5eac568acf475cb8acf47",
+    "export_sha256": "ae68e2b6a9c386477ece08ff3907b2ab568f349ea52a43ea0b2f158cc6422521",
+    "transformation": "Portable export; source and exported content hashes recorded separately"
+  },
+  {
+    "file": "visualization/02_direct_repair/direct_repair_full_context_1.pdf",
+    "source": "outputs/Weaver-GS_visualizations/02_direct_repair/direct_repair_full_context_1.pdf",
+    "source_sha256": "e27c0748f18c766350a51080e8443919d636df2b8b707b107793efbbe5246a89",
+    "export_sha256": "fdfdb66018cd050e1ac371e8776b2fcedb98dac6a76701e71341ac22401e6238",
+    "transformation": "Portable export; source and exported content hashes recorded separately"
+  },
+  {
+    "file": "visualization/02_direct_repair/direct_repair_full_context_2.pdf",
+    "source": "outputs/Weaver-GS_visualizations/02_direct_repair/direct_repair_full_context_2.pdf",
+    "source_sha256": "8107210b311a1e40195860ac0be6fdde1437e930ee4f2ab55b9915f17b3ad856",
+    "export_sha256": "46e492a94343d6d476d2af440934b6f6338e352ad5030237f8886bd21eeba307",
+    "transformation": "Portable export; source and exported content hashes recorded separately"
+  },
+  {
+    "file": "visualization/02_direct_repair/direct_repair_full_context_3.pdf",
+    "source": "outputs/Weaver-GS_visualizations/02_direct_repair/direct_repair_full_context_3.pdf",
+    "source_sha256": "e4a6eefca66b1758b502c04f6df83849e128a301999712175b2d22f4e67ab4e0",
+    "export_sha256": "0e531cc139ad54c2881030ad62be1e88cd3c72f488b09f1601d2a9894e888831",
+    "transformation": "Portable export; source and exported content hashes recorded separately"
+  },
+  {
+    "file": "visualization/02_direct_repair/direct_repair_full_context_4.pdf",
+    "source": "outputs/Weaver-GS_visualizations/02_direct_repair/direct_repair_full_context_4.pdf",
+    "source_sha256": "1b21da7f8e7ea07edd828ca4db92e1538905657b8a8beb1d16df0725b073f037",
+    "export_sha256": "9de2cf4a668fb54bd62c269ad0c4d84b7f5b5751363ada9a3b7d22c24b6fd012",
+    "transformation": "Portable export; source and exported content hashes recorded separately"
+  },
+  {
+    "file": "visualization/03_temporal_selection/temporal_selection.pdf",
+    "source": "outputs/Weaver-GS_visualizations/03_temporal_selection/temporal_selection.pdf",
+    "source_sha256": "e58dd4618502b1e302c20bea777ab209fac0ce0b7dba54ee1f28a7996bcb2f41",
+    "export_sha256": "ee5823a891f79638554e2ea3729e03b31f8f7b4bf48728cf87b5a0db92aee97b",
+    "transformation": "Portable export; source and exported content hashes recorded separately"
+  },
+  {
+    "file": "visualization/03_temporal_selection/temporal_selection_indoor.pdf",
+    "source": "outputs/Weaver-GS_visualizations/03_temporal_selection/temporal_selection_indoor.pdf",
+    "source_sha256": "afe3d3e0fb2a0d388288080e145376767279e6e3a2e2a4d92edcf33aa48316a7",
+    "export_sha256": "9bcb6713d08620c325b296a5edb477b3e1a23b76c5288a85345d9cd210ec6376",
+    "transformation": "Portable export; source and exported content hashes recorded separately"
+  },
+  {
+    "file": "visualization/04_selector_effectiveness/selector_breakdown.pdf",
+    "source": "outputs/Weaver-GS_visualizations/04_selector_effectiveness/selector_breakdown.pdf",
+    "source_sha256": "2f66c83618884a51c364c4479a85a8e22400cb20b5b62e835a181572c71812e3",
+    "export_sha256": "50f3a25b710f1c305f20b0e0951b1209b973e501050f2cb05cc89261e4747cbd",
+    "transformation": "Portable export; source and exported content hashes recorded separately"
+  },
+  {
+    "file": "visualization/04_selector_effectiveness/selector_effectiveness.pdf",
+    "source": "outputs/Weaver-GS_visualizations/04_selector_effectiveness/selector_effectiveness.pdf",
+    "source_sha256": "737c2b7df674f58c32e3db13f98ed9d243056159562c9ccd1e6abb1331adc35e",
+    "export_sha256": "8e2758318ebc172cfdb81d8c0386252732b7bcfb2d667df09aa254b093b096f5",
+    "transformation": "Portable export; source and exported content hashes recorded separately"
+  },
+  {
+    "file": "visualization/04_selector_effectiveness/selector_training_target_top1.pdf",
+    "source": "outputs/Weaver-GS_visualizations/04_selector_effectiveness/selector_training_target_top1.pdf",
+    "source_sha256": "cdae41be512502bb819c1a66eb1921f3b8af799a4877a379067f7ee8d9493ca7",
+    "export_sha256": "cb771ecf8e1c6dae64cd3c54d8cb9f360632eed9bd417882241636f8d6427746",
+    "transformation": "Portable export; source and exported content hashes recorded separately"
+  },
+  {
+    "file": "visualization/05_scene_gain_distribution/all_scene_gains_vs_normal.pdf",
+    "source": "outputs/Weaver-GS_visualizations/05_scene_gain_distribution/all_scene_gains_vs_normal.pdf",
+    "source_sha256": "67ca3add4a4c54eb39050d7799072cbcef5935d961e3a890976dd99b272707dd",
+    "export_sha256": "46868b6c1582f7cd9660c19e547f03fbb6b99fab425b62655afa4e1aed457db1",
+    "transformation": "Portable export; source and exported content hashes recorded separately"
+  },
+  {
+    "file": "visualization/05_scene_gain_distribution/all_scene_gains_vs_random.pdf",
+    "source": "outputs/Weaver-GS_visualizations/05_scene_gain_distribution/all_scene_gains_vs_random.pdf",
+    "source_sha256": "aa87e09f1a5df8ac14872ba44157fad5a39cae03d4d1ec5bb798e4d36f852c54",
+    "export_sha256": "609df08f7748eb4278083030ae40259d340b28e45a316af81f370e034e0e5b83",
+    "transformation": "Portable export; source and exported content hashes recorded separately"
+  },
+  {
+    "file": "visualization/05_scene_gain_distribution/scene_gains_main.pdf",
+    "source": "outputs/Weaver-GS_visualizations/05_scene_gain_distribution/scene_gains_main.pdf",
+    "source_sha256": "5325dedec6071b489ec7b45c0e1d0deb4d95c37aeb538a68c9ffe728e44f921c",
+    "export_sha256": "0ae377b4698af9d7b05a45019f57aeef1f91986392dd32255d977e0abcd640d1",
+    "transformation": "Portable export; source and exported content hashes recorded separately"
+  },
+  {
+    "file": "visualization/05_scene_gain_distribution/scene_gains_ood.pdf",
+    "source": "outputs/Weaver-GS_visualizations/05_scene_gain_distribution/scene_gains_ood.pdf",
+    "source_sha256": "cef3ad26b09724a022a47b2c7f3e46acd2a92264940f79cc38a1d708d1f3baa3",
+    "export_sha256": "e354d974ea264bfbbc52de36d6ab817ceda6a380a255688aa202d108eb8d88c0",
+    "transformation": "Portable export; source and exported content hashes recorded separately"
+  },
+  {
+    "file": "visualization/Weaver-GS_visualizations.pdf",
+    "source": "outputs/Weaver-GS_visualizations/Weaver-GS_visualizations.pdf",
+    "source_sha256": "acc7748f144b9c08d3a36cfe89129293f83764203134cc63936cbb1d44d04027",
+    "export_sha256": "b0b2b6c92ab320ae9e38805d3d291e6ae31e84140a20063caacdee0debd5712d",
+    "transformation": "Portable export; source and exported content hashes recorded separately"
+  },
+  {
+    "file": "visualization/overview.png",
+    "source": "outputs/Weaver-GS_visualizations/overview.png",
+    "source_sha256": "13c365781273aa2a34dba3504f93e2c70229df8617fc73560bbf3f924eafe515",
+    "export_sha256": "13c365781273aa2a34dba3504f93e2c70229df8617fc73560bbf3f924eafe515",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "visualization/captions.md",
+    "source": "outputs/Weaver-GS_visualizations/captions.md",
+    "source_sha256": "92cf0fbdb2390f20a6add3f509bf3ed4a8bd34753d4aea77e0ef27e41831e109",
+    "export_sha256": "92cf0fbdb2390f20a6add3f509bf3ed4a8bd34753d4aea77e0ef27e41831e109",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "code/campaign/allocation.py",
+    "source": "campaign/allocation.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "778e6418830fc4e492e07c215e4e625d40dca88132ededf71467f72cc1fdd3ad",
+    "export_sha256": "778e6418830fc4e492e07c215e4e625d40dca88132ededf71467f72cc1fdd3ad",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/camera_math.py",
+    "source": "campaign/camera_math.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "696207da6879d3c30bf699a5e0a944ff450ff1043d076af26445fdca2583f19c",
+    "export_sha256": "696207da6879d3c30bf699a5e0a944ff450ff1043d076af26445fdca2583f19c",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/common.py",
+    "source": "campaign/common.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "38810bd65cb427c03dd03ed909e93958eca107f6ae908a7c217c7901a4413939",
+    "export_sha256": "f0a3253f652d5ad1790f87cb11b35aa6858e79a05f45107d3376a52501dc4b16",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/geometry_math.py",
+    "source": "campaign/geometry_math.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "2683bd425b4132165a9f2103d63e781dd3c7c45e3caeefcfc254bbd1c2ce27e3",
+    "export_sha256": "2683bd425b4132165a9f2103d63e781dd3c7c45e3caeefcfc254bbd1c2ce27e3",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/gpu_tasks.py",
+    "source": "campaign/gpu_tasks.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "899da30b071370ee5caf1dec3d50fc98a4163c2596fff3783fc4356fce098161",
+    "export_sha256": "c3b905f2886b4c1da366327660878e8215d9488f5a98b1fe0a00cf6c361ef42f",
+    "transformation": "path anonymization; retain dependency calculation functions only"
+  },
+  {
+    "file": "code/campaign/knn_runtime.py",
+    "source": "campaign/knn_runtime.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "97597dccf988bea30d35f424303bf98f3ae0bc0201d7156441e578622b8da68a",
+    "export_sha256": "97597dccf988bea30d35f424303bf98f3ae0bc0201d7156441e578622b8da68a",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/native_join_correspondence.py",
+    "source": "campaign/native_join_correspondence.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "fe987a0e9bff276383565bf80a4d87487e22b8e1c97847be835331b15462a9e6",
+    "export_sha256": "fe987a0e9bff276383565bf80a4d87487e22b8e1c97847be835331b15462a9e6",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/official_ood_policy.py",
+    "source": "campaign/official_ood_policy.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "4caffa78debcbc7b9f9d139c69dabb3a4bd1087b9fddc403e9558a0c94328f8a",
+    "export_sha256": "c65f4ab5749c9b384bc674eef16c80f1e9c98af92c897eddd7bc784eb93626ec",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/paper_controls_policy.py",
+    "source": "campaign/paper_controls_policy.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "26dac660ec85698772cf669461122a9abf7a25e6b6d926fe0b89a2dcdc414f66",
+    "export_sha256": "ebe9a066652ee28fcb8c3341af5c8f7ada0f4da0ea7db7d782b09d07ca365813",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/paper_controls_selection.py",
+    "source": "campaign/paper_controls_selection.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "db0241cd724e57023524ee40a158bf2c7318ed63588146c15cd01bf92c064374",
+    "export_sha256": "db0241cd724e57023524ee40a158bf2c7318ed63588146c15cd01bf92c064374",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/phase3_hardware.py",
+    "source": "campaign/phase3_hardware.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "a9871f653b4cb8d394b086d785e3a8567e32dcdd3f474e76ff8a0990523a4ab7",
+    "export_sha256": "a9871f653b4cb8d394b086d785e3a8567e32dcdd3f474e76ff8a0990523a4ab7",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/pikachu_admission_exception.py",
+    "source": "campaign/pikachu_admission_exception.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "8c103039359025d590ba21dedab0956a575856faa585595f9a1c47a9ee071627",
+    "export_sha256": "a8cf66e98040b8271c6a8029477b8dfa84a73cb73863f762f09292b8d921a239",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/publisher_geometry.py",
+    "source": "campaign/publisher_geometry.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "dd7bdf981f4567286a43186b6b207d29d7c3d9ce26cad25fd472db5bc55073fe",
+    "export_sha256": "dd7bdf981f4567286a43186b6b207d29d7c3d9ce26cad25fd472db5bc55073fe",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/qss_core.py",
+    "source": "campaign/qss_core.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "51f826a854dbe60a4cdfea791b8d67840f0d282c1fd980369952d366c6cb251f",
+    "export_sha256": "51f826a854dbe60a4cdfea791b8d67840f0d282c1fd980369952d366c6cb251f",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/qss_features.py",
+    "source": "campaign/qss_features.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "39be036d9db90e82ddb0bec0e58bdef92378bc9934646d87cfd0c12ec68542ce",
+    "export_sha256": "fedab98470287eee3314faddb64a7ca4b4eed13631a61f0ffcfaa56a32c9f4c2",
+    "transformation": "path anonymization; retain dependency calculation functions only"
+  },
+  {
+    "file": "code/campaign/qss_model.py",
+    "source": "campaign/qss_model.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "c6ec0e8ea03e7f65028130a99ed4d0cf1fc1b5d4ec286fcafc89e4be66f7eec4",
+    "export_sha256": "c6ec0e8ea03e7f65028130a99ed4d0cf1fc1b5d4ec286fcafc89e4be66f7eec4",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/qss_prepare.py",
+    "source": "campaign/qss_prepare.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "74dc73750964567d5e5177b36c19460552cbf991a9445072c38741b1d6e15ce9",
+    "export_sha256": "e697207774e284ec61fc85f3c61cfc06fefd510bbb911502f8cbf2e432cf30df",
+    "transformation": "path anonymization; retain dependency calculation functions only"
+  },
+  {
+    "file": "code/campaign/qssp_patch.py",
+    "source": "campaign/qssp_patch.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "4ba2758fd559a1e1dbcc963ad024011e0a539209141f77a74f055c556995e14d",
+    "export_sha256": "e26bbc55be0739bd17007d7b2b713be8ebcac164701e07222bf6d5fdb3358bc5",
+    "transformation": "path anonymization; retain dependency calculation functions only"
+  },
+  {
+    "file": "code/campaign/qualify.py",
+    "source": "campaign/qualify.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "74d6229fd6c7f895ca80e1a601e55a4f9055e9a1fc35895368bb60e77107ab6b",
+    "export_sha256": "74d6229fd6c7f895ca80e1a601e55a4f9055e9a1fc35895368bb60e77107ab6b",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/scale399_artifacts.py",
+    "source": "campaign/scale399_artifacts.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "ef2753d9e47203fbee97470673fbac262e324b67b25edf133f7bd61f2a8de772",
+    "export_sha256": "f81f964bd7e43359455f650867908c5c06727e1469cec8506c40a1ae1ea99bf5",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/scale399_case_identity.py",
+    "source": "campaign/scale399_case_identity.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "f3cc691a7386b601c8f05d1086ea5bac95efb9e6bb89036d9596b620ff4dc67f",
+    "export_sha256": "f3cc691a7386b601c8f05d1086ea5bac95efb9e6bb89036d9596b620ff4dc67f",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/scale399_data.py",
+    "source": "campaign/scale399_data.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "7d216e5247f4806af63b116be5c5f4ef8650034b870307593b2849eefeca9dec",
+    "export_sha256": "2be0d3e727b0ab6fdafb7a07ef017a8e1b36f90ab68c0e48911d7968ea7671e0",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/scale399_empty_split_adapter.py",
+    "source": "campaign/scale399_empty_split_adapter.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "759cb10c2aaf3e9750a75f4f5961c51f0ae8af73f27b4261b31e2f00b0478034",
+    "export_sha256": "759cb10c2aaf3e9750a75f4f5961c51f0ae8af73f27b4261b31e2f00b0478034",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/scale399_features.py",
+    "source": "campaign/scale399_features.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "6eb09985dd432d991a071967770cb1a110ff62bc5b88ff94ac76e2edbc353f2a",
+    "export_sha256": "6eb09985dd432d991a071967770cb1a110ff62bc5b88ff94ac76e2edbc353f2a",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/scale399_native_entry.py",
+    "source": "campaign/scale399_native_entry.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "75a5f195e3fba1fa17004d192a2137f4824eeddba76a4000281c8b805afc3ddf",
+    "export_sha256": "75a5f195e3fba1fa17004d192a2137f4824eeddba76a4000281c8b805afc3ddf",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/scale399_ood_admission.py",
+    "source": "campaign/scale399_ood_admission.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "2f7ed2b8c84b39479af15553757524c4a9600924e82056d3c721efb4a9311c50",
+    "export_sha256": "2f7ed2b8c84b39479af15553757524c4a9600924e82056d3c721efb4a9311c50",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/scale399_plan.py",
+    "source": "campaign/scale399_plan.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "a3f0c5a4c236c9f2fd289856a5fec4595bb23e62dab4f47f2110cb54e386878e",
+    "export_sha256": "c0fe09b1e8d4adc05340c00acb5ca8a40e78ea8796fd91d157eed42dcc816198",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/scale399_preparation.py",
+    "source": "campaign/scale399_preparation.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "60c3843e146d7d415eb3492db56351fb5fa5b9cd4468b0790a029c886479f1b4",
+    "export_sha256": "5980a6a4d37270e8038dfe62944278fe61c0f2729cdd46ac94f5bda8d769855f",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/scale399_qss.py",
+    "source": "campaign/scale399_qss.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "46d7833cab96d7132ebd94553207d5a80f743d4617567a05729e7ccf4f9bfe68",
+    "export_sha256": "46d7833cab96d7132ebd94553207d5a80f743d4617567a05729e7ccf4f9bfe68",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/scale399_reconstruction.py",
+    "source": "campaign/scale399_reconstruction.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "7975983dc176e647676214d2aa61da14e8b486fa302072dffb372f7c7cd1f3b2",
+    "export_sha256": "7975983dc176e647676214d2aa61da14e8b486fa302072dffb372f7c7cd1f3b2",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/campaign/scale399_training.py",
+    "source": "campaign/scale399_training.py",
+    "revision": "e8d4556044426c55992dcd0f5f04e372af1e9534",
+    "source_sha256": "86031e5df4030bd2b577d6791adbc79eb781a46b09b40d3f4fdb6ab17f3c8b71",
+    "export_sha256": "86031e5df4030bd2b577d6791adbc79eb781a46b09b40d3f4fdb6ab17f3c8b71",
+    "transformation": "path anonymization; scientific implementation retained"
+  },
+  {
+    "file": "code/gsfixer_public_metric/metric.py",
+    "source": "work/ConsistencyGS-qss-phase3/gsfixer_public_metric/metric.py",
+    "source_sha256": "0b90060774ad790094e2d1d51f7a11d5fd9c4836ca4c62eb7fb899ef43f4a08a",
+    "export_sha256": "0b90060774ad790094e2d1d51f7a11d5fd9c4836ca4c62eb7fb899ef43f4a08a",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "code/gsfixer_public_metric/official_source.json",
+    "source": "work/ConsistencyGS-qss-phase3/gsfixer_public_metric/official_source.json",
+    "source_sha256": "67184cf919f768422d0b297578e028bf19c7151a7d070cb4c377bbc0690d3b0a",
+    "export_sha256": "67184cf919f768422d0b297578e028bf19c7151a7d070cb4c377bbc0690d3b0a",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "code/gsfixer_public_metric/__init__.py",
+    "source": "work/ConsistencyGS-qss-phase3/gsfixer_public_metric/__init__.py",
+    "source_sha256": "5efa842956e18b4de38741084df1f480afbada35ebf77021522ce36ae2b61019",
+    "export_sha256": "5efa842956e18b4de38741084df1f480afbada35ebf77021522ce36ae2b61019",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "code/gsfixer_public_metric/official/Reconstruction/metrics.py",
+    "source": "work/ConsistencyGS-qss-phase3/gsfixer_public_metric/official/Reconstruction/metrics.py",
+    "source_sha256": "09837e0231283995b31a3a2db1dd4df5af296624be1ee98b6715ffd5c17a04a5",
+    "export_sha256": "09837e0231283995b31a3a2db1dd4df5af296624be1ee98b6715ffd5c17a04a5",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "code/gsfixer_public_metric/official/Reconstruction/lpipsPyTorch/__init__.py",
+    "source": "work/ConsistencyGS-qss-phase3/gsfixer_public_metric/official/Reconstruction/lpipsPyTorch/__init__.py",
+    "source_sha256": "199806f293c6a9a994be9413da51867bd494e1b64d8863e5004d5690763c42ee",
+    "export_sha256": "199806f293c6a9a994be9413da51867bd494e1b64d8863e5004d5690763c42ee",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "code/gsfixer_public_metric/official/Reconstruction/utils/image_utils.py",
+    "source": "work/ConsistencyGS-qss-phase3/gsfixer_public_metric/official/Reconstruction/utils/image_utils.py",
+    "source_sha256": "fdce5877dbcbe8300fb8091f22248e4be703c06ded6719e636c381d929a81f37",
+    "export_sha256": "fdce5877dbcbe8300fb8091f22248e4be703c06ded6719e636c381d929a81f37",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "code/gsfixer_public_metric/official/Reconstruction/utils/loss_utils.py",
+    "source": "work/ConsistencyGS-qss-phase3/gsfixer_public_metric/official/Reconstruction/utils/loss_utils.py",
+    "source_sha256": "18cdd66483826cbcce3ea1bf59b771c7cf40a31605a856faffe2df065359dd2d",
+    "export_sha256": "18cdd66483826cbcce3ea1bf59b771c7cf40a31605a856faffe2df065359dd2d",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "code/gsfixer_public_metric/official/Reconstruction/lpipsPyTorch/modules/lpips.py",
+    "source": "work/ConsistencyGS-qss-phase3/gsfixer_public_metric/official/Reconstruction/lpipsPyTorch/modules/lpips.py",
+    "source_sha256": "5a0cdf6e88d535e54184ad7c84119816b9ad95ab8256450ec0ec2afb6024c037",
+    "export_sha256": "5a0cdf6e88d535e54184ad7c84119816b9ad95ab8256450ec0ec2afb6024c037",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "code/gsfixer_public_metric/official/Reconstruction/lpipsPyTorch/modules/networks.py",
+    "source": "work/ConsistencyGS-qss-phase3/gsfixer_public_metric/official/Reconstruction/lpipsPyTorch/modules/networks.py",
+    "source_sha256": "82a85751c9c944c91428f17b8231ebd402ed5240b98d8da09f8289fbf5038c41",
+    "export_sha256": "82a85751c9c944c91428f17b8231ebd402ed5240b98d8da09f8289fbf5038c41",
+    "transformation": "byte-exact"
+  },
+  {
+    "file": "code/gsfixer_public_metric/official/Reconstruction/lpipsPyTorch/modules/utils.py",
+    "source": "work/ConsistencyGS-qss-phase3/gsfixer_public_metric/official/Reconstruction/lpipsPyTorch/modules/utils.py",
+    "source_sha256": "6adfdc407c2f7d6868f74fa306476ae6979be6500dc45b165c4fc19727356ecc",
+    "export_sha256": "6adfdc407c2f7d6868f74fa306476ae6979be6500dc45b165c4fc19727356ecc",
+    "transformation": "byte-exact"
+  }
+]

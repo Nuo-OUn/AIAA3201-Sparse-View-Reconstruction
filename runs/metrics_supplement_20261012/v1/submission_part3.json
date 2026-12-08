@@ -1,0 +1,25 @@
+{
+  "argv": [
+    "/hpc2hdd/home/hyan904/project/Project_4/envs/part1/bin/python",
+    "-B",
+    "scripts/submit_job.py",
+    "--stage",
+    "s1_metrics_p3_20261012",
+    "--time",
+    "00:10:00",
+    "--cpus",
+    "4",
+    "--mem",
+    "16G",
+    "--",
+    "bash",
+    "scripts/run_python.sh",
+    "-B",
+    "scripts/metrics_supplement_20261012/batch.py",
+    "--part",
+    "part3"
+  ],
+  "returncode": 0,
+  "stdout": "{\"status\": \"SUBMITTED\", \"stage\": \"s1_metrics_p3_20261012\", \"job_id\": \"12986392\", \"job_name\": \"p4_s1_metrics_p3_20261012\", \"request_id\": \"4d0c79fa10d643788f34e2129c170c50\", \"cost_reserved_cny\": \"0.00\", \"rate_cny_per_hour\": \"0.00\", \"resources\": {\"partition\": \"debug\", \"gpu\": \"a40:1\", \"cpus\": 4, \"nodes_checked\": [{\"node\": \"cpu1-75\", \"state\": \"mixed\", \"gres\": \"(null)\"}, {\"node\": \"cpu3-1\", \"state\": \"idle\", \"gres\": \"(null)\"}, {\"node\": \"cpu3-2\", \"state\": \"idle\", \"gres\": \"(null)\"}, {\"node\": \"cpu3-18\", \"state\": \"idle\", \"gres\": \"(null)\"}, {\"node\": \"cpu3-19\", \"state\": \"idle\", \"gres\": \"(null)\"}, {\"node\": \"gpu3-9\", \"state\": \"mixed\", \"gres\": \"gpu:a40:8(S:0)\"}], \"eligible_nodes\": [\"gpu3-9\"]}, \"storage\": {\"used_kb\": 178116992, \"in_doubt_kb\": 136176}, \"partition_snapshot\": \"cpu1-75|mixed|(null)\\ncpu3-1|idle|(null)\\ncpu3-2|idle|(null)\\ncpu3-18|idle|(null)\\ncpu3-19|idle|(null)\\ngpu3-9|mixed|gpu:a40:8(S:0)\\n\", \"command\": [\"bash\", \"scripts/run_python.sh\", \"-B\", \"scripts/metrics_supplement_20261012/batch.py\", \"--part\", \"part3\"], \"sbatch_command\": [\"sbatch\", \"--parsable\", \"--job-name=p4_s1_metrics_p3_20261012\", \"--partition=debug\", \"--qos=debug\", \"--ntasks=1\", \"--cpus-per-task=4\", \"--mem=16G\", \"--time=00:10:00\", \"--deadline=2026-10-12T12:21:31\", \"--chdir=/hpc2hdd/home/hyan904/project/Project_4\", \"--output=/hpc2hdd/home/hyan904/project/Project_4/logs/%x-%j.out\", \"--error=/hpc2hdd/home/hyan904/project/Project_4/logs/%x-%j.err\", \"--comment=project4_request_4d0c79fa10d643788f34e2129c170c50\", \"--gres=gpu:a40:1\", \"--wrap\", \"exec bash scripts/run_python.sh -B scripts/metrics_supplement_20261012/batch.py --part part3\"], \"forecast\": {\"basis\": \"Conservative bounds; throughput has not been measured.\", \"queue_wait\": {\"estimate\": \"unknown\", \"latest_start_allowance_minutes\": 360}, \"stage_runtime\": {\"stage\": \"s1_metrics_p3_20261012\", \"walltime_limit_seconds\": 600}, \"evaluation_groups\": \"Not estimated by this wrapper; report each required group in the stage controller.\", \"export_summary\": \"Included in this job walltime only if present in its command.\", \"total_to_validated_results\": \"Unknown until workload throughput and remaining evaluation stages are known.\"}, \"reconciled\": []}\n",
+  "stderr": ""
+}

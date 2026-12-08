@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "created": "2026-10-24T06:51:59.545214+00:00",
+  "models": [
+    "G0",
+    "W0",
+    "W1"
+  ],
+  "scenes": [
+    "S2-kitchen",
+    "S2-KITTI360-0000-0128-0367",
+    "official_room6"
+  ],
+  "endpoint": 30000,
+  "initial": 7000,
+  "generation_at": [
+    7000,
+    17000,
+    27000
+  ],
+  "evaluation_at": [
+    7000,
+    17000,
+    27000,
+    30000
+  ],
+  "clips_per_round": 7,
+  "frames": 49,
+  "height": 480,
+  "width": 720,
+  "denoising_steps": 50,
+  "cfg": 6,
+  "seed": 43,
+  "training": "Unchanged project_v1 native TrainManager.train, original full densification/pruning/opacity reset",
+  "pseudo_weight": "sin((global_iteration-7000)/(30000-7000)*pi), lambda_reg=1; never reset per round",
+  "native_final_iteration": "Native final 30000 logs backward but skips optimizer.step: 22999 new step CALLS; actual per-group Adam counters reported separately because densification can replace gradients",
+  "exposure": "Rendering disabled, parent exposure state preserved; absent p4 exposure initialized frozen identity",
+  "trajectories": "Native ellipse/nearest training anchors/interpolation; three paths precomputed once with seed43, shared by all models",
+  "real_sampling": "Original native ReplayDataLoader, independent common torch seed at each real-view draw to prevent branch-dependent densification RNG altering view order",
+  "generated_sampling": "Original StatefulRegSet, independent common torch seed at each draw; all 343 generated frames retained as native",
+  "metrics": "float RGB, native SSIM 11x11 and LPIPS-Alex v0.1, no exposure fitting; fixed30k final, no checkpoint selection",
+  "resource": {
+    "partition": "emergency_gpu",
+    "qos": "emergency_gpu",
+    "gpu": "a800",
+    "array": "0-8%4",
+    "gpus_per_task": 1,
+    "wall_seconds": 14400,
+    "soft_seconds": 13200,
+    "hard_gpu_seconds": 172800,
+    "target_gpu_hours": [
+      23,
+      32
+    ]
+  },
+  "independence": "official_room6 excluded from Consistency-GS LoRA/weight selection; previously used for original GSFixer reference; not foundation-pretraining-unseen claim",
+  "coexistence": "W2/W5 chain continues independently; no cancellation, shared accounting or dependency",
+  "limitations": [
+    "kitchen/KITTI were development scenes; room is known dense-SfM camera protocol with public fallback6, not exact author split",
+    "Project reference poses used only by evaluation; pose error retained, never tuned on test scores",
+    "Single frozen LoRA training seed and generation seed; no significance claim"
+  ]
+}

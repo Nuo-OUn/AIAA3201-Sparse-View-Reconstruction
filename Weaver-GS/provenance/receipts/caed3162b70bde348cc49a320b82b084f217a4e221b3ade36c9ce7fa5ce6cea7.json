@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "task": {
+    "task_id": "analysis/rgb_only",
+    "stage": "offline_ablation",
+    "account": "owner_b",
+    "gpus": 0,
+    "depends_on": [
+      "publish/model/QSS_Frame"
+    ],
+    "priority": 500,
+    "status": "NOT_SUBMITTED",
+    "variant": "rgb_only",
+    "full_reconstruction": false
+  },
+  "task_id": "analysis/rgb_only",
+  "task_sha256": "ba262e13bffcc55c9a4decceb4d70f0197c047bab7c68b2a8a1c41e4968c66cf",
+  "spec": {
+    "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_exchange_20261108/owner_b/specs/caed3162b70bde348cc49a320b82b084f217a4e221b3ade36c9ce7fa5ce6cea7.json",
+    "bytes": 10514,
+    "sha256": "42d8d215cbc6e0fb236a82670b3dc9c5b943595b9e62cc61980409bf02142280"
+  },
+  "completion": {
+    "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_exchange_20261108/owner_b/scorer/ablations/rgb_only/complete.json",
+    "bytes": 2358,
+    "sha256": "497a6714d289fcfed4bca235336c619f4b3398bb5a41cfbbf66f1ecfc548339e"
+  },
+  "allocation": {
+    "account": "owner_b",
+    "job_id": "13886910",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "elapsed_seconds": 121.0,
+    "alloc_tres": "billing=4,cpu=4,mem=32G,node=1"
+  },
+  "account": "owner_b",
+  "job_id": "13886910",
+  "slurm_state": "COMPLETED",
+  "slurm_exit": "0:0"
+}

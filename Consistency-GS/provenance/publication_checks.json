@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "Publication checks only; no new GPU execution",
+  "cpu_regressions": {
+    "module": "scripts.consistency_gs_scale_20261025.test_contracts",
+    "tests": 12,
+    "passed": 12
+  },
+  "metric_tables": "Regenerated from per-camera CSV; normal mode and fixed test30k kept separate",
+  "source_checks": "Python AST, internal imports, relocated path/token scan, source and payload hashes",
+  "workspace_export": "Fresh-directory CPU export succeeds; external inputs remain required",
+  "exclusions": [
+    "model weights",
+    "datasets",
+    "videos",
+    "credentials",
+    "G1 canceled reconstruction subpackage and old 3D report"
+  ]
+}

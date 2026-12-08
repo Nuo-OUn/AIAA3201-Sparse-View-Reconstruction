@@ -1,0 +1,32 @@
+{
+  "status": "complete",
+  "action": "train",
+  "started_at": "2026-10-08T02:28:02.973395+00:00",
+  "slurm_job_id": "12942567",
+  "argv": [
+    "train",
+    "--dataset",
+    "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/_dataset",
+    "--parent",
+    "runs/part3/Re10k-1/seed2026/R0/checkpoints/latest.pth",
+    "--origin",
+    "runs/part3/Re10k-1/seed2026/R0/checkpoints/latest.pth",
+    "--output",
+    "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R1",
+    "--branch",
+    "C2",
+    "--round",
+    "1",
+    "--config",
+    "configs/part3.json",
+    "--seed",
+    "2026",
+    "--max-seconds",
+    "660",
+    "--generated",
+    "runs/baseline_foundation_20261007/fusion/shared_r1_v1/Re10k-1/C2/generation",
+    "--allow-legacy-parent"
+  ],
+  "ended_at": "2026-10-08T02:28:58.261863+00:00",
+  "process_seconds": 55.28849938703934
+}

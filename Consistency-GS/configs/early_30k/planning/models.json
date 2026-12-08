@@ -1,0 +1,40 @@
+{
+  "G0": {
+    "adapter": null,
+    "source": "original GSFixer"
+  },
+  "W0": {
+    "adapter": {
+      "path": "${ARTIFACT_ROOT}/gsfixer_multimode_weight_sweep_20261023/run/training/W0/endpoints/adapter_320.pt",
+      "sha256": "2a13163bdf3e362163f9819e25b075bba85ade0c5eea48e68f5319754c810f96",
+      "bytes": 264454386
+    },
+    "endpoint": {
+      "path": "${ARTIFACT_ROOT}/gsfixer_multimode_weight_sweep_20261023/run/training/W0/endpoint_320.json",
+      "sha256": "fe79d2ef0686c21bf828525908efb24404c403e0a9ffb3efbdc4f29ddc328f15",
+      "bytes": 621
+    },
+    "source_protocol": {
+      "path": "${ARTIFACT_ROOT}/gsfixer_multimode_weight_sweep_20261023/run/protocol.json",
+      "sha256": "8dce18ed4e4877d74646ec19132a6332abdb139d9877a7eeb615dfa079cd1d0b",
+      "bytes": 6988
+    }
+  },
+  "W1": {
+    "adapter": {
+      "path": "${ARTIFACT_ROOT}/gsfixer_multimode_weight_sweep_20261023/run/training/W1/endpoints/adapter_320.pt",
+      "sha256": "38e3d1180846811438443bdb0787f47f44fe4ce333f5ef5782d2b7f6b7807dd6",
+      "bytes": 264454386
+    },
+    "endpoint": {
+      "path": "${ARTIFACT_ROOT}/gsfixer_multimode_weight_sweep_20261023/run/training/W1/endpoint_320.json",
+      "sha256": "f2a9092dd47707c28f66c2b77d51a7871e7b66829a353334e450e820b0b556b5",
+      "bytes": 621
+    },
+    "source_protocol": {
+      "path": "${ARTIFACT_ROOT}/gsfixer_multimode_weight_sweep_20261023/run/protocol.json",
+      "sha256": "8dce18ed4e4877d74646ec19132a6332abdb139d9877a7eeb615dfa079cd1d0b",
+      "bytes": 6988
+    }
+  }
+}

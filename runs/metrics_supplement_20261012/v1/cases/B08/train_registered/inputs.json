@@ -1,0 +1,13 @@
+{
+  "plan_sha256": "e9d76760523ffde79436b633852a47f52c5f6df42ba69a1ec19a9200b89c5f2e",
+  "model_hashes": {
+    "point_cloud.ply": "892fb0025c0dc5aa2957c169cfe7ccbd42a804b9a8334811e7ddb957bb8a56c4"
+  },
+  "script_sha256": "d8b2d3787bfa42592e8365139f79c7fa89be8b804dd8a739bf3f6995ec8318f3",
+  "dataset_fingerprint": "dcdd4583b117575e8d6885161cb7dfaf47b3702cb47d689a14e763ab08e277d0",
+  "scene": "Re10k-1",
+  "case": "B08",
+  "metric_protocol": "Unchanged pinned project renderers: float RGB PSNR, 3DGS SSIM, LPIPS-Alex v0.1",
+  "targets_sha256": "6dcf1e80ef1301f7eebfb5b9f732a82304a2dc1e715ae02f6d14ca97f768e7bd",
+  "scope": "registered_estimated_cameras"
+}

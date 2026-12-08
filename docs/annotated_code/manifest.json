@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "status": "READING_ONLY",
+  "created_for": "project_documentation_20261011",
+  "production_source_modified": false,
+  "frozen_release": "runs/baseline_practical_closure_20261011/release_v1",
+  "transformation": "Insert only ordinary # comments and blank lines; retain original executable tokens and docstrings.",
+  "runtime_warning": "Never execute the relocated mirror. Import resolution, __file__ and source byte hashes belong to the original production files.",
+  "files": [
+    {
+      "source": "p4/data.py",
+      "source_sha256": "f042e23dc6c5adf5f7a52172ba9f88164092fba42439972471f492bf267a670d",
+      "annotated": "docs/annotated_code/p4/data.py",
+      "purpose": "数据入口：把原始 RGB 按固定编号拆分、去畸变、缩放，并写出逐帧哈希清单。",
+      "inserted_blocks": 17,
+      "inserted_comment_lines": 26
+    },
+    {
+      "source": "p4/initialize.py",
+      "source_sha256": "047e2035677092a1a8949fc6d8dd4dbcbf99ee6fae69eb0e8d23c7a1080b6b30",
+      "annotated": "docs/annotated_code/p4/initialize.py",
+      "purpose": "初始化入口：COLMAP / VGGT / VGGT-Ω 从同一组训练 RGB 产生相机和点云，再导出统一格式。",
+      "inserted_blocks": 17,
+      "inserted_comment_lines": 28
+    },
+    {
+      "source": "p4/geometry.py",
+      "source_sha256": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+      "annotated": "docs/annotated_code/p4/geometry.py",
+      "purpose": "几何公共层：统一相机方向、像素中心、四元数、点投影和轨迹对齐，避免各方法坐标口径不同。",
+      "inserted_blocks": 18,
+      "inserted_comment_lines": 27
+    },
+    {
+      "source": "p4/train.py",
+      "source_sha256": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+      "annotated": "docs/annotated_code/p4/train.py",
+      "purpose": "Part 1 训练适配层：调用锁定版本的官方 3DGS，保留完整 K，并保存可安全恢复的作业状态。",
+      "inserted_blocks": 25,
+      "inserted_comment_lines": 36
+    },
+    {
+      "source": "p4/evaluate.py",
+      "source_sha256": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+      "annotated": "docs/annotated_code/p4/evaluate.py",
+      "purpose": "独立评价入口：只用训练相机拟合全局对齐，在固定参考测试/验证相机上渲染并记录逐帧指标。",
+      "inserted_blocks": 18,
+      "inserted_comment_lines": 24
+    },
+    {
+      "source": "p4/evaluation_protocol.py",
+      "source_sha256": "a6c36c030560be692692200e815ceff3c48b81d595a93f86fe71e56a03422d00",
+      "annotated": "docs/annotated_code/p4/evaluation_protocol.py",
+      "purpose": "正式评价范围：从已保存逐帧结果中选获准且内容独立的测试/验证图，不训练、不渲染。",
+      "inserted_blocks": 4,
+      "inserted_comment_lines": 9
+    },
+    {
+      "source": "p4/baseline_results.py",
+      "source_sha256": "e95512b2b04579a8411fa7e1fe1085c0cbeb1016d0fb7ff9dbe4d593412cbf29",
+      "annotated": "docs/annotated_code/p4/baseline_results.py",
+      "purpose": "测试集正式汇总入口：从已完成评估重选固定图像，产生新的可追溯表，不覆盖旧报告。",
+      "inserted_blocks": 7,
+      "inserted_comment_lines": 12
+    },
+    {
+      "source": "p4/validation_results.py",
+      "source_sha256": "93bf256d94d38f43d73a3ebc94ea564606a37fed242be371705472ee55080b5c",
+      "annotated": "docs/annotated_code/p4/validation_results.py",
+      "purpose": "验证集汇总入口：复用同一聚合实现，但强制 validation 角色和独立的验证集名单。",
+      "inserted_blocks": 3,
+      "inserted_comment_lines": 6
+    },
+    {
+      "source": "p4/part2/pipeline.py",
+      "source_sha256": "25afda5fc2b1d618124c86879715f5aca5841fda6f365747a943c44fb6acc486",
+      "annotated": "docs/annotated_code/p4/part2/pipeline.py",
+      "purpose": "Part 2 桥接层：把允许的 full/sparse 训练 RGB 交给原生 i3dgs，再导出给 Part 3 的稀疏相机/点云。",
+      "inserted_blocks": 12,
+      "inserted_comment_lines": 21
+    },
+    {
+      "source": "p4/part2/evaluation.py",
+      "source_sha256": "be8b9531881338307901a625ce09e878b4cb9b3d9f871fffd93f3a1cefa305ec",
+      "annotated": "docs/annotated_code/p4/part2/evaluation.py",
+      "purpose": "Part 2 独立评估：加载原生 i3dgs 层级模型，统一图像指标与相机投影，同时报告有效轨迹覆盖率。",
+      "inserted_blocks": 9,
+      "inserted_comment_lines": 13
+    },
+    {
+      "source": "p4/part3/__init__.py",
+      "source_sha256": "050cbe909a142373e0023f7059a45171d4a2cd1624a0460497c91f86d9530e71",
+      "annotated": "docs/annotated_code/p4/part3/__init__.py",
+      "purpose": "Part 3 公共约定：稀疏输入验证、训练相机插值、置信度代理以及父模型/文件来源核验。",
+      "inserted_blocks": 11,
+      "inserted_comment_lines": 16
+    },
+    {
+      "source": "p4/part3/trainer.py",
+      "source_sha256": "5bd7dbbd69ee4e166f8406eec0b178890b794fb8ec68fa5cecfad910f711be11",
+      "annotated": "docs/annotated_code/p4/part3/trainer.py",
+      "purpose": "闭环训练：始终保留真实图监督，按预定频率加入生成图，并恢复模型、Adam、采样队列与随机状态。",
+      "inserted_blocks": 18,
+      "inserted_comment_lines": 26
+    },
+    {
+      "source": "p4/part3/views.py",
+      "source_sha256": "dc54fcd86ec4c577f43b9a46a406c3fdd1ad6ec2ffed32697ae20cc6753ee8a4",
+      "annotated": "docs/annotated_code/p4/part3/views.py",
+      "purpose": "闭环生成接口：从指定父 GS 渲染 RGB/深度，调用 GeoQuery，再记录生成图、置信度与完整来源。",
+      "inserted_blocks": 15,
+      "inserted_comment_lines": 22
+    },
+    {
+      "source": "p4/part3/plan.py",
+      "source_sha256": "36a50ed7e54068e67c3a545b7cb9add2b360281dd545098ad66a65f9b726f9a9",
+      "annotated": "docs/annotated_code/p4/part3/plan.py",
+      "purpose": "通用阶段图构造器：描述 R0 → 渲染 → 生成 → 训练 → 评估的依赖，只构造计划，不执行作业。",
+      "inserted_blocks": 9,
+      "inserted_comment_lines": 14
+    }
+  ]
+}

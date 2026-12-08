@@ -1,0 +1,386 @@
+[
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P0A",
+    "mode": "normal",
+    "seed": 42,
+    "training_seed": 20261023,
+    "task": "S2-kitchen__p0__P0A__normal__s42"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P0A",
+    "mode": "normal",
+    "seed": 2026,
+    "training_seed": 20261023,
+    "task": "S2-kitchen__p0__P0A__normal__s2026"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P0A",
+    "mode": "reverse",
+    "seed": 42,
+    "training_seed": 20261023,
+    "task": "S2-kitchen__p0__P0A__reverse__s42"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P0A",
+    "mode": "reverse",
+    "seed": 2026,
+    "training_seed": 20261023,
+    "task": "S2-kitchen__p0__P0A__reverse__s2026"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P0A",
+    "mode": "nonuniform",
+    "seed": 42,
+    "training_seed": 20261023,
+    "task": "S2-kitchen__p0__P0A__nonuniform__s42"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P0A",
+    "mode": "nonuniform",
+    "seed": 2026,
+    "training_seed": 20261023,
+    "task": "S2-kitchen__p0__P0A__nonuniform__s2026"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P0A",
+    "mode": "normal",
+    "seed": 42,
+    "training_seed": 20261023,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P0A__normal__s42"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P0A",
+    "mode": "normal",
+    "seed": 2026,
+    "training_seed": 20261023,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P0A__normal__s2026"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P0A",
+    "mode": "reverse",
+    "seed": 42,
+    "training_seed": 20261023,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P0A__reverse__s42"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P0A",
+    "mode": "reverse",
+    "seed": 2026,
+    "training_seed": 20261023,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P0A__reverse__s2026"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P0A",
+    "mode": "nonuniform",
+    "seed": 42,
+    "training_seed": 20261023,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P0A__nonuniform__s42"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P0A",
+    "mode": "nonuniform",
+    "seed": 2026,
+    "training_seed": 20261023,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P0A__nonuniform__s2026"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P1A",
+    "mode": "normal",
+    "seed": 42,
+    "training_seed": 20261023,
+    "task": "S2-kitchen__p0__P1A__normal__s42"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P1A",
+    "mode": "normal",
+    "seed": 2026,
+    "training_seed": 20261023,
+    "task": "S2-kitchen__p0__P1A__normal__s2026"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P1A",
+    "mode": "reverse",
+    "seed": 42,
+    "training_seed": 20261023,
+    "task": "S2-kitchen__p0__P1A__reverse__s42"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P1A",
+    "mode": "reverse",
+    "seed": 2026,
+    "training_seed": 20261023,
+    "task": "S2-kitchen__p0__P1A__reverse__s2026"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P1A",
+    "mode": "nonuniform",
+    "seed": 42,
+    "training_seed": 20261023,
+    "task": "S2-kitchen__p0__P1A__nonuniform__s42"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P1A",
+    "mode": "nonuniform",
+    "seed": 2026,
+    "training_seed": 20261023,
+    "task": "S2-kitchen__p0__P1A__nonuniform__s2026"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P1A",
+    "mode": "normal",
+    "seed": 42,
+    "training_seed": 20261023,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P1A__normal__s42"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P1A",
+    "mode": "normal",
+    "seed": 2026,
+    "training_seed": 20261023,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P1A__normal__s2026"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P1A",
+    "mode": "reverse",
+    "seed": 42,
+    "training_seed": 20261023,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P1A__reverse__s42"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P1A",
+    "mode": "reverse",
+    "seed": 2026,
+    "training_seed": 20261023,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P1A__reverse__s2026"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P1A",
+    "mode": "nonuniform",
+    "seed": 42,
+    "training_seed": 20261023,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P1A__nonuniform__s42"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P1A",
+    "mode": "nonuniform",
+    "seed": 2026,
+    "training_seed": 20261023,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P1A__nonuniform__s2026"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P0B",
+    "mode": "normal",
+    "seed": 42,
+    "training_seed": 20261025,
+    "task": "S2-kitchen__p0__P0B__normal__s42"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P0B",
+    "mode": "normal",
+    "seed": 2026,
+    "training_seed": 20261025,
+    "task": "S2-kitchen__p0__P0B__normal__s2026"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P0B",
+    "mode": "reverse",
+    "seed": 42,
+    "training_seed": 20261025,
+    "task": "S2-kitchen__p0__P0B__reverse__s42"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P0B",
+    "mode": "reverse",
+    "seed": 2026,
+    "training_seed": 20261025,
+    "task": "S2-kitchen__p0__P0B__reverse__s2026"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P0B",
+    "mode": "nonuniform",
+    "seed": 42,
+    "training_seed": 20261025,
+    "task": "S2-kitchen__p0__P0B__nonuniform__s42"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P0B",
+    "mode": "nonuniform",
+    "seed": 2026,
+    "training_seed": 20261025,
+    "task": "S2-kitchen__p0__P0B__nonuniform__s2026"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P0B",
+    "mode": "normal",
+    "seed": 42,
+    "training_seed": 20261025,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P0B__normal__s42"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P0B",
+    "mode": "normal",
+    "seed": 2026,
+    "training_seed": 20261025,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P0B__normal__s2026"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P0B",
+    "mode": "reverse",
+    "seed": 42,
+    "training_seed": 20261025,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P0B__reverse__s42"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P0B",
+    "mode": "reverse",
+    "seed": 2026,
+    "training_seed": 20261025,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P0B__reverse__s2026"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P0B",
+    "mode": "nonuniform",
+    "seed": 42,
+    "training_seed": 20261025,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P0B__nonuniform__s42"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P0B",
+    "mode": "nonuniform",
+    "seed": 2026,
+    "training_seed": 20261025,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P0B__nonuniform__s2026"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P1B",
+    "mode": "normal",
+    "seed": 42,
+    "training_seed": 20261025,
+    "task": "S2-kitchen__p0__P1B__normal__s42"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P1B",
+    "mode": "normal",
+    "seed": 2026,
+    "training_seed": 20261025,
+    "task": "S2-kitchen__p0__P1B__normal__s2026"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P1B",
+    "mode": "reverse",
+    "seed": 42,
+    "training_seed": 20261025,
+    "task": "S2-kitchen__p0__P1B__reverse__s42"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P1B",
+    "mode": "reverse",
+    "seed": 2026,
+    "training_seed": 20261025,
+    "task": "S2-kitchen__p0__P1B__reverse__s2026"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P1B",
+    "mode": "nonuniform",
+    "seed": 42,
+    "training_seed": 20261025,
+    "task": "S2-kitchen__p0__P1B__nonuniform__s42"
+  },
+  {
+    "pair": "S2-kitchen__p0",
+    "model": "P1B",
+    "mode": "nonuniform",
+    "seed": 2026,
+    "training_seed": 20261025,
+    "task": "S2-kitchen__p0__P1B__nonuniform__s2026"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P1B",
+    "mode": "normal",
+    "seed": 42,
+    "training_seed": 20261025,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P1B__normal__s42"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P1B",
+    "mode": "normal",
+    "seed": 2026,
+    "training_seed": 20261025,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P1B__normal__s2026"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P1B",
+    "mode": "reverse",
+    "seed": 42,
+    "training_seed": 20261025,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P1B__reverse__s42"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P1B",
+    "mode": "reverse",
+    "seed": 2026,
+    "training_seed": 20261025,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P1B__reverse__s2026"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P1B",
+    "mode": "nonuniform",
+    "seed": 42,
+    "training_seed": 20261025,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P1B__nonuniform__s42"
+  },
+  {
+    "pair": "S2-KITTI360-0000-0128-0367__p0",
+    "model": "P1B",
+    "mode": "nonuniform",
+    "seed": 2026,
+    "training_seed": 20261025,
+    "task": "S2-KITTI360-0000-0128-0367__p0__P1B__nonuniform__s2026"
+  }
+]

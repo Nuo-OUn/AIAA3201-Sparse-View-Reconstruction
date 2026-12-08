@@ -1,0 +1,6 @@
+# Preserve exact source/config bytes: frozen evidence and resume checks use SHA-256.
+* -text
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary

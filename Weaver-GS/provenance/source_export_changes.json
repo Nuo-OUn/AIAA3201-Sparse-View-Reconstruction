@@ -1,0 +1,10 @@
+{
+  "changes": [
+    "Replace private account, host and home strings with anonymous workspace aliases.",
+    "Remove obsolete orchestration entry points from gpu_tasks, qss_prepare and qss_features; preserve descriptor, scorer and native training/reconstruction mathematics.",
+    "Keep qssp_patch.local_patch_features only as a compatibility output; deployed score_packet explicitly discards it.",
+    "Export original scorer tensor state and normalization as weights_only-safe checkpoint; remove original source paths.",
+    "Relocate visual inputs by content hash; drop raw video tensors because pixel-exact PNG extracts suffice."
+  ],
+  "reconstruction_executed_for_packaging": false
+}

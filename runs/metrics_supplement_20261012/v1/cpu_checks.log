@@ -1,0 +1,11 @@
+test_known_pixel_centers (__main__.SupplementTests.test_known_pixel_centers) ... ok
+test_known_sim3_camera_center (__main__.SupplementTests.test_known_sim3_camera_center) ... ok
+test_reject_distorted_reference (__main__.SupplementTests.test_reject_distorted_reference) ... ok
+test_reject_heldout (__main__.SupplementTests.test_reject_heldout) ... ok
+test_resume_validates_pixels_and_preserves_float_metrics (__main__.SupplementTests.test_resume_validates_pixels_and_preserves_float_metrics) ... ok
+test_shadow_never_links_evaluation_destination (__main__.SupplementTests.test_shadow_never_links_evaluation_destination) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.169s
+
+OK

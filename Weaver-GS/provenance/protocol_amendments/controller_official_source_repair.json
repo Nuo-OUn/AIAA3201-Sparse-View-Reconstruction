@@ -1,0 +1,68 @@
+{
+  "status": "SUBMITTED",
+  "account": "owner_a",
+  "controller": "13683494",
+  "retired": "13682895",
+  "dispatcher": "590d338804e75587bf4a62f73752cc41c5bcd588",
+  "worker_release": "/workspace/owner_a/code/ConsistencyGS-medium32-releases/5d8aa2d2f01c399f4aec621f54a68b94c1d61fc5",
+  "repairs": {
+    "1de58be515696102c364b767f296600ffff853d4145a60dd30ece9d935317654": {
+      "account": "owner_a",
+      "camera_splits": {
+        "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/source_repairs/1de58be515696102c364b767f296600ffff853d4145a60dd30ece9d935317654/admission_9684/camera_splits.json",
+        "bytes": 560479,
+        "sha256": "19436d5d40dcce11bb85f9abe9e0cfa6cdc4f2c3a5bdbe94ac2f6b2d484ef35a"
+      },
+      "admission_retries": {
+        "admission/train/1de58be515696102c364b767f296600ffff853d4145a60dd30ece9d935317654/3": {
+          "job_id": "13681825",
+          "spec_sha256": "628c78127ba7e846e64d078cfe62362d3d0b1b645304a8e1a01a122ea55ae994"
+        },
+        "admission/train/1de58be515696102c364b767f296600ffff853d4145a60dd30ece9d935317654/6": {
+          "job_id": "13681843",
+          "spec_sha256": "5cf5881b77e82ffbbed0753ddeea223e16d7f32defab21462267e3a17a9bb078"
+        },
+        "admission/train/1de58be515696102c364b767f296600ffff853d4145a60dd30ece9d935317654/9": {
+          "job_id": "13681852",
+          "spec_sha256": "d89af033a5cb712acd6c6251b58c190b73b4dbd9900bd4f270b7bbc37e0498f9"
+        }
+      }
+    }
+  },
+  "details": {
+    "1de58be515": {
+      "official_files": {
+        "transforms.json": "98360979a946ac5fccc5ee5a6391cf877ace0325ae9896992dbdf30f485be2b0",
+        "cameras.bin": "0e6b0120a3b89aaf6c18709693516de549b453e489c1faf5b6bc02e5f3331c46",
+        "images.bin": "de935f84a0a921407667e5272539f6ac92a00d3289bae99643f49f515208b640",
+        "points3D.bin": "1ca8f753c5241532f01477336eafdd80437ba8a771b833f807832e3031c581ab"
+      },
+      "tested": {
+        "3": {
+          "paths": 3,
+          "pose_gate": {
+            "max_center_error_relative": 4.903290749699674e-16,
+            "max_rotation_matrix_abs": 3.3306690738754696e-16,
+            "checked_cameras": 319
+          }
+        },
+        "6": {
+          "paths": 8,
+          "pose_gate": {
+            "max_center_error_relative": 4.903290749699674e-16,
+            "max_rotation_matrix_abs": 3.3306690738754696e-16,
+            "checked_cameras": 319
+          }
+        },
+        "9": {
+          "paths": 8,
+          "pose_gate": {
+            "max_center_error_relative": 5.065277340962106e-16,
+            "max_rotation_matrix_abs": 3.3306690738754696e-16,
+            "checked_cameras": 319
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "image_name": "00001.png",
+    "target_sha256": "cc801434514a33dfd7d2fa56796ff004c45eb63e1c8ffeec7b56576f8221e2c1",
+    "render_path": "renders/00001.png",
+    "render_sha256": "cd2c77313aa1e1d5cdfe539f691f1de24b8239919a7388570970ad4921bb5aad",
+    "mse": 0.02088741771876812,
+    "psnr_db": 16.801152478995267,
+    "psnr_infinite": false,
+    "ssim": 0.5562494993209839,
+    "lpips_alex": 0.06809193640947342,
+    "render_seconds": 0.00565374200232327
+  },
+  {
+    "image_name": "00031.png",
+    "target_sha256": "8fc4ab69dd1562dda2bfd1953d8c6e8bc217cecf5b36e9085eae4ffc7133acd3",
+    "render_path": "renders/00031.png",
+    "render_sha256": "9cd6004bc166fd1f5043c6b94bfeb9cc04343ff1222970a61b4e62e352f11daf",
+    "mse": 0.03795700520277023,
+    "psnr_db": 14.207080606077426,
+    "psnr_infinite": false,
+    "ssim": 0.4627278447151184,
+    "lpips_alex": 0.2564791440963745,
+    "render_seconds": 0.0053992640459910035
+  },
+  {
+    "image_name": "00061.png",
+    "target_sha256": "63cedd4b8e95b57653ab903c0b3491e34781b7cec7a2ee72a0cc47a5b0b8e8c8",
+    "render_path": "renders/00061.png",
+    "render_sha256": "81822245353edf0baa9d8fdd9bb00b4124490bd778ddc27947f0ce3217dec886",
+    "mse": 0.048036135733127594,
+    "psnr_db": 13.184319366829548,
+    "psnr_infinite": false,
+    "ssim": 0.407016396522522,
+    "lpips_alex": 0.3607405424118042,
+    "render_seconds": 0.005069822072982788
+  },
+  {
+    "image_name": "00091.png",
+    "target_sha256": "e723e72ae46032161b2823f9dd29e9f8800eb1a2007e64611397c003c1666057",
+    "render_path": "renders/00091.png",
+    "render_sha256": "2ae5c705b4071b87692513abd0228b088214005c8395e08020c4dcd8238124ae",
+    "mse": 0.04533682391047478,
+    "psnr_db": 13.43548907819326,
+    "psnr_infinite": false,
+    "ssim": 0.4201011657714844,
+    "lpips_alex": 0.2881408929824829,
+    "render_seconds": 0.004487875034101307
+  },
+  {
+    "image_name": "00121.png",
+    "target_sha256": "2799bd49621fd51a317276bce69f8c67347ce5082a4af90b56e3fe495348d0c2",
+    "render_path": "renders/00121.png",
+    "render_sha256": "dee65b7d4b5f055b1ec2ab7e5487cd63ee80d75aee0de5a88a956e9a88d0a44c",
+    "mse": 0.02468809485435486,
+    "psnr_db": 16.075124226709235,
+    "psnr_infinite": false,
+    "ssim": 0.5495625734329224,
+    "lpips_alex": 0.07794015109539032,
+    "render_seconds": 0.0039901090785861015
+  },
+  {
+    "image_name": "00151.png",
+    "target_sha256": "377d189e44e81a80adee00392e2f708ca4103dbbf8dc68d30c81ac36302d21de",
+    "render_path": "renders/00151.png",
+    "render_sha256": "eccede7c998e738656cc4a0a6d756fff47326a4a4afc54e04c8eedba049225e4",
+    "mse": 0.02680881693959236,
+    "psnr_db": 15.717223508042682,
+    "psnr_infinite": false,
+    "ssim": 0.5322521924972534,
+    "lpips_alex": 0.12377023696899414,
+    "render_seconds": 0.0037054859567433596
+  },
+  {
+    "image_name": "00181.png",
+    "target_sha256": "21a205877a24e26c723ad3260d1f333e2c5fab37f96441b7466e41f59f802b5b",
+    "render_path": "renders/00181.png",
+    "render_sha256": "58f4ae4842729949b201df8202ec95867c83c405f78bede936b69b13daf7fae7",
+    "mse": 0.030015429481863976,
+    "psnr_db": 15.226554380729198,
+    "psnr_infinite": false,
+    "ssim": 0.5036451816558838,
+    "lpips_alex": 0.1569366306066513,
+    "render_seconds": 0.0033878819085657597
+  },
+  {
+    "image_name": "00211.png",
+    "target_sha256": "2c5b26761afcc62c643bb72f7f797100c4d8ce9738d9961663309348a835b6e5",
+    "render_path": "renders/00211.png",
+    "render_sha256": "19a646424aeb6c873eed2a4b348da918f964f5507333d09f3159400c38a2e6bf",
+    "mse": 0.029578469693660736,
+    "psnr_db": 15.29024298925699,
+    "psnr_infinite": false,
+    "ssim": 0.5384033918380737,
+    "lpips_alex": 0.06979943811893463,
+    "render_seconds": 0.0030067729530856013
+  },
+  {
+    "image_name": "00241.png",
+    "target_sha256": "334f4c92ce0f5249cd9bfdbf13b990cdc63c2b0b0b5e081fc7de5f897e17f263",
+    "render_path": "renders/00241.png",
+    "render_sha256": "675301a0ba3ef75a9ff60772370c5a7d289d9d8ff2cd7843a94dc43c8b7f038b",
+    "mse": 0.032529618591070175,
+    "psnr_db": 14.87721028779771,
+    "psnr_infinite": false,
+    "ssim": 0.5682693719863892,
+    "lpips_alex": 0.07653263956308365,
+    "render_seconds": 0.0028195319464430213
+  },
+  {
+    "image_name": "00271.png",
+    "target_sha256": "c9917d13b71e3def750606506e7a45cac2d7171a2fbecf91c67db6d77b4135c4",
+    "render_path": "renders/00271.png",
+    "render_sha256": "e2afd7f2584919c73a7c04f793153f009a9f5913eea533f4b82d6df562ac286e",
+    "mse": 0.031588222831487656,
+    "psnr_db": 15.004748070226523,
+    "psnr_infinite": false,
+    "ssim": 0.5332865715026855,
+    "lpips_alex": 0.10449804365634918,
+    "render_seconds": 0.002352721057832241
+  }
+]

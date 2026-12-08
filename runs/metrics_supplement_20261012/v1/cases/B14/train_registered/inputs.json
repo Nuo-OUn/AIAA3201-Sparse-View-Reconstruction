@@ -1,0 +1,16 @@
+{
+  "plan_sha256": "e9d76760523ffde79436b633852a47f52c5f6df42ba69a1ec19a9200b89c5f2e",
+  "model_hashes": {
+    "hierarchy.ply": "27089f62658244776af4736a319d2dc0ee472c91ca3238fe266b58d23b637b90",
+    "metadata.json": "5261eb11a7ea8a4c9e021ee9079cf954ad96c3af7a8727db69559f016b570da6",
+    "sparse/0/cameras.bin": "8bed799e824f81e7fd9572a458a665ec9a6e49d5e30938dd2b66d196205fc682",
+    "sparse/0/images.bin": "4d83a337bb31e7a76f2404717e839ac62f2d78cb15afb6d89f545b322f066210"
+  },
+  "script_sha256": "d8b2d3787bfa42592e8365139f79c7fa89be8b804dd8a739bf3f6995ec8318f3",
+  "dataset_fingerprint": "6567a2564d73e68b3178484ffce51cfb78265c2d8d13b3bf733357f9aa8d5098",
+  "scene": "Re10k-1",
+  "case": "B14",
+  "metric_protocol": "Unchanged pinned project renderers: float RGB PSNR, 3DGS SSIM, LPIPS-Alex v0.1",
+  "targets_sha256": "1a3aa1ecfc43d04e2977c2fb36bbb1de5cedee7815f5e8c388d7806f85655ada",
+  "scope": "registered_estimated_cameras"
+}

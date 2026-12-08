@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/hpc2hdd/home/hyan904/project/Project_4/envs/part1/bin/python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_train_adapter.py"
+  ],
+  "returncode": 0,
+  "seconds": 3.59822085686028,
+  "stdout": "",
+  "stderr": ".......\n----------------------------------------------------------------------\nRan 7 tests in 3.005s\n\nOK\n"
+}

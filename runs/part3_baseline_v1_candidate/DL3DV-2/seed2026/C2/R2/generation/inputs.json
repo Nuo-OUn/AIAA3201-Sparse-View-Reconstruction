@@ -1,0 +1,19 @@
+{
+  "dataset_fingerprint": "20fbdbbb3409de60a370ffc3746d9c703635648adc4f74e0d1c53bf0d27f3d3f",
+  "source_part2_protocol_hash": "499f8ecfb964742776635fdb7ed0e05521a4652eeb7b704393a32fa5262e644d",
+  "parent_checkpoint_sha256": "1c12036d08ed84186d784111c57bed0abc07ba2c6fff99c3cd94a6e4297d20c2",
+  "parent_iteration": 10000,
+  "parent": "/hpc2ssd/JH_DATA/spooler/hyan904/Project_4/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R1/checkpoints/latest.pth",
+  "round": 2,
+  "branch": "C2",
+  "seed": 2026,
+  "config_hash": "21e9dcdf4c0d6840020fdd62decd698c0885ce213d797c4f5a98e824715f14c6",
+  "implementation_sha256": "dc54fcd86ec4c577f43b9a46a406c3fdd1ad6ec2ffed32697ae20cc6753ee8a4",
+  "target_source": "estimated_sparse_training_camera_interpolation",
+  "reference_poses_used": false,
+  "rendered_manifest_sha256": "f1b0c3658f7250000a745437aa9d24f91ef1e3f7223d8db3ce7126ae1bc3931e",
+  "generation_seed": 2026,
+  "generator": "GeoQuery",
+  "generation_implementation_sha256": "dc54fcd86ec4c577f43b9a46a406c3fdd1ad6ec2ffed32697ae20cc6753ee8a4",
+  "asset_receipt_sha256": "0e43ac14909319144f158241b702e0c69d84076567f2bacac83984f16fb43688"
+}

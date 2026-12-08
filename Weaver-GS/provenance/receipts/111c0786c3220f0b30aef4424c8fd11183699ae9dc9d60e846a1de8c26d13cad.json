@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "task": {
+    "task_id": "analysis/without_camera",
+    "stage": "offline_ablation",
+    "account": "owner_b",
+    "gpus": 0,
+    "depends_on": [
+      "publish/model/QSS_Frame"
+    ],
+    "priority": 500,
+    "status": "NOT_SUBMITTED",
+    "variant": "without_camera",
+    "full_reconstruction": false
+  },
+  "task_id": "analysis/without_camera",
+  "task_sha256": "600caced8b1dcb84df0d47b5039c723ca17369c7387db6f2337f3651778e5b6b",
+  "spec": {
+    "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_exchange_20261108/owner_b/specs/111c0786c3220f0b30aef4424c8fd11183699ae9dc9d60e846a1de8c26d13cad.json",
+    "bytes": 10527,
+    "sha256": "ec9b90e5f675674e0d5fdba27a9eefaeb50884958b2484f2abc5967986b3a119"
+  },
+  "completion": {
+    "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_exchange_20261108/owner_b/scorer/ablations/without_camera/complete.json",
+    "bytes": 2372,
+    "sha256": "255ffb3b949eabd942cc183572518bba7e73822fdb23ccf24282162eed088d23"
+  },
+  "allocation": {
+    "account": "owner_b",
+    "job_id": "13887057",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "elapsed_seconds": 86.0,
+    "alloc_tres": "billing=4,cpu=4,mem=32G,node=1"
+  },
+  "account": "owner_b",
+  "job_id": "13887057",
+  "slurm_state": "COMPLETED",
+  "slurm_exit": "0:0"
+}

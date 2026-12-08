@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "dataset": "Mip-NeRF 360",
+  "source_page": "https://jonbarron.info/mipnerf360/",
+  "archive": {
+    "url": "https://storage.googleapis.com/gresearch/refraw360/360_v2.zip",
+    "path": "data/downloads/mipnerf360/360_v2.zip",
+    "bytes": 12535427936,
+    "sha256": null,
+    "identity_checked_utc": "2026-10-06",
+    "md5": "cef2ef3aeaf0c062dbe65130bc249870",
+    "md5_source": "official_GCS_x-goog-hash_HEAD_md5=zvLvOurwwGLb5lEwvCSYcA==",
+    "google_generation": "1648484397541962",
+    "etag": "cef2ef3aeaf0c062dbe65130bc249870",
+    "sha256_authority": "locally_computed_after_download_no_publisher_sha256_available"
+  },
+  "raw_root": "data/raw/mipnerf360",
+  "prepared_root": "data/prepared",
+  "image_long_edge": 512,
+  "scenes": [
+    {"scene": "room", "folder": "room", "images": "images", "sparse": "sparse/0", "source_rgb_count": 311,
+     "source_camera": {"model": "PINHOLE", "width": 3114, "height": 2075}},
+    {"scene": "garden", "folder": "garden", "images": "images", "sparse": "sparse/0", "source_rgb_count": 185,
+     "source_camera": {"model": "PINHOLE", "width": 5187, "height": 3361}}
+  ],
+  "split_authority": "project_defined_mod8_train_validation_test_not_published_MipNeRF360_benchmark",
+  "reference_kind": "SfM_reference_nonmetric_not_ground_truth",
+  "reference_access": "independent_evaluator_only",
+  "download_and_preparation_resource": "CPU_only"
+}

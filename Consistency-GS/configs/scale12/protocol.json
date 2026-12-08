@@ -1,0 +1,121 @@
+{
+  "name": "Consistency-GS 12-scene W0/W5 expansion",
+  "groups": {
+    "W0_A": {
+      "weight": 0.0,
+      "training_seed": 20261023
+    },
+    "W5_A": {
+      "weight": 5.0,
+      "training_seed": 20261023
+    },
+    "W0_B": {
+      "weight": 0.0,
+      "training_seed": 20261025
+    },
+    "W5_B": {
+      "weight": 5.0,
+      "training_seed": 20261025
+    }
+  },
+  "training_scenes": 12,
+  "base_pairs": 48,
+  "repetitions_per_pair": 20,
+  "updates_per_model": 960,
+  "parent": "original GSFixer; fresh seed-paired LoRA; old 320 adapters never resumed",
+  "optimization": {
+    "lora_rank": 32,
+    "lora_alpha": 32,
+    "blocks": 42,
+    "projections": 336,
+    "backbone": "BF16 frozen",
+    "lora": "FP32",
+    "lr": 1e-05,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "dropout": 0,
+    "text_dropout": 0.1,
+    "warmup": 0,
+    "decay": false,
+    "clipping": false
+  },
+  "losses": {
+    "repair": "original scheduler prediction_type target, half per video; one AdamW update",
+    "consistency": "0 or5 RGB L1 at common physical internal cameras; alpha_bar>=.25; alternating detached side; full temporal VAE exact VJP",
+    "perceptual_training_loss": false
+  },
+  "video": {
+    "frames": 49,
+    "height": 480,
+    "width": 720,
+    "denoising_steps": 50,
+    "cfg": 6
+  },
+  "data": {
+    "old4": "unchanged cached real GT pairs",
+    "new8": [
+      "bicycle",
+      "bonsai",
+      "counter",
+      "garden",
+      "stump",
+      "flowers",
+      "db_drjohnson",
+      "tandt_truck"
+    ],
+    "paths": "Geometry/co-visibility ordered static multiview paths, not acquisition-time videos; nonuniform means monotone selection on frozen path, never RGB interpolation",
+    "selection": "No RGB quality metric used; same geometric gates for greedy and bounded beam alternatives",
+    "known_camera_dependency": "new parents use publisher dense SfM geometry; sparse8 colors re-extracted from eight inputs only; not sparse-only geometry recovery"
+  },
+  "evaluation": {
+    "metric": "LPIPS-VGG v0.1 learned, VGG16 backbone; NO Alex mixing",
+    "rgb": "new predictions quantized to uint8 then float/255; GT original real photo bilinear resized",
+    "scenes_development": [
+      "S2-kitchen",
+      "S2-KITTI360-0000-0128-0367"
+    ],
+    "scenes_locked": [
+      "treehill",
+      "tandt_train"
+    ],
+    "modes": [
+      "normal",
+      "reverse",
+      "nonuniform"
+    ],
+    "generation_seeds": [
+      42,
+      2026
+    ],
+    "models": [
+      "G0",
+      "W0_A",
+      "W5_A",
+      "W0_B",
+      "W5_B"
+    ],
+    "videos": 120,
+    "checkpoint": "fixed960",
+    "primary": "W5-W0 separately by training seed; normal separate; common physical camera intersection",
+    "no_formal_test_access": true,
+    "no_downstream_GS": true
+  },
+  "resources": {
+    "max_gpu_concurrency": 4,
+    "gpu": "A800",
+    "partition": "emergency_gpu",
+    "wall_seconds": 7200,
+    "operational_hard_gpu_seconds": 432000,
+    "estimate_gpu_hours": [
+      60,
+      80
+    ],
+    "include_failures": true,
+    "full_inflight_reserve": true
+  },
+  "authorization": "User requested 4 cards and explicitly requires12 scenes before submission; previous download-only scope superseded for new run"
+}

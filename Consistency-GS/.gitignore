@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.work/
+local_bindings.json
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.mp4
+*.ply
+.env

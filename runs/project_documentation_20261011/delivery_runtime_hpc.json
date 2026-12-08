@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "delivery": {
+    "status": "PASS",
+    "root": "/hpc2hdd/home/hyan904/project/Project_4",
+    "local_links_checked": 119,
+    "delivered_files": 521,
+    "delivered_bytes": 23343604,
+    "delivery_manifest_sha256": "6692f54cbeb6420e1117cf3afa9e4b3ae0a59579c1b73d5a09d3d33c51750819",
+    "final_model_rows_equal_frozen_registry": 24,
+    "validation_test_identical_model_hashes": 9,
+    "figures_checked": 13,
+    "new_GPU_seconds": 0,
+    "cleanup_note": "Initial empty local inventory cleanup_manifest.json retained; deletion rejected by automatic policy review. Actual cleanup receipts are cleanup_local.json and cleanup_hpc.json."
+  },
+  "checks": [
+    {
+      "command": [
+        "/hpc2hdd/home/hyan904/project/Project_4/envs/part1/bin/python",
+        "-B",
+        "scripts/documentation_20261011/verify_annotated_code.py",
+        "--output",
+        "runs/project_documentation_20261011/delivery_annotation_hpc.json"
+      ],
+      "returncode": 0,
+      "stdout": "{\"status\": \"PASS\", \"files\": 14, \"inserted_comment_lines\": 280, \"output\": \"runs/project_documentation_20261011/delivery_annotation_hpc.json\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/hpc2hdd/home/hyan904/project/Project_4/envs/part1/bin/python",
+        "-B",
+        "scripts/baseline_foundation_20261007/finalize_practical_baselines_20261011.py",
+        "verify"
+      ],
+      "returncode": 0,
+      "stdout": "{\"status\": \"PASS_RELEASE_EVIDENCE_AND_SCIENTIFIC_SOURCE\", \"evidence_files\": 124, \"source_files\": 32, \"cases\": 36, \"contract_checks\": 6}\n",
+      "stderr": ""
+    }
+  ],
+  "new_GPU_seconds": 0,
+  "resolved_delivery_issues": [
+    "Copied existing assignment PDF previously absent on HPC",
+    "Resolved Markdown parent links lexically before HPC storage symlinks"
+  ]
+}

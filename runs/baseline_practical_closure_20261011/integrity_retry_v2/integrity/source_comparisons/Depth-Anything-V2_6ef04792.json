@@ -1,0 +1,9 @@
+{
+  "path": "vendor/i3dgs/submodules/Depth-Anything-V2",
+  "commit": "a561b849ebae10a6f5ef49e26c83cbbcd36c71bf",
+  "raw_git_diff": "",
+  "tracked_content_checked": 74,
+  "tracked_content_mismatches": [],
+  "submodules": [],
+  "git_version": "git version 2.25.1"
+}

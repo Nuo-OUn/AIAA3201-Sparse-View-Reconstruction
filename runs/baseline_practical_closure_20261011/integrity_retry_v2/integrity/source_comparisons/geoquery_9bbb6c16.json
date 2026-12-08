@@ -1,0 +1,9 @@
+{
+  "path": "vendor/geoquery",
+  "commit": "8439c4ffdf87783c9dbc29329c72df77ab13e01d",
+  "raw_git_diff": "",
+  "tracked_content_checked": 30,
+  "tracked_content_mismatches": [],
+  "submodules": [],
+  "git_version": "git version 2.25.1"
+}

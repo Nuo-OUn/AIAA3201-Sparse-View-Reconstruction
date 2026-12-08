@@ -1,0 +1,184 @@
+{
+  "status": "complete",
+  "part": "part2",
+  "method": "i3dgs",
+  "setting": "sparse",
+  "scene": "Waymo-405841",
+  "split": "validation",
+  "diagnostic": false,
+  "inputs": {
+    "schema_version": 2,
+    "plan_hash": "b99dd3b704e673ffda82db4533943d3411d6af54251eb77311e140864c0a6090",
+    "native_model_sha256": {
+      "hierarchy.ply": "04e0c5073a7b102c152306ef2b207a0fbaf110118da2efe7cd84018687c7bd8a",
+      "metadata.json": "03e3ecb92dae11d9be139a9de82381fa2d86d68ffd25b47f342f5097d2a174ef",
+      "sparse/0/cameras.bin": "3f87c5b3916b9ef2708d5056187f47fed09e10aaa10e49dd3f3f0014067e70a5",
+      "sparse/0/images.bin": "d01af0cdfee8c9aa486e52894fa2bb79f107e3fb45d23199f003fa36dfa0ad04"
+    },
+    "part2_protocol_hash": "823577ef93722b8e814bbc39b77fc469e816cd228728c2136c8addf3f1049e80",
+    "renderer": "native_i3dgs_hierarchy_full_K_v1",
+    "diagnostic": false,
+    "config_sha256": "595dae04efb41298289a0d032d30284d28d5f7c73456ff566ba8a2108e206db1",
+    "evaluation_config": {
+      "alignment": "single_training_only_sim3",
+      "target_projection": "full_fx_fy_cx_cy",
+      "render_tau": 1.0,
+      "shared_sparse_pose_comparison": true,
+      "lpips_network": "alex",
+      "reference_convention_must_be_verified": true
+    },
+    "implementation_sha256": {
+      "p4/part2/evaluation.py": "be8b9531881338307901a625ce09e878b4cb9b3d9f871fffd93f3a1cefa305ec",
+      "p4/part2/pipeline.py": "25afda5fc2b1d618124c86879715f5aca5841fda6f365747a943c44fb6acc486",
+      "p4/part2/assets.py": "28e61b896e52896fe6fb9c35dce038eecb89fb2fcfff73a2c6b982697621bed0",
+      "p4/part2/compatibility.py": "6f650e683e96220c7d103551fefdc410ba59f95685fe853b3498f60c2ed27388",
+      "scripts/part2_native.py": "0c6277c763d087fa5987bc61dbf1cc3d6e7a6d9ba0ec9266b3ee9756c9d3e086",
+      "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+      "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+      "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+      "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+    }
+  },
+  "metrics": {
+    "frames": 25,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 15.611153334417923,
+    "psnr_infinite": false,
+    "ssim": 0.5477294027805328,
+    "lpips_alex": 0.6135517203807831
+  },
+  "per_frame_sha256": "04f5b25b3513cce63e195df6679bba29ab29192b68b8866669fb3b30c4f88c99",
+  "alignment": {
+    "kind": "single_training_only_sim3",
+    "estimated_to_reference": {
+      "scale": 12.665086343005383,
+      "rotation": [
+        [
+          -0.9390655268534065,
+          -0.01407718012125851,
+          -0.34344980604939607
+        ],
+        [
+          0.3428233511792201,
+          0.03449256010436527,
+          -0.9387664316451115
+        ],
+        [
+          0.02506164722805074,
+          -0.9993058071968163,
+          -0.027564788062605247
+        ]
+      ],
+      "translation": [
+        0.405136677325169,
+        -1.313442948079949,
+        -0.2666870753578836
+      ]
+    },
+    "fit_image_names": [
+      "000001.png",
+      "000021.png",
+      "000031.png",
+      "000041.png",
+      "000051.png",
+      "000061.png",
+      "000071.png",
+      "000081.png",
+      "000091.png",
+      "000131.png"
+    ],
+    "test_rgb_used_for_fitting": false
+  },
+  "pose_metrics": {
+    "common_frames": 10,
+    "estimated_frames": 10,
+    "reference_frames": 20,
+    "registration_rate": 0.5,
+    "ate_rmse": 0.8308580515794275,
+    "ate_mean": 0.749753116628341,
+    "ate_median": 0.690364481359218,
+    "rotation_mean_deg": 4.84376321768638,
+    "rotation_median_deg": 3.7004033358901154,
+    "frame_names": [
+      "000001.png",
+      "000021.png",
+      "000031.png",
+      "000041.png",
+      "000051.png",
+      "000061.png",
+      "000071.png",
+      "000081.png",
+      "000091.png",
+      "000131.png"
+    ],
+    "translation_errors": [
+      1.2048534264363544,
+      0.6476489501269017,
+      0.4273604091333801,
+      0.4674730596947957,
+      0.7521441391818642,
+      0.8631876284978176,
+      0.5900570312301969,
+      0.7330800125915344,
+      0.2760226674687644,
+      1.5357038419218003
+    ],
+    "rotation_errors_deg": [
+      9.872166230006538,
+      8.863826288424164,
+      7.385184141567223,
+      5.414990860524339,
+      3.922971964005159,
+      2.9434782740386023,
+      2.452191372267187,
+      3.4778347077750715,
+      2.138708390178245,
+      1.9662799480772717
+    ],
+    "reference_kind": "provided_camera_pose_reference",
+    "translation_units": "reference_trajectory_units",
+    "attempted_frames": 20,
+    "missing_names": [
+      "000011.png",
+      "000101.png",
+      "000111.png",
+      "000121.png",
+      "000141.png",
+      "000151.png",
+      "000161.png",
+      "000171.png",
+      "000181.png",
+      "000191.png"
+    ]
+  },
+  "reference_sha256": "6a5b1befb1d2b5137bf89304f39449dd8f67acb4cacfcd8c04cf864cc15c57c7",
+  "reference_verification_override": null,
+  "evaluation_seconds": 11.002492586965673,
+  "reconstruction_seconds": 23.654778491007164,
+  "peak_allocated_bytes": 4442404864,
+  "registration": {
+    "attempted_frames": 20,
+    "registered_frames": 10,
+    "registration_rate": 0.5,
+    "missing_names": [
+      "000011.png",
+      "000101.png",
+      "000111.png",
+      "000121.png",
+      "000141.png",
+      "000151.png",
+      "000161.png",
+      "000171.png",
+      "000181.png",
+      "000191.png"
+    ],
+    "registration_definition": "exported_keyframes/input_RGB; redundant skipped frames are also absent; consult native.log for failure reasons"
+  },
+  "rendered_model": "original_i3dgs_hierarchy",
+  "part3_bridge_model_used": false,
+  "metric_protocol": "PSNR_float_RGB; standard_3DGS_SSIM_11_sigma1.5_zero_padding; LPIPS_AlexNet_v0.1",
+  "projection": "full_fx_fy_cx_cy_COLMAP_centers",
+  "per_frame_alignment": false,
+  "model_updated": false,
+  "held_out_exposure_fit": false
+}

@@ -1,0 +1,1509 @@
+{
+  "schema_version": 1,
+  "part": "part2",
+  "scene": "Waymo-405841",
+  "setting": "full",
+  "source_manifest_sha256": "89035466d729adeb29701e75a2869d607f35abf6263f1f5874c8ce05581c0f84",
+  "data_protocol_hash": "c84634c8a78aace8009b3eef0de01f527fcbf0ec75365d2cee43ab8f4350f484",
+  "config_sha256": "595dae04efb41298289a0d032d30284d28d5f7c73456ff566ba8a2108e206db1",
+  "split": "train",
+  "reference_poses_used": false,
+  "input_intrinsics": "unknown; official shared focal and centered principal point estimated from training RGB",
+  "diagnostic": false,
+  "selection": {
+    "kind": "full"
+  },
+  "frames": [
+    {
+      "name": "000001.png",
+      "original_index": 1,
+      "split": "train",
+      "sha256": "795398da0e1e8622b313c4ffdee0bed4f5301613107e0e54a0d74aeab19bac84",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000002.png",
+      "original_index": 2,
+      "split": "train",
+      "sha256": "b12908c552ce40e60387dbc641972d81903a80590b52b6efd6717373b0ecec78",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000003.png",
+      "original_index": 3,
+      "split": "train",
+      "sha256": "06cf06c6375d681fd878158e51aba17efc6120259d685de36bb24ee5795c6c1e",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000005.png",
+      "original_index": 5,
+      "split": "train",
+      "sha256": "58aff68a90b0f4db1d466fcbd2173452cefa8c0b03149f67e336623365d5dacc",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000006.png",
+      "original_index": 6,
+      "split": "train",
+      "sha256": "514db927984a39d9846e424247912479dfa100204abfe80093c0efeb82c4d9c1",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000007.png",
+      "original_index": 7,
+      "split": "train",
+      "sha256": "6093f90a0678ec32b0d0c470331573342d862f6a57cfa2d91312e880b58978d5",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000009.png",
+      "original_index": 9,
+      "split": "train",
+      "sha256": "cc1c9f457cb0787aec0c72c3753e795cc9236ec66acff0a66545d17afb53cf4d",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000010.png",
+      "original_index": 10,
+      "split": "train",
+      "sha256": "7225c6b88fa63b6611ee400acfb078b0dcd465aef686ce796b6121c96d414aab",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000011.png",
+      "original_index": 11,
+      "split": "train",
+      "sha256": "0b5173d3fb0298ea6c4286b23535d5cd76d0cf8f81e6b5fd7ca561c37bb6b1c1",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000013.png",
+      "original_index": 13,
+      "split": "train",
+      "sha256": "1c540bc541225b42f2efcb795d394480eaeeab3e6f53c27166476cbfabaca3b3",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000014.png",
+      "original_index": 14,
+      "split": "train",
+      "sha256": "f09151b4d4c8aeb43e4dcef7568da5d4e1c685f42690410b5195b14a34909884",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000015.png",
+      "original_index": 15,
+      "split": "train",
+      "sha256": "9aaa07fbba64dd41b99fc976ccccfde09dbda0a8f5a80b94af09637a0c09b419",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000017.png",
+      "original_index": 17,
+      "split": "train",
+      "sha256": "10e380964abfcfa2d6e46a11d93a1d3e13f3981712d449ddb1be21b7674a7d8b",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000018.png",
+      "original_index": 18,
+      "split": "train",
+      "sha256": "c5e1420bf09c08fd703a3d611cd23d5b3380a6c7efedeb8a2784dd618d51a1de",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000019.png",
+      "original_index": 19,
+      "split": "train",
+      "sha256": "8bfbc45e55ecbe532de23126ee46ec39752adfe1055f2b2ec204688f91a6d0a7",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000021.png",
+      "original_index": 21,
+      "split": "train",
+      "sha256": "a698de2662c2e9040e7cf368b7df8bf4dc3084c3d318b7ade8ae62ac57197c6b",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000022.png",
+      "original_index": 22,
+      "split": "train",
+      "sha256": "c27b98ff03ce10fc92cc882280a14ce96169d2d362bb1d07b5c0d99f5e3cec90",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000023.png",
+      "original_index": 23,
+      "split": "train",
+      "sha256": "413d7fec39dc4a2a5ee2b6629a32388c0a4866851e2f9d8b5610d06609908223",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000025.png",
+      "original_index": 25,
+      "split": "train",
+      "sha256": "78e2e0017dfcc37245e3ca449adbefbbc1993b42da5b095679c11502bea9289c",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000026.png",
+      "original_index": 26,
+      "split": "train",
+      "sha256": "eb4b8cced8a029c563ecf4b593feb4f41a4855a5c7a0baa730d719a00f39014f",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000027.png",
+      "original_index": 27,
+      "split": "train",
+      "sha256": "697cf0b32548fa4b119d12622bed039d0d6651e5765862f0f5846a69b0931707",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000029.png",
+      "original_index": 29,
+      "split": "train",
+      "sha256": "e4b227bf8ebe9f32e052d0628ac88479a6810a5421988939801ef2d0a95c1aa2",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000030.png",
+      "original_index": 30,
+      "split": "train",
+      "sha256": "6f1e1ce6af687ba81f89ef801d67ec90fee26bf7f416a7e38b1ae435599832d5",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000031.png",
+      "original_index": 31,
+      "split": "train",
+      "sha256": "559ab81b2b11dd1f9c55d26f51a9e84319861a6ab19d8220eaa0b23da1d124fd",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000033.png",
+      "original_index": 33,
+      "split": "train",
+      "sha256": "a00115ec73a25f0ce096a06ea4f7dd7e7c8283469cff58b5ec11d1275865f1eb",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000034.png",
+      "original_index": 34,
+      "split": "train",
+      "sha256": "5a2df17ceed7ef032ab49b7948c99f15f018ee7f77304d172fcba4a4d9d4ef89",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000035.png",
+      "original_index": 35,
+      "split": "train",
+      "sha256": "4c98c9622555e62956e534e337a55ef13b4c0253a5c92a88c6f32000992bbfa9",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000037.png",
+      "original_index": 37,
+      "split": "train",
+      "sha256": "7dcf15fc18d6eb77430c938a77f2abbfb88d2eca4782bfcdf4c907863f5d9ce4",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000038.png",
+      "original_index": 38,
+      "split": "train",
+      "sha256": "deb00f1fcc7b58ed97d7fca4e4cf3f1e57996f7abbdc1eb2e36199d8fd528db9",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000039.png",
+      "original_index": 39,
+      "split": "train",
+      "sha256": "5f3d39191b00309c422c3c2d1ef24cbbc8e92b6fd1df4ab839d0d3acf0266ce2",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000041.png",
+      "original_index": 41,
+      "split": "train",
+      "sha256": "bbb32fad80f1ddda0e56fcd0bc4f722fd3cdc12128715fcb867600b15715758d",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000042.png",
+      "original_index": 42,
+      "split": "train",
+      "sha256": "63a6af423e6c7d30bdb8addc343f09fd79cd6b59f274273545379c248ca26bcb",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000043.png",
+      "original_index": 43,
+      "split": "train",
+      "sha256": "a4b602a65a07c437e4934b592af4e6f0405d08767d0e1082571842e2f2ec4c6b",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000045.png",
+      "original_index": 45,
+      "split": "train",
+      "sha256": "1c87bf688428002dd07a4e203b4fed9ffe92a304219ad6470f704ff37fc30c13",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000046.png",
+      "original_index": 46,
+      "split": "train",
+      "sha256": "245d205101d5bdc9ee57185bc3d66216042d6be6ae929d722ddb2c7b815aeccb",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000047.png",
+      "original_index": 47,
+      "split": "train",
+      "sha256": "d12964c57074e2038862c9a545ab764082026b2c465456ac4703e0aacebf4088",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000049.png",
+      "original_index": 49,
+      "split": "train",
+      "sha256": "d26ce768d199ac12f6f7960601c9e6660ee4847fced6cf65d3e6752d436827a8",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000050.png",
+      "original_index": 50,
+      "split": "train",
+      "sha256": "c7522ae8d09c7b89512e319c04e0e744b6050c2b9b44720b091232d428667997",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000051.png",
+      "original_index": 51,
+      "split": "train",
+      "sha256": "9ee9430427ba91090840a8ae10ea968b6d210afbfb11b9fdfd99510dc79f7f06",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000053.png",
+      "original_index": 53,
+      "split": "train",
+      "sha256": "31ebf114cbd83f0c74a2c437b1c174498b84f06666c6a1942fc8b824636e7803",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000054.png",
+      "original_index": 54,
+      "split": "train",
+      "sha256": "8333f537e85f3d12bae401fb990ed1b82f089ebc12d5f440c0cea7f0eae65b10",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000055.png",
+      "original_index": 55,
+      "split": "train",
+      "sha256": "269c844a9aa71155ad3fa62a8555d24e81500dfaca217708865752d5d5b14be4",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000057.png",
+      "original_index": 57,
+      "split": "train",
+      "sha256": "59196bbdeed821c4861dc33b945cab913301a474b4340d6d9acf63eac4b420ec",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000058.png",
+      "original_index": 58,
+      "split": "train",
+      "sha256": "80648d90293a492afdde78de06b18a80f7253ab77714d35181fb9006b8619965",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000059.png",
+      "original_index": 59,
+      "split": "train",
+      "sha256": "bc6c32d88cb2db5d2d5eec4169402d38658c9150b6f4f7d579846a17b2240cbb",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000061.png",
+      "original_index": 61,
+      "split": "train",
+      "sha256": "206465a07f1dfbf44ee63703dc5ba87bac049af7531f4015ccb31360e8cf0c5a",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000062.png",
+      "original_index": 62,
+      "split": "train",
+      "sha256": "f4fb0e1ae9d84ff7ac1715431b4c4bfae4039269b9884cd5303c43c5b185f84d",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000063.png",
+      "original_index": 63,
+      "split": "train",
+      "sha256": "27cf1f599bbc03b4be6d85b32f9f514eccba9f809de39b770e0864b65899819c",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000065.png",
+      "original_index": 65,
+      "split": "train",
+      "sha256": "1cd3d97b1f5f05efe07595e00f3ef81288083502746736dd367a725738038ace",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000066.png",
+      "original_index": 66,
+      "split": "train",
+      "sha256": "0d4f365428713d814580cd6d34cbd93beac970528022d151b32dfb0c7fc9fbaa",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000067.png",
+      "original_index": 67,
+      "split": "train",
+      "sha256": "053aca83812940d8fd4255d16bd5caa87cafc1de29beafc42e27f7eec66692d3",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000069.png",
+      "original_index": 69,
+      "split": "train",
+      "sha256": "ade6da8321cc43a61574c3b4feec391d89756139dc587de8fea0c8c34eadad53",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000070.png",
+      "original_index": 70,
+      "split": "train",
+      "sha256": "9fa3a301ff5c369edf97035a916a674f673784122c8ba473f4cde9c596c18e7c",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000071.png",
+      "original_index": 71,
+      "split": "train",
+      "sha256": "7ef5a795538c47ef322e8ad527a3993134a9e7406788268577535054cbe722c1",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000073.png",
+      "original_index": 73,
+      "split": "train",
+      "sha256": "7fc9382544b7b5e02aa654e78f36d715745c9192685273f2ae60812b7fb58ca7",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000074.png",
+      "original_index": 74,
+      "split": "train",
+      "sha256": "87a008e4a4e258708f6f53b15485d703da468a613fea21a47087a57fe6d8a71c",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000075.png",
+      "original_index": 75,
+      "split": "train",
+      "sha256": "0a0d4c6b4d4ce73c8230d6f2a9ea1815f24f6bd3052c8d0810e2da630e983961",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000077.png",
+      "original_index": 77,
+      "split": "train",
+      "sha256": "588bf52a5e84a8a31b6c742b4a810dc80daccc331a026e0900567d26e7fb28b0",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000078.png",
+      "original_index": 78,
+      "split": "train",
+      "sha256": "8ae557d7fcccaf993eb2902e9578d74f8583053d7497a1cf1d54b8875a6768bb",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000079.png",
+      "original_index": 79,
+      "split": "train",
+      "sha256": "bd5d78e2f6e1f0963282849dfd3baf2b4e407af95bd0fb8fdbb01bc798f29bc5",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000081.png",
+      "original_index": 81,
+      "split": "train",
+      "sha256": "c7f67205b2a5f44fe8fc4354457f24a3a1d7e3ebba2a79dbbf0c3d5001b0e526",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000082.png",
+      "original_index": 82,
+      "split": "train",
+      "sha256": "17bbac5ab190f119049955bd3cded96ad3528d328b49ee41a798b7fd072255ef",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000083.png",
+      "original_index": 83,
+      "split": "train",
+      "sha256": "5306b8028ca94a8d3d365c4dc4531a3f1e4dfb5c85654eb78e6cc52a6e54e1dd",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000085.png",
+      "original_index": 85,
+      "split": "train",
+      "sha256": "f9070b8e3b3819da2d69408cf40e9840c9ba46e740150b94674f0b6ff549e8b9",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000086.png",
+      "original_index": 86,
+      "split": "train",
+      "sha256": "20a3ffca550f5b41e2ef7e210f48ad8ca7efff4ad1541a1f95d576032c858d5a",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000087.png",
+      "original_index": 87,
+      "split": "train",
+      "sha256": "f56eff2111bb72e9bb968e9c233ebef037b3cd589f77170ad64dcced71f4ee21",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000089.png",
+      "original_index": 89,
+      "split": "train",
+      "sha256": "0bc327920f37cb816ea1a76a95ee2b30c570f043048cc2d0d21058d9adbf8be2",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000090.png",
+      "original_index": 90,
+      "split": "train",
+      "sha256": "4a8465700f5171e214f46a5f1c11f56f34d615d0663a813049c0461dcf656787",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000091.png",
+      "original_index": 91,
+      "split": "train",
+      "sha256": "4788dff7e36ef61ee9f180608c2fdc4a1b9bc751b9ea53c131643d5d00ba3fb6",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000093.png",
+      "original_index": 93,
+      "split": "train",
+      "sha256": "65d6c8d53fb9743308d71e11da397f4b0b890f82ae7581de0d5830374daa1a5d",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000094.png",
+      "original_index": 94,
+      "split": "train",
+      "sha256": "5b38f0b6fef410eaf1c39ac39c88f305b0d5d756adad6a4eb9f32aa56aa5a50f",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000095.png",
+      "original_index": 95,
+      "split": "train",
+      "sha256": "13277c58b84ea74a592558976a893e441b9a3241cd70d0c771654e2989a63a40",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000097.png",
+      "original_index": 97,
+      "split": "train",
+      "sha256": "7f0518fca92c9c6589ba7801b666b14026d607fee634e4862db064049c69f05e",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000098.png",
+      "original_index": 98,
+      "split": "train",
+      "sha256": "12f6d248d5bb262a7f0670c94c2f540a617da2ea0f078cd982448d7198a88c8b",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000099.png",
+      "original_index": 99,
+      "split": "train",
+      "sha256": "180c2e86c4ff7dbcfc6f3b2d96d65b68aef23d582a37e6b08e7bcfd0c003ddac",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000101.png",
+      "original_index": 101,
+      "split": "train",
+      "sha256": "dc1531d3acf7d43d528e63056a363d6a2ca234caa029dc5b3e7cd950f6f50477",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000102.png",
+      "original_index": 102,
+      "split": "train",
+      "sha256": "47e37a0353ea0c1a24903cafc323200950744a0f30b518e419bfa1e018ca55f4",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000103.png",
+      "original_index": 103,
+      "split": "train",
+      "sha256": "8e5a50f38a209e821c8d704e4f77b26205b4e6a6ed3469aabe62d30e4c9617be",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000105.png",
+      "original_index": 105,
+      "split": "train",
+      "sha256": "5d5aaae20a87edd7bf34b3cdb06720b6bdff7c9d843f860af85ad548f40c537b",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000106.png",
+      "original_index": 106,
+      "split": "train",
+      "sha256": "bd9f514ab3f7d665dc4613c70243321e844486cdc68b60ecfbee1ac8b4cc075f",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000107.png",
+      "original_index": 107,
+      "split": "train",
+      "sha256": "7247253adc4e5ce5269fb9a3e776eee7277d2c00e6f322eeba47ba50c61c97b0",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000109.png",
+      "original_index": 109,
+      "split": "train",
+      "sha256": "f3f4e01490ce39b026d436d0c89a633e41a9464b0bc9916ba2d6bd507a095d13",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000110.png",
+      "original_index": 110,
+      "split": "train",
+      "sha256": "c19572e3e28db2b7eff7e31c08c2f433aee8eeb44780366c27f1782ae06cec9f",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000111.png",
+      "original_index": 111,
+      "split": "train",
+      "sha256": "2ddb49c5fbf2ed0601c81fcb33d42ea45739ef7bceb56a9c074d1dcdb116add1",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000113.png",
+      "original_index": 113,
+      "split": "train",
+      "sha256": "07853d05cc270ae54f102d8ca5730f557dfa71c75acfeda41b52d6c4846feeee",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000114.png",
+      "original_index": 114,
+      "split": "train",
+      "sha256": "1e4abc46dc45ba441a03e2e4937e5c9756d739b340c232e6b969b297a2d8b99e",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000115.png",
+      "original_index": 115,
+      "split": "train",
+      "sha256": "1ee4486512261ec084587d9c3ca583a39435ed14fc1e3f1ba6d78e5052250658",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000117.png",
+      "original_index": 117,
+      "split": "train",
+      "sha256": "660c6914afe23032c1fc4a3f44ed89e57a533a0c1f50f71dca559120beb92f04",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000118.png",
+      "original_index": 118,
+      "split": "train",
+      "sha256": "bc69afc7d434d24e2ebb9d8b8ead31f523ffe8b172305f514b19e04efcada97d",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000119.png",
+      "original_index": 119,
+      "split": "train",
+      "sha256": "286964e0f652b7ea4bcb2d6ec766c0f650bf9fc06334ae145b1be667c40be442",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000121.png",
+      "original_index": 121,
+      "split": "train",
+      "sha256": "386f1cecb3174eb5aabf3b11002ce5af5e6aab1ce7336c16d60792f972312920",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000122.png",
+      "original_index": 122,
+      "split": "train",
+      "sha256": "b416e1bceb4d2eed3a9fce20a2f1399f2a0fb57a4153f1b7119b5108cfdf7eaf",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000123.png",
+      "original_index": 123,
+      "split": "train",
+      "sha256": "d4aa7f435f743c807bb62fd6e93a3ac1f8354c39e761fdccf8d9cea19bcb04ba",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000125.png",
+      "original_index": 125,
+      "split": "train",
+      "sha256": "9805674c1071c3ae2ef35bcb734f96a900dd22042d8ba7aee3c1750e724779a5",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000126.png",
+      "original_index": 126,
+      "split": "train",
+      "sha256": "886c016461bae9977b68e27427eaa50a04df25d0f2ea501ef48a43a39ea180ce",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000127.png",
+      "original_index": 127,
+      "split": "train",
+      "sha256": "993d31d69732a89b0df916472b3d51d96964ad7f4765c0f98336654115d955bc",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000129.png",
+      "original_index": 129,
+      "split": "train",
+      "sha256": "cd26b918f5b46b231dd90c61812d2702a74dbd7751615a92dc4f1db56bf728f1",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000130.png",
+      "original_index": 130,
+      "split": "train",
+      "sha256": "4f72e951d878bc990c6656eec82ccafb34b007b1c2bf7be04a825a489437f63e",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000131.png",
+      "original_index": 131,
+      "split": "train",
+      "sha256": "c0d8ff6b1f43f04e9c225978fc12523214748c29d75244105428890b39585edd",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000133.png",
+      "original_index": 133,
+      "split": "train",
+      "sha256": "a32cb80c5fff484f9e56d9b9fb41d0c0b2947fe355a27204ca9ace45edb689b5",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000134.png",
+      "original_index": 134,
+      "split": "train",
+      "sha256": "7280438cb02ceb11f377efdb44e52e962036380ee563bb89b612b5f1a426dab4",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000135.png",
+      "original_index": 135,
+      "split": "train",
+      "sha256": "e67d5b5a0f36bd377cd557940fd4d528cb356be2d5439f596db32ca7e3fa6b25",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000137.png",
+      "original_index": 137,
+      "split": "train",
+      "sha256": "ee6ab7c611bdd0dc394d30136d1e7e142ac0654771e3b674449f47022c6c9365",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000138.png",
+      "original_index": 138,
+      "split": "train",
+      "sha256": "26715aa010ec9c84737d1ee456278785d0c5d3afec7baf3ef4b83965532c8e7e",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000139.png",
+      "original_index": 139,
+      "split": "train",
+      "sha256": "a0679dced0665cd634297b2b4057f07271dd86c8a79b6fe83006979d5f1dc99b",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000141.png",
+      "original_index": 141,
+      "split": "train",
+      "sha256": "245bb4e6015114cc9a32f1c8d4942a963ca22d2602ccd8148fe9ad0856f6cb64",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000142.png",
+      "original_index": 142,
+      "split": "train",
+      "sha256": "a7476f587fc071df27e584bada5575863f29213bf9a3b9378f9d39dfaf4616d3",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000143.png",
+      "original_index": 143,
+      "split": "train",
+      "sha256": "2e473868c593d0f7f40be3d916edeae62ef500b75547d5ee68e6b92659f12c85",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000145.png",
+      "original_index": 145,
+      "split": "train",
+      "sha256": "008d33cade2eeae3c9f32152c1605a2b501c9d0dbfb385760de45222f10977cd",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000146.png",
+      "original_index": 146,
+      "split": "train",
+      "sha256": "b80421d632a88ce0717c65c29f7e05697c933a4686ee80fd58b5ca0f87edf67a",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000147.png",
+      "original_index": 147,
+      "split": "train",
+      "sha256": "7a1c8818e892110d64051c9677000c66f10fc1390f4045e36745292a704831af",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000149.png",
+      "original_index": 149,
+      "split": "train",
+      "sha256": "f368adb1e4497b2766ba0d61bcbbb09b11e96261f5d8c43f016a91c7c1c7c24d",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000150.png",
+      "original_index": 150,
+      "split": "train",
+      "sha256": "403fa8cd06901b0a3c0d6e1ebc94ea892aff890f492d08841a54691200b8ac54",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000151.png",
+      "original_index": 151,
+      "split": "train",
+      "sha256": "9e8f29b9c434d80bec2e480107f3dfd0da426d9d5cc06b6ccc9331811749d040",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000153.png",
+      "original_index": 153,
+      "split": "train",
+      "sha256": "14f0393ff4cde5ab512191863098b523d60625d7475ff16e0eb78c43a6500e16",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000154.png",
+      "original_index": 154,
+      "split": "train",
+      "sha256": "c393edf8eba24fbf997b18f89a468eb1c46bfe1d8b4ab05c48d51bfbb2f6d8c3",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000155.png",
+      "original_index": 155,
+      "split": "train",
+      "sha256": "d37403bf01acdb8ec36bbdcb73ffb1d49c0085583e4d009fa42bc449db1a6d40",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000157.png",
+      "original_index": 157,
+      "split": "train",
+      "sha256": "9e28d5f07c456639995c9ab69a80b67d28f60b31c47539cf8a1617184464a9a1",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000158.png",
+      "original_index": 158,
+      "split": "train",
+      "sha256": "970d0ea2a1cdb8800e72453c9318d0642a4c21f43e812f3e484a116b2f3cad0a",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000159.png",
+      "original_index": 159,
+      "split": "train",
+      "sha256": "fa8b77ac98bbb0ed3fa313fbabc47b9d6fdf75d5fbff4eac34f398deecfed735",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000161.png",
+      "original_index": 161,
+      "split": "train",
+      "sha256": "a6eb55ebee2f596bbfdbbfc7b826056eb0bae820d602109b3dfbfd3376a6230f",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000162.png",
+      "original_index": 162,
+      "split": "train",
+      "sha256": "95b648bd14cc487fe2319bd3c82983419e6e6efc1f70b7eb566d48f893ec671a",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000163.png",
+      "original_index": 163,
+      "split": "train",
+      "sha256": "7638a15c1b7212b3d53894ae160c040142eafcefe5f1a5b15391e1bf615a1e28",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000165.png",
+      "original_index": 165,
+      "split": "train",
+      "sha256": "50f19f5ab8b9b2e49f80efd28126bbb73b8d99bfaedd203a7b530a6a1cf677df",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000166.png",
+      "original_index": 166,
+      "split": "train",
+      "sha256": "8cd6d35da1b95819108f76cd9cad4fa5c254e0f8fcb49ecf4782c9ce73f14aba",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000167.png",
+      "original_index": 167,
+      "split": "train",
+      "sha256": "3c70ce91af0f56801aede603fcff7bb8c718093c17ff27d45ec591ad621524dc",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000169.png",
+      "original_index": 169,
+      "split": "train",
+      "sha256": "12c04c0ea762806d50008f21035d9558c1c51b2c682bc99b0801fbf995229555",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000170.png",
+      "original_index": 170,
+      "split": "train",
+      "sha256": "c5099c371e554322a36692108153d36671b29907995ece57b14242fa12ec4539",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000171.png",
+      "original_index": 171,
+      "split": "train",
+      "sha256": "42eb53860c1a349bd5120d37bd3044035f743d1ef0457efba5f953a48c6ea687",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000173.png",
+      "original_index": 173,
+      "split": "train",
+      "sha256": "f8b2e0e773a78f9dd5f06bfe8fe1e4c54d62b746545ad84bfbb62fd34ab71b22",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000174.png",
+      "original_index": 174,
+      "split": "train",
+      "sha256": "e10ede2e5927d06c206c07c4e7c127e9a8946e9e5881ba240a65312d59d5e508",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000175.png",
+      "original_index": 175,
+      "split": "train",
+      "sha256": "d3497a7d2562efbd499ca0d03a6a11daf7162c3bb537bacfc14b06bc60dd82e6",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000177.png",
+      "original_index": 177,
+      "split": "train",
+      "sha256": "669634077728693c69f4bbdbd3505b93bdac2d9322eaa254561002168316c764",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000178.png",
+      "original_index": 178,
+      "split": "train",
+      "sha256": "1965a2d8d612eee67912bb5e3d20df2f0dd6a74dd04b75d5b3f75e80b5ec7c20",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000179.png",
+      "original_index": 179,
+      "split": "train",
+      "sha256": "a94df87ed10c6e03efd115863e3da6b4ab4a3c2fb6af52c796ac55724f65d56c",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000181.png",
+      "original_index": 181,
+      "split": "train",
+      "sha256": "c11060b6bc5a62df1ccfa870eb660b35e550a49c772a0c2c5e321e482e568968",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000182.png",
+      "original_index": 182,
+      "split": "train",
+      "sha256": "b5889a18acc97fd5c141f9852f76092c72138164ea38f1db1601f25908dd9a5e",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000183.png",
+      "original_index": 183,
+      "split": "train",
+      "sha256": "159b87ed9bcfd658fd28764183bfba64846989b5c73385bb2dbf8c8de5874e6e",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000185.png",
+      "original_index": 185,
+      "split": "train",
+      "sha256": "0edc1a3f769d1f786cdfc5ae3e1642d0667595eb3a4a1f850268b6f9d81f544c",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000186.png",
+      "original_index": 186,
+      "split": "train",
+      "sha256": "b07c5dc2972b5d8bad67ec28148af237e88a480d25f894626e4c78ba3b1a9955",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000187.png",
+      "original_index": 187,
+      "split": "train",
+      "sha256": "4c9d85a0fb8ad78e57e4dd6fb4232de6f76291ab8c7862e16beca4ef96c9f454",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000189.png",
+      "original_index": 189,
+      "split": "train",
+      "sha256": "0d68a036d03ab66b573c358021fb604496e9d4eaa5aac58077bf759cae27b693",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000190.png",
+      "original_index": 190,
+      "split": "train",
+      "sha256": "582f8624f070f615167d89322c4a27fc87d4965469f18f68312dedf4b42ee74c",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000191.png",
+      "original_index": 191,
+      "split": "train",
+      "sha256": "34607c0641de950a19212c12a64fd79d621503dbf9455ecb2245db14e9484fd3",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000193.png",
+      "original_index": 193,
+      "split": "train",
+      "sha256": "ec256b29aff114ce25485e0556c2c633df056a5405d1713c3adfdc8655fe95b8",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000194.png",
+      "original_index": 194,
+      "split": "train",
+      "sha256": "c6d4f0e171285828965ad0fdb7051775caa5a0abc2b4787992210ae915830b8e",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000195.png",
+      "original_index": 195,
+      "split": "train",
+      "sha256": "7b45384fcadc27d6fb2a67a024fb710cf7167389ca3281fea8071127a856dc8a",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000197.png",
+      "original_index": 197,
+      "split": "train",
+      "sha256": "1714caff5b3b25adf52bd44be3e818ab8806b370b91563ea6bc315505249678d",
+      "size": [
+        512,
+        341
+      ]
+    },
+    {
+      "name": "000198.png",
+      "original_index": 198,
+      "split": "train",
+      "sha256": "a5412caa7ee78b5f0eb09b2b5063bcb6a63c1756f0b7877e28e24eedce6084d9",
+      "size": [
+        512,
+        341
+      ]
+    }
+  ],
+  "protocol_hash": "fcd1e64c27db04b33cf3979916bc3e3eb41979ffc4216e5fbfcabab2d1f0d038"
+}

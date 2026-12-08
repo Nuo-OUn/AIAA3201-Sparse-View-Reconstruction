@@ -1,0 +1,41 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.env
+.venv/
+envs/
+data/
+weights/
+vendor/
+logs/
+runs/
+archive/
+tmp/
+*.part
+*.partial
+
+# Credentials and machine-local settings must never enter Git.
+.env.*
+!.env.example
+.ssh/
+.config/
+*.pem
+*.key
+*.p12
+*.pfx
+*.credential
+*.credentials
+
+# Runtime assets stay on HPC; selected result evidence is explicitly staged.
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.ply
+*.jgz
+*.tar.gz
+*.zip
+
+# Keep the reviewed PDF under output/pdf; preserve local alternate exports.
+/docs/REPRODUCTION_RESULTS.zh-CN.pdf

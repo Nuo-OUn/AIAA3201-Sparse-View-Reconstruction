@@ -1,0 +1,1147 @@
+{
+  "version": 1,
+  "purpose": "Controlled SIMPLE_PINHOLE calibration-prior repair; independent output namespace and immutable config",
+  "protocol_config": "configs/part1_simple_pinhole.json",
+  "protocol_config_sha256": "e5599a84c3aeef67c02847fede0cb2c54570f9b9014dc95f49b1aeef76b6d378",
+  "max_total_cny": 10,
+  "max_queue_retries": 2,
+  "stages": [
+    {
+      "name": "repair_init_waymo_20261007",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-B",
+        "-m",
+        "p4.initialize",
+        "--method",
+        "colmap",
+        "--scene",
+        "Waymo-405841",
+        "--threads",
+        "4",
+        "--config",
+        "configs/part1_simple_pinhole.json",
+        "--output",
+        "runs/part1_simple_pinhole/Waymo-405841/colmap"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/init_complete.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/environment_ready.json"
+        },
+        {
+          "path": "logs/data_ready.json"
+        }
+      ],
+      "depends": [],
+      "cpu_only": true,
+      "time": "02:00:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "64G"
+    },
+    {
+      "name": "train_waymo405841_colmap_simple_pinhole",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "scripts/train_stage.py",
+        "--dataset",
+        "runs/part1_simple_pinhole/Waymo-405841/colmap/dataset",
+        "--output",
+        "runs/part1_simple_pinhole/Waymo-405841/colmap/gs",
+        "--iterations",
+        "30000",
+        "--seed",
+        "2026",
+        "--checkpoint-iterations",
+        "1000",
+        "3000",
+        "7000",
+        "15000",
+        "30000",
+        "--max-seconds",
+        "3300"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/training_status.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/environment_ready.json"
+        },
+        {
+          "path": "runs/diagnostic/renderer_parity_20261007/summary.json",
+          "field": "all_passed",
+          "value": true
+        }
+      ],
+      "depends": [
+        "repair_init_waymo_20261007"
+      ],
+      "cpu_only": false,
+      "time": "01:00:00",
+      "cpus": 4,
+      "formal": true,
+      "max_attempts": 2,
+      "retry_statuses": [
+        "TIMEOUT",
+        "PREEMPTED",
+        "NODE_FAIL",
+        "COMPLETED"
+      ],
+      "mem": "48G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "eval_waymo405841_colmap_simple_pinhole_1000",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--prepared",
+        "data/prepared/Waymo-405841",
+        "--dataset",
+        "runs/part1_simple_pinhole/Waymo-405841/colmap/dataset",
+        "--model",
+        "runs/part1_simple_pinhole/Waymo-405841/colmap/gs",
+        "--iteration",
+        "1000",
+        "--split",
+        "validation"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/evaluation/validation/iteration_1000/summary.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/metric_assets_ready.json"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/point_cloud/iteration_1000/point_cloud.ply"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/point_cloud/iteration_1000/metadata.json"
+        }
+      ],
+      "depends": [],
+      "cpu_only": false,
+      "time": "00:08:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "24G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "eval_waymo405841_colmap_simple_pinhole_3000",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--prepared",
+        "data/prepared/Waymo-405841",
+        "--dataset",
+        "runs/part1_simple_pinhole/Waymo-405841/colmap/dataset",
+        "--model",
+        "runs/part1_simple_pinhole/Waymo-405841/colmap/gs",
+        "--iteration",
+        "3000",
+        "--split",
+        "validation"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/evaluation/validation/iteration_3000/summary.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/metric_assets_ready.json"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/point_cloud/iteration_3000/point_cloud.ply"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/point_cloud/iteration_3000/metadata.json"
+        }
+      ],
+      "depends": [],
+      "cpu_only": false,
+      "time": "00:08:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "24G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "eval_waymo405841_colmap_simple_pinhole_7000",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--prepared",
+        "data/prepared/Waymo-405841",
+        "--dataset",
+        "runs/part1_simple_pinhole/Waymo-405841/colmap/dataset",
+        "--model",
+        "runs/part1_simple_pinhole/Waymo-405841/colmap/gs",
+        "--iteration",
+        "7000",
+        "--split",
+        "validation"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/evaluation/validation/iteration_7000/summary.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/metric_assets_ready.json"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/point_cloud/iteration_7000/point_cloud.ply"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/point_cloud/iteration_7000/metadata.json"
+        }
+      ],
+      "depends": [],
+      "cpu_only": false,
+      "time": "00:08:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "24G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "eval_waymo405841_colmap_simple_pinhole_15000",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--prepared",
+        "data/prepared/Waymo-405841",
+        "--dataset",
+        "runs/part1_simple_pinhole/Waymo-405841/colmap/dataset",
+        "--model",
+        "runs/part1_simple_pinhole/Waymo-405841/colmap/gs",
+        "--iteration",
+        "15000",
+        "--split",
+        "validation"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/evaluation/validation/iteration_15000/summary.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/metric_assets_ready.json"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/point_cloud/iteration_15000/point_cloud.ply"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/point_cloud/iteration_15000/metadata.json"
+        }
+      ],
+      "depends": [],
+      "cpu_only": false,
+      "time": "00:08:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "24G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "eval_waymo405841_colmap_simple_pinhole_30000",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--prepared",
+        "data/prepared/Waymo-405841",
+        "--dataset",
+        "runs/part1_simple_pinhole/Waymo-405841/colmap/dataset",
+        "--model",
+        "runs/part1_simple_pinhole/Waymo-405841/colmap/gs",
+        "--iteration",
+        "30000",
+        "--split",
+        "validation"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/evaluation/validation/iteration_30000/summary.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/metric_assets_ready.json"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/point_cloud/iteration_30000/point_cloud.ply"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/point_cloud/iteration_30000/metadata.json"
+        }
+      ],
+      "depends": [],
+      "cpu_only": false,
+      "time": "00:08:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "24G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "test_waymo405841_colmap_simple_pinhole",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--prepared",
+        "data/prepared/Waymo-405841",
+        "--dataset",
+        "runs/part1_simple_pinhole/Waymo-405841/colmap/dataset",
+        "--model",
+        "runs/part1_simple_pinhole/Waymo-405841/colmap/gs",
+        "--iteration",
+        "30000",
+        "--split",
+        "test"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/evaluation/test/iteration_30000/summary.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/metric_assets_ready.json"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/point_cloud/iteration_30000/point_cloud.ply"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Waymo-405841/colmap/gs/point_cloud/iteration_30000/metadata.json"
+        }
+      ],
+      "depends": [],
+      "cpu_only": false,
+      "time": "00:08:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "24G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "repair_init_dl3dv_20261007",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-B",
+        "-m",
+        "p4.initialize",
+        "--method",
+        "colmap",
+        "--scene",
+        "DL3DV-2",
+        "--threads",
+        "4",
+        "--config",
+        "configs/part1_simple_pinhole.json",
+        "--output",
+        "runs/part1_simple_pinhole/DL3DV-2/colmap"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/init_complete.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/environment_ready.json"
+        },
+        {
+          "path": "logs/data_ready.json"
+        }
+      ],
+      "depends": [],
+      "cpu_only": true,
+      "time": "02:00:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "64G"
+    },
+    {
+      "name": "train_dl3dv2_colmap_simple_pinhole",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "scripts/train_stage.py",
+        "--dataset",
+        "runs/part1_simple_pinhole/DL3DV-2/colmap/dataset",
+        "--output",
+        "runs/part1_simple_pinhole/DL3DV-2/colmap/gs",
+        "--iterations",
+        "30000",
+        "--seed",
+        "2026",
+        "--checkpoint-iterations",
+        "1000",
+        "3000",
+        "7000",
+        "15000",
+        "30000",
+        "--max-seconds",
+        "3300"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/training_status.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/environment_ready.json"
+        },
+        {
+          "path": "runs/diagnostic/renderer_parity_20261007/summary.json",
+          "field": "all_passed",
+          "value": true
+        }
+      ],
+      "depends": [
+        "repair_init_dl3dv_20261007"
+      ],
+      "cpu_only": false,
+      "time": "01:00:00",
+      "cpus": 4,
+      "formal": true,
+      "max_attempts": 2,
+      "retry_statuses": [
+        "TIMEOUT",
+        "PREEMPTED",
+        "NODE_FAIL",
+        "COMPLETED"
+      ],
+      "mem": "48G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "eval_dl3dv2_colmap_simple_pinhole_1000",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--prepared",
+        "data/prepared/DL3DV-2",
+        "--dataset",
+        "runs/part1_simple_pinhole/DL3DV-2/colmap/dataset",
+        "--model",
+        "runs/part1_simple_pinhole/DL3DV-2/colmap/gs",
+        "--iteration",
+        "1000",
+        "--split",
+        "validation"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/evaluation/validation/iteration_1000/summary.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/metric_assets_ready.json"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/point_cloud/iteration_1000/point_cloud.ply"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/point_cloud/iteration_1000/metadata.json"
+        }
+      ],
+      "depends": [],
+      "cpu_only": false,
+      "time": "00:08:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "24G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "eval_dl3dv2_colmap_simple_pinhole_3000",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--prepared",
+        "data/prepared/DL3DV-2",
+        "--dataset",
+        "runs/part1_simple_pinhole/DL3DV-2/colmap/dataset",
+        "--model",
+        "runs/part1_simple_pinhole/DL3DV-2/colmap/gs",
+        "--iteration",
+        "3000",
+        "--split",
+        "validation"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/evaluation/validation/iteration_3000/summary.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/metric_assets_ready.json"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/point_cloud/iteration_3000/point_cloud.ply"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/point_cloud/iteration_3000/metadata.json"
+        }
+      ],
+      "depends": [],
+      "cpu_only": false,
+      "time": "00:08:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "24G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "eval_dl3dv2_colmap_simple_pinhole_7000",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--prepared",
+        "data/prepared/DL3DV-2",
+        "--dataset",
+        "runs/part1_simple_pinhole/DL3DV-2/colmap/dataset",
+        "--model",
+        "runs/part1_simple_pinhole/DL3DV-2/colmap/gs",
+        "--iteration",
+        "7000",
+        "--split",
+        "validation"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/evaluation/validation/iteration_7000/summary.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/metric_assets_ready.json"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/point_cloud/iteration_7000/point_cloud.ply"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/point_cloud/iteration_7000/metadata.json"
+        }
+      ],
+      "depends": [],
+      "cpu_only": false,
+      "time": "00:08:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "24G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "eval_dl3dv2_colmap_simple_pinhole_15000",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--prepared",
+        "data/prepared/DL3DV-2",
+        "--dataset",
+        "runs/part1_simple_pinhole/DL3DV-2/colmap/dataset",
+        "--model",
+        "runs/part1_simple_pinhole/DL3DV-2/colmap/gs",
+        "--iteration",
+        "15000",
+        "--split",
+        "validation"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/evaluation/validation/iteration_15000/summary.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/metric_assets_ready.json"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/point_cloud/iteration_15000/point_cloud.ply"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/point_cloud/iteration_15000/metadata.json"
+        }
+      ],
+      "depends": [],
+      "cpu_only": false,
+      "time": "00:08:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "24G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "eval_dl3dv2_colmap_simple_pinhole_30000",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--prepared",
+        "data/prepared/DL3DV-2",
+        "--dataset",
+        "runs/part1_simple_pinhole/DL3DV-2/colmap/dataset",
+        "--model",
+        "runs/part1_simple_pinhole/DL3DV-2/colmap/gs",
+        "--iteration",
+        "30000",
+        "--split",
+        "validation"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/evaluation/validation/iteration_30000/summary.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/metric_assets_ready.json"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/point_cloud/iteration_30000/point_cloud.ply"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/point_cloud/iteration_30000/metadata.json"
+        }
+      ],
+      "depends": [],
+      "cpu_only": false,
+      "time": "00:08:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "24G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "test_dl3dv2_colmap_simple_pinhole",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--prepared",
+        "data/prepared/DL3DV-2",
+        "--dataset",
+        "runs/part1_simple_pinhole/DL3DV-2/colmap/dataset",
+        "--model",
+        "runs/part1_simple_pinhole/DL3DV-2/colmap/gs",
+        "--iteration",
+        "30000",
+        "--split",
+        "test"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/evaluation/test/iteration_30000/summary.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/metric_assets_ready.json"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/point_cloud/iteration_30000/point_cloud.ply"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/DL3DV-2/colmap/gs/point_cloud/iteration_30000/metadata.json"
+        }
+      ],
+      "depends": [],
+      "cpu_only": false,
+      "time": "00:08:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "24G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "repair_init_re10k_20261007",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-B",
+        "-m",
+        "p4.initialize",
+        "--method",
+        "colmap",
+        "--scene",
+        "Re10k-1",
+        "--threads",
+        "4",
+        "--config",
+        "configs/part1_simple_pinhole.json",
+        "--output",
+        "runs/part1_simple_pinhole/Re10k-1/colmap"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/init_complete.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/environment_ready.json"
+        },
+        {
+          "path": "logs/data_ready.json"
+        }
+      ],
+      "depends": [],
+      "cpu_only": true,
+      "time": "02:00:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "64G"
+    },
+    {
+      "name": "train_re10k1_colmap_simple_pinhole",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "scripts/train_stage.py",
+        "--dataset",
+        "runs/part1_simple_pinhole/Re10k-1/colmap/dataset",
+        "--output",
+        "runs/part1_simple_pinhole/Re10k-1/colmap/gs",
+        "--iterations",
+        "30000",
+        "--seed",
+        "2026",
+        "--checkpoint-iterations",
+        "1000",
+        "3000",
+        "7000",
+        "15000",
+        "30000",
+        "--max-seconds",
+        "3300"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/training_status.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/environment_ready.json"
+        },
+        {
+          "path": "runs/diagnostic/renderer_parity_20261007/summary.json",
+          "field": "all_passed",
+          "value": true
+        }
+      ],
+      "depends": [
+        "repair_init_re10k_20261007"
+      ],
+      "cpu_only": false,
+      "time": "01:00:00",
+      "cpus": 4,
+      "formal": true,
+      "max_attempts": 2,
+      "retry_statuses": [
+        "TIMEOUT",
+        "PREEMPTED",
+        "NODE_FAIL",
+        "COMPLETED"
+      ],
+      "mem": "48G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "eval_re10k1_colmap_simple_pinhole_1000",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--prepared",
+        "data/prepared/Re10k-1",
+        "--dataset",
+        "runs/part1_simple_pinhole/Re10k-1/colmap/dataset",
+        "--model",
+        "runs/part1_simple_pinhole/Re10k-1/colmap/gs",
+        "--iteration",
+        "1000",
+        "--split",
+        "validation"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/evaluation/validation/iteration_1000/summary.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/metric_assets_ready.json"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/point_cloud/iteration_1000/point_cloud.ply"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/point_cloud/iteration_1000/metadata.json"
+        },
+        {
+          "path": "data/prepared/Re10k-1/reference_verification.json",
+          "field": "verified",
+          "value": true
+        }
+      ],
+      "depends": [],
+      "cpu_only": false,
+      "time": "00:08:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "24G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "eval_re10k1_colmap_simple_pinhole_3000",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--prepared",
+        "data/prepared/Re10k-1",
+        "--dataset",
+        "runs/part1_simple_pinhole/Re10k-1/colmap/dataset",
+        "--model",
+        "runs/part1_simple_pinhole/Re10k-1/colmap/gs",
+        "--iteration",
+        "3000",
+        "--split",
+        "validation"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/evaluation/validation/iteration_3000/summary.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/metric_assets_ready.json"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/point_cloud/iteration_3000/point_cloud.ply"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/point_cloud/iteration_3000/metadata.json"
+        },
+        {
+          "path": "data/prepared/Re10k-1/reference_verification.json",
+          "field": "verified",
+          "value": true
+        }
+      ],
+      "depends": [],
+      "cpu_only": false,
+      "time": "00:08:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "24G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "eval_re10k1_colmap_simple_pinhole_7000",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--prepared",
+        "data/prepared/Re10k-1",
+        "--dataset",
+        "runs/part1_simple_pinhole/Re10k-1/colmap/dataset",
+        "--model",
+        "runs/part1_simple_pinhole/Re10k-1/colmap/gs",
+        "--iteration",
+        "7000",
+        "--split",
+        "validation"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/evaluation/validation/iteration_7000/summary.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/metric_assets_ready.json"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/point_cloud/iteration_7000/point_cloud.ply"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/point_cloud/iteration_7000/metadata.json"
+        },
+        {
+          "path": "data/prepared/Re10k-1/reference_verification.json",
+          "field": "verified",
+          "value": true
+        }
+      ],
+      "depends": [],
+      "cpu_only": false,
+      "time": "00:08:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "24G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "eval_re10k1_colmap_simple_pinhole_15000",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--prepared",
+        "data/prepared/Re10k-1",
+        "--dataset",
+        "runs/part1_simple_pinhole/Re10k-1/colmap/dataset",
+        "--model",
+        "runs/part1_simple_pinhole/Re10k-1/colmap/gs",
+        "--iteration",
+        "15000",
+        "--split",
+        "validation"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/evaluation/validation/iteration_15000/summary.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/metric_assets_ready.json"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/point_cloud/iteration_15000/point_cloud.ply"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/point_cloud/iteration_15000/metadata.json"
+        },
+        {
+          "path": "data/prepared/Re10k-1/reference_verification.json",
+          "field": "verified",
+          "value": true
+        }
+      ],
+      "depends": [],
+      "cpu_only": false,
+      "time": "00:08:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "24G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "eval_re10k1_colmap_simple_pinhole_30000",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--prepared",
+        "data/prepared/Re10k-1",
+        "--dataset",
+        "runs/part1_simple_pinhole/Re10k-1/colmap/dataset",
+        "--model",
+        "runs/part1_simple_pinhole/Re10k-1/colmap/gs",
+        "--iteration",
+        "30000",
+        "--split",
+        "validation"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/evaluation/validation/iteration_30000/summary.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/metric_assets_ready.json"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/point_cloud/iteration_30000/point_cloud.ply"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/point_cloud/iteration_30000/metadata.json"
+        },
+        {
+          "path": "data/prepared/Re10k-1/reference_verification.json",
+          "field": "verified",
+          "value": true
+        }
+      ],
+      "depends": [],
+      "cpu_only": false,
+      "time": "00:08:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "24G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    },
+    {
+      "name": "test_re10k1_colmap_simple_pinhole",
+      "command": [
+        "bash",
+        "scripts/run_python.sh",
+        "-m",
+        "p4.evaluate",
+        "--prepared",
+        "data/prepared/Re10k-1",
+        "--dataset",
+        "runs/part1_simple_pinhole/Re10k-1/colmap/dataset",
+        "--model",
+        "runs/part1_simple_pinhole/Re10k-1/colmap/gs",
+        "--iteration",
+        "30000",
+        "--split",
+        "test"
+      ],
+      "outputs": [
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/evaluation/test/iteration_30000/summary.json",
+          "field": "status",
+          "value": "complete"
+        }
+      ],
+      "requires": [
+        {
+          "path": "logs/metric_assets_ready.json"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/point_cloud/iteration_30000/point_cloud.ply"
+        },
+        {
+          "path": "runs/part1_simple_pinhole/Re10k-1/colmap/gs/point_cloud/iteration_30000/metadata.json"
+        },
+        {
+          "path": "data/prepared/Re10k-1/reference_verification.json",
+          "field": "verified",
+          "value": true
+        }
+      ],
+      "depends": [],
+      "cpu_only": false,
+      "time": "00:08:00",
+      "cpus": 4,
+      "formal": true,
+      "mem": "24G",
+      "prefer_debug": true,
+      "allow_paid_gpu_fallback": false
+    }
+  ]
+}

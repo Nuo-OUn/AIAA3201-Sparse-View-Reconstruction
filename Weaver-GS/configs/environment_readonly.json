@@ -1,0 +1,164 @@
+{
+  "owner_a": {
+    "user": "owner_a",
+    "home": "/workspace/owner_a",
+    "python": "/workspace/owner_a/project/Project_4/envs/gsfixer_20261012/bin/python",
+    "python_version": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+    "shared_project_readable": true,
+    "source_files": {
+      "scripts/consistency_gs_scale_20261025/training.py": {
+        "exists": true,
+        "readable": true,
+        "bytes": 14519,
+        "sha256": "d0284ba5af6e22f35e35a66f2ace4289a65b56a6b6f555a7db7f34381f128900"
+      },
+      "scripts/consistency_gs_scale_20261025/contracts.py": {
+        "exists": true,
+        "readable": true,
+        "bytes": 3159,
+        "sha256": "37631350f9331bccd8d99c876e43fe76c58b8662be7fe78fcc01af2e1c260645"
+      },
+      "scripts/consistency_gs_scale_20261025/data_gpu.py": {
+        "exists": true,
+        "readable": true,
+        "bytes": 8045,
+        "sha256": "611b429cbae65b99673c037fba656fd0bbbe69916f1fb8a26a97f9b53225b4e2"
+      },
+      "scripts/consistency_gs_scale_20261025/parent.py": {
+        "exists": true,
+        "readable": true,
+        "bytes": 3000,
+        "sha256": "1f45b1034a67ae92a4fb93b72944dbc51ff24a41b0db4b9283030794c7e785fb"
+      },
+      "scripts/tracegs_reproduction_20261021/adapters.py": {
+        "exists": true,
+        "readable": true,
+        "bytes": 6433,
+        "sha256": "9a8704de28832c2b9bf00fe6183762a516b21303b978f41f08759c6a20e28ed0"
+      },
+      "scripts/consistency_gs_scale_reconstruction_20261026/worker.py": {
+        "exists": true,
+        "readable": true,
+        "bytes": 12709,
+        "sha256": "19b2cece2de129ab2f914f351dc400202b542eaaaeaddc1eb34da01f97856435"
+      },
+      "scripts/consistency_gs_scale_reconstruction_20261026/scene.py": {
+        "exists": true,
+        "readable": true,
+        "bytes": 6291,
+        "sha256": "92a8f7b07f31490e86d6ee1665a6cc794df3dfb852a5d1e2dd5893e14320ab0c"
+      },
+      "scripts/consistency_gs_scale_reconstruction_20261026/evaluation.py": {
+        "exists": true,
+        "readable": true,
+        "bytes": 5292,
+        "sha256": "15a4c5c7cb9185724d11ed256bbe7ec86727dc7f9a5e0a5493e7b118504fe3b5"
+      },
+      "scripts/consistency_gs_scale_reconstruction_20261026/p4_probe.py": {
+        "exists": true,
+        "readable": true,
+        "bytes": 2088,
+        "sha256": "d940beb839b9e5bccc619e661ab645bcd8b0864bc1eb39804af0135d533b6b96"
+      }
+    },
+    "packages": {
+      "torch": "2.6.0",
+      "torchvision": "0.21.0",
+      "diffusers": "0.32.1",
+      "transformers": "4.51.3",
+      "numpy": "1.26.4",
+      "Pillow": "11.1.0",
+      "lpips": "0.1.4",
+      "safetensors": "0.5.3",
+      "accelerate": "1.0.1"
+    },
+    "queue": "13674584|RUNNING|N/A|QSS_OOD_reader_CPU\n",
+    "queue_returncode": 0,
+    "filesystem_free_bytes": 132001256439808,
+    "filesystem_total_bytes": 4338421627617280,
+    "user_quota_verified": false,
+    "read_only": true,
+    "jobs_submitted": 0
+  },
+  "owner_b": {
+    "user": "owner_b",
+    "home": "/workspace/owner_b",
+    "python": "/workspace/owner_a/project/Project_4/envs/gsfixer_20261012/bin/python",
+    "python_version": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+    "shared_project_readable": true,
+    "source_files": {
+      "scripts/consistency_gs_scale_20261025/training.py": {
+        "exists": true,
+        "readable": true,
+        "bytes": 14519,
+        "sha256": "d0284ba5af6e22f35e35a66f2ace4289a65b56a6b6f555a7db7f34381f128900"
+      },
+      "scripts/consistency_gs_scale_20261025/contracts.py": {
+        "exists": true,
+        "readable": true,
+        "bytes": 3159,
+        "sha256": "37631350f9331bccd8d99c876e43fe76c58b8662be7fe78fcc01af2e1c260645"
+      },
+      "scripts/consistency_gs_scale_20261025/data_gpu.py": {
+        "exists": true,
+        "readable": true,
+        "bytes": 8045,
+        "sha256": "611b429cbae65b99673c037fba656fd0bbbe69916f1fb8a26a97f9b53225b4e2"
+      },
+      "scripts/consistency_gs_scale_20261025/parent.py": {
+        "exists": true,
+        "readable": true,
+        "bytes": 3000,
+        "sha256": "1f45b1034a67ae92a4fb93b72944dbc51ff24a41b0db4b9283030794c7e785fb"
+      },
+      "scripts/tracegs_reproduction_20261021/adapters.py": {
+        "exists": true,
+        "readable": true,
+        "bytes": 6433,
+        "sha256": "9a8704de28832c2b9bf00fe6183762a516b21303b978f41f08759c6a20e28ed0"
+      },
+      "scripts/consistency_gs_scale_reconstruction_20261026/worker.py": {
+        "exists": true,
+        "readable": true,
+        "bytes": 12709,
+        "sha256": "19b2cece2de129ab2f914f351dc400202b542eaaaeaddc1eb34da01f97856435"
+      },
+      "scripts/consistency_gs_scale_reconstruction_20261026/scene.py": {
+        "exists": true,
+        "readable": true,
+        "bytes": 6291,
+        "sha256": "92a8f7b07f31490e86d6ee1665a6cc794df3dfb852a5d1e2dd5893e14320ab0c"
+      },
+      "scripts/consistency_gs_scale_reconstruction_20261026/evaluation.py": {
+        "exists": true,
+        "readable": true,
+        "bytes": 5292,
+        "sha256": "15a4c5c7cb9185724d11ed256bbe7ec86727dc7f9a5e0a5493e7b118504fe3b5"
+      },
+      "scripts/consistency_gs_scale_reconstruction_20261026/p4_probe.py": {
+        "exists": true,
+        "readable": true,
+        "bytes": 2088,
+        "sha256": "d940beb839b9e5bccc619e661ab645bcd8b0864bc1eb39804af0135d533b6b96"
+      }
+    },
+    "packages": {
+      "torch": "2.6.0",
+      "torchvision": "0.21.0",
+      "diffusers": "0.32.1",
+      "transformers": "4.51.3",
+      "numpy": "1.26.4",
+      "Pillow": "11.1.0",
+      "lpips": "0.1.4",
+      "safetensors": "0.5.3",
+      "accelerate": "1.0.1"
+    },
+    "queue": "13674552|RUNNING|N/A|QSS_OOD_mirror_audit\n",
+    "queue_returncode": 0,
+    "filesystem_free_bytes": 132001189330944,
+    "filesystem_total_bytes": 4338421627617280,
+    "user_quota_verified": false,
+    "read_only": true,
+    "jobs_submitted": 0
+  }
+}

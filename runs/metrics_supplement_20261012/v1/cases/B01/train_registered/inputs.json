@@ -1,0 +1,13 @@
+{
+  "plan_sha256": "e9d76760523ffde79436b633852a47f52c5f6df42ba69a1ec19a9200b89c5f2e",
+  "model_hashes": {
+    "point_cloud.ply": "d8b6efba34b47aaeb7bc1d7783b46e3a58f3a2d96d78d2438730cbf1c3d7c088"
+  },
+  "script_sha256": "d8b2d3787bfa42592e8365139f79c7fa89be8b804dd8a739bf3f6995ec8318f3",
+  "dataset_fingerprint": "40b1ccea83d797777b43840c547302803021372a55871f1253c5dcb63c7a6ef9",
+  "scene": "Waymo-405841",
+  "case": "B01",
+  "metric_protocol": "Unchanged pinned project renderers: float RGB PSNR, 3DGS SSIM, LPIPS-Alex v0.1",
+  "targets_sha256": "fc42f66d3abad247c95b0d26f27dc7a7dee3f89a0556dd943daa3fd442daa45a",
+  "scope": "registered_estimated_cameras"
+}

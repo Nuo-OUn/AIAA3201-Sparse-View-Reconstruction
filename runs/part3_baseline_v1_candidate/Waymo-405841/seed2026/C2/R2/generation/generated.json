@@ -1,0 +1,552 @@
+{
+  "status": "complete",
+  "inputs": {
+    "dataset_fingerprint": "55455b8f7dc0c7d935972a3f996f579afd74b74d5f83a488930eb9d62a0594f4",
+    "source_part2_protocol_hash": "823577ef93722b8e814bbc39b77fc469e816cd228728c2136c8addf3f1049e80",
+    "parent_checkpoint_sha256": "40cdd50547c6575e0b6e4484c1bdaa2ed6c71b5bccba92ec53fa6412f4bb13e2",
+    "parent_iteration": 10000,
+    "parent": "/hpc2ssd/JH_DATA/spooler/hyan904/Project_4/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R1/checkpoints/latest.pth",
+    "round": 2,
+    "branch": "C2",
+    "seed": 2026,
+    "config_hash": "21e9dcdf4c0d6840020fdd62decd698c0885ce213d797c4f5a98e824715f14c6",
+    "implementation_sha256": "dc54fcd86ec4c577f43b9a46a406c3fdd1ad6ec2ffed32697ae20cc6753ee8a4",
+    "target_source": "estimated_sparse_training_camera_interpolation",
+    "reference_poses_used": false,
+    "rendered_manifest_sha256": "378743dd43e5b86c0015bd39ecf5f29f12e9aa63d09d7c4ee634690474157d2e",
+    "generation_seed": 2026,
+    "generator": "GeoQuery",
+    "generation_implementation_sha256": "dc54fcd86ec4c577f43b9a46a406c3fdd1ad6ec2ffed32697ae20cc6753ee8a4",
+    "asset_receipt_sha256": "0e43ac14909319144f158241b702e0c69d84076567f2bacac83984f16fb43688"
+  },
+  "views": [
+    {
+      "id": "q2_0000",
+      "w2c": [
+        [
+          0.995390997824361,
+          0.0015072945038205783,
+          0.09588790076699795,
+          -0.07809687856613788
+        ],
+        [
+          -0.00044822488319270874,
+          0.9999386755421966,
+          -0.01106545296731187,
+          0.017995617569934844
+        ],
+        [
+          -0.09589869938991342,
+          0.010971472927390216,
+          0.9953306316180199,
+          0.04625679197715282
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "K": [
+        [
+          507.5238342285156,
+          0.0,
+          256.0
+        ],
+        [
+          0.0,
+          500.0821357794172,
+          168.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "width": 512,
+      "height": 336,
+      "rgb": "q2_0000/pseudo.png",
+      "weights": "q2_0000/weights.npy",
+      "accepted": true,
+      "confidence_mean": 0.474370539188385,
+      "supported_fraction": 0.7208426339285714,
+      "seed": 22026,
+      "diffusion_seconds": 0.9340610504150391,
+      "process_seconds": 11.502336019999348,
+      "reference_names": [
+        "000001.png",
+        "000021.png"
+      ],
+      "conditioning_reference": "000001.png",
+      "parent_checkpoint_sha256": "40cdd50547c6575e0b6e4484c1bdaa2ed6c71b5bccba92ec53fa6412f4bb13e2"
+    },
+    {
+      "id": "q2_0001",
+      "w2c": [
+        [
+          0.9400253142985964,
+          0.001764020972774357,
+          0.3411001271002881,
+          -0.07922401935418032
+        ],
+        [
+          0.0018380760579020058,
+          0.9999459135443414,
+          -0.01023677011454078,
+          0.01774799536172125
+        ],
+        [
+          -0.34109973608056404,
+          0.010249791021294046,
+          0.9399712292564009,
+          -0.26368647483975577
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "K": [
+        [
+          507.5238342285156,
+          0.0,
+          256.0
+        ],
+        [
+          0.0,
+          500.0821357794172,
+          168.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "width": 512,
+      "height": 336,
+      "rgb": "q2_0001/pseudo.png",
+      "weights": "q2_0001/weights.npy",
+      "accepted": true,
+      "confidence_mean": 0.43740808963775635,
+      "supported_fraction": 0.6965913318452381,
+      "seed": 22027,
+      "diffusion_seconds": 0.37045788764953613,
+      "process_seconds": 0.5694268019869924,
+      "reference_names": [
+        "000021.png",
+        "000031.png"
+      ],
+      "conditioning_reference": "000021.png",
+      "parent_checkpoint_sha256": "40cdd50547c6575e0b6e4484c1bdaa2ed6c71b5bccba92ec53fa6412f4bb13e2"
+    },
+    {
+      "id": "q2_0002",
+      "w2c": [
+        [
+          0.7620347213709859,
+          -0.008874445840696604,
+          0.6474753490566759,
+          -0.1706476188834311
+        ],
+        [
+          0.010035326535482465,
+          0.9999478499699893,
+          0.0018946138714526748,
+          0.01188515815931914
+        ],
+        [
+          -0.6474583968459827,
+          0.005053864997821188,
+          0.7620840391992302,
+          -0.5310299631358588
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "K": [
+        [
+          507.5238342285156,
+          0.0,
+          256.0
+        ],
+        [
+          0.0,
+          500.0821357794172,
+          168.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "width": 512,
+      "height": 336,
+      "rgb": "q2_0002/pseudo.png",
+      "weights": "q2_0002/weights.npy",
+      "accepted": true,
+      "confidence_mean": 0.2904753088951111,
+      "supported_fraction": 0.5037493024553571,
+      "seed": 22028,
+      "diffusion_seconds": 0.37141966819763184,
+      "process_seconds": 0.5741570260142908,
+      "reference_names": [
+        "000031.png",
+        "000041.png"
+      ],
+      "conditioning_reference": "000031.png",
+      "parent_checkpoint_sha256": "40cdd50547c6575e0b6e4484c1bdaa2ed6c71b5bccba92ec53fa6412f4bb13e2"
+    },
+    {
+      "id": "q2_0003",
+      "w2c": [
+        [
+          0.45940666173995237,
+          -0.024746771695767316,
+          0.8878812513166334,
+          -0.3708603585813892
+        ],
+        [
+          0.021049699215164728,
+          0.9996343976587236,
+          0.016970008262573524,
+          0.007304541685789237
+        ],
+        [
+          -0.8879765927725258,
+          0.010893498433390901,
+          0.45975961368956453,
+          -0.784899226394669
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "K": [
+        [
+          507.5238342285156,
+          0.0,
+          256.0
+        ],
+        [
+          0.0,
+          500.0821357794172,
+          168.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "width": 512,
+      "height": 336,
+      "rgb": "q2_0003/pseudo.png",
+      "weights": "q2_0003/weights.npy",
+      "accepted": true,
+      "confidence_mean": 0.45677876472473145,
+      "supported_fraction": 0.6924002511160714,
+      "seed": 22029,
+      "diffusion_seconds": 0.3709681034088135,
+      "process_seconds": 0.5748767009936273,
+      "reference_names": [
+        "000041.png",
+        "000051.png"
+      ],
+      "conditioning_reference": "000041.png",
+      "parent_checkpoint_sha256": "40cdd50547c6575e0b6e4484c1bdaa2ed6c71b5bccba92ec53fa6412f4bb13e2"
+    },
+    {
+      "id": "q2_0004",
+      "w2c": [
+        [
+          -0.029310998757349882,
+          -0.035602511591446645,
+          0.9989360973156528,
+          -0.8082408013063094
+        ],
+        [
+          0.027971618914334972,
+          0.9989448992562372,
+          0.036423574580996064,
+          0.010267388458724165
+        ],
+        [
+          -0.9991788898326254,
+          0.0290094711831683,
+          -0.028284212814131404,
+          -1.222818591126122
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "K": [
+        [
+          507.5238342285156,
+          0.0,
+          256.0
+        ],
+        [
+          0.0,
+          500.0821357794172,
+          168.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "width": 512,
+      "height": 336,
+      "rgb": "q2_0004/pseudo.png",
+      "weights": "q2_0004/weights.npy",
+      "accepted": true,
+      "confidence_mean": 0.5163331627845764,
+      "supported_fraction": 0.7688395182291666,
+      "seed": 22030,
+      "diffusion_seconds": 0.3700861930847168,
+      "process_seconds": 0.5644771319930442,
+      "reference_names": [
+        "000061.png",
+        "000071.png"
+      ],
+      "conditioning_reference": "000061.png",
+      "parent_checkpoint_sha256": "40cdd50547c6575e0b6e4484c1bdaa2ed6c71b5bccba92ec53fa6412f4bb13e2"
+    },
+    {
+      "id": "q2_0005",
+      "w2c": [
+        [
+          -0.1575724256468769,
+          -0.03995877645895433,
+          0.9866986504803089,
+          -0.9368619558081004
+        ],
+        [
+          0.02121200842788796,
+          0.9988134853247536,
+          0.043836882095713764,
+          0.0026197465036249708
+        ],
+        [
+          -0.9872795862237883,
+          0.027837343934391755,
+          -0.15653785774841733,
+          -1.386290033588909
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "K": [
+        [
+          507.5238342285156,
+          0.0,
+          256.0
+        ],
+        [
+          0.0,
+          500.0821357794172,
+          168.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "width": 512,
+      "height": 336,
+      "rgb": "q2_0005/pseudo.png",
+      "weights": "q2_0005/weights.npy",
+      "accepted": true,
+      "confidence_mean": 0.46987292170524597,
+      "supported_fraction": 0.7308000837053571,
+      "seed": 22031,
+      "diffusion_seconds": 0.37206530570983887,
+      "process_seconds": 0.5636464229901321,
+      "reference_names": [
+        "000071.png",
+        "000081.png"
+      ],
+      "conditioning_reference": "000071.png",
+      "parent_checkpoint_sha256": "40cdd50547c6575e0b6e4484c1bdaa2ed6c71b5bccba92ec53fa6412f4bb13e2"
+    },
+    {
+      "id": "q2_0006",
+      "w2c": [
+        [
+          -0.23999444543178616,
+          -0.04353030494752719,
+          0.9697978030048663,
+          -1.0309897664173149
+        ],
+        [
+          0.021446509000769085,
+          0.9985125828336925,
+          0.0501265316421191,
+          0.003617669271428231
+        ],
+        [
+          -0.9705373323131729,
+          0.03282886647393917,
+          -0.2387039004969691,
+          -1.5481018585334696
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "K": [
+        [
+          507.5238342285156,
+          0.0,
+          256.0
+        ],
+        [
+          0.0,
+          500.0821357794172,
+          168.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "width": 512,
+      "height": 336,
+      "rgb": "q2_0006/pseudo.png",
+      "weights": "q2_0006/weights.npy",
+      "accepted": true,
+      "confidence_mean": 0.40778881311416626,
+      "supported_fraction": 0.6297491164434523,
+      "seed": 22032,
+      "diffusion_seconds": 0.37108755111694336,
+      "process_seconds": 0.5573841269942932,
+      "reference_names": [
+        "000081.png",
+        "000091.png"
+      ],
+      "conditioning_reference": "000081.png",
+      "parent_checkpoint_sha256": "40cdd50547c6575e0b6e4484c1bdaa2ed6c71b5bccba92ec53fa6412f4bb13e2"
+    },
+    {
+      "id": "q2_0007",
+      "w2c": [
+        [
+          -0.3164698631515679,
+          -0.04769066458268367,
+          0.9474029904050809,
+          -1.1805621311477037
+        ],
+        [
+          0.018970771426702112,
+          0.9982175031810789,
+          0.05658556507103611,
+          8.125393448269944e-05
+        ],
+        [
+          -0.9484128507924721,
+          0.03588059161433378,
+          -0.3150010279302302,
+          -2.011667363976477
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "K": [
+        [
+          507.5238342285156,
+          0.0,
+          256.0
+        ],
+        [
+          0.0,
+          500.0821357794172,
+          168.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "width": 512,
+      "height": 336,
+      "rgb": "q2_0007/pseudo.png",
+      "weights": "q2_0007/weights.npy",
+      "accepted": true,
+      "confidence_mean": 0.1459609866142273,
+      "supported_fraction": 0.3075648716517857,
+      "seed": 22033,
+      "diffusion_seconds": 0.3707587718963623,
+      "process_seconds": 0.5636181920417584,
+      "reference_names": [
+        "000091.png",
+        "000131.png"
+      ],
+      "conditioning_reference": "000091.png",
+      "parent_checkpoint_sha256": "40cdd50547c6575e0b6e4484c1bdaa2ed6c71b5bccba92ec53fa6412f4bb13e2"
+    }
+  ],
+  "files": {
+    "q2_0000/pseudo.png": "cb6c27e2d44112e694068939c01152ca75dd71c24fc566b3d4f74b59968d25fa",
+    "q2_0000/confidence.npy": "cc629e7f322c70ab683b7d7c53090e3dbf3b25c4aee3e3b561af53d331e3e0a6",
+    "q2_0000/weights.npy": "cc629e7f322c70ab683b7d7c53090e3dbf3b25c4aee3e3b561af53d331e3e0a6",
+    "q2_0001/pseudo.png": "453b7c4d181f3391392cc73545fa3e1a3a89245066c1c3b177bc407d0c3e9473",
+    "q2_0001/confidence.npy": "cac7bc93b84456104669ba6cc2704cf17b3bfcc98ec6e9ed5ecf5c93f0e79b7e",
+    "q2_0001/weights.npy": "cac7bc93b84456104669ba6cc2704cf17b3bfcc98ec6e9ed5ecf5c93f0e79b7e",
+    "q2_0002/pseudo.png": "23816d2796d09990fde2c179c50cdb44049c4e7d85230d414275e6300479f711",
+    "q2_0002/confidence.npy": "3417d265d2323951b69b3f84a57507502136a75ec51689a75587425f7c123ab4",
+    "q2_0002/weights.npy": "3417d265d2323951b69b3f84a57507502136a75ec51689a75587425f7c123ab4",
+    "q2_0003/pseudo.png": "59a611077ee6bcb316b615cd98591f440c5b2c5f1fa76ebe8ce2879f04f87484",
+    "q2_0003/confidence.npy": "08dec792d3e4f24a6b5c72d59e6eaa5032e125b0cb0fc33dbd92f3d8f43e44c1",
+    "q2_0003/weights.npy": "08dec792d3e4f24a6b5c72d59e6eaa5032e125b0cb0fc33dbd92f3d8f43e44c1",
+    "q2_0004/pseudo.png": "0a67653516dda9e8221586f2aced564a253cd5c8170c8378e419471357694e73",
+    "q2_0004/confidence.npy": "992ff3d92ae22d0a6c9a4f0ced6ee59a3b173ca586400c929214036871b3d85c",
+    "q2_0004/weights.npy": "992ff3d92ae22d0a6c9a4f0ced6ee59a3b173ca586400c929214036871b3d85c",
+    "q2_0005/pseudo.png": "8fe90a0668fa71970911b5a141020f53803531e7e75bfd2ee9fff1612453c359",
+    "q2_0005/confidence.npy": "9e7e78578c81a1a5b04b5cfdcbad3111b6494bb5f158dc8ca6929bfb9073f6c9",
+    "q2_0005/weights.npy": "9e7e78578c81a1a5b04b5cfdcbad3111b6494bb5f158dc8ca6929bfb9073f6c9",
+    "q2_0006/pseudo.png": "e1f4219669cca02b43908bc890eb8d88e976bd560b90d4a2c11e14d28d5dfc7a",
+    "q2_0006/confidence.npy": "3ca4fb74e3566b3e21e772dfc6f5621b33eee7a5d7b3c9702bbae028b4bf0abf",
+    "q2_0006/weights.npy": "3ca4fb74e3566b3e21e772dfc6f5621b33eee7a5d7b3c9702bbae028b4bf0abf",
+    "q2_0007/pseudo.png": "e18effe9e25906ec60a26192f046f127ba5b5a939e5c1998efa615794b4decd5",
+    "q2_0007/confidence.npy": "a1f4361e1cf8b1508b0cb57172d2a2193b436eb024137269535af64648583643",
+    "q2_0007/weights.npy": "a1f4361e1cf8b1508b0cb57172d2a2193b436eb024137269535af64648583643"
+  },
+  "generated_count": 8,
+  "accepted_count": 8,
+  "all_rejected": false,
+  "diffusion_seconds": 3.530904531478882,
+  "process_seconds": 30.927070253004786,
+  "peak_gpu_bytes": 8109712896
+}

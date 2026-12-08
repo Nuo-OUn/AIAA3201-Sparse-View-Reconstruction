@@ -1,0 +1,23 @@
+{
+  "job_id": "12967764",
+  "submitted_beijing": "2026-10-11T03:43:11.412361+08:00",
+  "queue_wait": "unknown",
+  "dependency_wait": 0,
+  "compute_minutes": [
+    1,
+    4
+  ],
+  "later_collection_minutes": [
+    1,
+    3
+  ],
+  "hard_wall_minutes": 15,
+  "immediate_start_finish_beijing": [
+    "2026-10-11T03:44:11.412361+08:00",
+    "2026-10-11T03:47:11.412361+08:00"
+  ],
+  "basis": "The other CPU job just checked9.98GB and36aggregations in15.5s;20GB weights plus10test suites conservatively1-4min",
+  "gpu_seconds": 0,
+  "new_CNY": 0,
+  "automatic_retry": false
+}

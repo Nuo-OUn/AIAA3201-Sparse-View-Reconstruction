@@ -1,0 +1,39 @@
+{
+  "status": "PASS_RECURSIVE_GS_SUBMODULE_CONTENT",
+  "beijing": "2026-10-11T03:44:47.372641+08:00",
+  "scope": "Read-only source metadata inspection on login node; complements completed CPU job. No GPU, training, or result integration.",
+  "records": [
+    {
+      "path": "vendor/gaussian-splatting/submodules/diff-gaussian-rasterization",
+      "HEAD": "9c5c2028f6fbee2be239bc4c9421ff894fe4fbe0",
+      "files_checked": 20,
+      "content_mismatches": [],
+      "status": "",
+      "children": [
+        {
+          "path": "third_party/glm",
+          "head": "5c46b9c07008ae65cb81ab79cd677ecc1934b903"
+        }
+      ]
+    },
+    {
+      "path": "vendor/gaussian-splatting/submodules/diff-gaussian-rasterization/third_party/glm",
+      "HEAD": "5c46b9c07008ae65cb81ab79cd677ecc1934b903",
+      "files_checked": 1529,
+      "content_mismatches": [],
+      "status": "",
+      "children": []
+    },
+    {
+      "path": "vendor/gaussian-splatting/submodules/simple-knn",
+      "HEAD": "86710c2d4b46680c02301765dd79e465819c8f19",
+      "files_checked": 8,
+      "content_mismatches": [],
+      "status": "?? build/lib.linux-x86_64-cpython-311/simple_knn/_C.cpython-311-x86_64-linux-gnu.so\n?? build/temp.linux-x86_64-cpython-311/ext.o\n?? build/temp.linux-x86_64-cpython-311/simple_knn.o\n?? build/temp.linux-x86_64-cpython-311/spatial.o\n?? simple_knn.egg-info/PKG-INFO\n?? simple_knn.egg-info/SOURCES.txt\n?? simple_knn.egg-info/dependency_links.txt\n?? simple_knn.egg-info/top_level.txt\n",
+      "children": []
+    }
+  ],
+  "dav2_status": "?? depth_anything_v2/__pycache__/dinov2.cpython-312.pyc\n?? depth_anything_v2/__pycache__/dpt.cpython-312.pyc\n?? depth_anything_v2/dinov2_layers/__pycache__/__init__.cpython-312.pyc\n?? depth_anything_v2/dinov2_layers/__pycache__/attention.cpython-312.pyc\n?? depth_anything_v2/dinov2_layers/__pycache__/block.cpython-312.pyc\n?? depth_anything_v2/dinov2_layers/__pycache__/drop_path.cpython-312.pyc\n?? depth_anything_v2/dinov2_layers/__pycache__/layer_scale.cpython-312.pyc\n?? depth_anything_v2/dinov2_layers/__pycache__/mlp.cpython-312.pyc\n?? depth_anything_v2/dinov2_layers/__pycache__/patch_embed.cpython-312.pyc\n?? depth_anything_v2/dinov2_layers/__pycache__/swiglu_ffn.cpython-312.pyc\n?? depth_anything_v2/util/__pycache__/blocks.cpython-312.pyc\n?? depth_anything_v2/util/__pycache__/transform.cpython-312.pyc\n",
+  "gpu_seconds": 0,
+  "new_CNY": 0
+}

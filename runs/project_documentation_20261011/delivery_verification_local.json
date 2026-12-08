@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "root": "E:\\Users\\AWLCr\\Desktop\\Project_4",
+  "local_links_checked": 119,
+  "delivered_files": 521,
+  "delivered_bytes": 23343604,
+  "delivery_manifest_sha256": "6692f54cbeb6420e1117cf3afa9e4b3ae0a59579c1b73d5a09d3d33c51750819",
+  "final_model_rows_equal_frozen_registry": 24,
+  "validation_test_identical_model_hashes": 9,
+  "figures_checked": 13,
+  "new_GPU_seconds": 0,
+  "cleanup_note": "Initial empty local inventory cleanup_manifest.json retained; deletion rejected by automatic policy review. Actual cleanup receipts are cleanup_local.json and cleanup_hpc.json."
+}

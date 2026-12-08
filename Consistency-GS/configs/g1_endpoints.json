@@ -1,0 +1,18 @@
+{
+  "G1_A": {
+    "updates": 960,
+    "training_seed": 20261023,
+    "adapter_file": "G1_A/adapter_960.pt",
+    "sha256": "7938f03b483ef7a1d3ddd0f115b1382a2c1580e66d7826aa6d862f8c8af2e3ce",
+    "bytes": 264454386,
+    "download_url": null
+  },
+  "G1_B": {
+    "updates": 960,
+    "training_seed": 20261025,
+    "adapter_file": "G1_B/adapter_960.pt",
+    "sha256": "da43de2bc5655c64746987c7a61075206fd228a380efcac05a6376ab23f19878",
+    "bytes": 264454386,
+    "download_url": null
+  }
+}

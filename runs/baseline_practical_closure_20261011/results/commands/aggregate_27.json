@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/hpc2hdd/home/hyan904/project/Project_4/envs/part1/bin/python",
+    "-B",
+    "-m",
+    "p4.baseline_results",
+    "--source",
+    "/hpc2hdd/home/hyan904/project/Project_4/runs/part2/Re10k-1/full/evaluation/test",
+    "--output",
+    "/hpc2hdd/home/hyan904/project/Project_4/runs/baseline_practical_closure_20261011/results/tables/part2/Re10k-1/full/evaluation/test"
+  ],
+  "returncode": 0,
+  "seconds": 0.06348544359207153,
+  "stdout": "{\"status\": \"complete\", \"scene\": \"Re10k-1\", \"coverage\": {\"selected\": 9, \"original_test\": 35}, \"metrics\": {\"psnr_db\": 14.076356251587077, \"ssim\": 0.5428706871138679, \"lpips_alex\": 0.3553504960404502, \"frames\": 9, \"aggregation\": \"arithmetic_mean_per_image\"}}\n",
+  "stderr": ""
+}

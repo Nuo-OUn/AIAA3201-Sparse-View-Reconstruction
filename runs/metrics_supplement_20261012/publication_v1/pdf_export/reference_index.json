@@ -1,0 +1,737 @@
+[
+  {
+    "id": 1,
+    "label": "补充结果与逐帧证据",
+    "target": "../runs/metrics_supplement_20261012/v1/REPORT.zh-CN.md",
+    "visible_path": "runs/metrics_supplement_20261012/v1/REPORT.zh-CN.md",
+    "kind": "project_relative"
+  },
+  {
+    "id": 2,
+    "label": "机器可读表",
+    "target": "../runs/metrics_supplement_20261012/v1/result_table.json",
+    "visible_path": "runs/metrics_supplement_20261012/v1/result_table.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 3,
+    "label": "原报告快照",
+    "target": "../runs/metrics_supplement_20261012/v1/original_REPRODUCTION_RESULTS.zh-CN.md",
+    "visible_path": "runs/metrics_supplement_20261012/v1/original_REPRODUCTION_RESULTS.zh-CN.md",
+    "kind": "project_relative"
+  },
+  {
+    "id": 4,
+    "label": "原始机器可读最终模型表",
+    "target": "../runs/project_documentation_20261011/final_model_summary.json",
+    "visible_path": "runs/project_documentation_20261011/final_model_summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 5,
+    "label": "原始训练证据与逐项路径",
+    "target": "../runs/project_documentation_20261011/training_evidence.json",
+    "visible_path": "runs/project_documentation_20261011/training_evidence.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 6,
+    "label": "证据核验",
+    "target": "../runs/project_documentation_20261011/training_evidence_verification.json",
+    "visible_path": "runs/project_documentation_20261011/training_evidence_verification.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 7,
+    "label": "冻结36项测试表",
+    "target": "../runs/baseline_practical_closure_20261011/release_v1/RESULTS.zh-CN.md",
+    "visible_path": "runs/baseline_practical_closure_20261011/release_v1/RESULTS.zh-CN.md",
+    "kind": "project_relative"
+  },
+  {
+    "id": 8,
+    "label": "调度与计数实测",
+    "target": "../runs/baseline_foundation_20261007/selective_rerun/postrun_v3/summary.json",
+    "visible_path": "runs/baseline_foundation_20261007/selective_rerun/postrun_v3/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 9,
+    "label": "调度计时",
+    "target": "../runs/metrics_supplement_20261012/v1/accounting.json",
+    "visible_path": "runs/metrics_supplement_20261012/v1/accounting.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 10,
+    "label": "交付核验",
+    "target": "../runs/metrics_supplement_20261012/v1/delivery_check.json",
+    "visible_path": "runs/metrics_supplement_20261012/v1/delivery_check.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 11,
+    "label": "图像来源清单",
+    "target": "../runs/project_documentation_20261011/qualitative/manifest.json",
+    "visible_path": "runs/project_documentation_20261011/qualitative/manifest.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 12,
+    "label": "锁定清单",
+    "target": "../configs/vendor-lock.json",
+    "visible_path": "configs/vendor-lock.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 13,
+    "label": "后续依赖清单",
+    "target": "../configs/later_assets.lock.json",
+    "visible_path": "configs/later_assets.lock.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 14,
+    "label": "30k记录",
+    "target": "../runs/baseline_foundation_20261007/followthrough_20261009/debug_closeout_20261010/results.json",
+    "visible_path": "runs/baseline_foundation_20261007/followthrough_20261009/debug_closeout_20261010/results.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 15,
+    "label": "记录",
+    "target": "../runs/baseline_foundation_20261007/closure_20261009/vggt_full_acceptance.json",
+    "visible_path": "runs/baseline_foundation_20261007/closure_20261009/vggt_full_acceptance.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 16,
+    "label": "结果",
+    "target": "../runs/baseline_foundation_20261007/official_omega_sintel_native_v2/full/summary.json",
+    "visible_path": "runs/baseline_foundation_20261007/official_omega_sintel_native_v2/full/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 17,
+    "label": "配置解释",
+    "target": "../runs/baseline_foundation_20261007/closure_20261008/omega_protocol_resolution.json",
+    "visible_path": "runs/baseline_foundation_20261007/closure_20261008/omega_protocol_resolution.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 18,
+    "label": "记录",
+    "target": "../runs/baseline_foundation_20261007/i3dgs_official_room/independent_acceptance.json",
+    "visible_path": "runs/baseline_foundation_20261007/i3dgs_official_room/independent_acceptance.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 19,
+    "label": "记录",
+    "target": "../runs/baseline_foundation_20261007/closure_20261009/geoquery_full_acceptance_v1/receipt.json",
+    "visible_path": "runs/baseline_foundation_20261007/closure_20261009/geoquery_full_acceptance_v1/receipt.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 20,
+    "label": "官方说明",
+    "target": "https://github.com/graphdeco-inria/gaussian-splatting#evaluation",
+    "visible_path": "https://github.com/graphdeco-inria/gaussian-splatting#evaluation",
+    "kind": "web"
+  },
+  {
+    "id": 21,
+    "label": "定位记录",
+    "target": "../runs/baseline_foundation_20261007/followthrough_20261009/room_outlier_closeout_20261011/REPORT.zh-CN.md",
+    "visible_path": "runs/baseline_foundation_20261007/followthrough_20261009/room_outlier_closeout_20261011/REPORT.zh-CN.md",
+    "kind": "project_relative"
+  },
+  {
+    "id": 22,
+    "label": "VGGT",
+    "target": "https://github.com/facebookresearch/vggt",
+    "visible_path": "https://github.com/facebookresearch/vggt",
+    "kind": "web"
+  },
+  {
+    "id": 23,
+    "label": "VGGT-Ω锁定版本",
+    "target": "https://github.com/facebookresearch/vggt-omega/tree/48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6",
+    "visible_path": "https://github.com/facebookresearch/vggt-omega/tree/48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6",
+    "kind": "web"
+  },
+  {
+    "id": 24,
+    "label": "i3dgs",
+    "target": "https://github.com/graphdeco-inria/i3dgs",
+    "visible_path": "https://github.com/graphdeco-inria/i3dgs",
+    "kind": "web"
+  },
+  {
+    "id": 25,
+    "label": "GeoQuery",
+    "target": "https://github.com/Xiaoc7/GeoQuery",
+    "visible_path": "https://github.com/Xiaoc7/GeoQuery",
+    "kind": "web"
+  },
+  {
+    "id": 26,
+    "label": "文献综述",
+    "target": "../LITERATURE_REVIEW.zh-CN.md",
+    "visible_path": "LITERATURE_REVIEW.zh-CN.md",
+    "kind": "project_relative"
+  },
+  {
+    "id": 27,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/colmap/gs/training_trace.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/colmap/gs/training_trace.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 28,
+    "label": "验证",
+    "target": "../runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/colmap/gs/iteration_30000/summary.json",
+    "visible_path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/colmap/gs/iteration_30000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 29,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part1/Waymo-405841/colmap/gs/evaluation/test/iteration_30000/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part1/Waymo-405841/colmap/gs/evaluation/test/iteration_30000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 30,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt/gs/training_trace.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt/gs/training_trace.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 31,
+    "label": "验证",
+    "target": "../runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt/gs/iteration_30000/summary.json",
+    "visible_path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt/gs/iteration_30000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 32,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part1/Waymo-405841/vggt/gs/evaluation/test/iteration_30000/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part1/Waymo-405841/vggt/gs/evaluation/test/iteration_30000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 33,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt_omega/gs/training_trace.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part1/Waymo-405841/vggt_omega/gs/training_trace.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 34,
+    "label": "验证",
+    "target": "../runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt_omega/gs/iteration_30000/summary.json",
+    "visible_path": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt_omega/gs/iteration_30000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 35,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part1/Waymo-405841/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part1/Waymo-405841/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 36,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/colmap/gs/training_trace.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/colmap/gs/training_trace.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 37,
+    "label": "验证",
+    "target": "../runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/colmap/gs/iteration_30000/summary.json",
+    "visible_path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/colmap/gs/iteration_30000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 38,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part1/DL3DV-2/colmap/gs/evaluation/test/iteration_30000/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part1/DL3DV-2/colmap/gs/evaluation/test/iteration_30000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 39,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt/gs/training_trace.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt/gs/training_trace.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 40,
+    "label": "验证",
+    "target": "../runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt/gs/iteration_30000/summary.json",
+    "visible_path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt/gs/iteration_30000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 41,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part1/DL3DV-2/vggt/gs/evaluation/test/iteration_30000/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part1/DL3DV-2/vggt/gs/evaluation/test/iteration_30000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 42,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt_omega/gs/training_trace.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part1/DL3DV-2/vggt_omega/gs/training_trace.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 43,
+    "label": "验证",
+    "target": "../runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt_omega/gs/iteration_30000/summary.json",
+    "visible_path": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt_omega/gs/iteration_30000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 44,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part1/DL3DV-2/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part1/DL3DV-2/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 45,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/colmap/gs/training_trace.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/colmap/gs/training_trace.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 46,
+    "label": "验证",
+    "target": "../runs/project_documentation_20261011/validation_tables/part1/Re10k-1/colmap/gs/iteration_30000/summary.json",
+    "visible_path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/colmap/gs/iteration_30000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 47,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part1/Re10k-1/colmap/gs/evaluation/test/iteration_30000/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part1/Re10k-1/colmap/gs/evaluation/test/iteration_30000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 48,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt/gs/training_trace.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt/gs/training_trace.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 49,
+    "label": "验证",
+    "target": "../runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt/gs/iteration_30000/summary.json",
+    "visible_path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt/gs/iteration_30000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 50,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part1/Re10k-1/vggt/gs/evaluation/test/iteration_30000/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part1/Re10k-1/vggt/gs/evaluation/test/iteration_30000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 51,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt_omega/gs/training_trace.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part1/Re10k-1/vggt_omega/gs/training_trace.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 52,
+    "label": "验证",
+    "target": "../runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt_omega/gs/iteration_30000/summary.json",
+    "visible_path": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt_omega/gs/iteration_30000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 53,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part1/Re10k-1/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part1/Re10k-1/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 54,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part2/Waymo-405841/full/native_complete.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part2/Waymo-405841/full/native_complete.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 55,
+    "label": "验证",
+    "target": "../runs/metrics_supplement_20261012/v1/cases/B10/validation_approved/summary.json",
+    "visible_path": "runs/metrics_supplement_20261012/v1/cases/B10/validation_approved/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 56,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part2/Waymo-405841/full/evaluation/test/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part2/Waymo-405841/full/evaluation/test/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 57,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part2/Waymo-405841/sparse/native_complete.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part2/Waymo-405841/sparse/native_complete.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 58,
+    "label": "验证",
+    "target": "../runs/metrics_supplement_20261012/v1/cases/B11/validation_approved/summary.json",
+    "visible_path": "runs/metrics_supplement_20261012/v1/cases/B11/validation_approved/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 59,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part2/Waymo-405841/sparse/evaluation/test/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part2/Waymo-405841/sparse/evaluation/test/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 60,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part2/DL3DV-2/full/native_complete.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part2/DL3DV-2/full/native_complete.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 61,
+    "label": "验证",
+    "target": "../runs/metrics_supplement_20261012/v1/cases/B12/validation_approved/summary.json",
+    "visible_path": "runs/metrics_supplement_20261012/v1/cases/B12/validation_approved/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 62,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part2/DL3DV-2/full/evaluation/test/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part2/DL3DV-2/full/evaluation/test/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 63,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part2/DL3DV-2/sparse/native_complete.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part2/DL3DV-2/sparse/native_complete.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 64,
+    "label": "验证",
+    "target": "../runs/metrics_supplement_20261012/v1/cases/B13/validation_approved/summary.json",
+    "visible_path": "runs/metrics_supplement_20261012/v1/cases/B13/validation_approved/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 65,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part2/DL3DV-2/sparse/evaluation/test/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part2/DL3DV-2/sparse/evaluation/test/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 66,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part2/Re10k-1/full/native_complete.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part2/Re10k-1/full/native_complete.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 67,
+    "label": "验证",
+    "target": "../runs/metrics_supplement_20261012/v1/cases/B14/validation_approved/summary.json",
+    "visible_path": "runs/metrics_supplement_20261012/v1/cases/B14/validation_approved/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 68,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part2/Re10k-1/full/evaluation/test/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part2/Re10k-1/full/evaluation/test/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 69,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part2/Re10k-1/sparse/native_complete.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part2/Re10k-1/sparse/native_complete.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 70,
+    "label": "验证",
+    "target": "../runs/metrics_supplement_20261012/v1/cases/B15/validation_approved/summary.json",
+    "visible_path": "runs/metrics_supplement_20261012/v1/cases/B15/validation_approved/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 71,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part2/Re10k-1/sparse/evaluation/test/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part2/Re10k-1/sparse/evaluation/test/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 72,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/C0/R2/training_trace.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part3/Waymo-405841/seed2026/C0/R2/training_trace.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 73,
+    "label": "验证",
+    "target": "../runs/metrics_supplement_20261012/v1/cases/B16/validation_approved/summary.json",
+    "visible_path": "runs/metrics_supplement_20261012/v1/cases/B16/validation_approved/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 74,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part3/Waymo-405841/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part3/Waymo-405841/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 75,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/training_trace.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/training_trace.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 76,
+    "label": "验证",
+    "target": "../runs/metrics_supplement_20261012/v1/cases/B17/validation_approved/summary.json",
+    "visible_path": "runs/metrics_supplement_20261012/v1/cases/B17/validation_approved/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 77,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 78,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/training_trace.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/training_trace.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 79,
+    "label": "验证",
+    "target": "../runs/metrics_supplement_20261012/v1/cases/B18/validation_approved/summary.json",
+    "visible_path": "runs/metrics_supplement_20261012/v1/cases/B18/validation_approved/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 80,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 81,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/C0/R2/training_trace.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part3/DL3DV-2/seed2026/C0/R2/training_trace.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 82,
+    "label": "验证",
+    "target": "../runs/metrics_supplement_20261012/v1/cases/B19/validation_approved/summary.json",
+    "visible_path": "runs/metrics_supplement_20261012/v1/cases/B19/validation_approved/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 83,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part3/DL3DV-2/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part3/DL3DV-2/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 84,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/training_trace.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/training_trace.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 85,
+    "label": "验证",
+    "target": "../runs/metrics_supplement_20261012/v1/cases/B20/validation_approved/summary.json",
+    "visible_path": "runs/metrics_supplement_20261012/v1/cases/B20/validation_approved/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 86,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 87,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/training_trace.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/training_trace.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 88,
+    "label": "验证",
+    "target": "../runs/metrics_supplement_20261012/v1/cases/B21/validation_approved/summary.json",
+    "visible_path": "runs/metrics_supplement_20261012/v1/cases/B21/validation_approved/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 89,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 90,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/C0/R2/training_trace.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part3/Re10k-1/seed2026/C0/R2/training_trace.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 91,
+    "label": "验证",
+    "target": "../runs/metrics_supplement_20261012/v1/cases/B22/validation_approved/summary.json",
+    "visible_path": "runs/metrics_supplement_20261012/v1/cases/B22/validation_approved/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 92,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part3/Re10k-1/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part3/Re10k-1/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 93,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/training_trace.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/training_trace.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 94,
+    "label": "验证",
+    "target": "../runs/metrics_supplement_20261012/v1/cases/B23/validation_approved/summary.json",
+    "visible_path": "runs/metrics_supplement_20261012/v1/cases/B23/validation_approved/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 95,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 96,
+    "label": "记录",
+    "target": "../runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/training_trace.json",
+    "visible_path": "runs/project_documentation_20261011/training_sources/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/training_trace.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 97,
+    "label": "验证",
+    "target": "../runs/metrics_supplement_20261012/v1/cases/B24/validation_approved/summary.json",
+    "visible_path": "runs/metrics_supplement_20261012/v1/cases/B24/validation_approved/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 98,
+    "label": "测试",
+    "target": "../runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+    "visible_path": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 99,
+    "label": "本地记录",
+    "target": "../runs/project_documentation_20261011/cleanup_local.json",
+    "visible_path": "runs/project_documentation_20261011/cleanup_local.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 100,
+    "label": "HPC记录",
+    "target": "../runs/project_documentation_20261011/cleanup_hpc.json",
+    "visible_path": "runs/project_documentation_20261011/cleanup_hpc.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 101,
+    "label": "保留清单",
+    "target": "../runs/project_documentation_20261011/storage_preservation.json",
+    "visible_path": "runs/project_documentation_20261011/storage_preservation.json",
+    "kind": "project_relative"
+  },
+  {
+    "id": 102,
+    "label": "学习镜像",
+    "target": "annotated_code/README.zh-CN.md",
+    "visible_path": "docs/annotated_code/README.zh-CN.md",
+    "kind": "project_relative"
+  },
+  {
+    "id": 103,
+    "label": "baseline固定说明",
+    "target": "BASELINE_FOUNDATION.zh-CN.md",
+    "visible_path": "docs/BASELINE_FOUNDATION.zh-CN.md",
+    "kind": "project_relative"
+  },
+  {
+    "id": 104,
+    "label": "代码导读",
+    "target": "CODE_GUIDE.zh-CN.md",
+    "visible_path": "docs/CODE_GUIDE.zh-CN.md",
+    "kind": "project_relative"
+  },
+  {
+    "id": 105,
+    "label": "PDF报告",
+    "target": "../output/pdf/Project_4_Reproduction_Report.zh-CN.pdf",
+    "visible_path": "output/pdf/Project_4_Reproduction_Report.zh-CN.pdf",
+    "kind": "project_relative"
+  }
+]

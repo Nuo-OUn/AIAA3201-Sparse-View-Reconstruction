@@ -1,0 +1,42 @@
+{
+  "status": "PRIOR_HASH_BOUND_NOT_REHASHED_NOW",
+  "kind": "official_gsfixer_pretrained",
+  "repository": "flow666/GSFixer",
+  "official_revision": "253dc3b6d83a6dcce03d6033c37ea02b83b6af27",
+  "files": [
+    {
+      "relative_path": "config.json",
+      "bytes": 873,
+      "sha256": "c56ca35b09b6510d73883ad82f7e74c006021c2874c9744f998500bcea2d1913",
+      "prior_receipt": "/workspace/owner_a/project/Project_4/runs/gsfixer_reproduction_20261012/assets/receipts/6c3e0bc1b6649cd61c27ddafbef2fac10263bc6c95e8f6b530280bc9e37b9172.json",
+      "prior_receipt_sha256": "e602fa462b9619c7cc2b708ea4a4e2d031e9ddf8bf2325e01089008cb2915204"
+    },
+    {
+      "relative_path": "diffusion_pytorch_model-00001-of-00002.safetensors",
+      "bytes": 14332521920,
+      "sha256": "49a561b4aa969b3c5742479701a72222f103dc3d6c2521becd09cdba8617e4e9",
+      "prior_receipt": "/workspace/owner_a/project/Project_4/runs/gsfixer_reproduction_20261012/assets/receipts/aec32a3006d5ff790e34c0b8393e91b1a6ef23fddadc41425793ec0282bc6790.json",
+      "prior_receipt_sha256": "14511cefbce7e16db9d21bce6da8d35c0ece3d462212d36f542aba1757e3788a"
+    },
+    {
+      "relative_path": "diffusion_pytorch_model-00002-of-00002.safetensors",
+      "bytes": 109215888,
+      "sha256": "aeefe13da715feda7f56938647ccbcdf3cf56310aad364f4945df36379e6b7a4",
+      "prior_receipt": "/workspace/owner_a/project/Project_4/runs/gsfixer_reproduction_20261012/assets/receipts/d1499ce2587e7e264bfcb36cf2494606cec5553f84c1865bcce4d0a4b2eb2373.json",
+      "prior_receipt_sha256": "dbba4c450bd2c9c9d3fa5deb563e186f58f146dff78181827a2b47198f42976e"
+    },
+    {
+      "relative_path": "diffusion_pytorch_model.safetensors.index.json",
+      "bytes": 165709,
+      "sha256": "7fb999f13ccffd3794a09db30be5ddcfb9fd566cde786c9a1437669f4f2649e9",
+      "prior_receipt": "/workspace/owner_a/project/Project_4/runs/gsfixer_reproduction_20261012/assets/receipts/6bb783bcedfae38ece9401b60bfa1781476dfbdd615c2dcf8f7c0cc084c48c91.json",
+      "prior_receipt_sha256": "75b002c82eecd9d8ca3132b493e2c8a6f9a501153c8d79d244c9963942df1b01"
+    }
+  ],
+  "source_inventory": {
+    "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_20261108/prepared/historical_models_inventory.json",
+    "bytes": 39421,
+    "sha256": "69055d12a46158804b5ef094dc270c52fbb3b0c41eb70b817b2ed891127021e5"
+  },
+  "large_weights_rehashed": false
+}

@@ -1,0 +1,33 @@
+{
+  "command": [
+    "/opt/slurm/bin/sacct",
+    "-X",
+    "-n",
+    "-P",
+    "-j",
+    "12986390,12986391,12986392",
+    "--format=JobIDRaw,State,ElapsedRaw,ExitCode"
+  ],
+  "jobs": [
+    {
+      "job_id": "12986390",
+      "state": "COMPLETED",
+      "elapsed_seconds": 279,
+      "exit_code": "0:0"
+    },
+    {
+      "job_id": "12986391",
+      "state": "COMPLETED",
+      "elapsed_seconds": 130,
+      "exit_code": "0:0"
+    },
+    {
+      "job_id": "12986392",
+      "state": "COMPLETED",
+      "elapsed_seconds": 98,
+      "exit_code": "0:0"
+    }
+  ],
+  "total_allocated_gpu_seconds": 507,
+  "cost_cny": 0
+}

@@ -1,0 +1,8 @@
+{
+  "failed_job": "12967756",
+  "source_preserved": "scripts/baseline_foundation_20261007/practical_closure_20261011.py",
+  "old_script_sha256": "b7180c660908203cb43b2757e67e3dc75d3de13a84ff034c795c1be4c4f231f6",
+  "failure": "Compute-node git diff differs from login-node clean status; raw diff was not recorded by v1",
+  "change": "Record raw patch and compare every available HEAD blob and initialized submodule HEAD independently; no production source modification. Missing blobs/changed bytes remain failures.",
+  "completed_results_job_not_repeated": "12967757"
+}

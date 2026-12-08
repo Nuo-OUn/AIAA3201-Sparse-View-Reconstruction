@@ -1,0 +1,324 @@
+{
+  "as_of_beijing": "2026-10-11T03:09:18.885815+08:00",
+  "sacct": {
+    "12966493": "12966493|p4_bf_room_outlier_1010_cpu|COMPLETED|00:00:24|2026-10-10T22:25:12|2026-10-10T22:25:36|0:0|cpu1-75\n12966493.batch|batch|COMPLETED|00:00:24|2026-10-10T22:25:12|2026-10-10T22:25:36|0:0|cpu1-75\n12966493.extern|extern|COMPLETED|00:00:24|2026-10-10T22:25:12|2026-10-10T22:25:36|0:0|cpu1-75\n",
+    "12966504": "12966504|p4_bf_room_outlier_1010_gpu|COMPLETED|00:00:36|2026-10-10T22:37:50|2026-10-10T22:38:26|0:0|gpu3-9\n12966504.batch|batch|COMPLETED|00:00:36|2026-10-10T22:37:50|2026-10-10T22:38:26|0:0|gpu3-9\n12966504.extern|extern|COMPLETED|00:00:36|2026-10-10T22:37:50|2026-10-10T22:38:26|0:0|gpu3-9\n",
+    "12967623": "12967623|p4_bf_room_scope_1011|COMPLETED|00:00:30|2026-10-11T03:03:58|2026-10-11T03:04:28|0:0|gpu3-9\n12967623.batch|batch|COMPLETED|00:00:30|2026-10-11T03:03:58|2026-10-11T03:04:28|0:0|gpu3-9\n12967623.extern|extern|COMPLETED|00:00:30|2026-10-11T03:03:58|2026-10-11T03:04:28|0:0|gpu3-9\n"
+  },
+  "current_jobs": [
+    {
+      "job_id": "12967626",
+      "job_name": "nlp6f_teacher_5342b4184d",
+      "state": "RUNNING",
+      "partition": "debug"
+    },
+    {
+      "job_id": "12967627",
+      "job_name": "nlp6f_evaluate_B_cf9fd14842",
+      "state": "RUNNING",
+      "partition": "debug"
+    },
+    {
+      "job_id": "12967621",
+      "job_name": "nlp6f_cpu_r_43bea5e8",
+      "state": "RUNNING",
+      "partition": "emergency_cpu"
+    }
+  ],
+  "reconciled": [
+    {
+      "job_id": "12967623",
+      "status": "COMPLETED",
+      "cost_actual_cny": "0.00"
+    }
+  ],
+  "committed_project_CNY": "2.38",
+  "new_jobs_CNY": 0,
+  "source_files": [
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/REPORT.zh-CN.md",
+      "bytes": 4711,
+      "sha256": "76c563ee917e9ba7db5886457bbc02197e9371e04f5931fc82821e07cf8cc46c"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/camera.json",
+      "bytes": 1598,
+      "sha256": "1acc7a6113e0a8d8ecaa2fbf66085b49160ddbfe5d16cf29800cb115e4ce8289"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/cpu/completed.json",
+      "bytes": 113684,
+      "sha256": "483f95fadd525f9c36fc6e9ba2046e3e6f580b402801c2d91152571fd97de3b5"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/cpu/criteria.json",
+      "bytes": 745,
+      "sha256": "5f3a3a2c5d93013f6de51140335bce8362ae6612c75a85b1f4a119e2475774db"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/completed.json",
+      "bytes": 39712,
+      "sha256": "f88ec29ce090e85f053a349b088421282102fc75eaaea0dcca7c82dff60912be"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/criteria.json",
+      "bytes": 1327,
+      "sha256": "7d32a488d1e8708baf0ae18eee0aee9fb3012af7374e201662fe19b89ff1f37c"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/official_30000/completed.json",
+      "bytes": 11836,
+      "sha256": "adf479569b0c30b8b58534792bd623d5cea466e88a9b2a379ed80ca67d6db445"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/official_30000/diagnostic_only_1205228.png",
+      "bytes": 4779,
+      "sha256": "78a2837dd06010c8b387f186ff35f999104bfb4fe5e5783e1afbd7cf70e224af"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/official_30000/diagnostic_only_1255768.png",
+      "bytes": 6468,
+      "sha256": "23d8d469bca23befc1b033b4310853ada7db021205e02e4e68069ced3dde1579"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/official_30000/diagnostic_only_395033.png",
+      "bytes": 6188,
+      "sha256": "fbe0972f008522f42a1c6bbba8f75db51cb7bc32b5e6d26d650bca6378dbf178"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/official_30000/diagnostic_without_1205228.png",
+      "bytes": 1505421,
+      "sha256": "fd204be21bb291f6c26a3d769ef722fe932faca4b97dcc1baad4fd9e9a5a9b47"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/official_30000/diagnostic_without_1255768.png",
+      "bytes": 1505363,
+      "sha256": "2da93772f311dba518c16d80c7bfbe6c291291bdb7e73b6c8306c889ee67ed0a"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/official_30000/diagnostic_without_395033.png",
+      "bytes": 1505436,
+      "sha256": "114ad9c7a470c351620436df634a7a823afdae1745a1d9f0706bd670dedd30dc"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/official_30000/diagnostic_without_candidates.png",
+      "bytes": 1505441,
+      "sha256": "0d2c4ad2243f3ffe94b3c929a33a36c70fdb823ddf5be5416ed2fa12d8ccb129"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/official_30000/unmodified.png",
+      "bytes": 1505392,
+      "sha256": "5d303773658b85be935b996350d1bf0ebb3f9a45ee2a837c77bc4377a42efd8c"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_17165/completed.json",
+      "bytes": 10229,
+      "sha256": "d2f42897bf750acf718079a42c81ee5be0d710de60456ca3ca11da2984a5c8ce"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_17165/diagnostic_only_189968.png",
+      "bytes": 16178,
+      "sha256": "9c55ebe65e5e3e78fcd3a42337ec55e577a3eb40eaf42bccf7e96bf8415c0af5"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_17165/diagnostic_only_204168.png",
+      "bytes": 37378,
+      "sha256": "7db4598eb2dfe91e433764f6fc4cb00c19efdce45ccf68b2110859b511bb9609"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_17165/diagnostic_only_518799.png",
+      "bytes": 30658,
+      "sha256": "f4f21c424445866f2ae1fd921a0a5ed98e2bf4f5b9d5c2fcffcc4f8e233487fa"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_17165/diagnostic_without_189968.png",
+      "bytes": 1435526,
+      "sha256": "82f570fcd47affc7c3b76aaee995e7550a39a484f003aa1e36f2f9cb8d8ae4b2"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_17165/diagnostic_without_204168.png",
+      "bytes": 1445219,
+      "sha256": "9914d533983c68febe6aa76942a16a03945e413787c4ff5be0059500eba73683"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_17165/diagnostic_without_518799.png",
+      "bytes": 1440911,
+      "sha256": "9fc6a847826d693f77454c16b34e9144c3fd9eb8f411ea1aa848d55bc5f2f6e9"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_17165/diagnostic_without_candidates.png",
+      "bytes": 1458226,
+      "sha256": "d9c26b935e2614967d75057cecbc9e7ebd1a5f7ed44ce4b3c9748a839f5ce46b"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_17165/unmodified.png",
+      "bytes": 1434054,
+      "sha256": "6cb54716f227140afb5502d66c0033019a77e06ad61298d12e710c9c8e415892"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_30000/adapter_camera.png",
+      "bytes": 1438765,
+      "sha256": "43d70496da849906b96316591c192e341fcb48cdb783b52a257d308cd92f1c2c"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_30000/completed.json",
+      "bytes": 11310,
+      "sha256": "5479576a332e55d33454fabdc4d1ea35ed5da9bf70055389bfba7a733ca5985a"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_30000/diagnostic_only_204168.png",
+      "bytes": 24995,
+      "sha256": "2deb6b9675340e9c610eafc1188ec69f0293d3ef9631d27efc4d4405245672c7"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_30000/diagnostic_only_232634.png",
+      "bytes": 25975,
+      "sha256": "e7c380b0be2ea2320f9e2b22299120d040d6e6e55c4987640e37aea583b1c9e1"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_30000/diagnostic_only_518799.png",
+      "bytes": 91672,
+      "sha256": "757dd6538001b9db03b4323c83c57f97ec0dbd89f54efd8f42abc86d2fbb0b92"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_30000/diagnostic_without_204168.png",
+      "bytes": 1448004,
+      "sha256": "634435f0775d043b4120f2c5f03823226a006eb7c9fabc7ba0a641717653e9dc"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_30000/diagnostic_without_232634.png",
+      "bytes": 1441546,
+      "sha256": "3059f606852c154ce810c806276cdf4442a614b4218e56aba1a1ee88b5d2d035"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_30000/diagnostic_without_518799.png",
+      "bytes": 1488179,
+      "sha256": "3a8d29fe601f238601f3f403f4a6253785014331809b5898e54a4e057becb83d"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_30000/diagnostic_without_candidates.png",
+      "bytes": 1505256,
+      "sha256": "5d828484933fb4fe45423f62cf850dd6e5e95e8706ffc3db52246324209d3bfb"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/gpu/project_30000/unmodified.png",
+      "bytes": 1438764,
+      "sha256": "baa07147eb4b637ed9a956262b3b56ad526a693a2d2e2cf13f11466f293c20e6"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/results.json",
+      "bytes": 2522,
+      "sha256": "2af8081f5dadba7d37f92be7ff8d2c6009f98d27f41b52653b3442f926c4a0a7"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/scheduler_snapshot_initial.json",
+      "bytes": 904,
+      "sha256": "0eb0d05b83399166c40125bd99cc8701bbe74d4c74fc75b38b2de7a3fca35210"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/submissions/cpu/claim.json",
+      "bytes": 105,
+      "sha256": "957d7415e51baa66a0e660d07cba9f406a1795069357592275f293ab8938431a"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/submissions/cpu/command.json",
+      "bytes": 260,
+      "sha256": "837dba914a0117ebe44c9d3912ccde2a160b69b81855b34c4eead8f1ff421b1d"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/submissions/cpu/forecast.json",
+      "bytes": 714,
+      "sha256": "84a0ea6c46e11aa29ffe07ae932141a9931269e595fd938689476c0eb938eff6"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/submissions/cpu/preflight.json",
+      "bytes": 8906,
+      "sha256": "4ec5981d5966d3ce95e82fe7bd89ec111640d8ab6dfc8ead030cfe8cfc58538e"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/submissions/cpu/process.json",
+      "bytes": 2448,
+      "sha256": "fc392b938ec559aa716186f37ed73577e263d511c28328c0fa4fa4ffa1df3458"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/submissions/cpu/submission.json",
+      "bytes": 2677,
+      "sha256": "bf8645e9434221208cb2f9ea8e82d258cf97dad9d2bc3f43159bfabec14d6065"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/submissions/gpu/claim.json",
+      "bytes": 105,
+      "sha256": "770fc5725472f1e25a170e6255be245bc7b0a7df994ff1d0d5c2f1fbfe3086a3"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/submissions/gpu/command.json",
+      "bytes": 244,
+      "sha256": "52b014ae91187da945e884fe7ee9cc3e157357340db94af109793d6d056e0784"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/submissions/gpu/forecast.json",
+      "bytes": 713,
+      "sha256": "cfebe3ccf027a6bfe0d74414fe88f348bf9aaae03b7789a4fdd9ee816a242d56"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/submissions/gpu/preflight.json",
+      "bytes": 8906,
+      "sha256": "dff20d5d4577b101d47e10d0bc920aa2206fb9c2d04feb7ee11d8ac068904d66"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/submissions/gpu/process.json",
+      "bytes": 2487,
+      "sha256": "78049cf41b6d9fa86bca6cb9b8b63849be4f6910fa8b46217f76a8bfe09ed6f4"
+    },
+    {
+      "relative_path": "room_outlier_diagnosis_20261010/submissions/gpu/submission.json",
+      "bytes": 2718,
+      "sha256": "f04fe706744d1e35e90039f7fc05344db72b03cb0b954a9d97c4a217695fc8e8"
+    },
+    {
+      "relative_path": "room_outlier_scope_20261011/completed.json",
+      "bytes": 4372,
+      "sha256": "10108c2ef51247ff565b33ef14b4be6f552d0a19562b4bc01f2256459ebdc296"
+    },
+    {
+      "relative_path": "room_outlier_scope_20261011/criteria.json",
+      "bytes": 8776,
+      "sha256": "1e74188774573e3e63e857f05280f500395ab353397f08ad61bc4f8a7280767f"
+    },
+    {
+      "relative_path": "room_outlier_scope_20261011/frames.json",
+      "bytes": 437043,
+      "sha256": "51089f1ec3885b1fce048d1c3b1418460cdc3ffb49cd9e4f3ea88b39dbe7e7d7"
+    },
+    {
+      "relative_path": "room_outlier_scope_20261011/submission/claim.json",
+      "bytes": 120,
+      "sha256": "ff26ef52e85ed6ec7a73213ab6bd40bd780726ae54dbc71548ef3a8ad1a2f6b2"
+    },
+    {
+      "relative_path": "room_outlier_scope_20261011/submission/command.json",
+      "bytes": 235,
+      "sha256": "165144b1eb36b7ea3dccba8bb38981567096407ffd03f71a56509a03a797609a"
+    },
+    {
+      "relative_path": "room_outlier_scope_20261011/submission/forecast.json",
+      "bytes": 686,
+      "sha256": "aa653ee426f438e5f1fc2c289c4d25d4f6d997aca2af8b004a96ac0e95291b8f"
+    },
+    {
+      "relative_path": "room_outlier_scope_20261011/submission/preflight.json",
+      "bytes": 8213,
+      "sha256": "4b0054a11625b90822ded1a53106f3ab7907f9aed1a16f169d23dbab4d2c7fbd"
+    },
+    {
+      "relative_path": "room_outlier_scope_20261011/submission/process.json",
+      "bytes": 2462,
+      "sha256": "ba49bb7d2f73d09aac03569114c18bf003cf03a5d0765e946acdcabd183e9de9"
+    },
+    {
+      "relative_path": "room_outlier_scope_20261011/submission/submission.json",
+      "bytes": 2691,
+      "sha256": "cbd2f1df908c7238b34e7201e7d4cfa3f6166a4ce26c5a063963a9f8638a74d0"
+    }
+  ]
+}

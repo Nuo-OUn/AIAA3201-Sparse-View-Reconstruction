@@ -1,0 +1,13 @@
+{
+  "unit": "seconds",
+  "method": "vggt",
+  "status": "complete",
+  "checkpoint_and_model_seconds": 33.30270065879449,
+  "preprocessing_seconds": 1.582708951085806,
+  "inference_seconds": 25.343342375010252,
+  "peak_gpu_allocated_bytes": 15931706368,
+  "peak_gpu_reserved_bytes": 18842910720,
+  "point_unprojection_seconds": 2.206347058992833,
+  "export_seconds": 7.035516974050552,
+  "total_wall_seconds": 70.11893540387973
+}

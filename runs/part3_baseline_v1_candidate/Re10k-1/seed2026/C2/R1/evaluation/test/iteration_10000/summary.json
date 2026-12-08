@@ -1,0 +1,427 @@
+{
+  "status": "complete",
+  "schema_version": 1,
+  "scene": "Re10k-1",
+  "split": "test",
+  "iteration": 10000,
+  "diagnostic": false,
+  "inputs": {
+    "schema_version": 2,
+    "plan_hash": "db443292d7c1a7dbc83397ef146940edecd22c7eb35c3bb889562c7725cdc255",
+    "ply_sha256": "6ba67ce35909dd765cf5bcbc58aab31aaa609851025831f477efafbdc8399075",
+    "training_protocol_hash": "6ceb49241bd16e54522cfbff4e7cfd7408ddb333b4195aa4a232b2452a6d5182",
+    "iteration": 10000,
+    "snapshot_metadata_hash": "ae6c0930e826bb17346b4d5219b5b31be664557a91bbe78c7516bbd21c86d46b",
+    "run_config_hash": "6b6fa971e4d3aa988dcd4e3f6fe65eb043a9121f961ffd90d9e6b4b9f78570f9",
+    "diagnostic": false,
+    "implementation_sha256": {
+      "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+      "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+      "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+      "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+    }
+  },
+  "data_protocol_hash": "c84634c8a78aace8009b3eef0de01f527fcbf0ec75365d2cee43ab8f4350f484",
+  "metrics": {
+    "frames": 35,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 14.757082675269881,
+    "psnr_infinite": false,
+    "ssim": 0.5016718872955868,
+    "lpips_alex": 0.17437304045472826
+  },
+  "per_frame_sha256": "5220d9135370858ca68a661ffb86bf2dc2478a915ff56e4887db73a487879835",
+  "pose_metrics": {
+    "common_frames": 5,
+    "estimated_frames": 5,
+    "reference_frames": 10,
+    "registration_rate": 0.5,
+    "ate_rmse": 0.0038334499331007963,
+    "ate_mean": 0.0035989889830247202,
+    "ate_median": 0.003729825735742148,
+    "rotation_mean_deg": 0.8799691168310588,
+    "rotation_median_deg": 0.8619919207686374,
+    "frame_names": [
+      "00001.png",
+      "00121.png",
+      "00211.png",
+      "00241.png",
+      "00271.png"
+    ],
+    "translation_errors": [
+      0.002091938402875956,
+      0.004707228920050026,
+      0.0021266349027431073,
+      0.005339316953712367,
+      0.003729825735742148
+    ],
+    "rotation_errors_deg": [
+      0.6798723907412133,
+      0.7898816550159024,
+      0.8619919207686374,
+      0.9633290270658165,
+      1.104770590563724
+    ],
+    "reference_kind": "SfM_reference_nonmetric",
+    "translation_units": "reference_trajectory_units",
+    "attempted_frames": 10,
+    "missing_names": [
+      "00031.png",
+      "00061.png",
+      "00091.png",
+      "00151.png",
+      "00181.png"
+    ]
+  },
+  "alignment": {
+    "kind": "single_training_only_sim3",
+    "estimated_to_reference": {
+      "scale": 2.5485599293026824,
+      "rotation": [
+        [
+          0.94432595664254,
+          -0.026325519059019798,
+          0.32795648287146917
+        ],
+        [
+          0.029851297570102308,
+          0.9995379825544967,
+          -0.0057202678493494035
+        ],
+        [
+          -0.3276543722347261,
+          0.015191723969328627,
+          0.9446755124794479
+        ]
+      ],
+      "translation": [
+        0.4957247030496445,
+        -0.16229614346512344,
+        3.974477121537209
+      ]
+    },
+    "fit_image_names": [
+      "00001.png",
+      "00121.png",
+      "00211.png",
+      "00241.png",
+      "00271.png"
+    ],
+    "test_rgb_used_for_fitting": false
+  },
+  "reference_provenance": {
+    "reference_sha256": "3ecea5a0c6b1b82527ad63e781472e2b196e40ddc7f7146b0bb536a46f53cb45",
+    "verification_override": {
+      "sha256": "1d0876a96c432097babd7b11c1b4e081b494cea48780e4f5aaf38bf46b491117",
+      "schema_version": 1,
+      "verified": true,
+      "selected_convention": "c2w",
+      "reference_sha256": "3ecea5a0c6b1b82527ad63e781472e2b196e40ddc7f7146b0bb536a46f53cb45",
+      "train_rgb_only": true,
+      "method": "independent_SIFT_RANSAC_Sampson_and_cheirality_v1",
+      "pair_gap_train_frames": 12,
+      "thresholds": {
+        "min_pairs": 6,
+        "max_median_sampson_px": 1.5,
+        "min_positive_depth_fraction": 0.8,
+        "min_error_ratio": 3.0,
+        "min_loser_error_px": 2.0
+      },
+      "aggregate": {
+        "c2w": {
+          "median_sampson_px": 0.12023515748667299,
+          "positive_depth_fraction": 1.0
+        },
+        "w2c": {
+          "median_sampson_px": 3.5026063173174626,
+          "positive_depth_fraction": 0.2941654402747118
+        }
+      },
+      "evidence": [
+        {
+          "names": [
+            "00001.png",
+            "00017.png"
+          ],
+          "matches": 152,
+          "scores": {
+            "c2w": {
+              "median_sampson_px": 0.10158694856732456,
+              "positive_depth_fraction": 0.993421052631579
+            },
+            "w2c": {
+              "median_sampson_px": 3.423531540578916,
+              "positive_depth_fraction": 0.45394736842105265
+            }
+          }
+        },
+        {
+          "names": [
+            "00018.png",
+            "00034.png"
+          ],
+          "matches": 148,
+          "scores": {
+            "c2w": {
+              "median_sampson_px": 0.10163193042943669,
+              "positive_depth_fraction": 1.0
+            },
+            "w2c": {
+              "median_sampson_px": 3.5816810940560093,
+              "positive_depth_fraction": 0.3918918918918919
+            }
+          }
+        },
+        {
+          "names": [
+            "00035.png",
+            "00051.png"
+          ],
+          "matches": 151,
+          "scores": {
+            "c2w": {
+              "median_sampson_px": 0.1757326573700599,
+              "positive_depth_fraction": 1.0
+            },
+            "w2c": {
+              "median_sampson_px": 3.8354247791276537,
+              "positive_depth_fraction": 0.2781456953642384
+            }
+          }
+        },
+        {
+          "names": [
+            "00053.png",
+            "00069.png"
+          ],
+          "matches": 172,
+          "scores": {
+            "c2w": {
+              "median_sampson_px": 0.12044406867834115,
+              "positive_depth_fraction": 1.0
+            },
+            "w2c": {
+              "median_sampson_px": 2.825164471275108,
+              "positive_depth_fraction": 0.2616279069767442
+            }
+          }
+        },
+        {
+          "names": [
+            "00070.png",
+            "00086.png"
+          ],
+          "matches": 183,
+          "scores": {
+            "c2w": {
+              "median_sampson_px": 0.12002624629500484,
+              "positive_depth_fraction": 1.0
+            },
+            "w2c": {
+              "median_sampson_px": 0.7211373421745957,
+              "positive_depth_fraction": 0.01092896174863388
+            }
+          }
+        },
+        {
+          "names": [
+            "00087.png",
+            "00103.png"
+          ],
+          "matches": 165,
+          "scores": {
+            "c2w": {
+              "median_sampson_px": 0.13827460091238133,
+              "positive_depth_fraction": 1.0
+            },
+            "w2c": {
+              "median_sampson_px": 0.6030595109340666,
+              "positive_depth_fraction": 0.0
+            }
+          }
+        },
+        {
+          "names": [
+            "00105.png",
+            "00121.png"
+          ],
+          "matches": 192,
+          "scores": {
+            "c2w": {
+              "median_sampson_px": 0.10428460856465144,
+              "positive_depth_fraction": 1.0
+            },
+            "w2c": {
+              "median_sampson_px": 0.2002519090931616,
+              "positive_depth_fraction": 0.0
+            }
+          }
+        },
+        {
+          "names": [
+            "00122.png",
+            "00138.png"
+          ],
+          "matches": 203,
+          "scores": {
+            "c2w": {
+              "median_sampson_px": 0.10367994726826764,
+              "positive_depth_fraction": 1.0
+            },
+            "w2c": {
+              "median_sampson_px": 0.2506202085754023,
+              "positive_depth_fraction": 0.0
+            }
+          }
+        },
+        {
+          "names": [
+            "00139.png",
+            "00155.png"
+          ],
+          "matches": 217,
+          "scores": {
+            "c2w": {
+              "median_sampson_px": 0.13387264022440415,
+              "positive_depth_fraction": 1.0
+            },
+            "w2c": {
+              "median_sampson_px": 0.9834622278468356,
+              "positive_depth_fraction": 0.0
+            }
+          }
+        },
+        {
+          "names": [
+            "00157.png",
+            "00173.png"
+          ],
+          "matches": 199,
+          "scores": {
+            "c2w": {
+              "median_sampson_px": 0.10336551576275965,
+              "positive_depth_fraction": 1.0
+            },
+            "w2c": {
+              "median_sampson_px": 1.9424701270884839,
+              "positive_depth_fraction": 0.03015075376884422
+            }
+          }
+        },
+        {
+          "names": [
+            "00174.png",
+            "00190.png"
+          ],
+          "matches": 216,
+          "scores": {
+            "c2w": {
+              "median_sampson_px": 0.151418157636377,
+              "positive_depth_fraction": 1.0
+            },
+            "w2c": {
+              "median_sampson_px": 4.306428498335159,
+              "positive_depth_fraction": 0.3101851851851852
+            }
+          }
+        },
+        {
+          "names": [
+            "00191.png",
+            "00207.png"
+          ],
+          "matches": 222,
+          "scores": {
+            "c2w": {
+              "median_sampson_px": 0.23229517882545608,
+              "positive_depth_fraction": 0.9954954954954955
+            },
+            "w2c": {
+              "median_sampson_px": 7.58179985287532,
+              "positive_depth_fraction": 0.6936936936936937
+            }
+          }
+        },
+        {
+          "names": [
+            "00209.png",
+            "00225.png"
+          ],
+          "matches": 183,
+          "scores": {
+            "c2w": {
+              "median_sampson_px": 0.10400778631185574,
+              "positive_depth_fraction": 0.994535519125683
+            },
+            "w2c": {
+              "median_sampson_px": 8.156833641354005,
+              "positive_depth_fraction": 0.9508196721311475
+            }
+          }
+        },
+        {
+          "names": [
+            "00226.png",
+            "00242.png"
+          ],
+          "matches": 156,
+          "scores": {
+            "c2w": {
+              "median_sampson_px": 0.14902589734112037,
+              "positive_depth_fraction": 1.0
+            },
+            "w2c": {
+              "median_sampson_px": 4.255906391520588,
+              "positive_depth_fraction": 1.0
+            }
+          }
+        },
+        {
+          "names": [
+            "00243.png",
+            "00259.png"
+          ],
+          "matches": 138,
+          "scores": {
+            "c2w": {
+              "median_sampson_px": 0.10844951160890476,
+              "positive_depth_fraction": 0.9927536231884058
+            },
+            "w2c": {
+              "median_sampson_px": 3.6798480861015817,
+              "positive_depth_fraction": 1.0
+            }
+          }
+        },
+        {
+          "names": [
+            "00261.png",
+            "00277.png"
+          ],
+          "matches": 128,
+          "scores": {
+            "c2w": {
+              "median_sampson_px": 0.12406461597569812,
+              "positive_depth_fraction": 1.0
+            },
+            "w2c": {
+              "median_sampson_px": 4.8048379556941,
+              "positive_depth_fraction": 1.0
+            }
+          }
+        }
+      ]
+    }
+  },
+  "training_elapsed_seconds": 44.09625308518298,
+  "evaluation_seconds": 5.507764005975332,
+  "metric_protocol": {
+    "rgb": "processed_RGB_float_0_to_1_no_extra_resize_no_mask_no_exposure_fit",
+    "psnr": "-10log10_RGB_MSE_per_image",
+    "ssim": "pinned_3DGS_Gaussian11_sigma1.5_zero_padding",
+    "lpips": "AlexNet_v0.1_RGB_minus1_to1",
+    "main_metrics_before_PNG_quantization": true
+  },
+  "per_frame_alignment": false,
+  "model_updated": false
+}

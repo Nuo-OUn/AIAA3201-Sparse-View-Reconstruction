@@ -1,0 +1,62 @@
+{
+  "argv": [
+    "/hpc2hdd/home/hyan904/project/Project_4/vendor/i3dgs/train.py",
+    "-s",
+    "/hpc2ssd/JH_DATA/spooler/hyan904/Project_4/runs/part2/DL3DV-2/sparse/input",
+    "-m",
+    "/hpc2ssd/JH_DATA/spooler/hyan904/Project_4/runs/part2/DL3DV-2/sparse/model",
+    "--downsampling",
+    "1",
+    "--test_hold",
+    "-1",
+    "--viewer_mode",
+    "none",
+    "--save_every",
+    "-1",
+    "--num_iterations",
+    "30",
+    "--da3_model_dir",
+    "/hpc2hdd/home/hyan904/project/Project_4/weights/i3dgs/da3-base"
+  ],
+  "assets": {
+    "sources": {
+      "i3dgs": "cf4d5b9762359a1d6de76fb9abf7b3dc764c1a42",
+      "megaloc": "5fe0dd697c4a70ba3e23607f6716ab3c606b16db",
+      "da3": "40674546e40144452ec93035ac77d762f4b5d16f",
+      "fused_ssim": "a7c48d6dd7ac6dc39a7958c7c4452e0b10418f38",
+      "graphdecoviewer": "e38ebe5b1aa663a0cb3e1f06a2383f9128ef56b4",
+      "submodules/Depth-Anything-V2": "a561b849ebae10a6f5ef49e26c83cbbcd36c71bf",
+      "submodules/xfeat": "e92685f57f8318b18725c5c8c0bd28c7fe188d9a",
+      "submodules/diff-gaussian-rasterization/third_party/glm": "6f14f4792a0cde5d0cf2c910506724d61cb95834",
+      "xfeat.pt": "0f5187fd7bedd26c7fe6acc9685444493a165a35ecc087b33c2db3627f3ea10b",
+      "xfeat-lighterglue.pt": "766102df37f11189efe5b0811d1f47c72b22629b79bfabfcfff9d2a2f84654b8"
+    },
+    "weights_receipt_sha256": "788cb41262996dc9edbd2eb250ab7622856a0ac5698d65a8ddd02dbe5ba0573b"
+  },
+  "protocol_hash": "499f8ecfb964742776635fdb7ed0e05521a4652eeb7b704393a32fa5262e644d",
+  "asset_routing_only": false,
+  "numerical_compatibility": {
+    "name": "megaloc_fp32_transport_aggregation_v1",
+    "scope": "cluster_features_output_fp32_before_official_sinkhorn_weighted_einsum",
+    "backbone_and_learned_layers": "official_i3dgs_fp16",
+    "sinkhorn": "official_unchanged_fp32",
+    "weights_changed": false,
+    "bootstrap_shape": {
+      "name": "i3dgs_variable_bootstrap_capacity_v1",
+      "official_commit": "cf4d5b9762359a1d6de76fb9abf7b3dc764c1a42",
+      "trigger": "EOF bootstrap can contain fewer than the configured 8 cameras",
+      "scope": "grow indexing buffer and select same official MiniBA at actual camera count",
+      "point_budget_changed": false,
+      "matches_or_observations_dropped": false,
+      "extra_constructor_rng_preserved": true
+    },
+    "implementation_sha256": {
+      "p4/part2/assets.py": "28e61b896e52896fe6fb9c35dce038eecb89fb2fcfff73a2c6b982697621bed0",
+      "p4/part2/compatibility.py": "6f650e683e96220c7d103551fefdc410ba59f95685fe853b3498f60c2ed27388",
+      "scripts/part2_native.py": "0c6277c763d087fa5987bc61dbf1cc3d6e7a6d9ba0ec9266b3ee9756c9d3e086"
+    }
+  },
+  "unused_test_lpips_load_disabled": true,
+  "reference_poses_used": false,
+  "seed": 0
+}

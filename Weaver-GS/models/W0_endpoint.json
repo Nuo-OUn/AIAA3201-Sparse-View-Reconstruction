@@ -1,0 +1,24 @@
+{
+  "actual_conditions": 4000,
+  "actual_video_versions": 8000,
+  "adapter": {
+    "bytes": 264460370,
+    "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_exchange_20261108/owner_b/training/W0/adapter_1000.pt",
+    "sha256": "f26b0db4b73ffeb2495ebd5f2534b70684090a9dee5a51d0dcad3b3bfb09c52b"
+  },
+  "checkpoint": {
+    "bytes": 795281590,
+    "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_exchange_20261108/owner_b/training/W0/checkpoints/update_1000.pt",
+    "sha256": "88604e2bf0135f809a30f8db09440fdb09728acfdfdb1338a8fd0030c10b58bb"
+  },
+  "global_batch": 4,
+  "initial_hash": "597946e5e618853acaa19533a7e9fbdc97c3f40fe28250859269d13edbd88ebf",
+  "model": "W0",
+  "official_weights_content_sha256": "4de2f637ea8b054ecdca920ab3647524fa20eeca88e1be4748f3bed1f9366c77",
+  "optimizer_steps": [
+    1000
+  ],
+  "status": "PASS",
+  "updates": 1000,
+  "world_size": 4
+}

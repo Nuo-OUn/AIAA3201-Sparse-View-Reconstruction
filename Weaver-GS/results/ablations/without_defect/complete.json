@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "model": {
+    "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_exchange_20261108/owner_b/scorer/ablations/without_defect/model.pt",
+    "sha256": "f8abe992ff3f283113198ba1bceb6aea95586fbc24b8e1ba74a89e6dea8f88ef",
+    "bytes": 2403320
+  },
+  "epochs": 21,
+  "best_epoch": 1,
+  "history": [
+    {
+      "epoch": 1,
+      "validation_loss": 0.33415231108665466
+    },
+    {
+      "epoch": 2,
+      "validation_loss": 0.34935930371284485
+    },
+    {
+      "epoch": 3,
+      "validation_loss": 0.4122987985610962
+    },
+    {
+      "epoch": 4,
+      "validation_loss": 0.49640220403671265
+    },
+    {
+      "epoch": 5,
+      "validation_loss": 0.567811906337738
+    },
+    {
+      "epoch": 6,
+      "validation_loss": 0.6436967253684998
+    },
+    {
+      "epoch": 7,
+      "validation_loss": 0.7078402042388916
+    },
+    {
+      "epoch": 8,
+      "validation_loss": 0.756801962852478
+    },
+    {
+      "epoch": 9,
+      "validation_loss": 0.8474040031433105
+    },
+    {
+      "epoch": 10,
+      "validation_loss": 0.8500655293464661
+    },
+    {
+      "epoch": 11,
+      "validation_loss": 0.811812698841095
+    },
+    {
+      "epoch": 12,
+      "validation_loss": 0.8667715787887573
+    },
+    {
+      "epoch": 13,
+      "validation_loss": 0.9197991490364075
+    },
+    {
+      "epoch": 14,
+      "validation_loss": 0.9731653332710266
+    },
+    {
+      "epoch": 15,
+      "validation_loss": 0.9299665093421936
+    },
+    {
+      "epoch": 16,
+      "validation_loss": 0.9677931070327759
+    },
+    {
+      "epoch": 17,
+      "validation_loss": 1.0581231117248535
+    },
+    {
+      "epoch": 18,
+      "validation_loss": 0.9771713614463806
+    },
+    {
+      "epoch": 19,
+      "validation_loss": 1.055350422859192
+    },
+    {
+      "epoch": 20,
+      "validation_loss": 0.9974664449691772
+    },
+    {
+      "epoch": 21,
+      "validation_loss": 1.0620652437210083
+    }
+  ],
+  "ablation": "no_defect",
+  "new_reconstruction_authorized": false,
+  "GT_in_features": false,
+  "backbone_frozen": true,
+  "repairer_frozen": true,
+  "DP_calibration": false,
+  "device": "cpu",
+  "diagnostic": {
+    "path": "/workspace/owner_a/exp/ConsistencyGS/qss_scale399_exchange_20261108/owner_b/scorer/ablations/without_defect/diagnostic.json",
+    "bytes": 5212779,
+    "sha256": "ea2a314b7d924886e4a09f5e3901b85cddbb2dfcffd3e812298256d322437629"
+  }
+}

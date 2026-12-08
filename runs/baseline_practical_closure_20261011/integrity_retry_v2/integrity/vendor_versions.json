@@ -1,0 +1,159 @@
+[
+  {
+    "path": "vendor/gaussian-splatting",
+    "commit": "54c035f7834b564019656c3e3fcc3646292f727d",
+    "raw_git_diff": "diff --git a/submodules/simple-knn b/submodules/simple-knn\n--- a/submodules/simple-knn\n+++ b/submodules/simple-knn\n@@ -1 +1 @@\n-Subproject commit 86710c2d4b46680c02301765dd79e465819c8f19\n+Subproject commit 86710c2d4b46680c02301765dd79e465819c8f19-dirty\n",
+    "tracked_content_checked": 60,
+    "tracked_content_mismatches": [],
+    "submodules": [
+      {
+        "path": "SIBR_viewers",
+        "expected": "d8856f60c5384cc1975439193bb627d77d917d77",
+        "initialized": false
+      },
+      {
+        "path": "submodules/diff-gaussian-rasterization",
+        "head": "9c5c2028f6fbee2be239bc4c9421ff894fe4fbe0",
+        "expected": "9c5c2028f6fbee2be239bc4c9421ff894fe4fbe0",
+        "initialized": true
+      },
+      {
+        "path": "submodules/fused-ssim",
+        "expected": "1272e21a282342e89537159e4bad508b19b34157",
+        "initialized": false
+      },
+      {
+        "path": "submodules/simple-knn",
+        "head": "86710c2d4b46680c02301765dd79e465819c8f19",
+        "expected": "86710c2d4b46680c02301765dd79e465819c8f19",
+        "initialized": true
+      }
+    ],
+    "git_version": "git version 2.25.1"
+  },
+  {
+    "path": "vendor/vggt",
+    "commit": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+    "raw_git_diff": "",
+    "tracked_content_checked": 171,
+    "tracked_content_mismatches": [],
+    "submodules": [],
+    "git_version": "git version 2.25.1"
+  },
+  {
+    "path": "vendor/vggt-omega",
+    "commit": "48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6",
+    "raw_git_diff": "",
+    "tracked_content_checked": 113,
+    "tracked_content_mismatches": [],
+    "submodules": [],
+    "git_version": "git version 2.25.1"
+  },
+  {
+    "path": "vendor/i3dgs",
+    "commit": "cf4d5b9762359a1d6de76fb9abf7b3dc764c1a42",
+    "raw_git_diff": "diff --git a/submodules/Depth-Anything-V2 b/submodules/Depth-Anything-V2\n--- a/submodules/Depth-Anything-V2\n+++ b/submodules/Depth-Anything-V2\n@@ -1 +1 @@\n-Subproject commit a561b849ebae10a6f5ef49e26c83cbbcd36c71bf\n+Subproject commit a561b849ebae10a6f5ef49e26c83cbbcd36c71bf-dirty\n",
+    "tracked_content_checked": 88,
+    "tracked_content_mismatches": [],
+    "submodules": [
+      {
+        "path": "submodules/Depth-Anything-V2",
+        "head": "a561b849ebae10a6f5ef49e26c83cbbcd36c71bf",
+        "expected": "a561b849ebae10a6f5ef49e26c83cbbcd36c71bf",
+        "initialized": true
+      },
+      {
+        "path": "submodules/diff-gaussian-rasterization/third_party/glm",
+        "head": "6f14f4792a0cde5d0cf2c910506724d61cb95834",
+        "expected": "6f14f4792a0cde5d0cf2c910506724d61cb95834",
+        "initialized": true
+      },
+      {
+        "path": "submodules/xfeat",
+        "head": "e92685f57f8318b18725c5c8c0bd28c7fe188d9a",
+        "expected": "e92685f57f8318b18725c5c8c0bd28c7fe188d9a",
+        "initialized": true
+      }
+    ],
+    "git_version": "git version 2.25.1"
+  },
+  {
+    "path": "vendor/megaloc",
+    "commit": "5fe0dd697c4a70ba3e23607f6716ab3c606b16db",
+    "raw_git_diff": "",
+    "tracked_content_checked": 6,
+    "tracked_content_mismatches": [],
+    "submodules": [],
+    "git_version": "git version 2.25.1"
+  },
+  {
+    "path": "vendor/part2-da3",
+    "commit": "40674546e40144452ec93035ac77d762f4b5d16f",
+    "raw_git_diff": "",
+    "tracked_content_checked": 97,
+    "tracked_content_mismatches": [],
+    "submodules": [],
+    "git_version": "git version 2.25.1"
+  },
+  {
+    "path": "vendor/part2-fused-ssim",
+    "commit": "a7c48d6dd7ac6dc39a7958c7c4452e0b10418f38",
+    "raw_git_diff": "",
+    "tracked_content_checked": 38,
+    "tracked_content_mismatches": [],
+    "submodules": [],
+    "git_version": "git version 2.25.1"
+  },
+  {
+    "path": "vendor/part2-graphdecoviewer",
+    "commit": "e38ebe5b1aa663a0cb3e1f06a2383f9128ef56b4",
+    "raw_git_diff": "",
+    "tracked_content_checked": 13,
+    "tracked_content_mismatches": [],
+    "submodules": [],
+    "git_version": "git version 2.25.1"
+  },
+  {
+    "path": "vendor/i3dgs/submodules/Depth-Anything-V2",
+    "commit": "a561b849ebae10a6f5ef49e26c83cbbcd36c71bf",
+    "raw_git_diff": "",
+    "tracked_content_checked": 74,
+    "tracked_content_mismatches": [],
+    "submodules": [],
+    "git_version": "git version 2.25.1"
+  },
+  {
+    "path": "vendor/i3dgs/submodules/xfeat",
+    "commit": "e92685f57f8318b18725c5c8c0bd28c7fe188d9a",
+    "raw_git_diff": "",
+    "tracked_content_checked": 47,
+    "tracked_content_mismatches": [],
+    "submodules": [
+      {
+        "path": "third_party/ALIKE",
+        "head": "4e61fc77e75fb1cb3e7447d0a21f854cc61a0d32",
+        "expected": "4e61fc77e75fb1cb3e7447d0a21f854cc61a0d32",
+        "initialized": true
+      }
+    ],
+    "git_version": "git version 2.25.1"
+  },
+  {
+    "path": "vendor/i3dgs/submodules/diff-gaussian-rasterization/third_party/glm",
+    "commit": "6f14f4792a0cde5d0cf2c910506724d61cb95834",
+    "raw_git_diff": "",
+    "tracked_content_checked": 1673,
+    "tracked_content_mismatches": [],
+    "submodules": [],
+    "git_version": "git version 2.25.1"
+  },
+  {
+    "path": "vendor/geoquery",
+    "commit": "8439c4ffdf87783c9dbc29329c72df77ab13e01d",
+    "raw_git_diff": "",
+    "tracked_content_checked": 30,
+    "tracked_content_mismatches": [],
+    "submodules": [],
+    "git_version": "git version 2.25.1"
+  }
+]

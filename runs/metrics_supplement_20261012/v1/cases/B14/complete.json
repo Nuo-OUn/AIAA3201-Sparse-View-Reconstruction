@@ -1,0 +1,43 @@
+{
+  "status": "complete",
+  "id": "B14",
+  "scene": "Re10k-1",
+  "label": "i3dgs-online-full",
+  "model_hashes": {
+    "hierarchy.ply": "27089f62658244776af4736a319d2dc0ee472c91ca3238fe266b58d23b637b90",
+    "metadata.json": "5261eb11a7ea8a4c9e021ee9079cf954ad96c3af7a8727db69559f016b570da6",
+    "sparse/0/cameras.bin": "8bed799e824f81e7fd9572a458a665ec9a6e49d5e30938dd2b66d196205fc682",
+    "sparse/0/images.bin": "4d83a337bb31e7a76f2404717e839ac62f2d78cb15afb6d89f545b322f066210"
+  },
+  "selection_unchanged": true,
+  "train_registered": {
+    "frames": 6,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 18.37827584061598,
+    "psnr_infinite": false,
+    "ssim": 0.7173496981461843,
+    "lpips_alex": 0.2832035745183627
+  },
+  "train_input_reference": {
+    "frames": 209,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 13.926561941082799,
+    "psnr_infinite": false,
+    "ssim": 0.539843484973223,
+    "lpips_alex": 0.37009448069704776
+  },
+  "registered_frames": 6,
+  "attempted_training_frames": 209,
+  "coverage": 0.028708133971291867,
+  "validation": {
+    "status": "RENDERED_AWAITING_CANONICAL_PUBLICATION",
+    "source": "/hpc2hdd/home/hyan904/project/Project_4/runs/metrics_supplement_20261012/v1/cases/B14/native_readonly_view/evaluation/validation"
+  },
+  "historical_loss": {
+    "native_log_sha256": "7726f2764251bc256f8f142345977db0b4adba9facf2f5b1b54d3056d678aa79",
+    "matching_lines": [],
+    "scalar_named_files": [],
+    "status": "NOT_RECORDED_IN_ORIGINAL_RUN"
+  },
+  "elapsed_seconds": 20.944346920005046
+}

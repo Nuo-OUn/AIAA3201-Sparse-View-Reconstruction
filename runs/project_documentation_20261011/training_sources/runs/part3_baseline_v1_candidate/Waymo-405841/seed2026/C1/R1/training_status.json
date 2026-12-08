@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "iteration": 10000,
+  "target_iterations": 10000,
+  "stage_initial_iteration": 7000,
+  "optimizer_updates": 3000,
+  "checkpoint_sha256": "0ab2738a24ffbb66f34a4af2faf043cad83d22796887bad988b89c610ab4474a",
+  "checkpoint": "/hpc2ssd/JH_DATA/spooler/hyan904/Project_4/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R1/checkpoints/latest.pth",
+  "dataset_fingerprint": "55455b8f7dc0c7d935972a3f996f579afd74b74d5f83a488930eb9d62a0594f4",
+  "protocol_hash": "f55f4692e603cd505f507f1d45f58700c5c4ae0fd4ffb27552f769fbaf9dcc7f",
+  "accepted_pseudo_views": 8,
+  "all_generated_rejected": false,
+  "training_seconds": 63.374794161878526,
+  "cumulative_process_seconds": 85.6690069049946,
+  "peak_gpu_bytes": 5391868416,
+  "reason": "complete"
+}

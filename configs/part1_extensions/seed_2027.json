@@ -1,0 +1,60 @@
+{
+  "protocol_name": "p1_extensions_rgb_mod8_v1",
+  "status": "locked",
+  "scenes": [
+    "Waymo-405841",
+    "DL3DV-2",
+    "Re10k-1"
+  ],
+  "image_long_edge": 512,
+  "split": {
+    "source": "project_defined_after_course_package_audit_not_official_paper_split",
+    "period": 8,
+    "test_remainder": 0,
+    "validation_remainder": 4
+  },
+  "initializers": [
+    "colmap",
+    "vggt"
+  ],
+  "seed": 2027,
+  "gs_iterations": 30000,
+  "snapshot_iterations": [
+    1000,
+    3000,
+    7000,
+    15000,
+    30000
+  ],
+  "smoke": {
+    "training_images": 8,
+    "gs_iterations": 200
+  },
+  "gs": {
+    "sh_degree": 3,
+    "lambda_dssim": 0.2,
+    "antialiasing": false,
+    "exposure_compensation": false
+  },
+  "vggt": {
+    "resolution": 518,
+    "checkpoint": "weights/vggt/model.pt",
+    "sha256": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0"
+  },
+  "point_filter": {
+    "confidence_percentile": 50,
+    "max_points": 250000
+  },
+  "evaluation": {
+    "alignment": "single_training_only_sim3",
+    "test_rgb_used_for_initialization": false,
+    "lpips_network": "alex",
+    "pose_convention_must_be_verified": true
+  },
+  "source_protocol": {
+    "path": "configs/part1.json",
+    "sha256": "b23ff7d6958f9f8935076ae88e755212864aa401aabecc5e29a8018a3e81613c",
+    "name": "p1_dense_rgb_mod8_v1",
+    "change": "extra_scene_or_declared_seed_only; same_initializer_settings_and_standard_3DGS"
+  }
+}

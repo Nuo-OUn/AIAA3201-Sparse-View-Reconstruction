@@ -1,0 +1,99 @@
+{
+  "status": "complete",
+  "split": "train",
+  "diagnostic": true,
+  "inputs": {
+    "plan_sha256": "e9d76760523ffde79436b633852a47f52c5f6df42ba69a1ec19a9200b89c5f2e",
+    "model_hashes": {
+      "hierarchy.ply": "7077249321c8cc1aea9856072784823a6a986b492a3d7517446f22fe01d82562",
+      "metadata.json": "749d0b8b252197f9c4b6beadbf8d36dadfa78764b52a5190a0392f50d281d896",
+      "sparse/0/cameras.bin": "df78e0192277d2501c9621677dbcfbd3347ec466eb76ce696f4032f64c71f14e",
+      "sparse/0/images.bin": "4e0cae1738c715be8f4d086bfabe1db15cdfd5d329f49a0f6db46917526716a0"
+    },
+    "script_sha256": "d8b2d3787bfa42592e8365139f79c7fa89be8b804dd8a739bf3f6995ec8318f3",
+    "dataset_fingerprint": "a02a073a77514a7c914b1ea46dc14f19f3923a3cc9f4067cf800cfe7f7c499f5",
+    "scene": "Waymo-405841",
+    "case": "B10",
+    "metric_protocol": "Unchanged pinned project renderers: float RGB PSNR, 3DGS SSIM, LPIPS-Alex v0.1",
+    "alignment": {
+      "kind": "single_training_only_sim3",
+      "estimated_to_reference": {
+        "scale": 16.788420511792218,
+        "rotation": [
+          [
+            -0.9710939405248435,
+            0.0011683254903950648,
+            -0.2386947709764114
+          ],
+          [
+            0.23854787586899145,
+            0.04016675774132219,
+            -0.9702997178660533
+          ],
+          [
+            0.008453969146223884,
+            -0.9991923071101471,
+            -0.03928439661718491
+          ]
+        ],
+        "translation": [
+          1.0947670974961587,
+          -2.0768386919820188,
+          0.08180547415514516
+        ]
+      },
+      "fit_image_names": [
+        "000001.png",
+        "000013.png",
+        "000017.png",
+        "000021.png",
+        "000023.png",
+        "000025.png",
+        "000027.png",
+        "000029.png",
+        "000031.png",
+        "000033.png",
+        "000035.png",
+        "000037.png",
+        "000039.png",
+        "000041.png",
+        "000043.png",
+        "000045.png",
+        "000047.png",
+        "000049.png",
+        "000051.png",
+        "000053.png",
+        "000055.png",
+        "000058.png",
+        "000061.png",
+        "000065.png",
+        "000069.png",
+        "000073.png",
+        "000077.png",
+        "000081.png",
+        "000087.png",
+        "000118.png",
+        "000175.png"
+      ],
+      "test_rgb_used_for_fitting": false
+    },
+    "reference_sha256": "6a5b1befb1d2b5137bf89304f39449dd8f67acb4cacfcd8c04cf864cc15c57c7",
+    "targets_sha256": "f974fe135dc3f4e7ddb2b051b7aa7f727e911e469bed6c133826cee933ae9814",
+    "scope": "all_input_reference_cameras"
+  },
+  "metrics": {
+    "frames": 149,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 16.105242764539764,
+    "psnr_infinite": false,
+    "ssim": 0.5566429449807877,
+    "lpips_alex": 0.5174049309036076
+  },
+  "per_frame_sha256": "b7b22b2a50ab77999c131b0fd50c0bb916867f459b7a5f7170070ee3d57287ff",
+  "evaluation_seconds_this_attempt": 14.056848007021472,
+  "reference_poses_used_only_for_render_evaluation": true,
+  "model_updated": false,
+  "exposure_fit": false,
+  "not_historical_loss": true,
+  "not_a_generalization_score": true
+}

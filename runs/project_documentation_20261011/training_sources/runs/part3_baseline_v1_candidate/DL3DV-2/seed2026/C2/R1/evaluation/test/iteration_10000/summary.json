@@ -1,0 +1,145 @@
+{
+  "status": "complete",
+  "schema_version": 1,
+  "scene": "DL3DV-2",
+  "split": "test",
+  "iteration": 10000,
+  "diagnostic": false,
+  "inputs": {
+    "schema_version": 2,
+    "plan_hash": "211ff545cf1bbe9f6472677d3bd675d624d3f8159068aff12745b29034003095",
+    "ply_sha256": "5f40d90bdaac1a48ecc5ec6abfb816c8dca36ba5cc1ec74001daeeb9b2e26bc1",
+    "training_protocol_hash": "e219eb60da0f15381dc0e59fb3734c436de6e576e71bd99f3c3647324969f358",
+    "iteration": 10000,
+    "snapshot_metadata_hash": "9ab6f992b6aa503105035614e91f2b8c3dc705583c2da955e2cc134b5a3e033e",
+    "run_config_hash": "edf9342538dd6d8dccfe78ebf93f07fe04976801b4622606880b5520d889403f",
+    "diagnostic": false,
+    "implementation_sha256": {
+      "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+      "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+      "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+      "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+    }
+  },
+  "data_protocol_hash": "c84634c8a78aace8009b3eef0de01f527fcbf0ec75365d2cee43ab8f4350f484",
+  "metrics": {
+    "frames": 39,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 18.593961667692017,
+    "psnr_infinite": false,
+    "ssim": 0.6493920454612145,
+    "lpips_alex": 0.19424202799414977
+  },
+  "per_frame_sha256": "06d21f667661b1f1b06855a48d843329e98a2980bf1ac968ffc4f9abd3baad84",
+  "pose_metrics": {
+    "common_frames": 11,
+    "estimated_frames": 11,
+    "reference_frames": 11,
+    "registration_rate": 1.0,
+    "ate_rmse": 0.00823226853527167,
+    "ate_mean": 0.007098616239551852,
+    "ate_median": 0.005708904498240489,
+    "rotation_mean_deg": 0.20306732965776275,
+    "rotation_median_deg": 0.206270831558435,
+    "frame_names": [
+      "frame_00002.png",
+      "frame_00032.png",
+      "frame_00062.png",
+      "frame_00092.png",
+      "frame_00122.png",
+      "frame_00152.png",
+      "frame_00182.png",
+      "frame_00212.png",
+      "frame_00242.png",
+      "frame_00272.png",
+      "frame_00302.png"
+    ],
+    "translation_errors": [
+      0.0065063106891840436,
+      0.004003256722997845,
+      0.008483186361346035,
+      0.005708904498240489,
+      0.010071816915831313,
+      0.018300204147340703,
+      0.0038487644240439876,
+      0.00884843089013311,
+      0.003213167229343236,
+      0.003721007181542573,
+      0.005379729575067018
+    ],
+    "rotation_errors_deg": [
+      0.27468916258559434,
+      0.2537292332665799,
+      0.20553918576674995,
+      0.1115846467567273,
+      0.1363058869295978,
+      0.2361227299241092,
+      0.10533080486369033,
+      0.15369806629766605,
+      0.206270831558435,
+      0.2515314046114683,
+      0.29893867367477206
+    ],
+    "reference_kind": "SfM_reference_nonmetric",
+    "translation_units": "reference_trajectory_units",
+    "attempted_frames": 11,
+    "missing_names": []
+  },
+  "alignment": {
+    "kind": "single_training_only_sim3",
+    "estimated_to_reference": {
+      "scale": 4.75428846731006,
+      "rotation": [
+        [
+          0.8956653534735033,
+          0.010641003431620501,
+          -0.444601331119412
+        ],
+        [
+          0.03563486917705502,
+          0.9947821051653993,
+          0.09559664921653925
+        ],
+        [
+          0.4432986924026723,
+          -0.10146591688179858,
+          0.890612675086885
+        ]
+      ],
+      "translation": [
+        1.3676633316807534,
+        0.37968576293560846,
+        0.07614704694242466
+      ]
+    },
+    "fit_image_names": [
+      "frame_00002.png",
+      "frame_00032.png",
+      "frame_00062.png",
+      "frame_00092.png",
+      "frame_00122.png",
+      "frame_00152.png",
+      "frame_00182.png",
+      "frame_00212.png",
+      "frame_00242.png",
+      "frame_00272.png",
+      "frame_00302.png"
+    ],
+    "test_rgb_used_for_fitting": false
+  },
+  "reference_provenance": {
+    "reference_sha256": "122f0ca69480aa126d4dd316788ba179b3960729adac681716ba6e5ce0049070",
+    "verification_override": null
+  },
+  "training_elapsed_seconds": 44.56545068981359,
+  "evaluation_seconds": 6.092368553974666,
+  "metric_protocol": {
+    "rgb": "processed_RGB_float_0_to_1_no_extra_resize_no_mask_no_exposure_fit",
+    "psnr": "-10log10_RGB_MSE_per_image",
+    "ssim": "pinned_3DGS_Gaussian11_sigma1.5_zero_padding",
+    "lpips": "AlexNet_v0.1_RGB_minus1_to1",
+    "main_metrics_before_PNG_quantization": true
+  },
+  "per_frame_alignment": false,
+  "model_updated": false
+}

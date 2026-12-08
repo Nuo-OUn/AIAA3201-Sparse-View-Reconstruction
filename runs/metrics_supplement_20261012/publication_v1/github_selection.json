@@ -1,0 +1,2167 @@
+{
+  "status": "reviewed_allowlist",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "75428eaff03b09859e69c8f6f6417f432fc92273fe347fee8b6cfe2370576e76",
+      "bytes": 5731
+    },
+    {
+      "path": "docs/BASELINE_FOUNDATION.zh-CN.md",
+      "sha256": "b98ca9dd74e87827f828a29214089f56fcaf241df35832de4e5399333746407c",
+      "bytes": 6491
+    },
+    {
+      "path": "docs/CODE_GUIDE.zh-CN.md",
+      "sha256": "95985f6f333f26840a488e9af907d2ac677e19efe6ea380b9d8c915dc9c90f41",
+      "bytes": 19930
+    },
+    {
+      "path": "docs/GITHUB_SYNC.zh-CN.md",
+      "sha256": "251e5d42508a3c4ea825e3aea93fb2d56c7aed214b149ca7194024c5fc3611c5",
+      "bytes": 2776
+    },
+    {
+      "path": "docs/REPRODUCTION_RESULTS.zh-CN.md",
+      "sha256": "09531ef84a078da9639b3518efc8e25af1fa32f33a3f679a9c4bbcc7c39c05c7",
+      "bytes": 39750
+    },
+    {
+      "path": "output/pdf/Project_4_Reproduction_Report.zh-CN.pdf",
+      "sha256": "0e3aa61b2e1457b03cb1dd043ba9be92515a4eb2777b10ede3c53b3056ff0fe0",
+      "bytes": 13145069
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/publication_v1/checks.json",
+      "sha256": "9f85268aafbb140c09604fd9ee90d0a296adfd7bf4dc119988c4702839b3f120",
+      "bytes": 828
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/publication_v1/hpc_sync_plan.json",
+      "sha256": "3bdd94601cdf6554bcc3a31b942de1b736f53ed9ae97255cc6258e58eeb72da2",
+      "bytes": 2531
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/publication_v1/hpc_sync_receipt.json",
+      "sha256": "60e5eb7ea29f427352626fb50b63afdfe985f0a80a1ab581fe322cd1f959cbc5",
+      "bytes": 2383
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/publication_v1/pdf_export/export_manifest.json",
+      "sha256": "fc172d01c39eaf75f619bc3e32e97192d149bf364ee0c6a28b53c234af923d73",
+      "bytes": 2188
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/publication_v1/pdf_export/reference_index.json",
+      "sha256": "154891d82607c63ef797f58eb80f1ce17b262cb3f4ebd4c25a1ee26ccf905e65",
+      "bytes": 33286
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/publication_v1/report_update.json",
+      "sha256": "5ed44dd23359948589dc86ba91063533073a373b9ef86b8295915f9fe4ecc6ed",
+      "bytes": 370
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/REPORT.zh-CN.md",
+      "sha256": "dd311a77971eb11dba902e671c60daa3d94ae86c9088e8ed9bbdd0e4fe056129",
+      "bytes": 5912
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/accounting.json",
+      "sha256": "0ddf706b6f9f3586b6a4f3bac355b19ab75ce07caf5061e547cad0f48613e2d3",
+      "bytes": 617
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/B01.command.json",
+      "sha256": "cc54ee9f9871bd9c31f1c097774899a2f52fb969e920fa062e8a8ab229c76fd6",
+      "bytes": 313
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/B01.log",
+      "sha256": "7015bd7eba299611b429a81d4e95a9d6a270a0a442650d0b88ed38edc00a9786",
+      "bytes": 714
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/B02.command.json",
+      "sha256": "3960b6c996ced2a624b8bb83d03f333e6e2dc4b75c4fc963ea569b3bcb39139b",
+      "bytes": 314
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/B02.log",
+      "sha256": "81c28f317dc2e98ff71f5ae41a728619bb7cf77060ca3671fa7de459754c88f6",
+      "bytes": 714
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/B03.command.json",
+      "sha256": "d84786b9e2a51312a7c07afcdbf470a67495d305313b7bebb7927d67ced93d9d",
+      "bytes": 313
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/B03.log",
+      "sha256": "b3782c57ef57797d452fa462f474ead5d2368eacc99c6b7f549f1cda577cfe96",
+      "bytes": 714
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/B04.command.json",
+      "sha256": "7108620e3f60e581ead4f2bf67ae4e690139fd0393d1b09d5fa1e4391ee33a51",
+      "bytes": 314
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/B04.log",
+      "sha256": "79acaef65c78456a9bc2350d481809cb48451a070c44522c24baf8f657d89614",
+      "bytes": 714
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/B05.command.json",
+      "sha256": "c73e26d141da20dc9c390828bb2321c938ed1777d409a49c782d00af3bcb5677",
+      "bytes": 313
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/B05.log",
+      "sha256": "2bb189c1ce58fa494ae91530f5eb0a059a93fb3d15fb05b87922d0717b511f62",
+      "bytes": 714
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/B06.command.json",
+      "sha256": "d7978917ea2c90446ff94001bd2f05e44f8ba87fe74eb6b4aab0301cdceac75b",
+      "bytes": 314
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/B06.log",
+      "sha256": "76df746a92831befa728ef582f4d5134311f159c880e2523d7717d2859e182d2",
+      "bytes": 714
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/B07.command.json",
+      "sha256": "1b2bbfb58e5aae916d4de718d2d585f227a16651fa688c89e6f23b31fb659412",
+      "bytes": 314
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/B07.log",
+      "sha256": "0e85511b7546929654bc85fadb95fe6e527b4f732d0087c5020e9e27c3de1a38",
+      "bytes": 714
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/B08.command.json",
+      "sha256": "ff13fef50a342d393d6324e4607873ad1d3dff391709b201c731cb2dd7f1062d",
+      "bytes": 313
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/B08.log",
+      "sha256": "29347cfbb3c6daba2263fe733b6de9980563825f9ef6c1b58c692ee8b8fb5107",
+      "bytes": 714
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/B09.command.json",
+      "sha256": "9b53716a2efe4dbe8842b8ad51b5642fd45c2aefc62487d6dd2dbcfcaa0dc09a",
+      "bytes": 313
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/B09.log",
+      "sha256": "9cdb5064ce37d8fb21316a447a6f6b960cd29f0ee4e9c8ba2c93895d8fb75fe5",
+      "bytes": 714
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/complete.json",
+      "sha256": "54b93a71c10603e789c17dd2c7e4497ad1fd4787919e68f71b48f3be90d4db3c",
+      "bytes": 3476
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part1/progress.json",
+      "sha256": "67a4f9bd649bac69a4eb034a448592b65180384cfdfff309e2e1e4b5138bc67c",
+      "bytes": 123
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/B10.command.json",
+      "sha256": "0ed45ccdb3e9b0711e9d8f982897a2be167c2e190f87467da5866d4a57df38e4",
+      "bytes": 312
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/B10.log",
+      "sha256": "beec0c23a3404ba7d14ed2aff861e1283644b931f9995cf50730c4fffb242180",
+      "bytes": 1793
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/B10.publication.json",
+      "sha256": "5a8edaa7133594b9356f0425097e9852a639721182fb33fa18f5d39bca5ee2df",
+      "bytes": 793
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/B11.command.json",
+      "sha256": "077e0c16b08fe2e144e0d86d7d44b1acd3b4c3600de777d586f13bfcb0b58d71",
+      "bytes": 313
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/B11.log",
+      "sha256": "15c0b6b63cf4d4b08f1a8efd8010a5402832df0ea78b1612b8e168590f23486c",
+      "bytes": 1791
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/B11.publication.json",
+      "sha256": "1afe11494059425adb4cffcf8a21f1fef257d0aae667bfaa9685275c3f4abc39",
+      "bytes": 794
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/B12.command.json",
+      "sha256": "0a69311d5513e91d06f6ba2075a7a57275ecff5f562e86ba9ba86d99720684af",
+      "bytes": 313
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/B12.log",
+      "sha256": "13f11e791ec25fe0940a59e6bc70358e0eda14c1591ddfb358a4501422b43d66",
+      "bytes": 1784
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/B12.publication.json",
+      "sha256": "6e8f1fb05f2622813eddb48fc3e466ced9f316f8d2cd93a1b2b7ca90d64de260",
+      "bytes": 790
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/B13.command.json",
+      "sha256": "a0f143d77bbd0cfad3a4b9feddcc15f5167021a992dcd608b22a65b6e0f70dd6",
+      "bytes": 313
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/B13.log",
+      "sha256": "0a7811ed8c5b4962387164a81617a8dc4a0208d702e594c4574051ddaabb545e",
+      "bytes": 1786
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/B13.publication.json",
+      "sha256": "8a6c1f7c998e82e77ed6baff65a9a43995b84ab2bd28cf718ca9fe0ca7e6b98d",
+      "bytes": 789
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/B14.command.json",
+      "sha256": "120d422fb4d9c17b5c7c4328475faae3de96601b40c350a05a10ce3756a5020b",
+      "bytes": 313
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/B14.log",
+      "sha256": "c7dd37fe549ea6d8913e5e2c6f2d8b0b38d4cfc4c8d65c4313e293a91bb272f3",
+      "bytes": 1784
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/B14.publication.json",
+      "sha256": "211ff0c3608c61698d5bbdcc591f0e732d422f9a7948633b4f5638a609bb9263",
+      "bytes": 789
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/B15.command.json",
+      "sha256": "f0a3d69ed0132436635b559f762e65c98d6e02b96bac9739f012d0255f0118a8",
+      "bytes": 313
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/B15.log",
+      "sha256": "5eace05af333283ba8a098ba105fbbb2f45a16ca95aaa5ceba6bfa1d87f2425e",
+      "bytes": 1786
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/B15.publication.json",
+      "sha256": "cb50e8cc362eb25da3fb1549b21c60175bd7e754d0b6d2dde42270f52a8a20a1",
+      "bytes": 790
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/complete.json",
+      "sha256": "686abac9b8042ea5c236d03de55bf5b17cb31d9e31e8e56b8993a4d9baba747d",
+      "bytes": 2361
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part2/progress.json",
+      "sha256": "12821efcc28db09659976829128a8d0d12216072cfabf14ba489c1467e2764d0",
+      "bytes": 90
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B16.command.json",
+      "sha256": "3ed93f2d0591ad52b3148a7c526cc69338f462dfe4f0923a058ec6dd3e2a6cc6",
+      "bytes": 314
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B16.log",
+      "sha256": "52748ea772209b2d91de8c8e79d7adf99777bf6d2e121ece55663bbb6c608ae7",
+      "bytes": 1415
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B16.publication.json",
+      "sha256": "9bea4d9fcd6019eaa0573dd311f030d903e86676aec183067e6941e543167cb9",
+      "bytes": 764
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B17.command.json",
+      "sha256": "88e67e842a42e5c477db4a8102a3b75402d117cdbd664f3984d72b474c32db76",
+      "bytes": 314
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B17.log",
+      "sha256": "1d1d0ce898a1ecf2c1af821891e75bd4cb7fbdc868dbc2a869a47763e84417df",
+      "bytes": 1415
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B17.publication.json",
+      "sha256": "ab2d3aef5e42044605f2e0eda6cdad25810d7ec0a83f77e9c73caaa4a8f3f78a",
+      "bytes": 768
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B18.command.json",
+      "sha256": "0c13bc202d7b6306500e54b41b7a727fcfa9701d0cea103f557064fbfda84e17",
+      "bytes": 314
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B18.log",
+      "sha256": "6310c78889e3afd9de63737fa5afac894076ce4b00b94c895e0b405c8fa06494",
+      "bytes": 1415
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B18.publication.json",
+      "sha256": "bd7604c0ab25ae16de4a85e4595fbbb2c378bf5a6063ec5450417bf049b9434e",
+      "bytes": 768
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B19.command.json",
+      "sha256": "c54b5f6b35d781932b0c16417ade20945465ffb5e93b05252137c329faad93b0",
+      "bytes": 313
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B19.log",
+      "sha256": "828d00f6831ed379f1c7a42ed0f3fee5ce3628d0b440249f8db9e48f12af328c",
+      "bytes": 1415
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B19.publication.json",
+      "sha256": "11395ba4d30337b3056f86e9bdc6f8673054e67bf2cafa3037f42aca1e23fd13",
+      "bytes": 761
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B20.command.json",
+      "sha256": "e3ed5731bfe7bb6a9729629e2561f3633e3582ce17346686c4a5ac1f113fb911",
+      "bytes": 313
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B20.log",
+      "sha256": "931ed431ec1802de2ac2af488496df7351df5a2a38b1522ba40fd3a8def2f10c",
+      "bytes": 1415
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B20.publication.json",
+      "sha256": "9e436010a1c827f702b6888b0cf1a94dcb4e2ce83a633062f9c1c467d1dd58ea",
+      "bytes": 762
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B21.command.json",
+      "sha256": "a351fa4b04b6ad96ab57c8a3ddd747469a0b3d39981740575c0e5b13e694b202",
+      "bytes": 313
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B21.log",
+      "sha256": "545d90eb354ee0cfed4b31415c231f56d6e1619c1c05e39044fda5e6116b70b6",
+      "bytes": 1415
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B21.publication.json",
+      "sha256": "384784d2ed8aa3b79ad7483f8ed763e8b7b5548d08cd8787077fbd8f5f495d1c",
+      "bytes": 762
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B22.command.json",
+      "sha256": "f250d2cf13c1bf0c256821f9f7fd5f7af9b0262fe8359a380ef11941efd450c9",
+      "bytes": 313
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B22.log",
+      "sha256": "ae9af572ec70350f90e4dcce7e96dc0600b0a6591f9d8d6eb868b4466dec7dd3",
+      "bytes": 1415
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B22.publication.json",
+      "sha256": "9bb8d82faa777bdb174056ff3c8db40acc1887b0af7d9566b28aac08c89466dc",
+      "bytes": 762
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B23.command.json",
+      "sha256": "2fd1868545cfa60b5f42fdc57b3092da2d44ae2fb8fa99169c37a0e49b44f483",
+      "bytes": 313
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B23.log",
+      "sha256": "d40337994992be81b0df9e1f2fc6b8b308d50e56392295e521f493ed228eae51",
+      "bytes": 1415
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B23.publication.json",
+      "sha256": "6449fee0bea92277209878a2fa5098954afec8d9ea7cc6fe634b9d673b250525",
+      "bytes": 762
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B24.command.json",
+      "sha256": "dec987d751fb8fd11025ed2e4d951e8b76f1fd2ae7f9007958f6b0541e1532df",
+      "bytes": 313
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B24.log",
+      "sha256": "61dcbfc8ca12e65cceac140b21a6739e80e72ae6d0566d618c504cada19848a5",
+      "bytes": 1415
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/B24.publication.json",
+      "sha256": "594d9a3b5f1c38250ec5945d1b589c17e757d14ff1cf79a44f47cced6ddd8e27",
+      "bytes": 761
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/complete.json",
+      "sha256": "5de4829f40674f0668915b1a9c7b81595d33a94c5fbfa905c2af7d941fe166a2",
+      "bytes": 3473
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/batches/part3/progress.json",
+      "sha256": "04b1a63934c5e4f8f81c09fccebe9b24d1300374f3c4f77ae2eca0e4ff48b5b2",
+      "bytes": 123
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B01/complete.json",
+      "sha256": "b0fbc8823f0e1869dab4f404b1749d92ef57da54de63fbd011c690045ce28a9c",
+      "bytes": 2115
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B01/train_input_reference/inputs.json",
+      "sha256": "b2df26390834ad9fbdeccc1ce3417147ffd02560b0d5d29bd1537a88bb0ae078",
+      "bytes": 4419
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B01/train_input_reference/per_frame.json",
+      "sha256": "9e4d852d14e4cffed7fab0a9da8dc5d9de7d4d327db3dcb69df07a1371b3a8b2",
+      "bytes": 69815
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B01/train_input_reference/summary.json",
+      "sha256": "433bc69fe9d702367e7f57039c51c047fb614614c04230741420a5af8e845899",
+      "bytes": 5429
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B01/train_registered/inputs.json",
+      "sha256": "afcfb7845cc69a0abcf8252a42b904b6ab474ff62d3b685918a2d3c0630be6db",
+      "bytes": 661
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B01/train_registered/per_frame.json",
+      "sha256": "82e363a18d49adcfcce5690d27cc74b6b3042e9dcbaa418405b5a5573102067c",
+      "bytes": 70126
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B01/train_registered/summary.json",
+      "sha256": "49bb0fedf173951864badcdd661ee2730c98bf0956a39d484a82209453ebcfdd",
+      "bytes": 1313
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B01/training_reference_alignment.json",
+      "sha256": "cdf185f4fb5ed66fe2192f8e3cfc59b504cb5025df466380b7f5a4848894c556",
+      "bytes": 3295
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B02/complete.json",
+      "sha256": "bad8517da0b9635f86f89dc9f3486aaeffa303516e35808de990d21c8dda096f",
+      "bytes": 2112
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B02/train_input_reference/inputs.json",
+      "sha256": "d721077746094fa0d3ea415557f0248eacbfe992cf1e2dee0887014c6b53e640",
+      "bytes": 4427
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B02/train_input_reference/per_frame.json",
+      "sha256": "a8436b30379de690a0d83ffbd1be5f7ca20f183ac3d2506c6f608684f77c61f9",
+      "bytes": 69868
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B02/train_input_reference/summary.json",
+      "sha256": "33fba0b12757d095fe3251f2db7043ac922e673c53f9d611134be71a8f6fcffa",
+      "bytes": 5439
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B02/train_registered/inputs.json",
+      "sha256": "7d43ed8c4b2105c30a19e0f276803e949a3f4fb592c919295ed0f83392d0e036",
+      "bytes": 661
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B02/train_registered/per_frame.json",
+      "sha256": "b08891b48301857432083d594ef6ebc6249323b40fd1279f59c3851b2f856ef5",
+      "bytes": 70019
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B02/train_registered/summary.json",
+      "sha256": "01b9e6fbc8c41ca1977f108a90b32a4083db7df9714467ed0cc34f680409e768",
+      "bytes": 1314
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B02/training_reference_alignment.json",
+      "sha256": "ae6a624e3a7de124a053b6f567456c567b5da48c5bee054fcfa01c5b0741d2a2",
+      "bytes": 3303
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B03/complete.json",
+      "sha256": "dbdffb4eb328843c70daaddaf12374eb983bbe2ad094500770ce5631c367ab16",
+      "bytes": 2137
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B03/train_input_reference/inputs.json",
+      "sha256": "ec282db2b2e7c21849ce993ab0cde575c90e617a134093a61be8e7e723293b11",
+      "bytes": 4425
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B03/train_input_reference/per_frame.json",
+      "sha256": "40a81aaebe4a2ca308ec4c03662d7671cb16fcea3d9057a8df19cf8b09345ee4",
+      "bytes": 69799
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B03/train_input_reference/summary.json",
+      "sha256": "00897bd13b8e0d69bd1790fe4b7612bc58c0596c66275ae3ea7e549d750e99f4",
+      "bytes": 5439
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B03/train_registered/inputs.json",
+      "sha256": "a19d8c2a225e76473eab2f7df3b78e7b09666c2392e78a5449674a4e45ec93a1",
+      "bytes": 661
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B03/train_registered/per_frame.json",
+      "sha256": "75d88a469477bc076c4953697d732ead89df2826567fdfa599603c168fa6544b",
+      "bytes": 70049
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B03/train_registered/summary.json",
+      "sha256": "f695673c55099fb1263288cfcd13c1f0fc7d4bd1e3261e06d59346a11505ad48",
+      "bytes": 1314
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B03/training_reference_alignment.json",
+      "sha256": "f53f9eb5d2be8c737690439cf811d8b2b29f3da155aa4a644beb514ce10bfa03",
+      "bytes": 3301
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B04/complete.json",
+      "sha256": "3e1a414046a21f4b571eda87e91624c470c01b4aa76697afb56107a81522f116",
+      "bytes": 2103
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B04/train_input_reference/inputs.json",
+      "sha256": "958b01657d13272c0b45ce89dafa2061737d78b729ebce129ad6d8f55a6e97c0",
+      "bytes": 7167
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B04/train_input_reference/per_frame.json",
+      "sha256": "5295e2bfa8abd20d8d8acd0f50a57fbbb5633e53c0da7d6fbe775155a05c6e07",
+      "bytes": 110088
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B04/train_input_reference/summary.json",
+      "sha256": "2bd247e4fee5423f817985195729446d77d75b6e9ca97fa3562191725fbab1d5",
+      "bytes": 8341
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B04/train_registered/inputs.json",
+      "sha256": "a639b42920abb3198fe01ccafcdb85e5889eebe606222fa1af4f860813958a59",
+      "bytes": 656
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B04/train_registered/per_frame.json",
+      "sha256": "4ec3468a6bcb02a79620f9ac410aa6076d268702f4316add5263dfdd12db8cc3",
+      "bytes": 110289
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B04/train_registered/summary.json",
+      "sha256": "e9282b50fc06a3483309bdc851e30dc660f5579ac94b18ff7392f6a4a9eed3a8",
+      "bytes": 1308
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B04/training_reference_alignment.json",
+      "sha256": "7053629d12671eff441ebbf89742d8152ef9bb85c9909aace1569c8832cef247",
+      "bytes": 5888
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B05/complete.json",
+      "sha256": "16f9fcf1624b0b8ee956c427b2b85431123070b0abe02eed772253625cf6b3c6",
+      "bytes": 2090
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B05/train_input_reference/inputs.json",
+      "sha256": "64abde1f08b8a34f88cc47228d8fdfca2ecebab726cad45c31caca3d00dbe5ab",
+      "bytes": 7163
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B05/train_input_reference/per_frame.json",
+      "sha256": "fc17b37686ad41eacd70a571f2514752fe47ac3d1cecfd351177a03547880854",
+      "bytes": 109773
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B05/train_input_reference/summary.json",
+      "sha256": "755e4558ba146e7906888616ef683779b8bb1fe4d5df39d63c1b7f2fbfe83ab2",
+      "bytes": 8334
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B05/train_registered/inputs.json",
+      "sha256": "7779198df60d2bdfb63281042fe8574570eaa38344f248afd463ec5c8321e3ff",
+      "bytes": 656
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B05/train_registered/per_frame.json",
+      "sha256": "1cd966baa4d28487788b6a131bec97e08a7d85664339e69e63473761234f9141",
+      "bytes": 110032
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B05/train_registered/summary.json",
+      "sha256": "a09a915d6133723d1bdd1e2b5025ac4868c2f7a0c1a47bae400ccf064914547b",
+      "bytes": 1307
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B05/training_reference_alignment.json",
+      "sha256": "89bbb9fe2f2896a0686d4f2ed611f82bf87bed98337a9bd0db26b6ffe66f0031",
+      "bytes": 5884
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B06/complete.json",
+      "sha256": "1d51b34276a89cb985762767cefd00d325936bbd08383eddf88f4de8821189a8",
+      "bytes": 2115
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B06/train_input_reference/inputs.json",
+      "sha256": "36664f0f92c2b9d52e88944559d769b4b89de911daea351c06d3599771fa5a21",
+      "bytes": 7160
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B06/train_input_reference/per_frame.json",
+      "sha256": "24926a080b394e3204280356bc45d14e142b9babc322f47d4bbbe64fb45414f3",
+      "bytes": 109748
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B06/train_input_reference/summary.json",
+      "sha256": "d74ad39e0805991ca734a916dd72541d9fbc03aeae03f64c400d4918fd01eaa0",
+      "bytes": 8332
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B06/train_registered/inputs.json",
+      "sha256": "79934f69b4fa3dd6324d7a209b7ea431da23c0239fff91de4295934bc9357660",
+      "bytes": 656
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B06/train_registered/per_frame.json",
+      "sha256": "fb4add78cbf69d8344777709d902b1293f702004a13674c7c8ef5ad38d5a080a",
+      "bytes": 109913
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B06/train_registered/summary.json",
+      "sha256": "933729187459095283c85e6a784751a1fad72b57a903750d65f6a43179914446",
+      "bytes": 1307
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B06/training_reference_alignment.json",
+      "sha256": "0425cad7bb01ff5796a1676f33fca49ec223cf4a397c646174d95a580984b520",
+      "bytes": 5881
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B07/complete.json",
+      "sha256": "102cb7c867df52a78b8d60650d3b0b199fbca4691e3821e2f31913eba0aa0db3",
+      "bytes": 2099
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B07/train_input_reference/inputs.json",
+      "sha256": "2502112aa80bd29670bce019acff091d870f1ed37305967940b97d4d97dd2b84",
+      "bytes": 5403
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B07/train_input_reference/per_frame.json",
+      "sha256": "db1f0956ed86c71b7897d15a545758d062418e2a6aecedc5a13a104ecc1bc560",
+      "bytes": 97279
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B07/train_input_reference/summary.json",
+      "sha256": "65dddfa7f6df4c2f3efc47086f2d2e8cbf27a6b82e2e7f1d21429bb73e55ccf4",
+      "bytes": 6534
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B07/train_registered/inputs.json",
+      "sha256": "2f61af8a876954a4e6a73089244bf87577e7dadf4c4c16231de9e75e1066c4cf",
+      "bytes": 656
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B07/train_registered/per_frame.json",
+      "sha256": "6d6d5e98b916f240b03ce221695dde976f51eb204bdef91b257248ece904463e",
+      "bytes": 98016
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B07/train_registered/summary.json",
+      "sha256": "1b8e16151dc037f5832b0d70434c9946b8732a827d653a6647945bd52b0759ed",
+      "bytes": 1307
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B07/training_reference_alignment.json",
+      "sha256": "3db2e16f551a41157302b576e11a2c34f82abe5a00bb037b8b6e829c63c0a99f",
+      "bytes": 4164
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B08/complete.json",
+      "sha256": "e7ede81cfa7815c70047fc2522114df9405191c4c21e9dbc8baa9c5498f6e819",
+      "bytes": 2095
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B08/train_input_reference/inputs.json",
+      "sha256": "a86ba5b71597ce4776692089342036bd70d12631e60e90cca311a0a749426c46",
+      "bytes": 5411
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B08/train_input_reference/per_frame.json",
+      "sha256": "0403bf5e93de8a43972f8ed5e773a45fa33cb1bba64f7fff7356627aca64a3f4",
+      "bytes": 97475
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B08/train_input_reference/summary.json",
+      "sha256": "11b851fecf63868c6f3d624be308a8b52b9386cbb5f08476d02d767566404191",
+      "bytes": 6544
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B08/train_registered/inputs.json",
+      "sha256": "6063ac6d7b340293674b2f5219fda2b45a4355408d92ae21356ef396cdd5be2f",
+      "bytes": 656
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B08/train_registered/per_frame.json",
+      "sha256": "e34d5eae2a7620d95f5b3e423a4975952fd312798088bcb345f1c4108e65510c",
+      "bytes": 97921
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B08/train_registered/summary.json",
+      "sha256": "759ac5e6c0e25785a928240db221612a03c55ef1fbb5d90247c48a0565e14951",
+      "bytes": 1306
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B08/training_reference_alignment.json",
+      "sha256": "450cbe27a8140e2f2469b99d0c7818e6b2f741e843337311e94bb6ad84ca52b5",
+      "bytes": 4172
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B09/complete.json",
+      "sha256": "2cd6cd8579b8240003cdd87ea32c28c939646f4fe6f9639e72dbbbbcffed1e95",
+      "bytes": 2118
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B09/train_input_reference/inputs.json",
+      "sha256": "f0b5548fe927113bb59adb4630cb015ce5cc700481fde2cbdfded7978bd21df5",
+      "bytes": 5414
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B09/train_input_reference/per_frame.json",
+      "sha256": "539ff03c0df76e0bfac26becc1ba813db4704dbe53fda1fa1b52f3e3abf86235",
+      "bytes": 97734
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B09/train_input_reference/summary.json",
+      "sha256": "b6cbadc22011c9ef73478b8e7320933d2947274b4c0ccbe03f0e359061f49444",
+      "bytes": 6547
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B09/train_registered/inputs.json",
+      "sha256": "d56b64a0013bcbe5e6e60fa491fc50a1e0f823c4164f3eb96532477c6ddfad73",
+      "bytes": 656
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B09/train_registered/per_frame.json",
+      "sha256": "faa7e54707b8c834328d701fefe727f67ab85b17f58b5fc27dcb5591028799cb",
+      "bytes": 98130
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B09/train_registered/summary.json",
+      "sha256": "92369373e5eeced6d9a40d6ca635bed362bd8257ef4c27d04fafa4ba1d08cea9",
+      "bytes": 1308
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B09/training_reference_alignment.json",
+      "sha256": "8160be17e8673e9e814ae6ab5883b8c28e95006fa7fa08d872f68fb1ed223163",
+      "bytes": 4175
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B10/complete.json",
+      "sha256": "6db6e4fa51e10dd935f176a2be0fc191f7c10a4f7e9d5ca6cdfe182aaa20262c",
+      "bytes": 1569
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B10/native_readonly_view/evaluation/validation/alignment.json",
+      "sha256": "6cadc75b44cd0a4311259fb0877c97acec55178b60538b55f9f54fefa6205f62",
+      "bytes": 1176
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B10/native_readonly_view/evaluation/validation/inputs.json",
+      "sha256": "5e75f0b81fe460605ca524bcab643b4c241a14630d4bdfead960a2deaf565f26",
+      "bytes": 1914
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B10/native_readonly_view/evaluation/validation/per_frame.json",
+      "sha256": "ffa59a1e667960c460fdfe7c0e9f941535b04971d093c1a5bdd06843bd311e48",
+      "bytes": 11720
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B10/native_readonly_view/evaluation/validation/pose_metrics.json",
+      "sha256": "a47574c2817be64db8b726c47551290b39e6ffa6a0323abb8dcfd1a46eef15ad",
+      "bytes": 4711
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B10/native_readonly_view/evaluation/validation/summary.json",
+      "sha256": "d493ad6f55717cbc23e96da0668f5be27c2ffb24e0e8f24960ebf514e9bbc163",
+      "bytes": 12222
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B10/native_readonly_view/evaluation/validation/trajectory.json",
+      "sha256": "fedcbf580c87c39caa611bfaa17a12759c74805aaf7e1a7cf9c2c2bbb2a66a06",
+      "bytes": 174792
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B10/train_input_reference/inputs.json",
+      "sha256": "9e8edc1fa5316ed0096079db25cb5d9ba9ead788ca68b5185752f3ffb129522a",
+      "bytes": 2342
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B10/train_input_reference/per_frame.json",
+      "sha256": "b7b22b2a50ab77999c131b0fd50c0bb916867f459b7a5f7170070ee3d57287ff",
+      "bytes": 69832
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B10/train_input_reference/summary.json",
+      "sha256": "305d37cb0630d1df3aac6ecd0d50086c9faed95e48ae88995270d87c527f3b48",
+      "bytes": 3125
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B10/train_registered/inputs.json",
+      "sha256": "0e39bd72c0c59cb759647c6dd6b8d25777e14b1b470a20aae440eaef1e6ceadc",
+      "bytes": 939
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B10/train_registered/per_frame.json",
+      "sha256": "4bb9c894ae92e2973877de26f6714cbbffd9ac9e36d5ec13d25f98bcd458357e",
+      "bytes": 14569
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B10/train_registered/summary.json",
+      "sha256": "6bda53743f6625f85c11d8a2f300aa551d278e088b230b30a56474c8197dcbdb",
+      "bytes": 1596
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B10/training_reference_alignment.json",
+      "sha256": "6cadc75b44cd0a4311259fb0877c97acec55178b60538b55f9f54fefa6205f62",
+      "bytes": 1176
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B10/validation_approved/per_frame.json",
+      "sha256": "ffa59a1e667960c460fdfe7c0e9f941535b04971d093c1a5bdd06843bd311e48",
+      "bytes": 11720
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B10/validation_approved/summary.json",
+      "sha256": "f2cc48518374a86fba83be31b77ebb993363236261df7b3be4ca0cf4f64e3bda",
+      "bytes": 9322
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B11/complete.json",
+      "sha256": "ef1f7ac763bdada08f20c11dc646093e90c45ca1a4d48714e1ed94a82d2d57d9",
+      "bytes": 1555
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B11/native_readonly_view/evaluation/validation/alignment.json",
+      "sha256": "e4ff5d1901c59864ae6b77f198f5ae2dd4d575037bb01d735703147f5b4affe0",
+      "bytes": 795
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B11/native_readonly_view/evaluation/validation/inputs.json",
+      "sha256": "ee250cade8ebf10cdf469f4588ad9ca34c31df7b6fcecddb6fdc3cfafd435ffb",
+      "bytes": 1914
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B11/native_readonly_view/evaluation/validation/per_frame.json",
+      "sha256": "04f5b25b3513cce63e195df6679bba29ab29192b68b8866669fb3b30c4f88c99",
+      "bytes": 11716
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B11/native_readonly_view/evaluation/validation/pose_metrics.json",
+      "sha256": "88a8fb1875bc892c9cd27d91874211957ffbc9bf69abe20fc4dfc41ae93fa70f",
+      "bytes": 1369
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B11/native_readonly_view/evaluation/validation/summary.json",
+      "sha256": "77c4de1d09c26bd525d86325057ae3fea18174261f645156eb5f0cd6e9e68076",
+      "bytes": 5944
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B11/native_readonly_view/evaluation/validation/trajectory.json",
+      "sha256": "41fe7207ccd7f0f687eaec3ccbd063bbbc2df091bf4964217c80d839b240fbc4",
+      "bytes": 64371
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B11/train_input_reference/inputs.json",
+      "sha256": "e92c58e450d1cb8ca2d7be60c1dff204ce590a84d9a426a2e35f66d4969ad821",
+      "bytes": 1919
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B11/train_input_reference/per_frame.json",
+      "sha256": "02214b344554e3446210a93fec2bf39a3acde4ecf82e68c5aa90618b5767138f",
+      "bytes": 9375
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B11/train_input_reference/summary.json",
+      "sha256": "afea912742f45a86c629e4e25ba45d021b3ffa5b5ac958f7f2e331fb8d775875",
+      "bytes": 2658
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B11/train_registered/inputs.json",
+      "sha256": "6284f16fcfad0ddd3604e4970aec6a8fb2ed04d3da434f82b82945d770387498",
+      "bytes": 939
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B11/train_registered/per_frame.json",
+      "sha256": "01a3b2f3e2b71d0fd529af58e8378fb81bad2b7df8e0fef7d085d8bc1f2536c5",
+      "bytes": 4700
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B11/train_registered/summary.json",
+      "sha256": "0ac63166b060c0eda5a2bfd7a07f03766d424d33f4a98db0b335543844e6bf1b",
+      "bytes": 1597
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B11/training_reference_alignment.json",
+      "sha256": "e4ff5d1901c59864ae6b77f198f5ae2dd4d575037bb01d735703147f5b4affe0",
+      "bytes": 795
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B11/validation_approved/per_frame.json",
+      "sha256": "04f5b25b3513cce63e195df6679bba29ab29192b68b8866669fb3b30c4f88c99",
+      "bytes": 11716
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B11/validation_approved/summary.json",
+      "sha256": "053312b3d0d2dd9c980e00098fddaa70282776125bde1d28ee043ab32b0bd1a9",
+      "bytes": 5639
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B12/complete.json",
+      "sha256": "ead6d155f2a14100634edb3f840e7cc9a0b5cbc22d8e55bad55c9105aa7843a8",
+      "bytes": 1562
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B12/native_readonly_view/evaluation/validation/alignment.json",
+      "sha256": "238bd8c226f6d5e07c1577a8ad8e899affed6a58be2e9a1e14af6cf9e61e6207",
+      "bytes": 1054
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B12/native_readonly_view/evaluation/validation/inputs.json",
+      "sha256": "7b494bd65db9a08dc64c7ca4b0a4a7ff1785e2dc68f6d3f64653464cb859e9af",
+      "bytes": 1914
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B12/native_readonly_view/evaluation/validation/per_frame.json",
+      "sha256": "194624ef4bac67490cb28b01e694af74d575caab8a0993f7c40ce7a0d36e2168",
+      "bytes": 18224
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B12/native_readonly_view/evaluation/validation/pose_metrics.json",
+      "sha256": "908ed4d7b8998f45f30cebbd8cacbc64bb713961ca8897275559f2fdfb7f9f1f",
+      "bytes": 6792
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B12/native_readonly_view/evaluation/validation/summary.json",
+      "sha256": "e5ea1032de0011ef87b85a9bf4a8f8ffe615fce9b61fb857f4b8fb9be0cff091",
+      "bytes": 17158
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B12/native_readonly_view/evaluation/validation/trajectory.json",
+      "sha256": "b24017d7ec0645ea752ebabf9b6638b7ba1a27f6f976dc56f0ee43178b8bc879",
+      "bytes": 237528
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B12/train_input_reference/inputs.json",
+      "sha256": "c97d64d010ac348a81bb2174d850b30ea3dbbe02f4b59bbdd1cf198e64f7a9c0",
+      "bytes": 2191
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B12/train_input_reference/per_frame.json",
+      "sha256": "b4f9c3bf72e164da6913d65cddaf3fe3e2fce1926183118a905052fa4170cce7",
+      "bytes": 109869
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B12/train_input_reference/summary.json",
+      "sha256": "03abb885abee384af61bc8b6e3b3276febd4956c488dd2c27de7e0c09f671242",
+      "bytes": 2947
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B12/train_registered/inputs.json",
+      "sha256": "ee2e2b19b09891890b699e506037df80604128ca88c6a78e6cd29bcd599574bd",
+      "bytes": 934
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B12/train_registered/per_frame.json",
+      "sha256": "47575491f1c4b76e6ea1aabb3313a9d28a5aa227f604b55a34cc90847952e4fa",
+      "bytes": 9125
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B12/train_registered/summary.json",
+      "sha256": "7ca141686ae5115725cb9c965bdc51ee5ec3e18a3dd50efa97eea3cd67bdf014",
+      "bytes": 1588
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B12/training_reference_alignment.json",
+      "sha256": "238bd8c226f6d5e07c1577a8ad8e899affed6a58be2e9a1e14af6cf9e61e6207",
+      "bytes": 1054
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B12/validation_approved/per_frame.json",
+      "sha256": "194624ef4bac67490cb28b01e694af74d575caab8a0993f7c40ce7a0d36e2168",
+      "bytes": 18224
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B12/validation_approved/summary.json",
+      "sha256": "fbdf0aaed79dababdf5333a507a4030fe0c4b4daad4de0a49749486e123a10a7",
+      "bytes": 11936
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B13/complete.json",
+      "sha256": "8043485333cf982d8a90d7865576e8765d9b5451f67074672c43a0045ea9440d",
+      "bytes": 1547
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B13/native_readonly_view/evaluation/validation/alignment.json",
+      "sha256": "6ff1d107753d8df4ded3f636b77ed3c6c8f6c00f0339d29dc083b935e61ddd07",
+      "bytes": 861
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B13/native_readonly_view/evaluation/validation/inputs.json",
+      "sha256": "f08a3350efa062a2ef812d5682f36c196b15093981477203741b98281e8481a2",
+      "bytes": 1914
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B13/native_readonly_view/evaluation/validation/per_frame.json",
+      "sha256": "3edea59367ccaee6d1741c338c04cf87baa8a1d3d12b32a49f807d3562ca38ae",
+      "bytes": 18226
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B13/native_readonly_view/evaluation/validation/pose_metrics.json",
+      "sha256": "ede8118bbe912398a3acc12b393547831c512895c2dcd12b39d166736e673b61",
+      "bytes": 1344
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B13/native_readonly_view/evaluation/validation/summary.json",
+      "sha256": "16a2c7845675362ae6043dd88b64a64ccab1d26f53f14b4b4cddb1af8607bdf9",
+      "bytes": 5760
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B13/native_readonly_view/evaluation/validation/trajectory.json",
+      "sha256": "2a3f4e1e335331a56c5003569d5532a6f5ebe17ea258bc3d5331e046d94bbd44",
+      "bytes": 79284
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B13/train_input_reference/inputs.json",
+      "sha256": "91b84b8602cf517e6e02059a0faa16350ca248bd7e2ad91a5c43c3bc1f0e77ea",
+      "bytes": 1982
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B13/train_input_reference/per_frame.json",
+      "sha256": "c2766727c7a1f11622f41860435b4e68fd00e3e70c04892af940855a4e44b49b",
+      "bytes": 5277
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B13/train_input_reference/summary.json",
+      "sha256": "e7bf204da840338beee139a4573d2666d702d4e1ccc98a91f042eeda4090fd2f",
+      "bytes": 2724
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B13/train_registered/inputs.json",
+      "sha256": "c9abaf39ae26e5d7c81084b3d10d45628e19b5a1c288ec1d8fce4d4b115df1ba",
+      "bytes": 934
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B13/train_registered/per_frame.json",
+      "sha256": "ec491f8dbe1ee49fa5e0950099ddb896f84c55151fa1fc450a643de123b02bc1",
+      "bytes": 5275
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B13/train_registered/summary.json",
+      "sha256": "ba82f2a8eb03b9e0a42b723d8eb6a7aad4df62599e07b6177d72c575a3abd71f",
+      "bytes": 1589
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B13/training_reference_alignment.json",
+      "sha256": "6ff1d107753d8df4ded3f636b77ed3c6c8f6c00f0339d29dc083b935e61ddd07",
+      "bytes": 861
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B13/validation_approved/per_frame.json",
+      "sha256": "3edea59367ccaee6d1741c338c04cf87baa8a1d3d12b32a49f807d3562ca38ae",
+      "bytes": 18226
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B13/validation_approved/summary.json",
+      "sha256": "231bb63c1ac31e70285513a5648c51efc17a2f9cc76c0f89cc4d88d617396776",
+      "bytes": 6017
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B14/complete.json",
+      "sha256": "6b40c9acafd03c53f3509e3612b990f785bcac23738db6e8f209510603bc142e",
+      "bytes": 1564
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B14/native_readonly_view/evaluation/validation/alignment.json",
+      "sha256": "67117e1ea3d931cc8792c723ab09e2c185e0aefbd9eb15e7cda66dc36f08c32f",
+      "bytes": 718
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B14/native_readonly_view/evaluation/validation/inputs.json",
+      "sha256": "5c6feca3459acc857b804a7b4f43d7ff4449ca50f9989fdde04afb8bf1c5079a",
+      "bytes": 1914
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B14/native_readonly_view/evaluation/validation/per_frame.json",
+      "sha256": "50443b0ad3dfd152c0fc05c03e2b8c674c23c2cfc6dc6c00f45df27fb4f0e514",
+      "bytes": 16334
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B14/native_readonly_view/evaluation/validation/pose_metrics.json",
+      "sha256": "da4573f0a47386b50af65444feeca63b2272e81f795757c32d302e5500ee2413",
+      "bytes": 4411
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B14/native_readonly_view/evaluation/validation/summary.json",
+      "sha256": "bb04012c118bea15b3d740b81fb9d614d0145543ff0dbf557b2c64d0156ae8aa",
+      "bytes": 20404
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B14/native_readonly_view/evaluation/validation/trajectory.json",
+      "sha256": "396b52c0cd95b8a92cc255def5c34b0dfdeed4230f6c775205b48720417c1272",
+      "bytes": 204812
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B14/train_input_reference/inputs.json",
+      "sha256": "78d8cb3daab6995b10b12083289bd4e8165c8a2df6021084058db5dbd68bbe5b",
+      "bytes": 1829
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B14/train_input_reference/per_frame.json",
+      "sha256": "ff0f81f83274ef61eb06e1ca2ec742a95f8dd62781c0d4bfbe47ad527f631860",
+      "bytes": 97486
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B14/train_input_reference/summary.json",
+      "sha256": "ae869e8a851e5c2b90d4b27c2685818cfeef8b3c915ed753a4dc64914ae62d7a",
+      "bytes": 2561
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B14/train_registered/inputs.json",
+      "sha256": "292efb59335e940bd5bf32d4c809d187f0dfd7d7ab9286840e764ca860c0a754",
+      "bytes": 934
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B14/train_registered/per_frame.json",
+      "sha256": "359ef3942febdb81e866d5918e8c0717cf1de95a153ffea4fc241e58c4dbd304",
+      "bytes": 2804
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B14/train_registered/summary.json",
+      "sha256": "592e2717af6ff082b1b53e11f8363e9e5d80c074345430d29f44ff439ce81a41",
+      "bytes": 1590
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B14/training_reference_alignment.json",
+      "sha256": "67117e1ea3d931cc8792c723ab09e2c185e0aefbd9eb15e7cda66dc36f08c32f",
+      "bytes": 718
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B14/validation_approved/per_frame.json",
+      "sha256": "2b567a320b02db8f0eb848a37192b0ad8e0d7c8558fa5b28fb580a0b317f3b6a",
+      "bytes": 5140
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B14/validation_approved/summary.json",
+      "sha256": "dcfe9e60095b763d15a2cfb3639c371e8280e69cf99667be13acf99f3b744641",
+      "bytes": 8775
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B15/complete.json",
+      "sha256": "d0fb63bacb46165ac78f0c05a018d2ea1442cc5163c57e9361d40d77a8bf7e80",
+      "bytes": 1550
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B15/native_readonly_view/evaluation/validation/alignment.json",
+      "sha256": "0de184485f3ea503f61514b67a4986e6f3e0c2408eb4f84bfa187efb4b0a4dfe",
+      "bytes": 700
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B15/native_readonly_view/evaluation/validation/inputs.json",
+      "sha256": "4c0ed7bfc6f9698d18216848fd6cc216bf8054b28bdf2e18218108472781bfd3",
+      "bytes": 1914
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B15/native_readonly_view/evaluation/validation/per_frame.json",
+      "sha256": "0a6f6902582fff76ffff2fa1b4f0aae2529d4fb5f72237bf50be84ecef303bf8",
+      "bytes": 16338
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B15/native_readonly_view/evaluation/validation/pose_metrics.json",
+      "sha256": "e177b7115939dff43721fae756f5ab908f62fdb627be3d301a3609b81f619afc",
+      "bytes": 959
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B15/native_readonly_view/evaluation/validation/summary.json",
+      "sha256": "ca294f7d55d6971eb9459ae9632d5c085fdb26eceb183ec57fea4a89568f9f1b",
+      "bytes": 12753
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B15/native_readonly_view/evaluation/validation/trajectory.json",
+      "sha256": "7587cea38b38d0766146fdc36c9ad3eae225478c0ec176d3a33fa5b25ee2ac46",
+      "bytes": 67245
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B15/train_input_reference/inputs.json",
+      "sha256": "f3c59bb81550850c123008dc37322ec6634b186cd47354a132b7b8f83c86db64",
+      "bytes": 1809
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B15/train_input_reference/per_frame.json",
+      "sha256": "2af2b2dfb378144e23542388f7f0b388b103309bb0e544dbf16c544045d71c6b",
+      "bytes": 4659
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B15/train_input_reference/summary.json",
+      "sha256": "d5e68e565f5a4225623692740c070fc9891c31685f2627516991574549f0b25a",
+      "bytes": 2540
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B15/train_registered/inputs.json",
+      "sha256": "5dcce32c8cd40aa801066eb8da90ff595becd6b1ca176f79a13165b03713fd0b",
+      "bytes": 934
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B15/train_registered/per_frame.json",
+      "sha256": "692776c5da083b3661b40ea65ac5570dcaf0582a4aa526cbc14d5552abb93fe0",
+      "bytes": 2338
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B15/train_registered/summary.json",
+      "sha256": "d8ba729a96e6c7d8268b4fd811f36a1b278b48d5dbf5586324fa223e78c57214",
+      "bytes": 1591
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B15/training_reference_alignment.json",
+      "sha256": "0de184485f3ea503f61514b67a4986e6f3e0c2408eb4f84bfa187efb4b0a4dfe",
+      "bytes": 700
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B15/validation_approved/per_frame.json",
+      "sha256": "a887c197ead4fc631342320ec614219de6043dcb08703e378061dd6a524a911d",
+      "bytes": 5137
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B15/validation_approved/summary.json",
+      "sha256": "2e9ea9a3e6afb31ab8cf1d05a6edd066a05b1da554c64d82789ab4e1e986d73c",
+      "bytes": 4922
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B16/complete.json",
+      "sha256": "c496ccf94fa9401ebd610260b73ecb280adeac709340cf9e84753795f567a6b3",
+      "bytes": 1544
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B16/train_input_reference/inputs.json",
+      "sha256": "807f96fb564e1f57e853089f349e138187bdb787cffdcd786ccdb199abdc7dd3",
+      "bytes": 1641
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B16/train_input_reference/per_frame.json",
+      "sha256": "03367bcb7033a2c1c20c462db0df862895fb47ea1d01cb8fafa1aced7799564e",
+      "bytes": 9383
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B16/train_input_reference/summary.json",
+      "sha256": "797daed89b61239bcee2e5926dd5820d56e9c08b24d948f7cbbcbf505dfc431c",
+      "bytes": 2375
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B16/train_registered/inputs.json",
+      "sha256": "5e2bf63de4dcc67014c7c6215a83911cabbd5211c6a17e52a0f61b97d7f8184c",
+      "bytes": 661
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B16/train_registered/per_frame.json",
+      "sha256": "69ee113a5c0f96d110581029dc6a41acc32775c163cd9dea9de37ea48c114009",
+      "bytes": 4723
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B16/train_registered/summary.json",
+      "sha256": "970f00d2157c77de67f3c8b8aff586878500d8f57403c8a5548a641c5b400eee",
+      "bytes": 1311
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B16/training_reference_alignment.json",
+      "sha256": "e4ff5d1901c59864ae6b77f198f5ae2dd4d575037bb01d735703147f5b4affe0",
+      "bytes": 795
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B16/validation_approved/per_frame.json",
+      "sha256": "b0a205f824da71b7c8629d26d625e53a80c84734a19abebc26cf0e5f0f43fa99",
+      "bytes": 12650
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B16/validation_approved/summary.json",
+      "sha256": "c29951426004fa7a40334f4a69cb7ae2fe827e6432bdfadc6d16eb5150f1fdde",
+      "bytes": 4750
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B16/validation_raw/alignment.json",
+      "sha256": "581435933cd66219832f0d2447eaafaac5fefd0cc2b928442968f34f11886d96",
+      "bytes": 944
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B16/validation_raw/inputs.json",
+      "sha256": "a5a4f993ed125d0d612a0a8a50855dae605e4de19d2bda5d17caa799376ef911",
+      "bytes": 917
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B16/validation_raw/per_frame.json",
+      "sha256": "b0a205f824da71b7c8629d26d625e53a80c84734a19abebc26cf0e5f0f43fa99",
+      "bytes": 12650
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B16/validation_raw/pose_metrics.json",
+      "sha256": "88a8fb1875bc892c9cd27d91874211957ffbc9bf69abe20fc4dfc41ae93fa70f",
+      "bytes": 1369
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B16/validation_raw/summary.json",
+      "sha256": "2f2ed8551879d93671fb0ac5b1df8614cdfbc531f894fd0ffd93271c277206fd",
+      "bytes": 4519
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B16/validation_raw/trajectory.json",
+      "sha256": "41fe7207ccd7f0f687eaec3ccbd063bbbc2df091bf4964217c80d839b240fbc4",
+      "bytes": 64371
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B17/complete.json",
+      "sha256": "0423a806a3acf04399882743ffa50168d1e2a2ca1a6aae59f517eb4aef5d1f46",
+      "bytes": 1586
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B17/train_input_reference/inputs.json",
+      "sha256": "c5182779d2f58412ff819bb10a989d40318aca1ddf7315a1ee1743561f60e373",
+      "bytes": 1641
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B17/train_input_reference/per_frame.json",
+      "sha256": "a8d171c3340c9b535546c281ee930e50d728e7c0c7206d99667680ae8987a57f",
+      "bytes": 9380
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B17/train_input_reference/summary.json",
+      "sha256": "679229fecdd5779f3cb963aec5110a99b0f9e9a6bdf1cb22fe50dfcd9c4e9e61",
+      "bytes": 2375
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B17/train_registered/inputs.json",
+      "sha256": "90e05b64e7b3e9193b5f4bd928a9405346f8162df8c2246d710d789903266e41",
+      "bytes": 661
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B17/train_registered/per_frame.json",
+      "sha256": "c4403d814eabaf2e34f8a5a6e8b9d64f66e2164330555ea2667cd46deb18ac8b",
+      "bytes": 4717
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B17/train_registered/summary.json",
+      "sha256": "b9a40ab606fe2d00d9416b9b173ae44932a05f1e3b800b42c8f5e0acc9e13ba3",
+      "bytes": 1314
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B17/training_reference_alignment.json",
+      "sha256": "e4ff5d1901c59864ae6b77f198f5ae2dd4d575037bb01d735703147f5b4affe0",
+      "bytes": 795
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B17/validation_approved/per_frame.json",
+      "sha256": "e448c6be943aec3275180faccd08d44f5d0c0ba381e23c16742c053d8033f88f",
+      "bytes": 12654
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B17/validation_approved/summary.json",
+      "sha256": "de19cfb17b1f79bf2642330d6f932af322fc17807ffc1e4fb97c4bdcc9c24c27",
+      "bytes": 4754
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B17/validation_raw/alignment.json",
+      "sha256": "581435933cd66219832f0d2447eaafaac5fefd0cc2b928442968f34f11886d96",
+      "bytes": 944
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B17/validation_raw/inputs.json",
+      "sha256": "555ff2f22d84961e24b6936001eaacd736d0e37604e41eed6b03df7a68d08347",
+      "bytes": 917
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B17/validation_raw/per_frame.json",
+      "sha256": "e448c6be943aec3275180faccd08d44f5d0c0ba381e23c16742c053d8033f88f",
+      "bytes": 12654
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B17/validation_raw/pose_metrics.json",
+      "sha256": "88a8fb1875bc892c9cd27d91874211957ffbc9bf69abe20fc4dfc41ae93fa70f",
+      "bytes": 1369
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B17/validation_raw/summary.json",
+      "sha256": "0058159dbeabd65747268d8257aebe06fec441aa40fef909a63ae425fb5ebbe2",
+      "bytes": 4522
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B17/validation_raw/trajectory.json",
+      "sha256": "41fe7207ccd7f0f687eaec3ccbd063bbbc2df091bf4964217c80d839b240fbc4",
+      "bytes": 64371
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B18/complete.json",
+      "sha256": "d41ed13e96666e76f0ac0bc0a0fc4a482342ab52db42fb2c6101801cd460074c",
+      "bytes": 1583
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B18/train_input_reference/inputs.json",
+      "sha256": "c0820c7e4af09081711e0a8e7a733f074cb968c8ee7ef46ad4ffb85a9e9bc14a",
+      "bytes": 1641
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B18/train_input_reference/per_frame.json",
+      "sha256": "429f6371b3e001c8193ab892ec01d1a89ca45ef10cda596af7338417e7a4cd01",
+      "bytes": 9382
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B18/train_input_reference/summary.json",
+      "sha256": "f63b7d112143c6a244c576b2ec2e4ce11da3cec12be2932ed9b95790398958fb",
+      "bytes": 2376
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B18/train_registered/inputs.json",
+      "sha256": "36ab71116ed1b77c7fddf93fb672feb4ed6e9fac7c6a90f88b3811550a74b9d2",
+      "bytes": 661
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B18/train_registered/per_frame.json",
+      "sha256": "b3d063a5ebe68311b55babb346d448e3e0901ceb9187a47c6551c7d43be7485c",
+      "bytes": 4713
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B18/train_registered/summary.json",
+      "sha256": "2e7520a50e0bebe97f57ccee665a0afb14d00998fd4e25d6243ada15f055da15",
+      "bytes": 1310
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B18/training_reference_alignment.json",
+      "sha256": "e4ff5d1901c59864ae6b77f198f5ae2dd4d575037bb01d735703147f5b4affe0",
+      "bytes": 795
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B18/validation_approved/per_frame.json",
+      "sha256": "98c28c2d138815de1c0e1ac1dce120a28d9db5ca40a50196b5e851aeed3e2958",
+      "bytes": 12640
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B18/validation_approved/summary.json",
+      "sha256": "fb5c310357d1eb60cf99d800f741b7655d943f4f8b1c860539ab48e717ff38a6",
+      "bytes": 4754
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B18/validation_raw/alignment.json",
+      "sha256": "581435933cd66219832f0d2447eaafaac5fefd0cc2b928442968f34f11886d96",
+      "bytes": 944
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B18/validation_raw/inputs.json",
+      "sha256": "c9e152716b6945e64444a33b7d06249c67c47c55d475685f235f2603e53cef2c",
+      "bytes": 917
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B18/validation_raw/per_frame.json",
+      "sha256": "98c28c2d138815de1c0e1ac1dce120a28d9db5ca40a50196b5e851aeed3e2958",
+      "bytes": 12640
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B18/validation_raw/pose_metrics.json",
+      "sha256": "88a8fb1875bc892c9cd27d91874211957ffbc9bf69abe20fc4dfc41ae93fa70f",
+      "bytes": 1369
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B18/validation_raw/summary.json",
+      "sha256": "f0b2e95b8f2d5925e9fb0683451465d3344a042d95241d3fe3eb7b38bd86a5d5",
+      "bytes": 4523
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B18/validation_raw/trajectory.json",
+      "sha256": "41fe7207ccd7f0f687eaec3ccbd063bbbc2df091bf4964217c80d839b240fbc4",
+      "bytes": 64371
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B19/complete.json",
+      "sha256": "c7633511899a60ae1d93dfb912d4e7ccfd8fbf5f9f2b8392c55bd7b32b05890f",
+      "bytes": 1536
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B19/train_input_reference/inputs.json",
+      "sha256": "77d8536bc3f68dfeb5b1eb67f480030d4a00cb6470275f5dad504d9ed9d17be5",
+      "bytes": 1704
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B19/train_input_reference/per_frame.json",
+      "sha256": "9f9034bca486de5f2250051836196e29b4bd206283f8b349110cd86b7ceb2ba1",
+      "bytes": 5299
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B19/train_input_reference/summary.json",
+      "sha256": "2a808a7d105fc2b97202d35e34fe525e49982c75802104dc926303d62f612a9d",
+      "bytes": 2442
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B19/train_registered/inputs.json",
+      "sha256": "777c9a33c438edf231e8c732c40ffdf26e474e0a2c6c30124458a73c88ae05bd",
+      "bytes": 656
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B19/train_registered/per_frame.json",
+      "sha256": "0ed99a0e128395aa468cc15aa70e9df73a91d450f43f10927934b86102f16aa6",
+      "bytes": 5298
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B19/train_registered/summary.json",
+      "sha256": "d637b9eda613feb9ccea3d217adf542714671d3803dbd46d16c4f7ef79713ec4",
+      "bytes": 1309
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B19/training_reference_alignment.json",
+      "sha256": "6ff1d107753d8df4ded3f636b77ed3c6c8f6c00f0339d29dc083b935e61ddd07",
+      "bytes": 861
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B19/validation_approved/per_frame.json",
+      "sha256": "d1e4083426974edccabf50717b79abf21bf4e72ec18bcac6ded5f2d61b247c8c",
+      "bytes": 19617
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B19/validation_approved/summary.json",
+      "sha256": "2096a6a2ffdc5d5034d3c172f02e1275422cf9305da0e8d46db076365b0d785a",
+      "bytes": 5130
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B19/validation_raw/alignment.json",
+      "sha256": "03510e848a801421e206d61010fe19623a11937d772168db9f9ee4f723cd0b39",
+      "bytes": 1010
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B19/validation_raw/inputs.json",
+      "sha256": "c95d27e743633a2c482330c2b27671811fb8347dd3180899a52871d151aa544c",
+      "bytes": 917
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B19/validation_raw/per_frame.json",
+      "sha256": "d1e4083426974edccabf50717b79abf21bf4e72ec18bcac6ded5f2d61b247c8c",
+      "bytes": 19617
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B19/validation_raw/pose_metrics.json",
+      "sha256": "ede8118bbe912398a3acc12b393547831c512895c2dcd12b39d166736e673b61",
+      "bytes": 1344
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B19/validation_raw/summary.json",
+      "sha256": "56a19431257d2a5a61b6da63def4e0d6a4cedec44a3fbfbf22b307a4fcb40b7a",
+      "bytes": 4541
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B19/validation_raw/trajectory.json",
+      "sha256": "2a3f4e1e335331a56c5003569d5532a6f5ebe17ea258bc3d5331e046d94bbd44",
+      "bytes": 79284
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B20/complete.json",
+      "sha256": "a9515cc2c2e9f4ade62d7f3375d85c88cab9fc2d759de15beb939addc33f7685",
+      "bytes": 1574
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B20/train_input_reference/inputs.json",
+      "sha256": "51982f3995db66d9b32a875bf3890f39b7b33b7876928a1ed44c268e8861653c",
+      "bytes": 1704
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B20/train_input_reference/per_frame.json",
+      "sha256": "651bf193cf2f3a2a9db628578013c734e3b88f5d811db4e83d190f3fe39cacca",
+      "bytes": 5289
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B20/train_input_reference/summary.json",
+      "sha256": "43f3cf9fd5319d65ae4e1876652a6f031e95df18b7eaca7c01e5ed1b179b06b0",
+      "bytes": 2443
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B20/train_registered/inputs.json",
+      "sha256": "8ec83fbf05d964b1848c606dd33a349b46142571c84e6587ab0cda10554217ad",
+      "bytes": 656
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B20/train_registered/per_frame.json",
+      "sha256": "44c895312ad334bb51b8eeba4eb254f6230a22d18c0cebf8612f7ed9b6f95195",
+      "bytes": 5308
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B20/train_registered/summary.json",
+      "sha256": "098974e5bf0b148885d82b61d2c482fe017e734a73b9ff4ec32d1192040a8130",
+      "bytes": 1311
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B20/training_reference_alignment.json",
+      "sha256": "6ff1d107753d8df4ded3f636b77ed3c6c8f6c00f0339d29dc083b935e61ddd07",
+      "bytes": 861
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B20/validation_approved/per_frame.json",
+      "sha256": "5083765d32a9a29767b77b9133d40ce519651fbfcf33a6f8093ab57902e4469b",
+      "bytes": 19630
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B20/validation_approved/summary.json",
+      "sha256": "aef1b7e150b1b5f1ecdaa31b4482d486c34d77fb9a7c7dcd142d165cf7ef54aa",
+      "bytes": 5131
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B20/validation_raw/alignment.json",
+      "sha256": "03510e848a801421e206d61010fe19623a11937d772168db9f9ee4f723cd0b39",
+      "bytes": 1010
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B20/validation_raw/inputs.json",
+      "sha256": "2d044c12ede4c7b8cc4bcea59d35340030166a326951105e1ad064059d51c985",
+      "bytes": 917
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B20/validation_raw/per_frame.json",
+      "sha256": "5083765d32a9a29767b77b9133d40ce519651fbfcf33a6f8093ab57902e4469b",
+      "bytes": 19630
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B20/validation_raw/pose_metrics.json",
+      "sha256": "ede8118bbe912398a3acc12b393547831c512895c2dcd12b39d166736e673b61",
+      "bytes": 1344
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B20/validation_raw/summary.json",
+      "sha256": "bcc5d2f2a06fd0ccee2047aa3c8bf661ea660073f8835fd98c310bb0a7a395ef",
+      "bytes": 4546
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B20/validation_raw/trajectory.json",
+      "sha256": "2a3f4e1e335331a56c5003569d5532a6f5ebe17ea258bc3d5331e046d94bbd44",
+      "bytes": 79284
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B21/complete.json",
+      "sha256": "9b122073ab65420e87bf4d964f94de454f4fc6c00288493fb30620bb852cd638",
+      "bytes": 1576
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B21/train_input_reference/inputs.json",
+      "sha256": "4e2852286b182b326e6035d779b8f53c24a4aee77db480e9ca34eafb94448d22",
+      "bytes": 1704
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B21/train_input_reference/per_frame.json",
+      "sha256": "1fc520d2c2bd8ebab76bdb037a1ad8f5f0b2c09da4984a0524e3ee20f77b75f8",
+      "bytes": 5296
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B21/train_input_reference/summary.json",
+      "sha256": "8d7bb2c568074c3bba04261798d81d68223c841eea3dcd4f0f3f6b38b57387ae",
+      "bytes": 2442
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B21/train_registered/inputs.json",
+      "sha256": "5f029346a44b7e4a8e78ffc9fa8653d8df7122c1bd1604cfa6fdd3d54ca3750c",
+      "bytes": 656
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B21/train_registered/per_frame.json",
+      "sha256": "9f17ab470474cc863759fd93f368592c60bf163e4f7a2641175b5f072496878f",
+      "bytes": 5309
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B21/train_registered/summary.json",
+      "sha256": "ba4d919fb562262d6f9bc534886c3a157c28d07728fc0d0ba139bbeb55674089",
+      "bytes": 1309
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B21/training_reference_alignment.json",
+      "sha256": "6ff1d107753d8df4ded3f636b77ed3c6c8f6c00f0339d29dc083b935e61ddd07",
+      "bytes": 861
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B21/validation_approved/per_frame.json",
+      "sha256": "f11630f4bd4afa6913bbccda51be06414f135d4d5555def67f3f3190f283a518",
+      "bytes": 19608
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B21/validation_approved/summary.json",
+      "sha256": "c6b987c969c283300b7b54383f01228dfe9480fedb29901d81dc70d88977b2e3",
+      "bytes": 5131
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B21/validation_raw/alignment.json",
+      "sha256": "03510e848a801421e206d61010fe19623a11937d772168db9f9ee4f723cd0b39",
+      "bytes": 1010
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B21/validation_raw/inputs.json",
+      "sha256": "cb3455f69e11d9bd48e3f69253603bf205927e2d05380bd0ec9e0b9a18d28b0e",
+      "bytes": 917
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B21/validation_raw/per_frame.json",
+      "sha256": "f11630f4bd4afa6913bbccda51be06414f135d4d5555def67f3f3190f283a518",
+      "bytes": 19608
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B21/validation_raw/pose_metrics.json",
+      "sha256": "ede8118bbe912398a3acc12b393547831c512895c2dcd12b39d166736e673b61",
+      "bytes": 1344
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B21/validation_raw/summary.json",
+      "sha256": "a278929d37e1e588dc3ef88129ae5fcf9797e184478e57f13c3e92718c8e78e9",
+      "bytes": 4544
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B21/validation_raw/trajectory.json",
+      "sha256": "2a3f4e1e335331a56c5003569d5532a6f5ebe17ea258bc3d5331e046d94bbd44",
+      "bytes": 79284
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B22/complete.json",
+      "sha256": "7192e960c1aa050f791b3d5d14932c90ac062182b8072c76b35a39115366bd19",
+      "bytes": 1537
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B22/train_input_reference/inputs.json",
+      "sha256": "9d689897f84cba509e53e5c5eabb4b7601950befcd68e3985aeacf5c3b8c2195",
+      "bytes": 1531
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B22/train_input_reference/per_frame.json",
+      "sha256": "ebce0b55169cba399600ca41fa6a13a723ae239da2a43d547fce410f0f1259a5",
+      "bytes": 4677
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B22/train_input_reference/summary.json",
+      "sha256": "73cdb0822488a754f78b893752fee07e540da0b2ab9c25fb8e48fb99decfd219",
+      "bytes": 2255
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B22/train_registered/inputs.json",
+      "sha256": "1bef466db3ec7f7eae376642ea58583802865f70a1ed34c943cbb4c9470ffbb9",
+      "bytes": 656
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B22/train_registered/per_frame.json",
+      "sha256": "bbe7b106d1d9bd7a6b10c3e47cc0786b5b560702c620ac727f731e466b2dc07d",
+      "bytes": 2358
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B22/train_registered/summary.json",
+      "sha256": "5f26a4ee3455f3f3baea10bc8ebf863f66c36ff16962d4568094f3d8db0c6f2c",
+      "bytes": 1310
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B22/training_reference_alignment.json",
+      "sha256": "0de184485f3ea503f61514b67a4986e6f3e0c2408eb4f84bfa187efb4b0a4dfe",
+      "bytes": 700
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B22/validation_approved/per_frame.json",
+      "sha256": "3497f420aed3d134b97bf065b99910dd5355828eb077367559f15cd27f4f6b54",
+      "bytes": 5545
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B22/validation_approved/summary.json",
+      "sha256": "14baa0f2f41e1b2fcfb41301475d85229635c824138ff73402c84ffc25347e7b",
+      "bytes": 4035
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B22/validation_raw/alignment.json",
+      "sha256": "147443d2ca63c21107041d7e5eecb2a3b188390a0d1a373cf35c1660d58684e3",
+      "bytes": 8925
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B22/validation_raw/inputs.json",
+      "sha256": "0ff9d5d672ec056bcf07203e8e69dd636cdf665fb08da8566b1f010a024d3f8e",
+      "bytes": 917
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B22/validation_raw/per_frame.json",
+      "sha256": "33475b99df8e08ece392377d4669bc22479a057286173f14982854913a3873ca",
+      "bytes": 17632
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B22/validation_raw/pose_metrics.json",
+      "sha256": "e177b7115939dff43721fae756f5ab908f62fdb627be3d301a3609b81f619afc",
+      "bytes": 959
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B22/validation_raw/summary.json",
+      "sha256": "3301ccadfe811f8c0510b865d66214196d11c4946627b86b45af3c89f4804ae0",
+      "bytes": 12039
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B22/validation_raw/trajectory.json",
+      "sha256": "7587cea38b38d0766146fdc36c9ad3eae225478c0ec176d3a33fa5b25ee2ac46",
+      "bytes": 67245
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B23/complete.json",
+      "sha256": "7dde2976b23f8a2167ac5e72a15e5b0c4a46bed80d11fd38649152fbb928ae56",
+      "bytes": 1574
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B23/train_input_reference/inputs.json",
+      "sha256": "aacad2e7d436c7e4ed376aee8aaef53d4f36826a88567e943988f8b193bbc385",
+      "bytes": 1531
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B23/train_input_reference/per_frame.json",
+      "sha256": "f6d4ce0b3f62ee7bfa69ac77db18cfe4aeec93ce0a0118bf2c7479937dc60174",
+      "bytes": 4673
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B23/train_input_reference/summary.json",
+      "sha256": "cd259f8ecdc1e98a7cb17d625118164d53649a6cf24047fc96846259fb99e8d4",
+      "bytes": 2257
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B23/train_registered/inputs.json",
+      "sha256": "244429a36c4f85da2b566ed61c233143e48cafecbf2e1ca264acd8cfaf55ef87",
+      "bytes": 656
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B23/train_registered/per_frame.json",
+      "sha256": "77bff056f131cc84b9aa6b2732b9dd6591217158184089850a9a136396be716e",
+      "bytes": 2360
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B23/train_registered/summary.json",
+      "sha256": "538c910e28b9e4f46a184de6a8a1ac887fdb09db259e0a0fcee75a1f84107899",
+      "bytes": 1310
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B23/training_reference_alignment.json",
+      "sha256": "0de184485f3ea503f61514b67a4986e6f3e0c2408eb4f84bfa187efb4b0a4dfe",
+      "bytes": 700
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B23/validation_approved/per_frame.json",
+      "sha256": "35cc1e6de985474f4daa58b2f84ad844974bcb23a7dc7cb13e83b0aa84a42d5b",
+      "bytes": 5546
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B23/validation_approved/summary.json",
+      "sha256": "ea461c7a9ed6208f157462a3236511c0f61f3ce17bc45dfc3a524a8d72622414",
+      "bytes": 4035
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B23/validation_raw/alignment.json",
+      "sha256": "147443d2ca63c21107041d7e5eecb2a3b188390a0d1a373cf35c1660d58684e3",
+      "bytes": 8925
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B23/validation_raw/inputs.json",
+      "sha256": "8d3fcec3df7dd998e3ca84bdc7983c86a80ea3a256e90c12e47e094257efc171",
+      "bytes": 917
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B23/validation_raw/per_frame.json",
+      "sha256": "6dd0896680928adb91b9d894fc0213ee39b1f5e87c30fa3f5e02a1a7448bb320",
+      "bytes": 17643
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B23/validation_raw/pose_metrics.json",
+      "sha256": "e177b7115939dff43721fae756f5ab908f62fdb627be3d301a3609b81f619afc",
+      "bytes": 959
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B23/validation_raw/summary.json",
+      "sha256": "1636d0a7aafd1bcbafe82132b54801954419f50b2dec95e101e0c05d07ad4d23",
+      "bytes": 12038
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B23/validation_raw/trajectory.json",
+      "sha256": "7587cea38b38d0766146fdc36c9ad3eae225478c0ec176d3a33fa5b25ee2ac46",
+      "bytes": 67245
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B24/complete.json",
+      "sha256": "912c2dfc698c94329385f7a45c7244512fd6d120a1584b14bd22212f7cde418e",
+      "bytes": 1572
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B24/train_input_reference/inputs.json",
+      "sha256": "56944df2e9431b5edad87793ea4a85d53f72ac567660d1458b9a8c393270547a",
+      "bytes": 1531
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B24/train_input_reference/per_frame.json",
+      "sha256": "b803cd3417990ce6666f7c83532513b0be9ec3f4c6ac8552bb7017d6504bd37e",
+      "bytes": 4675
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B24/train_input_reference/summary.json",
+      "sha256": "9fb024951963315f3ff46f92427d4559f37ac353ddba13f66e69905f7f95abc6",
+      "bytes": 2256
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B24/train_registered/inputs.json",
+      "sha256": "fddb90bb45fbf8770f3b7a9e66b4e25d710753ba694783cbed6a9a8f0e397126",
+      "bytes": 656
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B24/train_registered/per_frame.json",
+      "sha256": "b069638cf3970165195cd6ac843a1a160914040a622576b43283fca2787a6fe5",
+      "bytes": 2352
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B24/train_registered/summary.json",
+      "sha256": "aadc632c30eb53d5e1c7e66ffcd0976d4e5ff75f71f8ef125172a189daaf1527",
+      "bytes": 1309
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B24/training_reference_alignment.json",
+      "sha256": "0de184485f3ea503f61514b67a4986e6f3e0c2408eb4f84bfa187efb4b0a4dfe",
+      "bytes": 700
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B24/validation_approved/per_frame.json",
+      "sha256": "9c76b4c6c4b13eb2ef76db9d2cebb5b0610b2da43a898509573024894a1931ea",
+      "bytes": 5552
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B24/validation_approved/summary.json",
+      "sha256": "1993d81e6c4cb89c55c2149e6bcf378b012b5bab9932b7c1292380035443a03b",
+      "bytes": 4034
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B24/validation_raw/alignment.json",
+      "sha256": "147443d2ca63c21107041d7e5eecb2a3b188390a0d1a373cf35c1660d58684e3",
+      "bytes": 8925
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B24/validation_raw/inputs.json",
+      "sha256": "1b885535d13fc9bc0c044f1bda140225aeefb868e32610f196ee010259087a27",
+      "bytes": 917
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B24/validation_raw/per_frame.json",
+      "sha256": "99cfa0e79e11477588a6c40efd90ef0f22784afd1908c0ad9b7ac403a70040d9",
+      "bytes": 17646
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B24/validation_raw/pose_metrics.json",
+      "sha256": "e177b7115939dff43721fae756f5ab908f62fdb627be3d301a3609b81f619afc",
+      "bytes": 959
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B24/validation_raw/summary.json",
+      "sha256": "0c04419b716318f5423ccbd979e4b1491fc4bd2228bb35cb2011e6624001f2e0",
+      "bytes": 12037
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cases/B24/validation_raw/trajectory.json",
+      "sha256": "7587cea38b38d0766146fdc36c9ad3eae225478c0ec176d3a33fa5b25ee2ac46",
+      "bytes": 67245
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/cpu_checks.log",
+      "sha256": "5109505f36795bf49c0504c39e8c46a72b5d1562403ecdfdc338919c82b0cf3b",
+      "bytes": 724
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/delivery_check.json",
+      "sha256": "ebfc4fad49d0402083508f8e3300db4057f807e01f2570ab0396972903bc554c",
+      "bytes": 422
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/documentation_update.json",
+      "sha256": "5cd9233de96f35fe7c4c0d7623b31b21785a962f2d8344a18f47596b5d553d97",
+      "bytes": 305
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/export_manifest.json",
+      "sha256": "cd68956a306247893905e1fef570e5e8f50e37ef8bc5e96d107d57a2589d4812",
+      "bytes": 61216
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/local_delivery_check.json",
+      "sha256": "aaf596d46d8cb56a57d849e0339716b0e085c3f09cfe132b1e86cb4c5f18734c",
+      "bytes": 200
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/original_REPRODUCTION_RESULTS.zh-CN.md",
+      "sha256": "f20b7af95a6a32bdbed310a228dfc63881f7fd1e3f1291dee4bd392b5fe01d28",
+      "bytes": 32834
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/plan.json",
+      "sha256": "e9d76760523ffde79436b633852a47f52c5f6df42ba69a1ec19a9200b89c5f2e",
+      "bytes": 146035
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/publication_source/export_evidence.py",
+      "sha256": "64794a6a20f8b5007f4b69e48e95716144610f99f3e9a4ceab393691c368da4d",
+      "bytes": 2610
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/publication_source/finalize.py",
+      "sha256": "51e28923fb05918beec35cc988429f03d8e6dd68365202d9e035f27b13356fe8",
+      "bytes": 9217
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/publication_source/update_documentation.py",
+      "sha256": "99b3a29c480ddaf12a4fbb3c67d37f7fc18cc39eab634d04250f0371db645c2a",
+      "bytes": 6303
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/result_table.json",
+      "sha256": "574fd85b8eaf175628653c2864b533d15655e2e010bbbddcd59963344a4d3a5f",
+      "bytes": 101907
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/source_snapshot.json",
+      "sha256": "22fe53a500aad0937df6c240fab605d98afc772d3abeb3abe230d155498be95c",
+      "bytes": 444
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/source_snapshot/batch.py",
+      "sha256": "d22ab2c2e0eedf3abdea5897b663ae06c9327d94aca0df347f89601851f123e6",
+      "bytes": 3229
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/source_snapshot/evaluate_case.py",
+      "sha256": "d8b2d3787bfa42592e8365139f79c7fa89be8b804dd8a739bf3f6995ec8318f3",
+      "bytes": 11741
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/source_snapshot/make_plan.py",
+      "sha256": "729d30d534eafd66938656ca54d6dea9ad6d7281d1fc43dbe2f4ba97b0717d3f",
+      "bytes": 6617
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/source_snapshot/submit_batches.py",
+      "sha256": "64681b981bbba549352655872b6789df53deae9a01a854d681fd46ec0b2fd0a3",
+      "bytes": 2835
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/source_snapshot/test_supplement.py",
+      "sha256": "afdb927956eb60f101279ddb45709ca894e1d3b858d2d29ae3934698cbdfcfd3",
+      "bytes": 3987
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/submission_forecast.json",
+      "sha256": "70621a59d72b84e8d93ca92c3e2e11f4881e2f9f79df8f8e38a1d8aff9e10172",
+      "bytes": 806
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/submission_part1.json",
+      "sha256": "9534d0cfc4f5b24908982cd3fe3de093c4c4d7a56d23fd996f5feb3859fc1fd7",
+      "bytes": 2838
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/submission_part2.json",
+      "sha256": "bd51f019d5bef83d5ad8e8695233ab0d155d1233d7a2fc23e3bee0a5bcd0195a",
+      "bytes": 2839
+    },
+    {
+      "path": "runs/metrics_supplement_20261012/v1/submission_part3.json",
+      "sha256": "8d91d97c19d97d7fad84110d0dc33b1c9f3613c41e0c9f061a09d35e437e9a61",
+      "bytes": 2839
+    },
+    {
+      "path": "runs/stage2_generalization_20261011/planning/stage1_freeze_check.json",
+      "sha256": "9175fb9408f161690cfcb44a7cd32805084595898d9ece6390c51bfc586adabf",
+      "bytes": 9636
+    },
+    {
+      "path": "scripts/documentation_20261011/export_report_pdf.py",
+      "sha256": "6fb15ce39277433fb8d1aefc34deccd192809b05dffc464b6f5d62f69cc0be7b",
+      "bytes": 16560
+    },
+    {
+      "path": "scripts/metrics_supplement_20261012/batch.py",
+      "sha256": "d22ab2c2e0eedf3abdea5897b663ae06c9327d94aca0df347f89601851f123e6",
+      "bytes": 3229
+    },
+    {
+      "path": "scripts/metrics_supplement_20261012/check_publication.py",
+      "sha256": "fe936feed5f7395baf99be3c5bca4f4a3108adba6fdb1ba5da48e99a3f890136",
+      "bytes": 4276
+    },
+    {
+      "path": "scripts/metrics_supplement_20261012/evaluate_case.py",
+      "sha256": "d8b2d3787bfa42592e8365139f79c7fa89be8b804dd8a739bf3f6995ec8318f3",
+      "bytes": 11741
+    },
+    {
+      "path": "scripts/metrics_supplement_20261012/export_evidence.py",
+      "sha256": "64794a6a20f8b5007f4b69e48e95716144610f99f3e9a4ceab393691c368da4d",
+      "bytes": 2610
+    },
+    {
+      "path": "scripts/metrics_supplement_20261012/finalize.py",
+      "sha256": "51e28923fb05918beec35cc988429f03d8e6dd68365202d9e035f27b13356fe8",
+      "bytes": 9217
+    },
+    {
+      "path": "scripts/metrics_supplement_20261012/make_plan.py",
+      "sha256": "729d30d534eafd66938656ca54d6dea9ad6d7281d1fc43dbe2f4ba97b0717d3f",
+      "bytes": 6617
+    },
+    {
+      "path": "scripts/metrics_supplement_20261012/prepare_publication.py",
+      "sha256": "03463c3077c59c2c323bae788428d84a5b489255efa5471ed5689b58469feb78",
+      "bytes": 4604
+    },
+    {
+      "path": "scripts/metrics_supplement_20261012/stage_publication.py",
+      "sha256": "a4a8016b4a70c6a6a75ab184a1cdd52dc60ef9964cbeddba4f8d169a83876444",
+      "bytes": 5073
+    },
+    {
+      "path": "scripts/metrics_supplement_20261012/submit_batches.py",
+      "sha256": "64681b981bbba549352655872b6789df53deae9a01a854d681fd46ec0b2fd0a3",
+      "bytes": 2835
+    },
+    {
+      "path": "scripts/metrics_supplement_20261012/sync_publication.py",
+      "sha256": "e5db5a596bc08705a16265f2d583bd2e169f4c292f9acebf616f92af5d3f6bdb",
+      "bytes": 4028
+    },
+    {
+      "path": "scripts/metrics_supplement_20261012/test_supplement.py",
+      "sha256": "afdb927956eb60f101279ddb45709ca894e1d3b858d2d29ae3934698cbdfcfd3",
+      "bytes": 3987
+    },
+    {
+      "path": "scripts/metrics_supplement_20261012/update_documentation.py",
+      "sha256": "99b3a29c480ddaf12a4fbb3c67d37f7fc18cc39eab634d04250f0371db645c2a",
+      "bytes": 6303
+    },
+    {
+      "path": "scripts/metrics_supplement_20261012/verify_local_delivery.py",
+      "sha256": "2ec7591ad97c8b8235d36d6909b5709df01f20e925fadef7579aafa71997f74d",
+      "bytes": 2892
+    }
+  ],
+  "total_bytes": 18439299,
+  "current_report_links_resolve_in_Git_tree": true,
+  "credential_scan_findings": [],
+  "excluded": [
+    "large weights/data/PNG renders/archives",
+    "unrelated pre-existing research directories"
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "experiment": "scale12",
+    "source_run": "consistency_gs_scale_20261025",
+    "status": "COMPLETE",
+    "scope": "Consistency-GS 12-scene W0/W5 expansion"
+  },
+  {
+    "experiment": "g1_repair",
+    "source_run": "consistency_gs_g1_followup_20261026",
+    "status": "COMPLETE",
+    "scope": "two 960-step models and 48 restoration videos; NO 3D reconstruction"
+  },
+  {
+    "experiment": "scale12_30k",
+    "source_run": "consistency_gs_scale_reconstruction_20261026",
+    "status": "COMPLETE",
+    "scope": "scale12_30k"
+  },
+  {
+    "experiment": "weights_0_to_1",
+    "source_run": "gsfixer_multimode_weight_sweep_20261023",
+    "status": "COMPLETE",
+    "scope": "Multimode consistency coefficient ablation"
+  },
+  {
+    "experiment": "weights_2_5",
+    "source_run": "gsfixer_multimode_high_weights_20261024",
+    "status": "COMPLETE",
+    "scope": "Additional consistency coefficients 2 and 5"
+  },
+  {
+    "experiment": "weights_10_to_50",
+    "source_run": "gsfixer_multimode_extreme_weights_20261025",
+    "status": "COMPLETE",
+    "scope": "Additional consistency coefficients 10, 15, 20 and 50"
+  },
+  {
+    "experiment": "perceptual",
+    "source_run": "consistency_gs_perceptual_20261025",
+    "status": "COMPLETE",
+    "scope": "Consistency-GS true-GT perceptual and cross-mode consistency"
+  },
+  {
+    "experiment": "early_30k",
+    "source_run": "consistency_gs_full30k_20261024",
+    "status": "COMPLETE",
+    "scope": "early_30k"
+  }
+]

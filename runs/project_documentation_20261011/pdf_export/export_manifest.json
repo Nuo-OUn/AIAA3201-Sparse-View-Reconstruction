@@ -1,0 +1,53 @@
+{
+  "source": "docs/REPRODUCTION_RESULTS.zh-CN.md",
+  "source_sha256": "f20b7af95a6a32bdbed310a228dfc63881f7fd1e3f1291dee4bd392b5fe01d28",
+  "pdf": "output/pdf/Project_4_Reproduction_Report.zh-CN.pdf",
+  "pdf_sha256": "15b0ce05713fe22a22887a8ff7438d7ea713d969323d2a763d99de2f8c2a7f00",
+  "pages": 22,
+  "bytes": 13119791,
+  "tables": 10,
+  "figures": 8,
+  "references": 84,
+  "all_24_model_ids_present": true,
+  "fonts": [
+    "Microsoft YaHei",
+    "Microsoft YaHei Bold"
+  ],
+  "figure_inputs": [
+    {
+      "path": "docs/figures/reproduction_20261011/part1_training_loss.png",
+      "sha256": "4ace27e215c5d2a38f460cad4697f2e5d8522bdd71fe86f4e17b4605e9f77005"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part1_validation_trajectory.png",
+      "sha256": "2f4b82ba790e4bce15080949f93dcd4f276962e8dc956a9b721f2561c6c1e9d4"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part1_test_metrics.png",
+      "sha256": "4febe4026b7e6ebacd9846cfb8fedd7692ca8d2e9c641b4325b7d17e0ea05ba8"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part3_training_loss.png",
+      "sha256": "4b1c716e01617a0cba3ab8e73d8d413dba63bf508ae170480a53384882690cf3"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part3_test_trajectory.png",
+      "sha256": "c54623c99d8d570518d581a926712345114d71d67fabf310c8d19c75c9163b73"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part1_qualitative.png",
+      "sha256": "799c3f4f044d7e3d739eadc09581981d0588715e9e790914a3c97744abab772c"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part2_qualitative.png",
+      "sha256": "06da913d822f5336bc500d1ae3928d4d6c89cfe7e6e93cabf8fd216143b13875"
+    },
+    {
+      "path": "docs/figures/reproduction_20261011/part3_qualitative.png",
+      "sha256": "6f4e1f4acdf04ec435b29bcc15f6bc416ae9efdbf8829bd709fdf3f2700e31c1"
+    }
+  ],
+  "source_content_changed": false,
+  "new_GPU_seconds": 0,
+  "layout_reflow": "Part1 curve commentary grouped before charts; qualitative commentary grouped before full-page images. No source text/table/image removed."
+}

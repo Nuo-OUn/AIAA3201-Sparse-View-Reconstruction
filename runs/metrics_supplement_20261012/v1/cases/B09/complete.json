@@ -1,0 +1,64 @@
+{
+  "status": "complete",
+  "id": "B09",
+  "scene": "Re10k-1",
+  "label": "vggt_omega+3DGS",
+  "model_hashes": {
+    "point_cloud.ply": "5769156cae8a74c7e75f64c3ade544578808df6bb151d8cf3d0334a416b7a784"
+  },
+  "selection_unchanged": true,
+  "train_registered": {
+    "frames": 209,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 33.18901867170963,
+    "psnr_infinite": false,
+    "ssim": 0.9786150355658463,
+    "lpips_alex": 0.011989032753863546
+  },
+  "train_input_reference": {
+    "frames": 209,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 19.05209041805675,
+    "psnr_infinite": false,
+    "ssim": 0.6951722690933629,
+    "lpips_alex": 0.055191436024944175
+  },
+  "registered_frames": 209,
+  "attempted_training_frames": 209,
+  "coverage": 1.0,
+  "validation": {
+    "status": "AVAILABLE",
+    "iteration": 30000,
+    "metrics": {
+      "psnr_db": 19.16523675846214,
+      "ssim": 0.7033249519088052,
+      "lpips_alex": 0.057430370626124466,
+      "frames": 11,
+      "aggregation": "arithmetic_mean_per_image"
+    },
+    "coverage": {
+      "selected": 11,
+      "original_validation": 35
+    },
+    "source": "runs/part1/Re10k-1/vggt_omega/gs/evaluation/validation/iteration_30000",
+    "approved_summary": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt_omega/gs/iteration_30000/summary.json",
+    "approved_summary_sha256": "a13435124df1a66a1dfbb9d794005b355993553538b44baba5232c30e540b11d",
+    "model_ply_sha256": "5769156cae8a74c7e75f64c3ade544578808df6bb151d8cf3d0334a416b7a784",
+    "same_model_as_test": true
+  },
+  "historical_loss": {
+    "status": "ALREADY_RECORDED",
+    "final_loss": {
+      "status": "AVAILABLE",
+      "kind": "raw_single_sampled_real_view_before_update_not_EMA",
+      "iteration": 30000,
+      "real_loss": 0.013882908970117569,
+      "l1": 0.012383770197629929,
+      "ssim": 0.9801205396652222,
+      "formula": "(1 - 0.2) * L1 + 0.2 * (1 - SSIM)",
+      "not_full_train_set_metric": true,
+      "source": "runs/part1/Re10k-1/vggt_omega/gs/training_trace.json"
+    }
+  },
+  "elapsed_seconds": 27.02494132099673
+}

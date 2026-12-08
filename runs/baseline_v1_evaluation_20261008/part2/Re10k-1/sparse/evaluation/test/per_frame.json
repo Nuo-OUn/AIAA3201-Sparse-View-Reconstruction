@@ -1,0 +1,110 @@
+[
+  {
+    "image_name": "00000.png",
+    "target_sha256": "6d8d0274f68c0aaff84e5cec0680d8ec903117fdac26813492eecded9bb0e730",
+    "render_path": "renders/00000.png",
+    "render_sha256": "56cea09e89af7e5777699a9b611eaad1d631fdb19be1695e2fc4cc67a46e4f8c",
+    "mse": 0.2517760396003723,
+    "psnr_db": 5.989856021251649,
+    "psnr_infinite": false,
+    "ssim": 0.20818454027175903,
+    "lpips_alex": 0.6686980724334717,
+    "render_seconds": 0.07531985198147595
+  },
+  {
+    "image_name": "00080.png",
+    "target_sha256": "4ccdc56cff8a7dff194fbf9d87bbcf8c6366b9558dd83d191edaca727f1572dd",
+    "render_path": "renders/00080.png",
+    "render_sha256": "568a310774dfaa1dc66db8097c354084f3d441c67d7b906360392fba31adf14d",
+    "mse": 0.12854427099227905,
+    "psnr_db": 8.909472743838894,
+    "psnr_infinite": false,
+    "ssim": 0.3099639415740967,
+    "lpips_alex": 0.5450616478919983,
+    "render_seconds": 0.000955283991061151
+  },
+  {
+    "image_name": "00088.png",
+    "target_sha256": "12be714642f75da893b5298b9cc559c7318f0ffd58bb379cec8bc9f18144cf7a",
+    "render_path": "renders/00088.png",
+    "render_sha256": "68661b1338b2446b29e951d0d6cff8b28c21fb8611c3e1b84e4c863a24ed4b40",
+    "mse": 0.11647540330886841,
+    "psnr_db": 9.337657770848258,
+    "psnr_infinite": false,
+    "ssim": 0.32961031794548035,
+    "lpips_alex": 0.5166813135147095,
+    "render_seconds": 0.0009445720352232456
+  },
+  {
+    "image_name": "00096.png",
+    "target_sha256": "2ddb93bcc8e63600a3880a7aa317d7eaa19e54e6e6492a769c3eef52d8bdd4f4",
+    "render_path": "renders/00096.png",
+    "render_sha256": "8fe6b11c9772cab6e6024a666ab527a8fdc02998afeb05e098b4c04465a9f859",
+    "mse": 0.0993887335062027,
+    "psnr_db": 10.026628435041427,
+    "psnr_infinite": false,
+    "ssim": 0.3715856075286865,
+    "lpips_alex": 0.48995551466941833,
+    "render_seconds": 0.0009084579651243985
+  },
+  {
+    "image_name": "00104.png",
+    "target_sha256": "f36ba7253e54c384c8bda31fc75c11031b24f222e82fd444570ad61fb4a97867",
+    "render_path": "renders/00104.png",
+    "render_sha256": "a4734d6c76de9a1443b7416525d3b98d67ea91ac3c98741ab466435e092d4ed9",
+    "mse": 0.0856139063835144,
+    "psnr_db": 10.674556865483414,
+    "psnr_infinite": false,
+    "ssim": 0.39545029401779175,
+    "lpips_alex": 0.4653507471084595,
+    "render_seconds": 0.014345073024742305
+  },
+  {
+    "image_name": "00200.png",
+    "target_sha256": "21f4d27d10278d62babd39c0cac9effeab8e7f630f4edc38f9a6a3e7fcffdef6",
+    "render_path": "renders/00200.png",
+    "render_sha256": "1d543db96dd05e2c203d6e0ccc4fefaa63620e48b0759a776bcc2c921cd65bc2",
+    "mse": 0.027930347248911858,
+    "psnr_db": 15.53923664823564,
+    "psnr_infinite": false,
+    "ssim": 0.5388062000274658,
+    "lpips_alex": 0.29062455892562866,
+    "render_seconds": 0.017304964014329016
+  },
+  {
+    "image_name": "00208.png",
+    "target_sha256": "28efef20fbfeb4a2797f9fba2a4676f515d02862935b64f31615bdd591fec348",
+    "render_path": "renders/00208.png",
+    "render_sha256": "8b9bc5a7f43507cbe1f74cbeb581636d6dcf935009b47266ba03258d441816f3",
+    "mse": 0.02940877340734005,
+    "psnr_db": 15.315230888398428,
+    "psnr_infinite": false,
+    "ssim": 0.5417045950889587,
+    "lpips_alex": 0.2553262412548065,
+    "render_seconds": 0.0008057560189627111
+  },
+  {
+    "image_name": "00216.png",
+    "target_sha256": "f2a83231e9bcfd4c190cc2beb4ba5b222aa55c9d7523885311da000c1af13470",
+    "render_path": "renders/00216.png",
+    "render_sha256": "7b0da83a5e207677e57dc62b5f1c79507913fe6f490b3d507e1fb0e9c553da2c",
+    "mse": 0.0346575528383255,
+    "psnr_db": 14.602021059709855,
+    "psnr_infinite": false,
+    "ssim": 0.513031005859375,
+    "lpips_alex": 0.24874214828014374,
+    "render_seconds": 0.0007515690522268414
+  },
+  {
+    "image_name": "00224.png",
+    "target_sha256": "e2d7e0777e3cf353ef3ed713bcd4490adf64e0145671d914d1d6a07718cbe910",
+    "render_path": "renders/00224.png",
+    "render_sha256": "d4b4a49d3d02a46cca4528879ee68b41ac8b03730482bb73149e32cab6a811cc",
+    "mse": 0.03586907684803009,
+    "psnr_db": 14.452798004906246,
+    "psnr_infinite": false,
+    "ssim": 0.5082547664642334,
+    "lpips_alex": 0.24567614495754242,
+    "render_seconds": 0.014090466953348368
+  }
+]

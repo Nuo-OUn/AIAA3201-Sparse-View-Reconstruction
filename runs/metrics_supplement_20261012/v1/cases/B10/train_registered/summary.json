@@ -1,0 +1,36 @@
+{
+  "status": "complete",
+  "split": "train",
+  "diagnostic": true,
+  "inputs": {
+    "plan_sha256": "e9d76760523ffde79436b633852a47f52c5f6df42ba69a1ec19a9200b89c5f2e",
+    "model_hashes": {
+      "hierarchy.ply": "7077249321c8cc1aea9856072784823a6a986b492a3d7517446f22fe01d82562",
+      "metadata.json": "749d0b8b252197f9c4b6beadbf8d36dadfa78764b52a5190a0392f50d281d896",
+      "sparse/0/cameras.bin": "df78e0192277d2501c9621677dbcfbd3347ec466eb76ce696f4032f64c71f14e",
+      "sparse/0/images.bin": "4e0cae1738c715be8f4d086bfabe1db15cdfd5d329f49a0f6db46917526716a0"
+    },
+    "script_sha256": "d8b2d3787bfa42592e8365139f79c7fa89be8b804dd8a739bf3f6995ec8318f3",
+    "dataset_fingerprint": "a02a073a77514a7c914b1ea46dc14f19f3923a3cc9f4067cf800cfe7f7c499f5",
+    "scene": "Waymo-405841",
+    "case": "B10",
+    "metric_protocol": "Unchanged pinned project renderers: float RGB PSNR, 3DGS SSIM, LPIPS-Alex v0.1",
+    "targets_sha256": "87b49ed1fa455cfd71fb86ca6c96d4a51d54187728766ecf0985057da1a38e43",
+    "scope": "registered_estimated_cameras"
+  },
+  "metrics": {
+    "frames": 31,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 28.112748847084553,
+    "psnr_infinite": false,
+    "ssim": 0.8842167296717244,
+    "lpips_alex": 0.1955750683142293
+  },
+  "per_frame_sha256": "4bb9c894ae92e2973877de26f6714cbbffd9ac9e36d5ec13d25f98bcd458357e",
+  "evaluation_seconds_this_attempt": 2.7827504229499027,
+  "reference_poses_used_only_for_render_evaluation": false,
+  "model_updated": false,
+  "exposure_fit": false,
+  "not_historical_loss": true,
+  "not_a_generalization_score": true
+}

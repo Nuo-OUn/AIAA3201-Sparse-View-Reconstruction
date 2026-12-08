@@ -1,0 +1,108 @@
+{
+  "status": "complete",
+  "schema_version": 1,
+  "scene": "Re10k-1",
+  "split": "validation",
+  "evaluation_protocol": "project4-content-disjoint-validation-v1",
+  "evaluation_protocol_sha256": "75819b584e9d83ee2f96794f10aa32ef7920c8969709b08e64fc559220f6348c",
+  "coverage": {
+    "selected": 11,
+    "original_validation": 35
+  },
+  "metrics": {
+    "psnr_db": 14.898217061754961,
+    "ssim": 0.5122274268757213,
+    "lpips_alex": 0.1750216788866303,
+    "frames": 11,
+    "aggregation": "arithmetic_mean_per_image"
+  },
+  "validation_names": [
+    "00020.png",
+    "00028.png",
+    "00036.png",
+    "00044.png",
+    "00140.png",
+    "00148.png",
+    "00156.png",
+    "00164.png",
+    "00260.png",
+    "00268.png",
+    "00276.png"
+  ],
+  "source_evaluation": "/hpc2hdd/home/hyan904/project/Project_4/runs/metrics_supplement_20261012/v1/cases/B24/validation_raw",
+  "source_summary_sha256": "0c04419b716318f5423ccbd979e4b1491fc4bd2228bb35cb2011e6624001f2e0",
+  "source_per_frame_sha256": "99cfa0e79e11477588a6c40efd90ef0f22784afd1908c0ad9b7ac403a70040d9",
+  "per_frame_render_paths_relative_to": "/hpc2hdd/home/hyan904/project/Project_4/runs/metrics_supplement_20261012/v1/cases/B24/validation_raw",
+  "source_metric_protocol": {
+    "rgb": "processed_RGB_float_0_to_1_no_extra_resize_no_mask_no_exposure_fit",
+    "psnr": "-10log10_RGB_MSE_per_image",
+    "ssim": "pinned_3DGS_Gaussian11_sigma1.5_zero_padding",
+    "lpips": "AlexNet_v0.1_RGB_minus1_to1",
+    "main_metrics_before_PNG_quantization": true
+  },
+  "source_model_inputs": {
+    "schema_version": 2,
+    "plan_hash": "7a12cd5f415360ff5781ef28ba8ce8ea8b274969e05402d2fe3a02d30581847f",
+    "ply_sha256": "2c12a7aca503fffa17fdfba3cd1646507e2d64edc08616f159eb55b345baa566",
+    "training_protocol_hash": "737a0e9c200f7ac193ce2e15e7f9306e4d9f793c17887a2d39ccf36fd06d9332",
+    "iteration": 13000,
+    "snapshot_metadata_hash": "7c971bab5226d2e24cb7bb2b7c7772776d1daba896f770e249fd9ea800f970cc",
+    "run_config_hash": "837b5ac320ebe3e5fd8fdddbebe467469497d4fdffdb58cf3ee24e7dea6242fa",
+    "diagnostic": false,
+    "implementation_sha256": {
+      "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+      "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+      "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+      "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+    }
+  },
+  "pose_metrics_unchanged": {
+    "common_frames": 5,
+    "estimated_frames": 5,
+    "reference_frames": 10,
+    "registration_rate": 0.5,
+    "ate_rmse": 0.0038334499331007963,
+    "ate_mean": 0.0035989889830247202,
+    "ate_median": 0.003729825735742148,
+    "rotation_mean_deg": 0.8799691168310588,
+    "rotation_median_deg": 0.8619919207686374,
+    "frame_names": [
+      "00001.png",
+      "00121.png",
+      "00211.png",
+      "00241.png",
+      "00271.png"
+    ],
+    "translation_errors": [
+      0.002091938402875956,
+      0.004707228920050026,
+      0.0021266349027431073,
+      0.005339316953712367,
+      0.003729825735742148
+    ],
+    "rotation_errors_deg": [
+      0.6798723907412133,
+      0.7898816550159024,
+      0.8619919207686374,
+      0.9633290270658165,
+      1.104770590563724
+    ],
+    "reference_kind": "SfM_reference_nonmetric",
+    "translation_units": "reference_trajectory_units",
+    "attempted_frames": 10,
+    "missing_names": [
+      "00031.png",
+      "00061.png",
+      "00091.png",
+      "00151.png",
+      "00181.png"
+    ]
+  },
+  "metric_values_recomputed_from_images": false,
+  "only_membership_and_aggregation_changed": true,
+  "training_modified": false,
+  "model_modified": false,
+  "gpu_seconds": 0,
+  "prior_observation_disclosure": "Old Re10k35 validation included24 training duplicates; only approved11 enter new tuning tables. Prior test observation is still disclosed; these are not new unseen scenes.",
+  "per_frame_sha256": "9c76b4c6c4b13eb2ef76db9d2cebb5b0610b2da43a898509573024894a1931ea"
+}

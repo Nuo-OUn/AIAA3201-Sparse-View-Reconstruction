@@ -1,0 +1,64 @@
+{
+  "status": "complete",
+  "id": "B03",
+  "scene": "Waymo-405841",
+  "label": "vggt_omega+3DGS",
+  "model_hashes": {
+    "point_cloud.ply": "ae81a83dabdfe8c919de16ac72aaa4fee5fd768fd975d6a3ad2d20ffd888e3aa"
+  },
+  "selection_unchanged": true,
+  "train_registered": {
+    "frames": 149,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 29.930595313284535,
+    "psnr_infinite": false,
+    "ssim": 0.9042185208941466,
+    "lpips_alex": 0.11808297358103247
+  },
+  "train_input_reference": {
+    "frames": 149,
+    "aggregation": "arithmetic_mean_per_image",
+    "psnr_db": 16.799941034780602,
+    "psnr_infinite": false,
+    "ssim": 0.5578055333771161,
+    "lpips_alex": 0.35910234515298933
+  },
+  "registered_frames": 149,
+  "attempted_training_frames": 149,
+  "coverage": 1.0,
+  "validation": {
+    "status": "AVAILABLE",
+    "iteration": 30000,
+    "metrics": {
+      "psnr_db": 16.779123718581317,
+      "ssim": 0.5582131242752075,
+      "lpips_alex": 0.3619616138935089,
+      "frames": 25,
+      "aggregation": "arithmetic_mean_per_image"
+    },
+    "coverage": {
+      "selected": 25,
+      "original_validation": 25
+    },
+    "source": "runs/part1/Waymo-405841/vggt_omega/gs/evaluation/validation/iteration_30000",
+    "approved_summary": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt_omega/gs/iteration_30000/summary.json",
+    "approved_summary_sha256": "e3e17e650a2d0ce532c1abc2d32de584c02b47dc4b2fb4caa5be295b5a38e085",
+    "model_ply_sha256": "ae81a83dabdfe8c919de16ac72aaa4fee5fd768fd975d6a3ad2d20ffd888e3aa",
+    "same_model_as_test": true
+  },
+  "historical_loss": {
+    "status": "ALREADY_RECORDED",
+    "final_loss": {
+      "status": "AVAILABLE",
+      "kind": "raw_single_sampled_real_view_before_update_not_EMA",
+      "iteration": 30000,
+      "real_loss": 0.019615624099969864,
+      "l1": 0.010271366685628891,
+      "ssim": 0.9430073499679565,
+      "formula": "(1 - 0.2) * L1 + 0.2 * (1 - SSIM)",
+      "not_full_train_set_metric": true,
+      "source": "runs/part1/Waymo-405841/vggt_omega/gs/training_trace.json"
+    }
+  },
+  "elapsed_seconds": 37.91740849905182
+}

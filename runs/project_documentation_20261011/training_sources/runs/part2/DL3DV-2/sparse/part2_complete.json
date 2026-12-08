@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "part": "part2",
+  "method": "i3dgs",
+  "setting": "sparse",
+  "protocol_hash": "499f8ecfb964742776635fdb7ed0e05521a4652eeb7b704393a32fa5262e644d",
+  "dataset_fingerprint": "20fbdbbb3409de60a370ffc3746d9c703635648adc4f74e0d1c53bf0d27f3d3f",
+  "attempted_frames": 11,
+  "registered_frames": 11,
+  "registration_rate": 1.0,
+  "missing_names": [],
+  "registration_definition": "exported_keyframes/input_RGB; redundant skipped frames are also absent; consult native.log for failure reasons",
+  "diagnostic": false,
+  "reconstruction_seconds": 24.933043956989422,
+  "export_seconds": 1.1630043879849836,
+  "geometry": {
+    "hierarchy_nodes": 38158,
+    "eligible_leaf_points": 34439,
+    "exported_points": 34439,
+    "min_opacity": 0.05,
+    "max_points": 250000,
+    "seed": 2026,
+    "geometry_is_surface_ground_truth": false
+  },
+  "held_out_evaluation": "separate_independent_evaluator",
+  "resume_supported": false
+}

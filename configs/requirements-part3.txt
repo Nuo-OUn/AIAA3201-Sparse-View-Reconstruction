@@ -1,0 +1,12 @@
+# Separate generation environment; standard GS rendering/fitting uses envs/part1.
+numpy==1.26.4
+Pillow==11.1.0
+diffusers==0.25.1
+transformers==4.38.0
+peft==0.9.0
+huggingface-hub==0.25.1
+accelerate==0.28.0
+einops==0.8.1
+safetensors==0.5.3
+cupy-cuda12x==13.4.1
+opencv-python-headless==4.11.0.86

@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "name": "QSS-Frame Scale399",
+  "mode": "PREPARE_ONLY",
+  "submission_authorized": false,
+  "updates_per_model": 1000,
+  "training_seed": 20261023,
+  "training_global_conditions": 4,
+  "training_global_video_versions": 8,
+  "training_models": {
+    "G1": [
+      "Normal",
+      "Normal"
+    ],
+    "W0": [
+      "Normal",
+      "Reverse_or_Nonuniform"
+    ]
+  },
+  "training_views": [
+    3,
+    6,
+    9
+  ],
+  "training_stages": [
+    7000,
+    17000,
+    27000
+  ],
+  "learning_rate": 1e-05,
+  "consistency_weight": 0,
+  "official_fresh_base": true,
+  "same_initial_lora": true,
+  "training_actual_video_versions_per_model": 8000,
+  "reconstruction_iterations": 30000,
+  "repair_at_iterations": [
+    7000,
+    17000,
+    27000
+  ],
+  "generation_seed": 43,
+  "frames_per_clip": 49,
+  "resolution": [
+    480,
+    720
+  ],
+  "diffusion_sampling_steps": 50,
+  "main_methods": [
+    "G1_Normal",
+    "W0_Normal",
+    "Random_Frame",
+    "QSS_Frame"
+  ],
+  "main_cases": 336,
+  "ood_cases": 63,
+  "candidate_protocol": "fixed_W0_1000_three_mode_reference_trajectory",
+  "reference_stop": "after27000repair; noformal30keval",
+  "fixed_reference_support_tasks": 147,
+  "candidate_modes": [
+    "normal",
+    "reverse",
+    "nonuniform"
+  ],
+  "candidate_alignment": "exact physical camera identity; Normal targetcamera set",
+  "random_granularity": "one candidate per physical camera",
+  "selection": "per-camera argmax",
+  "selected_pixels": "exact original candidate",
+  "inference_target_GT": false,
+  "DP": false,
+  "fusion": false,
+  "qss_backbone": "frozen DINOv2 ViTB/14",
+  "qss_head": "3848-128-GELU-32-GELU-1",
+  "qss_input_resize": [
+    336,
+    504
+  ],
+  "qss_seed": 20261106,
+  "qss_epochs_max": 200,
+  "qss_patience": 20,
+  "qss_learning_rate": 0.001,
+  "qss_weight_decay": 0.0001,
+  "qss_batch_pairs": 512,
+  "qss_ranking": "original normalized RGB-MAE+LPIPS; contradictorypairs ignored",
+  "qss_normalization": "training91scenes only",
+  "qss_validation": "scene-isolated21scenes",
+  "evaluation": "direct3DGS renders; PSNR/SSIM/LPIPS-VGG; scenes equal; views separate",
+  "result_checkpoint": "fixed1000; no test-driven checkpointselection",
+  "sparse_reference_rule": "frozen camera_splits.json; identical G1/W0 and allformalmethods",
+  "accounts": [
+    "owner_a",
+    "owner_b"
+  ],
+  "account_gpu_limit_including_pending": 8,
+  "total_gpu_limit": 16,
+  "reconstruction_partition": "emergency_gpu",
+  "reconstruction_gpus_per_task": 1,
+  "training_gpus_per_model": 4,
+  "allocation_limit_hours": 9,
+  "allocation_limit_is_not_ETA": true,
+  "priority_views": [
+    6,
+    3,
+    9
+  ],
+  "only_offline_ablations": [
+    "without_reference",
+    "without_defect",
+    "without_camera",
+    "rgb_only",
+    "lpips_only"
+  ]
+}

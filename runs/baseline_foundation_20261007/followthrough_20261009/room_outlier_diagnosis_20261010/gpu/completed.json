@@ -1,0 +1,1410 @@
+{
+  "status": "COMPLETE_READ_ONLY_CAUSAL_RENDER_DIAGNOSIS",
+  "job_id": "12966504",
+  "GPU": "NVIDIA A40",
+  "torch": "2.6.0+cu124",
+  "separate_SH_native_default": false,
+  "wall_seconds": 31.709062646958046,
+  "models": {
+    "official_30000": {
+      "model": {
+        "path": "/hpc2hdd/home/hyan904/project/Project_4/runs/baseline_foundation_20261007/official_gs_room/full/model/point_cloud/iteration_30000/point_cloud.ply",
+        "bytes": 324548468,
+        "sha256": "458347566239aa8eeb7f8534aad14459c2ddb88e49e416a609076df37cf254f7"
+      },
+      "unmodified": {
+        "path": "/hpc2hdd/home/hyan904/project/Project_4/runs/baseline_foundation_20261007/followthrough_20261009/room_outlier_diagnosis_20261010/gpu/official_30000/unmodified.png",
+        "sha256": "5d303773658b85be935b996350d1bf0ebb3f9a45ee2a837c77bc4377a42efd8c",
+        "RGB_sha256": "ce2c703adb50db3ecd91b03f198a187388956cc4c27144b51a29d5f8a24b13cb"
+      },
+      "diagnostic_metric": {
+        "MSE_RGB_PNG": 0.0005824151759658473,
+        "PSNR_RGB_PNG": 32.34767317155947
+      },
+      "point_count": 1308657,
+      "saved_PNG_replay": {
+        "RGB_exact_equal": true,
+        "max_channel_difference": 0,
+        "different_channels": 0,
+        "source": {
+          "path": "/hpc2hdd/home/hyan904/project/Project_4/runs/baseline_foundation_20261007/official_gs_room/full/model/test/ours_30000/renders/00013.png",
+          "bytes": 1505392,
+          "sha256": "5d303773658b85be935b996350d1bf0ebb3f9a45ee2a837c77bc4377a42efd8c"
+        }
+      },
+      "all_candidates_disabled": {
+        "ids": [
+          51890,
+          101044,
+          157971,
+          175504,
+          189437,
+          220409,
+          234040,
+          235305,
+          235726,
+          235851,
+          236059,
+          265772,
+          265777,
+          366909,
+          381634,
+          395033,
+          407456,
+          422473,
+          464894,
+          538772,
+          539889,
+          540154,
+          566248,
+          787403,
+          837355,
+          982055,
+          1205228,
+          1213612,
+          1255768,
+          1276327,
+          1286033
+        ],
+        "render_change": {
+          "exact_equal": false,
+          "max_abs": 0.005441486835479736,
+          "RMS": 0.00028102332204873933
+        },
+        "diagnostic_metric": {
+          "MSE_RGB_PNG": 0.0005818103710896562,
+          "PSNR_RGB_PNG": 32.35218541482111
+        },
+        "image": {
+          "path": "/hpc2hdd/home/hyan904/project/Project_4/runs/baseline_foundation_20261007/followthrough_20261009/room_outlier_diagnosis_20261010/gpu/official_30000/diagnostic_without_candidates.png",
+          "sha256": "0d2c4ad2243f3ffe94b3c929a33a36c70fdb823ddf5be5416ed2fa12d8ccb129",
+          "RGB_sha256": "293ca1a177ad9559921a1cb938316d2709708cb6d2d9e40caeea55b99aa31028"
+        }
+      },
+      "opacity_restored_exact": true,
+      "candidate_trials": [
+        {
+          "id": 51890,
+          "native_radius": 23768,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 101044,
+          "native_radius": 1162,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 157971,
+          "native_radius": 951,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 175504,
+          "native_radius": 5534,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 189437,
+          "native_radius": 1064,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 220409,
+          "native_radius": 5815,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 234040,
+          "native_radius": 3418,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 235305,
+          "native_radius": 2127,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 235726,
+          "native_radius": 2252,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 235851,
+          "native_radius": 4179,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 236059,
+          "native_radius": 2154,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 265772,
+          "native_radius": 3133,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 265777,
+          "native_radius": 3112,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 366909,
+          "native_radius": 5649,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 381634,
+          "native_radius": 1463,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 395033,
+          "native_radius": 803,
+          "render_change": {
+            "exact_equal": false,
+            "max_abs": 0.0025538206100463867,
+            "RMS": 2.3424491172706326e-05
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005823605821116266,
+            "PSNR_RGB_PNG": 32.34808028528049
+          }
+        },
+        {
+          "id": 407456,
+          "native_radius": 2186,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 422473,
+          "native_radius": 1718,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 464894,
+          "native_radius": 2649,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 538772,
+          "native_radius": 1728,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 539889,
+          "native_radius": 7966,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 540154,
+          "native_radius": 2701,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 566248,
+          "native_radius": 3711,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 787403,
+          "native_radius": 810,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 837355,
+          "native_radius": 1942,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 982055,
+          "native_radius": 5786,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 1205228,
+          "native_radius": 625,
+          "render_change": {
+            "exact_equal": false,
+            "max_abs": 0.005405068397521973,
+            "RMS": 0.00021629799282494132
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005820546573359112,
+            "PSNR_RGB_PNG": 32.35036231389926
+          }
+        },
+        {
+          "id": 1213612,
+          "native_radius": 5991,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 1255768,
+          "native_radius": 738,
+          "render_change": {
+            "exact_equal": false,
+            "max_abs": 0.0032886266708374023,
+            "RMS": 0.00013839897635331552
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005822161012463217,
+            "PSNR_RGB_PNG": 32.349157882724455
+          }
+        },
+        {
+          "id": 1276327,
+          "native_radius": 752,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        },
+        {
+          "id": 1286033,
+          "native_radius": 820,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0005824151759658473,
+            "PSNR_RGB_PNG": 32.34767317155947
+          }
+        }
+      ],
+      "most_influential_by_render_RMS": [
+        {
+          "id": 1205228,
+          "RMS": 0.00021629799282494132
+        },
+        {
+          "id": 1255768,
+          "RMS": 0.00013839897635331552
+        },
+        {
+          "id": 395033,
+          "RMS": 2.3424491172706326e-05
+        }
+      ]
+    },
+    "project_30000": {
+      "model": {
+        "path": "/hpc2hdd/home/hyan904/project/Project_4/runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/training/point_cloud/iteration_30000/point_cloud.ply",
+        "bytes": 324972548,
+        "sha256": "121d24eadf867f1940f93c8d595062e088ee8dc4a6a53c3be6227787aab394e8"
+      },
+      "unmodified": {
+        "path": "/hpc2hdd/home/hyan904/project/Project_4/runs/baseline_foundation_20261007/followthrough_20261009/room_outlier_diagnosis_20261010/gpu/project_30000/unmodified.png",
+        "sha256": "baa07147eb4b637ed9a956262b3b56ad526a693a2d2e2cf13f11466f293c20e6",
+        "RGB_sha256": "4e3e8dd49d43f28e8732622abd9cda794470e15f583257cd67ece24f4ab45d5d"
+      },
+      "diagnostic_metric": {
+        "MSE_RGB_PNG": 0.002148300284903873,
+        "PSNR_RGB_PNG": 26.67905013958533
+      },
+      "point_count": 1310367,
+      "saved_PNG_replay": {
+        "RGB_exact_equal": true,
+        "max_channel_difference": 0,
+        "different_channels": 0,
+        "source": {
+          "path": "/hpc2hdd/home/hyan904/project/Project_4/runs/baseline_foundation_20261007/followthrough_20261009/gs_room_debug_v1/evaluation/model/test/ours_30000/renders/00013.png",
+          "bytes": 1438764,
+          "sha256": "baa07147eb4b637ed9a956262b3b56ad526a693a2d2e2cf13f11466f293c20e6"
+        }
+      },
+      "capture_parameter_equal": {
+        "_xyz": true,
+        "_features_dc": true,
+        "_features_rest": true,
+        "_scaling": true,
+        "_rotation": true,
+        "_opacity": true
+      },
+      "capture_vs_PLY_render": {
+        "exact_equal": true,
+        "max_abs": 0.0,
+        "RMS": 0.0
+      },
+      "native_vs_adapter_matrices": {
+        "world_view_transform": {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "RMS": 0.0
+        },
+        "projection_matrix": {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "RMS": 0.0
+        },
+        "full_proj_transform": {
+          "exact_equal": true,
+          "max_abs": 0.0,
+          "RMS": 0.0
+        },
+        "camera_center": {
+          "exact_equal": false,
+          "max_abs": 2.384185791015625e-07,
+          "RMS": 1.9466795466607238e-07
+        }
+      },
+      "native_vs_adapter_render": {
+        "exact_equal": false,
+        "max_abs": 1.7881393432617188e-07,
+        "RMS": 1.8736581508407134e-08
+      },
+      "all_candidates_disabled": {
+        "ids": [
+          175922,
+          189968,
+          204168,
+          204978,
+          205206,
+          205903,
+          206007,
+          222154,
+          232634,
+          236596,
+          295909,
+          466817,
+          518799,
+          524636,
+          716395,
+          760496,
+          760848,
+          760881,
+          1002918,
+          1025787,
+          1041157,
+          1053405,
+          1176629,
+          1208488,
+          1255680,
+          1269395
+        ],
+        "render_change": {
+          "exact_equal": false,
+          "max_abs": 0.3597045838832855,
+          "RMS": 0.041759986783220994
+        },
+        "diagnostic_metric": {
+          "MSE_RGB_PNG": 0.0005370780535564028,
+          "PSNR_RGB_PNG": 32.69962593694291
+        },
+        "image": {
+          "path": "/hpc2hdd/home/hyan904/project/Project_4/runs/baseline_foundation_20261007/followthrough_20261009/room_outlier_diagnosis_20261010/gpu/project_30000/diagnostic_without_candidates.png",
+          "sha256": "5d828484933fb4fe45423f62cf850dd6e5e95e8706ffc3db52246324209d3bfb",
+          "RGB_sha256": "7d29d5c43809d0b78f520e0d9b535de0a130a84573c96adabac85b93eecda34d"
+        }
+      },
+      "opacity_restored_exact": true,
+      "candidate_trials": [
+        {
+          "id": 175922,
+          "native_radius": 9037,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 189968,
+          "native_radius": 2181,
+          "render_change": {
+            "exact_equal": false,
+            "max_abs": 0.030545145273208618,
+            "RMS": 0.0018152535476409256
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002042855411465191,
+            "PSNR_RGB_PNG": 26.897623706289174
+          }
+        },
+        {
+          "id": 204168,
+          "native_radius": 1619,
+          "render_change": {
+            "exact_equal": false,
+            "max_abs": 0.02848869562149048,
+            "RMS": 0.005363396282265317
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002074245478857122,
+            "PSNR_RGB_PNG": 26.831398478484353
+          }
+        },
+        {
+          "id": 204978,
+          "native_radius": 3274,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 205206,
+          "native_radius": 1748,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 205903,
+          "native_radius": 8497,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 206007,
+          "native_radius": 3461,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 222154,
+          "native_radius": 5810,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 232634,
+          "native_radius": 1268,
+          "render_change": {
+            "exact_equal": false,
+            "max_abs": 0.01904076337814331,
+            "RMS": 0.0018559160887919076
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002025874045762441,
+            "PSNR_RGB_PNG": 26.933875594351523
+          }
+        },
+        {
+          "id": 236596,
+          "native_radius": 3003,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 295909,
+          "native_radius": 2472,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 466817,
+          "native_radius": 3988,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 518799,
+          "native_radius": 1483,
+          "render_change": {
+            "exact_equal": false,
+            "max_abs": 0.2699365019798279,
+            "RMS": 0.03588560910231113
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0006375170556254141,
+            "PSNR_RGB_PNG": 31.95508191968644
+          }
+        },
+        {
+          "id": 524636,
+          "native_radius": 1801,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 716395,
+          "native_radius": 2343,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 760496,
+          "native_radius": 4542,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 760848,
+          "native_radius": 8755,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 760881,
+          "native_radius": 4150,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 1002918,
+          "native_radius": 6330,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 1025787,
+          "native_radius": 10782,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 1041157,
+          "native_radius": 14965,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 1053405,
+          "native_radius": 6642,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 1176629,
+          "native_radius": 1037,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 1208488,
+          "native_radius": 702,
+          "render_change": {
+            "exact_equal": false,
+            "max_abs": 0.0038682222366333008,
+            "RMS": 0.00017167767110359486
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0021476490600267225,
+            "PSNR_RGB_PNG": 26.68036683747947
+          }
+        },
+        {
+          "id": 1255680,
+          "native_radius": 15863,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.002148300284903873,
+            "PSNR_RGB_PNG": 26.67905013958533
+          }
+        },
+        {
+          "id": 1269395,
+          "native_radius": 837,
+          "render_change": {
+            "exact_equal": false,
+            "max_abs": 0.002747476100921631,
+            "RMS": 4.260489205768242e-05
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0021482230916299847,
+            "PSNR_RGB_PNG": 26.679206194190208
+          }
+        }
+      ],
+      "most_influential_by_render_RMS": [
+        {
+          "id": 518799,
+          "RMS": 0.03588560910231113
+        },
+        {
+          "id": 204168,
+          "RMS": 0.005363396282265317
+        },
+        {
+          "id": 232634,
+          "RMS": 0.0018559160887919076
+        }
+      ]
+    },
+    "project_17165": {
+      "model": {
+        "path": "/hpc2hdd/home/hyan904/project/Project_4/archives/gs_room_debug_20261010/checkpoints/segment_0001_step_017165.pth",
+        "bytes": 943508159,
+        "sha256": "09911db813433df9b8abd44e123d912109067e20809bcc8a1232703f1742cbae"
+      },
+      "unmodified": {
+        "path": "/hpc2hdd/home/hyan904/project/Project_4/runs/baseline_foundation_20261007/followthrough_20261009/room_outlier_diagnosis_20261010/gpu/project_17165/unmodified.png",
+        "sha256": "6cb54716f227140afb5502d66c0033019a77e06ad61298d12e710c9c8e415892",
+        "RGB_sha256": "5d30f921018601c975f34918604b183dc72dcd6ed37e9660b9a6b0ac3fe83b6d"
+      },
+      "diagnostic_metric": {
+        "MSE_RGB_PNG": 0.0009772435184887776,
+        "PSNR_RGB_PNG": 30.09997201319244
+      },
+      "point_count": 1310367,
+      "all_candidates_disabled": {
+        "ids": [
+          157996,
+          159768,
+          175922,
+          189968,
+          204168,
+          205146,
+          205903,
+          206007,
+          206225,
+          206439,
+          222154,
+          232634,
+          236596,
+          265498,
+          295909,
+          339562,
+          421771,
+          518799,
+          524636,
+          525640,
+          538881,
+          568901,
+          760848,
+          1025787,
+          1041157,
+          1053405,
+          1275602
+        ],
+        "render_change": {
+          "exact_equal": false,
+          "max_abs": 0.19697339832782745,
+          "RMS": 0.01828109704860433
+        },
+        "diagnostic_metric": {
+          "MSE_RGB_PNG": 0.000658678841361324,
+          "PSNR_RGB_PNG": 31.81326287108979
+        },
+        "image": {
+          "path": "/hpc2hdd/home/hyan904/project/Project_4/runs/baseline_foundation_20261007/followthrough_20261009/room_outlier_diagnosis_20261010/gpu/project_17165/diagnostic_without_candidates.png",
+          "sha256": "d9c26b935e2614967d75057cecbc9e7ebd1a5f7ed44ce4b3c9748a839f5ce46b",
+          "RGB_sha256": "17e37d64c8ac0233f64fdfcd842e4b3ec9327f00af350dfd33e484d275377213"
+        }
+      },
+      "opacity_restored_exact": true,
+      "candidate_trials": [
+        {
+          "id": 157996,
+          "native_radius": 2224,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 159768,
+          "native_radius": 4471,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 175922,
+          "native_radius": 9560,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 189968,
+          "native_radius": 3367,
+          "render_change": {
+            "exact_equal": false,
+            "max_abs": 0.022029653191566467,
+            "RMS": 0.002077820680989819
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009157814357813792,
+            "PSNR_RGB_PNG": 30.38208164498456
+          }
+        },
+        {
+          "id": 204168,
+          "native_radius": 1144,
+          "render_change": {
+            "exact_equal": false,
+            "max_abs": 0.07086845487356186,
+            "RMS": 0.007267889326743231
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0007820468181443722,
+            "PSNR_RGB_PNG": 31.067672466164737
+          }
+        },
+        {
+          "id": 205146,
+          "native_radius": 3287,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 205903,
+          "native_radius": 9122,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 206007,
+          "native_radius": 3385,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 206225,
+          "native_radius": 1605,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 206439,
+          "native_radius": 5691,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 222154,
+          "native_radius": 7215,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 232634,
+          "native_radius": 1314,
+          "render_change": {
+            "exact_equal": false,
+            "max_abs": 0.016719207167625427,
+            "RMS": 0.0019742884578500403
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.000932080987301256,
+            "PSNR_RGB_PNG": 30.30546350725465
+          }
+        },
+        {
+          "id": 236596,
+          "native_radius": 3193,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 265498,
+          "native_radius": 3745,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 295909,
+          "native_radius": 2677,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 339562,
+          "native_radius": 8683,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 421771,
+          "native_radius": 2603,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 518799,
+          "native_radius": 1697,
+          "render_change": {
+            "exact_equal": false,
+            "max_abs": 0.08154341578483582,
+            "RMS": 0.007483013858933037
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0007946394177816402,
+            "PSNR_RGB_PNG": 30.998298957361566
+          }
+        },
+        {
+          "id": 524636,
+          "native_radius": 2464,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 525640,
+          "native_radius": 5379,
+          "render_change": {
+            "exact_equal": false,
+            "max_abs": 0.0013331770896911621,
+            "RMS": 8.297167240554118e-06
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772295877307163,
+            "PSNR_RGB_PNG": 30.100033922986288
+          }
+        },
+        {
+          "id": 538881,
+          "native_radius": 2855,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 568901,
+          "native_radius": 2831,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 760848,
+          "native_radius": 6583,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 1025787,
+          "native_radius": 7832,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 1041157,
+          "native_radius": 12698,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 1053405,
+          "native_radius": 6971,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        },
+        {
+          "id": 1275602,
+          "native_radius": 1400,
+          "render_change": {
+            "exact_equal": true,
+            "max_abs": 0.0,
+            "RMS": 0.0
+          },
+          "diagnostic_metric": {
+            "MSE_RGB_PNG": 0.0009772435184887776,
+            "PSNR_RGB_PNG": 30.09997201319244
+          }
+        }
+      ],
+      "most_influential_by_render_RMS": [
+        {
+          "id": 518799,
+          "RMS": 0.007483013858933037
+        },
+        {
+          "id": 204168,
+          "RMS": 0.007267889326743231
+        },
+        {
+          "id": 189968,
+          "RMS": 0.002077820680989819
+        }
+      ]
+    }
+  },
+  "original_models_unchanged": true,
+  "official_result_replacement": false,
+  "source_versions": {
+    "path": "/hpc2hdd/home/hyan904/project/Project_4/scripts/baseline_foundation_20261007/gs_room_outlier_render_20261010.py",
+    "bytes": 13274,
+    "sha256": "626a5a9a394e62e564a2611112b16fe10ffff5d05adfcae26a39e91edef70a39"
+  },
+  "limitations": "Single inspected image/model seeds; opacity ablations are diagnostic interventions, not approved repairs or fair benchmark results."
+}

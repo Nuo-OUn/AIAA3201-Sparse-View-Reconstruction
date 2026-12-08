@@ -1,0 +1,2350 @@
+{
+  "status": "complete",
+  "completed_beijing": "2026-10-12T14:16:48.541939+08:00",
+  "stage": 1,
+  "model_selection_unchanged": true,
+  "frozen_test_results_unchanged": true,
+  "new_training": false,
+  "new_validation_models": 15,
+  "training_models": 24,
+  "raw_native_loss_recovered": false,
+  "GPU_batch_elapsed_seconds": 505.7825956949964,
+  "cost_cny": 0,
+  "plan_sha256": "e9d76760523ffde79436b633852a47f52c5f6df42ba69a1ec19a9200b89c5f2e",
+  "rows": [
+    {
+      "id": "B01",
+      "part": "part1",
+      "scene": "Waymo-405841",
+      "label": "colmap+3DGS",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part1/Waymo-405841/colmap/gs",
+      "model_hashes": {
+        "point_cloud.ply": "d8b6efba34b47aaeb7bc1d7783b46e3a58f3a2d96d78d2438730cbf1c3d7c088"
+      },
+      "seed": 2026,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 149,
+      "original_input_frames": 149,
+      "train_registered": {
+        "metrics": {
+          "frames": 149,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 34.68192507902272,
+          "psnr_infinite": false,
+          "ssim": 0.9578786024311244,
+          "lpips_alex": 0.05882096020567337
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B01/train_registered",
+        "summary_sha256": "49bb0fedf173951864badcdd661ee2730c98bf0956a39d484a82209453ebcfdd",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 149,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 16.87116140056278,
+          "psnr_infinite": false,
+          "ssim": 0.54125432100072,
+          "lpips_alex": 0.3384817098611153
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B01/train_input_reference",
+        "summary_sha256": "433bc69fe9d702367e7f57039c51c047fb614614c04230741420a5af8e845899",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 16.84131258105042,
+          "ssim": 0.541526665687561,
+          "lpips_alex": 0.3399238979816437,
+          "frames": 25,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/colmap/gs/iteration_30000/summary.json",
+        "summary_sha256": "17e2f627003e38b0fd29345318856322ba71d91ca3b0e97a9c3739a8d0034859",
+        "reused": true
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 16.944452408556373,
+          "ssim": 0.542456556558609,
+          "lpips_alex": 0.3368860042095184,
+          "frames": 25,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part1/Waymo-405841/colmap/gs/evaluation/test/iteration_30000/summary.json",
+        "model_inputs": {
+          "plan_hash": "0af814a2886e383a6b61ebbeb156d2b489378bb6101227c3f446cf2d4a6794ee",
+          "ply_sha256": "d8b6efba34b47aaeb7bc1d7783b46e3a58f3a2d96d78d2438730cbf1c3d7c088",
+          "training_protocol_hash": "abc49d4b9f931e03aa204a5e55ba7ebad13eec085bb8090dd3f15251f5dbc23f",
+          "iteration": 30000
+        },
+        "coverage": {
+          "selected": 25,
+          "original_test": 25
+        }
+      },
+      "historical_loss": {
+        "status": "ALREADY_RECORDED",
+        "final_loss": {
+          "status": "AVAILABLE",
+          "kind": "raw_single_sampled_real_view_before_update_not_EMA",
+          "iteration": 30000,
+          "real_loss": 0.013034513220191002,
+          "l1": 0.007759619504213333,
+          "ssim": 0.9658659100532532,
+          "formula": "(1 - 0.2) * L1 + 0.2 * (1 - SSIM)",
+          "not_full_train_set_metric": true,
+          "source": "runs/part1/Waymo-405841/colmap/gs/training_trace.json"
+        }
+      }
+    },
+    {
+      "id": "B02",
+      "part": "part1",
+      "scene": "Waymo-405841",
+      "label": "vggt+3DGS",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part1/Waymo-405841/vggt/gs",
+      "model_hashes": {
+        "point_cloud.ply": "11078dd52340c4423e9e2aa72fd0895b80f668c42f7e9e5e2672605f45dda8db"
+      },
+      "seed": 2026,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 149,
+      "original_input_frames": 149,
+      "train_registered": {
+        "metrics": {
+          "frames": 149,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 29.108799928340318,
+          "psnr_infinite": false,
+          "ssim": 0.8840009926149509,
+          "lpips_alex": 0.14304180098260008
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B02/train_registered",
+        "summary_sha256": "01b9e6fbc8c41ca1977f108a90b32a4083db7df9714467ed0cc34f680409e768",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 149,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 17.32650035454358,
+          "psnr_infinite": false,
+          "ssim": 0.5612885407953454,
+          "lpips_alex": 0.35914508348343355
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B02/train_input_reference",
+        "summary_sha256": "33fba0b12757d095fe3251f2db7043ac922e673c53f9d611134be71a8f6fcffa",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 17.243835813745285,
+          "ssim": 0.5592207849025727,
+          "lpips_alex": 0.36101154088973997,
+          "frames": 25,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt/gs/iteration_30000/summary.json",
+        "summary_sha256": "5d354ef701f1813212929c3242a34e9f96ecaaae23e3391efcd29b55762d5c76",
+        "reused": true
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 17.434165177871684,
+          "ssim": 0.56353280544281,
+          "lpips_alex": 0.35872673988342285,
+          "frames": 25,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part1/Waymo-405841/vggt/gs/evaluation/test/iteration_30000/summary.json",
+        "model_inputs": {
+          "plan_hash": "94c188df499413677168326522f806cc59d4f3fdfb95e140a79ce8faa3c07788",
+          "ply_sha256": "11078dd52340c4423e9e2aa72fd0895b80f668c42f7e9e5e2672605f45dda8db",
+          "training_protocol_hash": "e5796b74bf84654674ec6a497167c1b305673880bde293cb8ae2ce1eb202ec08",
+          "iteration": 30000
+        },
+        "coverage": {
+          "selected": 25,
+          "original_test": 25
+        }
+      },
+      "historical_loss": {
+        "status": "ALREADY_RECORDED",
+        "final_loss": {
+          "status": "AVAILABLE",
+          "kind": "raw_single_sampled_real_view_before_update_not_EMA",
+          "iteration": 30000,
+          "real_loss": 0.01818257011473179,
+          "l1": 0.009910263121128082,
+          "ssim": 0.9487282037734985,
+          "formula": "(1 - 0.2) * L1 + 0.2 * (1 - SSIM)",
+          "not_full_train_set_metric": true,
+          "source": "runs/part1/Waymo-405841/vggt/gs/training_trace.json"
+        }
+      }
+    },
+    {
+      "id": "B03",
+      "part": "part1",
+      "scene": "Waymo-405841",
+      "label": "vggt_omega+3DGS",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part1/Waymo-405841/vggt_omega/gs",
+      "model_hashes": {
+        "point_cloud.ply": "ae81a83dabdfe8c919de16ac72aaa4fee5fd768fd975d6a3ad2d20ffd888e3aa"
+      },
+      "seed": 2026,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 149,
+      "original_input_frames": 149,
+      "train_registered": {
+        "metrics": {
+          "frames": 149,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 29.930595313284535,
+          "psnr_infinite": false,
+          "ssim": 0.9042185208941466,
+          "lpips_alex": 0.11808297358103247
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B03/train_registered",
+        "summary_sha256": "f695673c55099fb1263288cfcd13c1f0fc7d4bd1e3261e06d59346a11505ad48",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 149,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 16.799941034780602,
+          "psnr_infinite": false,
+          "ssim": 0.5578055333771161,
+          "lpips_alex": 0.35910234515298933
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B03/train_input_reference",
+        "summary_sha256": "00897bd13b8e0d69bd1790fe4b7612bc58c0596c66275ae3ea7e549d750e99f4",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 16.779123718581317,
+          "ssim": 0.5582131242752075,
+          "lpips_alex": 0.3619616138935089,
+          "frames": 25,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/project_documentation_20261011/validation_tables/part1/Waymo-405841/vggt_omega/gs/iteration_30000/summary.json",
+        "summary_sha256": "e3e17e650a2d0ce532c1abc2d32de584c02b47dc4b2fb4caa5be295b5a38e085",
+        "reused": true
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 16.87820419949892,
+          "ssim": 0.5583471536636353,
+          "lpips_alex": 0.3624609065055847,
+          "frames": 25,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part1/Waymo-405841/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+        "model_inputs": {
+          "plan_hash": "501875c3dcecc1b6fa8565a8da42386fd8ee2a5920f6da50d478c63ebb90aa5e",
+          "ply_sha256": "ae81a83dabdfe8c919de16ac72aaa4fee5fd768fd975d6a3ad2d20ffd888e3aa",
+          "training_protocol_hash": "692c2bae95a032ec9decf552c9020a1f20ee018e1bfabd47adfef1437fb04aa2",
+          "iteration": 30000
+        },
+        "coverage": {
+          "selected": 25,
+          "original_test": 25
+        }
+      },
+      "historical_loss": {
+        "status": "ALREADY_RECORDED",
+        "final_loss": {
+          "status": "AVAILABLE",
+          "kind": "raw_single_sampled_real_view_before_update_not_EMA",
+          "iteration": 30000,
+          "real_loss": 0.019615624099969864,
+          "l1": 0.010271366685628891,
+          "ssim": 0.9430073499679565,
+          "formula": "(1 - 0.2) * L1 + 0.2 * (1 - SSIM)",
+          "not_full_train_set_metric": true,
+          "source": "runs/part1/Waymo-405841/vggt_omega/gs/training_trace.json"
+        }
+      }
+    },
+    {
+      "id": "B04",
+      "part": "part1",
+      "scene": "DL3DV-2",
+      "label": "colmap+3DGS",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part1/DL3DV-2/colmap/gs",
+      "model_hashes": {
+        "point_cloud.ply": "2271bcce465b799309962fdf10ab88844a67f5b533b3175002884e7636b52d31"
+      },
+      "seed": 2026,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 229,
+      "original_input_frames": 229,
+      "train_registered": {
+        "metrics": {
+          "frames": 229,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 34.06603780271253,
+          "psnr_infinite": false,
+          "ssim": 0.9726169491959451,
+          "lpips_alex": 0.018828256446136137
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B04/train_registered",
+        "summary_sha256": "e9282b50fc06a3483309bdc851e30dc660f5579ac94b18ff7392f6a4a9eed3a8",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 229,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 25.672240114876576,
+          "psnr_infinite": false,
+          "ssim": 0.8446842853679407,
+          "lpips_alex": 0.039853406004510074
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B04/train_input_reference",
+        "summary_sha256": "2bd247e4fee5423f817985195729446d77d75b6e9ca97fa3562191725fbab1d5",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 25.629872900831828,
+          "ssim": 0.8429425076434487,
+          "lpips_alex": 0.04145638007474573,
+          "frames": 38,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/colmap/gs/iteration_30000/summary.json",
+        "summary_sha256": "ac6c5a3e0bf128d152f09008b216413f8a9af6cb4c16cf9f4339a1c48c71803c",
+        "reused": true
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 25.58138277742169,
+          "ssim": 0.8418851861586938,
+          "lpips_alex": 0.04158460912414086,
+          "frames": 39,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part1/DL3DV-2/colmap/gs/evaluation/test/iteration_30000/summary.json",
+        "model_inputs": {
+          "plan_hash": "f81f88092f0dbbc4b3c23c7968a5e4cc5d34ff2e114dba44c353cf5104f4075e",
+          "ply_sha256": "2271bcce465b799309962fdf10ab88844a67f5b533b3175002884e7636b52d31",
+          "training_protocol_hash": "e213f7c9e289ce52dd6ded0f10012365059b911a7a8a278672a703854620cf27",
+          "iteration": 30000
+        },
+        "coverage": {
+          "selected": 39,
+          "original_test": 39
+        }
+      },
+      "historical_loss": {
+        "status": "ALREADY_RECORDED",
+        "final_loss": {
+          "status": "AVAILABLE",
+          "kind": "raw_single_sampled_real_view_before_update_not_EMA",
+          "iteration": 30000,
+          "real_loss": 0.015513565391302109,
+          "l1": 0.011968362145125866,
+          "ssim": 0.9703056216239929,
+          "formula": "(1 - 0.2) * L1 + 0.2 * (1 - SSIM)",
+          "not_full_train_set_metric": true,
+          "source": "runs/part1/DL3DV-2/colmap/gs/training_trace.json"
+        }
+      }
+    },
+    {
+      "id": "B05",
+      "part": "part1",
+      "scene": "DL3DV-2",
+      "label": "vggt+3DGS",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part1/DL3DV-2/vggt/gs",
+      "model_hashes": {
+        "point_cloud.ply": "5ee96a777d994a2d57b88545e729b251f4c95c9348db89949354050592fcff89"
+      },
+      "seed": 2026,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 229,
+      "original_input_frames": 229,
+      "train_registered": {
+        "metrics": {
+          "frames": 229,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 29.90666312966699,
+          "psnr_infinite": false,
+          "ssim": 0.9366940004856826,
+          "lpips_alex": 0.05307022754639778
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B05/train_registered",
+        "summary_sha256": "a09a915d6133723d1bdd1e2b5025ac4868c2f7a0c1a47bae400ccf064914547b",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 229,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 19.04396423940626,
+          "psnr_infinite": false,
+          "ssim": 0.5085244398710509,
+          "lpips_alex": 0.10908597580860796
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B05/train_input_reference",
+        "summary_sha256": "755e4558ba146e7906888616ef683779b8bb1fe4d5df39d63c1b7f2fbfe83ab2",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 19.03492000264181,
+          "ssim": 0.5067429973890907,
+          "lpips_alex": 0.11234430929547862,
+          "frames": 38,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt/gs/iteration_30000/summary.json",
+        "summary_sha256": "87b4e0223a0cb1ae15579b9eb169b96a01b3946ca6d158bf7d9b40c89eb853a4",
+        "reused": true
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 19.01327801327219,
+          "ssim": 0.507019810187511,
+          "lpips_alex": 0.11024657025551185,
+          "frames": 39,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part1/DL3DV-2/vggt/gs/evaluation/test/iteration_30000/summary.json",
+        "model_inputs": {
+          "plan_hash": "4b6f3396c00889d835cc8160e14261b03c669601144dd17799d7fc46876f9210",
+          "ply_sha256": "5ee96a777d994a2d57b88545e729b251f4c95c9348db89949354050592fcff89",
+          "training_protocol_hash": "3034fae1fbd0f4586f541ab1fef3c0456039c4bd6c1032df1c9cca588d8cdf03",
+          "iteration": 30000
+        },
+        "coverage": {
+          "selected": 39,
+          "original_test": 39
+        }
+      },
+      "historical_loss": {
+        "status": "ALREADY_RECORDED",
+        "final_loss": {
+          "status": "AVAILABLE",
+          "kind": "raw_single_sampled_real_view_before_update_not_EMA",
+          "iteration": 30000,
+          "real_loss": 0.024982213973999023,
+          "l1": 0.0162355899810791,
+          "ssim": 0.9400312900543213,
+          "formula": "(1 - 0.2) * L1 + 0.2 * (1 - SSIM)",
+          "not_full_train_set_metric": true,
+          "source": "runs/part1/DL3DV-2/vggt/gs/training_trace.json"
+        }
+      }
+    },
+    {
+      "id": "B06",
+      "part": "part1",
+      "scene": "DL3DV-2",
+      "label": "vggt_omega+3DGS",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part1/DL3DV-2/vggt_omega/gs",
+      "model_hashes": {
+        "point_cloud.ply": "5630ed8d1de69328c748ec121640bee3dc0452eecb0d7b6791d85efb2e2f4150"
+      },
+      "seed": 2026,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 229,
+      "original_input_frames": 229,
+      "train_registered": {
+        "metrics": {
+          "frames": 229,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 28.005474134461277,
+          "psnr_infinite": false,
+          "ssim": 0.909790342551652,
+          "lpips_alex": 0.08797192516610612
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B06/train_registered",
+        "summary_sha256": "933729187459095283c85e6a784751a1fad72b57a903750d65f6a43179914446",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 229,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 22.08036713600928,
+          "psnr_infinite": false,
+          "ssim": 0.6976396860514146,
+          "lpips_alex": 0.11856356409569495
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B06/train_input_reference",
+        "summary_sha256": "d74ad39e0805991ca734a916dd72541d9fbc03aeae03f64c400d4918fd01eaa0",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 21.732940392111153,
+          "ssim": 0.6872920707652443,
+          "lpips_alex": 0.12734182473076017,
+          "frames": 38,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/project_documentation_20261011/validation_tables/part1/DL3DV-2/vggt_omega/gs/iteration_30000/summary.json",
+        "summary_sha256": "4039d98586f5b8759ae983556155044fb52ef7ac5a6aab85e13b0f7af37c478e",
+        "reused": true
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 21.691525101373134,
+          "ssim": 0.6869719379987472,
+          "lpips_alex": 0.12583838689785737,
+          "frames": 39,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part1/DL3DV-2/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+        "model_inputs": {
+          "plan_hash": "60376cb7fc12c490206e53e405bfb7f620955767b909e530905a60b866ddc98e",
+          "ply_sha256": "5630ed8d1de69328c748ec121640bee3dc0452eecb0d7b6791d85efb2e2f4150",
+          "training_protocol_hash": "8dce1351703c2d4bf889813df40bfcbb8abbb328a982fa3f0c3ba2b73c2d74ff",
+          "iteration": 30000
+        },
+        "coverage": {
+          "selected": 39,
+          "original_test": 39
+        }
+      },
+      "historical_loss": {
+        "status": "ALREADY_RECORDED",
+        "final_loss": {
+          "status": "AVAILABLE",
+          "kind": "raw_single_sampled_real_view_before_update_not_EMA",
+          "iteration": 30000,
+          "real_loss": 0.03213714063167572,
+          "l1": 0.018674097955226898,
+          "ssim": 0.9140107035636902,
+          "formula": "(1 - 0.2) * L1 + 0.2 * (1 - SSIM)",
+          "not_full_train_set_metric": true,
+          "source": "runs/part1/DL3DV-2/vggt_omega/gs/training_trace.json"
+        }
+      }
+    },
+    {
+      "id": "B07",
+      "part": "part1",
+      "scene": "Re10k-1",
+      "label": "colmap+3DGS",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part1/Re10k-1/colmap/gs",
+      "model_hashes": {
+        "point_cloud.ply": "76e11ca0eac1144c57c023471451f0f61f34bf71a2ebf8b796752cf0e5e7a330"
+      },
+      "seed": 2026,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 209,
+      "original_input_frames": 209,
+      "train_registered": {
+        "metrics": {
+          "frames": 209,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 30.3014862775648,
+          "psnr_infinite": false,
+          "ssim": 0.9693854342807423,
+          "lpips_alex": 0.021995284269300943
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B07/train_registered",
+        "summary_sha256": "1b8e16151dc037f5832b0d70434c9946b8732a827d653a6647945bd52b0759ed",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 209,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 7.476010010520782,
+          "psnr_infinite": false,
+          "ssim": 0.16434697421829095,
+          "lpips_alex": 0.748605328028282
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B07/train_input_reference",
+        "summary_sha256": "65dddfa7f6df4c2f3efc47086f2d2e8cbf27a6b82e2e7f1d21429bb73e55ccf4",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 7.201082275810453,
+          "ssim": 0.15716431899504227,
+          "lpips_alex": 0.7638866251165216,
+          "frames": 11,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/colmap/gs/iteration_30000/summary.json",
+        "summary_sha256": "55fcdcd434a7d0faf7fdbf0f5c8236ce4bc95351204b130a0a3db50d53b1948b",
+        "reused": true
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 7.632186902805368,
+          "ssim": 0.16797757893800735,
+          "lpips_alex": 0.7363477150599161,
+          "frames": 9,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part1/Re10k-1/colmap/gs/evaluation/test/iteration_30000/summary.json",
+        "model_inputs": {
+          "plan_hash": "f63faedb304a2976ded8a75ef9fd76cc08e8b61cb2d15f0f33d4e4ebf0f9ead9",
+          "ply_sha256": "76e11ca0eac1144c57c023471451f0f61f34bf71a2ebf8b796752cf0e5e7a330",
+          "training_protocol_hash": "c3d033f242a02b8d3d956607e0dd9a46b859dae4f6849f0515de8911df357f80",
+          "iteration": 30000
+        },
+        "coverage": {
+          "selected": 9,
+          "original_test": 35
+        }
+      },
+      "historical_loss": {
+        "status": "ALREADY_RECORDED",
+        "final_loss": {
+          "status": "AVAILABLE",
+          "kind": "raw_single_sampled_real_view_before_update_not_EMA",
+          "iteration": 30000,
+          "real_loss": 0.018094051629304886,
+          "l1": 0.015457900241017342,
+          "ssim": 0.9713613390922546,
+          "formula": "(1 - 0.2) * L1 + 0.2 * (1 - SSIM)",
+          "not_full_train_set_metric": true,
+          "source": "runs/part1/Re10k-1/colmap/gs/training_trace.json"
+        }
+      }
+    },
+    {
+      "id": "B08",
+      "part": "part1",
+      "scene": "Re10k-1",
+      "label": "vggt+3DGS",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part1/Re10k-1/vggt/gs",
+      "model_hashes": {
+        "point_cloud.ply": "892fb0025c0dc5aa2957c169cfe7ccbd42a804b9a8334811e7ddb957bb8a56c4"
+      },
+      "seed": 2026,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 209,
+      "original_input_frames": 209,
+      "train_registered": {
+        "metrics": {
+          "frames": 209,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 28.23107628898442,
+          "psnr_infinite": false,
+          "ssim": 0.9474728147378949,
+          "lpips_alex": 0.03391637358564937
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B08/train_registered",
+        "summary_sha256": "759ac5e6c0e25785a928240db221612a03c55ef1fbb5d90247c48a0565e14951",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 209,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 11.321883973826708,
+          "psnr_infinite": false,
+          "ssim": 0.31585841686531685,
+          "lpips_alex": 0.3908641141567504
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B08/train_input_reference",
+        "summary_sha256": "11b851fecf63868c6f3d624be308a8b52b9386cbb5f08476d02d767566404191",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 11.351724584864849,
+          "ssim": 0.32080898501656274,
+          "lpips_alex": 0.40251560373739764,
+          "frames": 11,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt/gs/iteration_30000/summary.json",
+        "summary_sha256": "5a68db60bdc73fc5487c8ff76b2f97bf5e473f833fff19722f91fb8aefd29726",
+        "reused": true
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 11.13344658746339,
+          "ssim": 0.3060099283854167,
+          "lpips_alex": 0.38557923171255326,
+          "frames": 9,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part1/Re10k-1/vggt/gs/evaluation/test/iteration_30000/summary.json",
+        "model_inputs": {
+          "plan_hash": "48577940ea4c8d6a9995505d1e84d5e316d939dbfbb698f4ede165896632bfa1",
+          "ply_sha256": "892fb0025c0dc5aa2957c169cfe7ccbd42a804b9a8334811e7ddb957bb8a56c4",
+          "training_protocol_hash": "05df1fb345d5b35eb50bfe13e8b9f48769d1add287b71b2d4c49ad9bb84bb361",
+          "iteration": 30000
+        },
+        "coverage": {
+          "selected": 9,
+          "original_test": 35
+        }
+      },
+      "historical_loss": {
+        "status": "ALREADY_RECORDED",
+        "final_loss": {
+          "status": "AVAILABLE",
+          "kind": "raw_single_sampled_real_view_before_update_not_EMA",
+          "iteration": 30000,
+          "real_loss": 0.028479455038905144,
+          "l1": 0.022277649492025375,
+          "ssim": 0.9467133283615112,
+          "formula": "(1 - 0.2) * L1 + 0.2 * (1 - SSIM)",
+          "not_full_train_set_metric": true,
+          "source": "runs/part1/Re10k-1/vggt/gs/training_trace.json"
+        }
+      }
+    },
+    {
+      "id": "B09",
+      "part": "part1",
+      "scene": "Re10k-1",
+      "label": "vggt_omega+3DGS",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part1/Re10k-1/vggt_omega/gs",
+      "model_hashes": {
+        "point_cloud.ply": "5769156cae8a74c7e75f64c3ade544578808df6bb151d8cf3d0334a416b7a784"
+      },
+      "seed": 2026,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 209,
+      "original_input_frames": 209,
+      "train_registered": {
+        "metrics": {
+          "frames": 209,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 33.18901867170963,
+          "psnr_infinite": false,
+          "ssim": 0.9786150355658463,
+          "lpips_alex": 0.011989032753863546
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B09/train_registered",
+        "summary_sha256": "92369373e5eeced6d9a40d6ca635bed362bd8257ef4c27d04fafa4ba1d08cea9",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 209,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 19.05209041805675,
+          "psnr_infinite": false,
+          "ssim": 0.6951722690933629,
+          "lpips_alex": 0.055191436024944175
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B09/train_input_reference",
+        "summary_sha256": "b6cbadc22011c9ef73478b8e7320933d2947274b4c0ccbe03f0e359061f49444",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 19.16523675846214,
+          "ssim": 0.7033249519088052,
+          "lpips_alex": 0.057430370626124466,
+          "frames": 11,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/project_documentation_20261011/validation_tables/part1/Re10k-1/vggt_omega/gs/iteration_30000/summary.json",
+        "summary_sha256": "a13435124df1a66a1dfbb9d794005b355993553538b44baba5232c30e540b11d",
+        "reused": true
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 18.854196859248006,
+          "ssim": 0.677692691485087,
+          "lpips_alex": 0.05257492305503951,
+          "frames": 9,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part1/Re10k-1/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+        "model_inputs": {
+          "plan_hash": "c721eefdd59bcf14865565007a7ee5e5df5bfd40e68b42e681d4411beef85c3d",
+          "ply_sha256": "5769156cae8a74c7e75f64c3ade544578808df6bb151d8cf3d0334a416b7a784",
+          "training_protocol_hash": "bdf41fbd7eddb9aad247fb2ff2d1d34f5a93861270a0ba2c04766c53f28d1769",
+          "iteration": 30000
+        },
+        "coverage": {
+          "selected": 9,
+          "original_test": 35
+        }
+      },
+      "historical_loss": {
+        "status": "ALREADY_RECORDED",
+        "final_loss": {
+          "status": "AVAILABLE",
+          "kind": "raw_single_sampled_real_view_before_update_not_EMA",
+          "iteration": 30000,
+          "real_loss": 0.013882908970117569,
+          "l1": 0.012383770197629929,
+          "ssim": 0.9801205396652222,
+          "formula": "(1 - 0.2) * L1 + 0.2 * (1 - SSIM)",
+          "not_full_train_set_metric": true,
+          "source": "runs/part1/Re10k-1/vggt_omega/gs/training_trace.json"
+        }
+      }
+    },
+    {
+      "id": "B10",
+      "part": "part2",
+      "scene": "Waymo-405841",
+      "label": "i3dgs-online-full",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part2/Waymo-405841/full",
+      "model_hashes": {
+        "hierarchy.ply": "7077249321c8cc1aea9856072784823a6a986b492a3d7517446f22fe01d82562",
+        "metadata.json": "749d0b8b252197f9c4b6beadbf8d36dadfa78764b52a5190a0392f50d281d896",
+        "sparse/0/cameras.bin": "df78e0192277d2501c9621677dbcfbd3347ec466eb76ce696f4032f64c71f14e",
+        "sparse/0/images.bin": "4e0cae1738c715be8f4d086bfabe1db15cdfd5d329f49a0f6db46917526716a0"
+      },
+      "seed": 0,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 31,
+      "original_input_frames": 149,
+      "train_registered": {
+        "metrics": {
+          "frames": 31,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 28.112748847084553,
+          "psnr_infinite": false,
+          "ssim": 0.8842167296717244,
+          "lpips_alex": 0.1955750683142293
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B10/train_registered",
+        "summary_sha256": "6bda53743f6625f85c11d8a2f300aa551d278e088b230b30a56474c8197dcbdb",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 149,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 16.105242764539764,
+          "psnr_infinite": false,
+          "ssim": 0.5566429449807877,
+          "lpips_alex": 0.5174049309036076
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B10/train_input_reference",
+        "summary_sha256": "305d37cb0630d1df3aac6ecd0d50086c9faed95e48ae88995270d87c527f3b48",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 16.10013654823117,
+          "ssim": 0.5561478745937347,
+          "lpips_alex": 0.5195948696136474,
+          "frames": 25,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B10/validation_approved/summary.json",
+        "summary_sha256": "f2cc48518374a86fba83be31b77ebb993363236261df7b3be4ca0cf4f64e3bda",
+        "reused": false
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 16.1969807543634,
+          "ssim": 0.5584897530078888,
+          "lpips_alex": 0.5130229115486145,
+          "frames": 25,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part2/Waymo-405841/full/evaluation/test/summary.json",
+        "model_inputs": {
+          "schema_version": 2,
+          "plan_hash": "8ddad75ed0debb3e7651480b14a5f651f51ba8e27a168e14eae7505add31e322",
+          "native_model_sha256": {
+            "hierarchy.ply": "7077249321c8cc1aea9856072784823a6a986b492a3d7517446f22fe01d82562",
+            "metadata.json": "749d0b8b252197f9c4b6beadbf8d36dadfa78764b52a5190a0392f50d281d896",
+            "sparse/0/cameras.bin": "df78e0192277d2501c9621677dbcfbd3347ec466eb76ce696f4032f64c71f14e",
+            "sparse/0/images.bin": "4e0cae1738c715be8f4d086bfabe1db15cdfd5d329f49a0f6db46917526716a0"
+          },
+          "part2_protocol_hash": "fcd1e64c27db04b33cf3979916bc3e3eb41979ffc4216e5fbfcabab2d1f0d038",
+          "renderer": "native_i3dgs_hierarchy_full_K_v1",
+          "diagnostic": false,
+          "config_sha256": "595dae04efb41298289a0d032d30284d28d5f7c73456ff566ba8a2108e206db1",
+          "evaluation_config": {
+            "alignment": "single_training_only_sim3",
+            "target_projection": "full_fx_fy_cx_cy",
+            "render_tau": 1.0,
+            "shared_sparse_pose_comparison": true,
+            "lpips_network": "alex",
+            "reference_convention_must_be_verified": true
+          },
+          "implementation_sha256": {
+            "p4/part2/evaluation.py": "be8b9531881338307901a625ce09e878b4cb9b3d9f871fffd93f3a1cefa305ec",
+            "p4/part2/pipeline.py": "25afda5fc2b1d618124c86879715f5aca5841fda6f365747a943c44fb6acc486",
+            "p4/part2/assets.py": "28e61b896e52896fe6fb9c35dce038eecb89fb2fcfff73a2c6b982697621bed0",
+            "p4/part2/compatibility.py": "6f650e683e96220c7d103551fefdc410ba59f95685fe853b3498f60c2ed27388",
+            "scripts/part2_native.py": "0c6277c763d087fa5987bc61dbf1cc3d6e7a6d9ba0ec9266b3ee9756c9d3e086",
+            "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+            "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+            "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+            "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+          }
+        },
+        "coverage": {
+          "selected": 25,
+          "original_test": 25
+        }
+      },
+      "historical_loss": {
+        "native_log_sha256": "30e42cccd8a471b1aaa69e516cd3ca533cd11be864c834ee7478fdba095ba8ff",
+        "matching_lines": [],
+        "scalar_named_files": [],
+        "status": "NOT_RECORDED_IN_ORIGINAL_RUN"
+      }
+    },
+    {
+      "id": "B11",
+      "part": "part2",
+      "scene": "Waymo-405841",
+      "label": "i3dgs-online-sparse",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part2/Waymo-405841/sparse",
+      "model_hashes": {
+        "hierarchy.ply": "04e0c5073a7b102c152306ef2b207a0fbaf110118da2efe7cd84018687c7bd8a",
+        "metadata.json": "03e3ecb92dae11d9be139a9de82381fa2d86d68ffd25b47f342f5097d2a174ef",
+        "sparse/0/cameras.bin": "3f87c5b3916b9ef2708d5056187f47fed09e10aaa10e49dd3f3f0014067e70a5",
+        "sparse/0/images.bin": "d01af0cdfee8c9aa486e52894fa2bb79f107e3fb45d23199f003fa36dfa0ad04"
+      },
+      "seed": 0,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 10,
+      "original_input_frames": 20,
+      "train_registered": {
+        "metrics": {
+          "frames": 10,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 24.492126554080553,
+          "psnr_infinite": false,
+          "ssim": 0.7982856929302216,
+          "lpips_alex": 0.37212917804718015
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B11/train_registered",
+        "summary_sha256": "0ac63166b060c0eda5a2bfd7a07f03766d424d33f4a98db0b335543844e6bf1b",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 20,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 15.64956411661118,
+          "psnr_infinite": false,
+          "ssim": 0.5528171241283417,
+          "lpips_alex": 0.6064911246299743
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B11/train_input_reference",
+        "summary_sha256": "afea912742f45a86c629e4e25ba45d021b3ffa5b5ac958f7f2e331fb8d775875",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 15.611153334417923,
+          "ssim": 0.5477294027805328,
+          "lpips_alex": 0.6135517203807831,
+          "frames": 25,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B11/validation_approved/summary.json",
+        "summary_sha256": "053312b3d0d2dd9c980e00098fddaa70282776125bde1d28ee043ab32b0bd1a9",
+        "reused": false
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 15.669299036610385,
+          "ssim": 0.5508719420433045,
+          "lpips_alex": 0.6085187339782715,
+          "frames": 25,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part2/Waymo-405841/sparse/evaluation/test/summary.json",
+        "model_inputs": {
+          "schema_version": 2,
+          "plan_hash": "90de3e98d924332e3d7b335b9cad674281028c1269a8aea69050d6dd236690d7",
+          "native_model_sha256": {
+            "hierarchy.ply": "04e0c5073a7b102c152306ef2b207a0fbaf110118da2efe7cd84018687c7bd8a",
+            "metadata.json": "03e3ecb92dae11d9be139a9de82381fa2d86d68ffd25b47f342f5097d2a174ef",
+            "sparse/0/cameras.bin": "3f87c5b3916b9ef2708d5056187f47fed09e10aaa10e49dd3f3f0014067e70a5",
+            "sparse/0/images.bin": "d01af0cdfee8c9aa486e52894fa2bb79f107e3fb45d23199f003fa36dfa0ad04"
+          },
+          "part2_protocol_hash": "823577ef93722b8e814bbc39b77fc469e816cd228728c2136c8addf3f1049e80",
+          "renderer": "native_i3dgs_hierarchy_full_K_v1",
+          "diagnostic": false,
+          "config_sha256": "595dae04efb41298289a0d032d30284d28d5f7c73456ff566ba8a2108e206db1",
+          "evaluation_config": {
+            "alignment": "single_training_only_sim3",
+            "target_projection": "full_fx_fy_cx_cy",
+            "render_tau": 1.0,
+            "shared_sparse_pose_comparison": true,
+            "lpips_network": "alex",
+            "reference_convention_must_be_verified": true
+          },
+          "implementation_sha256": {
+            "p4/part2/evaluation.py": "be8b9531881338307901a625ce09e878b4cb9b3d9f871fffd93f3a1cefa305ec",
+            "p4/part2/pipeline.py": "25afda5fc2b1d618124c86879715f5aca5841fda6f365747a943c44fb6acc486",
+            "p4/part2/assets.py": "28e61b896e52896fe6fb9c35dce038eecb89fb2fcfff73a2c6b982697621bed0",
+            "p4/part2/compatibility.py": "6f650e683e96220c7d103551fefdc410ba59f95685fe853b3498f60c2ed27388",
+            "scripts/part2_native.py": "0c6277c763d087fa5987bc61dbf1cc3d6e7a6d9ba0ec9266b3ee9756c9d3e086",
+            "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+            "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+            "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+            "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+          }
+        },
+        "coverage": {
+          "selected": 25,
+          "original_test": 25
+        }
+      },
+      "historical_loss": {
+        "native_log_sha256": "4e75ed2e4371cb5ebd1f031d9d8f3056b61e68635c8cc0bad48e3c111fabe964",
+        "matching_lines": [],
+        "scalar_named_files": [],
+        "status": "NOT_RECORDED_IN_ORIGINAL_RUN"
+      }
+    },
+    {
+      "id": "B12",
+      "part": "part2",
+      "scene": "DL3DV-2",
+      "label": "i3dgs-online-full",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part2/DL3DV-2/full",
+      "model_hashes": {
+        "hierarchy.ply": "d07cc7192f654cd8c3a36095fa98e5133286df4ec73baba3085b544306174535",
+        "metadata.json": "a0bf12864eaf21ea283eaf442117c5741fa8acd2a7a55a33f6364d99bc57cc2a",
+        "sparse/0/cameras.bin": "54f6ee251b3a762bfd1182ec35d462382a5565aaed7c049de2c2ac08fe057dc5",
+        "sparse/0/images.bin": "343fe67d97ec66d5ed31e50b2635f337175edb1481e00eb2f259f2242be0756d"
+      },
+      "seed": 0,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 19,
+      "original_input_frames": 229,
+      "train_registered": {
+        "metrics": {
+          "frames": 19,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 26.6732741167664,
+          "psnr_infinite": false,
+          "ssim": 0.8838675743655154,
+          "lpips_alex": 0.1852214042293398
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B12/train_registered",
+        "summary_sha256": "7ca141686ae5115725cb9c965bdc51ee5ec3e18a3dd50efa97eea3cd67bdf014",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 229,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 22.91367928744497,
+          "psnr_infinite": false,
+          "ssim": 0.7642028953831269,
+          "lpips_alex": 0.212566407551932
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B12/train_input_reference",
+        "summary_sha256": "03abb885abee384af61bc8b6e3b3276febd4956c488dd2c27de7e0c09f671242",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 22.958791815570823,
+          "ssim": 0.7642994930869654,
+          "lpips_alex": 0.21178388007377325,
+          "frames": 38,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B12/validation_approved/summary.json",
+        "summary_sha256": "fbdf0aaed79dababdf5333a507a4030fe0c4b4daad4de0a49749486e123a10a7",
+        "reused": false
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 22.851507350076506,
+          "ssim": 0.7633279256331615,
+          "lpips_alex": 0.21316330822614524,
+          "frames": 39,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part2/DL3DV-2/full/evaluation/test/summary.json",
+        "model_inputs": {
+          "schema_version": 2,
+          "plan_hash": "95734216371d0cf48ac84b4f8b5151dc56acd50a74580ce5a3455c3fff9d4e6a",
+          "native_model_sha256": {
+            "hierarchy.ply": "d07cc7192f654cd8c3a36095fa98e5133286df4ec73baba3085b544306174535",
+            "metadata.json": "a0bf12864eaf21ea283eaf442117c5741fa8acd2a7a55a33f6364d99bc57cc2a",
+            "sparse/0/cameras.bin": "54f6ee251b3a762bfd1182ec35d462382a5565aaed7c049de2c2ac08fe057dc5",
+            "sparse/0/images.bin": "343fe67d97ec66d5ed31e50b2635f337175edb1481e00eb2f259f2242be0756d"
+          },
+          "part2_protocol_hash": "b541ec2f4aef895c2b22a0639be4c9c8a17c47ff93f1abb4377afcfbe7b6f929",
+          "renderer": "native_i3dgs_hierarchy_full_K_v1",
+          "diagnostic": false,
+          "config_sha256": "595dae04efb41298289a0d032d30284d28d5f7c73456ff566ba8a2108e206db1",
+          "evaluation_config": {
+            "alignment": "single_training_only_sim3",
+            "target_projection": "full_fx_fy_cx_cy",
+            "render_tau": 1.0,
+            "shared_sparse_pose_comparison": true,
+            "lpips_network": "alex",
+            "reference_convention_must_be_verified": true
+          },
+          "implementation_sha256": {
+            "p4/part2/evaluation.py": "be8b9531881338307901a625ce09e878b4cb9b3d9f871fffd93f3a1cefa305ec",
+            "p4/part2/pipeline.py": "25afda5fc2b1d618124c86879715f5aca5841fda6f365747a943c44fb6acc486",
+            "p4/part2/assets.py": "28e61b896e52896fe6fb9c35dce038eecb89fb2fcfff73a2c6b982697621bed0",
+            "p4/part2/compatibility.py": "6f650e683e96220c7d103551fefdc410ba59f95685fe853b3498f60c2ed27388",
+            "scripts/part2_native.py": "0c6277c763d087fa5987bc61dbf1cc3d6e7a6d9ba0ec9266b3ee9756c9d3e086",
+            "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+            "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+            "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+            "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+          }
+        },
+        "coverage": {
+          "selected": 39,
+          "original_test": 39
+        }
+      },
+      "historical_loss": {
+        "native_log_sha256": "849131d40bb73bf92da7f9c31abb79f37cf0082cbbcfacf6286c2ca62578d9f6",
+        "matching_lines": [],
+        "scalar_named_files": [],
+        "status": "NOT_RECORDED_IN_ORIGINAL_RUN"
+      }
+    },
+    {
+      "id": "B13",
+      "part": "part2",
+      "scene": "DL3DV-2",
+      "label": "i3dgs-online-sparse",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part2/DL3DV-2/sparse",
+      "model_hashes": {
+        "hierarchy.ply": "c92310146d12be624eec6cb6a6c53923b7444019c5ebe461790f1a5f5261acc2",
+        "metadata.json": "fc8dffc37686d61ac5734ee4d16c244c7e438a4ce96131c49b405121500a1be7",
+        "sparse/0/cameras.bin": "23441dbf04d40d8799b30e5eee2e84b2cf11af81a94cfcc06fd443afc86b0348",
+        "sparse/0/images.bin": "ec46aa57531d62b805f0e7c33d39f52a4016247d08db82d06c88aae24bef1e25"
+      },
+      "seed": 0,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 11,
+      "original_input_frames": 11,
+      "train_registered": {
+        "metrics": {
+          "frames": 11,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 25.020859867741805,
+          "psnr_infinite": false,
+          "ssim": 0.833214136687192,
+          "lpips_alex": 0.280024452642961
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B13/train_registered",
+        "summary_sha256": "ba82f2a8eb03b9e0a42b723d8eb6a7aad4df62599e07b6177d72c575a3abd71f",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 11,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 23.40679602968008,
+          "psnr_infinite": false,
+          "ssim": 0.773346868428317,
+          "lpips_alex": 0.28571429306810553
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B13/train_input_reference",
+        "summary_sha256": "e7bf204da840338beee139a4573d2666d702d4e1ccc98a91f042eeda4090fd2f",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 22.280225619222023,
+          "ssim": 0.7403490794332404,
+          "lpips_alex": 0.2956587268333686,
+          "frames": 38,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B13/validation_approved/summary.json",
+        "summary_sha256": "231bb63c1ac31e70285513a5648c51efc17a2f9cc76c0f89cc4d88d617396776",
+        "reused": false
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 22.26042919457906,
+          "ssim": 0.7401278370465988,
+          "lpips_alex": 0.29683383114826983,
+          "frames": 39,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part2/DL3DV-2/sparse/evaluation/test/summary.json",
+        "model_inputs": {
+          "schema_version": 2,
+          "plan_hash": "211ff545cf1bbe9f6472677d3bd675d624d3f8159068aff12745b29034003095",
+          "native_model_sha256": {
+            "hierarchy.ply": "c92310146d12be624eec6cb6a6c53923b7444019c5ebe461790f1a5f5261acc2",
+            "metadata.json": "fc8dffc37686d61ac5734ee4d16c244c7e438a4ce96131c49b405121500a1be7",
+            "sparse/0/cameras.bin": "23441dbf04d40d8799b30e5eee2e84b2cf11af81a94cfcc06fd443afc86b0348",
+            "sparse/0/images.bin": "ec46aa57531d62b805f0e7c33d39f52a4016247d08db82d06c88aae24bef1e25"
+          },
+          "part2_protocol_hash": "499f8ecfb964742776635fdb7ed0e05521a4652eeb7b704393a32fa5262e644d",
+          "renderer": "native_i3dgs_hierarchy_full_K_v1",
+          "diagnostic": false,
+          "config_sha256": "595dae04efb41298289a0d032d30284d28d5f7c73456ff566ba8a2108e206db1",
+          "evaluation_config": {
+            "alignment": "single_training_only_sim3",
+            "target_projection": "full_fx_fy_cx_cy",
+            "render_tau": 1.0,
+            "shared_sparse_pose_comparison": true,
+            "lpips_network": "alex",
+            "reference_convention_must_be_verified": true
+          },
+          "implementation_sha256": {
+            "p4/part2/evaluation.py": "be8b9531881338307901a625ce09e878b4cb9b3d9f871fffd93f3a1cefa305ec",
+            "p4/part2/pipeline.py": "25afda5fc2b1d618124c86879715f5aca5841fda6f365747a943c44fb6acc486",
+            "p4/part2/assets.py": "28e61b896e52896fe6fb9c35dce038eecb89fb2fcfff73a2c6b982697621bed0",
+            "p4/part2/compatibility.py": "6f650e683e96220c7d103551fefdc410ba59f95685fe853b3498f60c2ed27388",
+            "scripts/part2_native.py": "0c6277c763d087fa5987bc61dbf1cc3d6e7a6d9ba0ec9266b3ee9756c9d3e086",
+            "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+            "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+            "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+            "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+          }
+        },
+        "coverage": {
+          "selected": 39,
+          "original_test": 39
+        }
+      },
+      "historical_loss": {
+        "native_log_sha256": "b62715a32158bb3219847a60d489e2aa9a575a725981bdcd94770b3e33e9977a",
+        "matching_lines": [],
+        "scalar_named_files": [],
+        "status": "NOT_RECORDED_IN_ORIGINAL_RUN"
+      }
+    },
+    {
+      "id": "B14",
+      "part": "part2",
+      "scene": "Re10k-1",
+      "label": "i3dgs-online-full",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part2/Re10k-1/full",
+      "model_hashes": {
+        "hierarchy.ply": "27089f62658244776af4736a319d2dc0ee472c91ca3238fe266b58d23b637b90",
+        "metadata.json": "5261eb11a7ea8a4c9e021ee9079cf954ad96c3af7a8727db69559f016b570da6",
+        "sparse/0/cameras.bin": "8bed799e824f81e7fd9572a458a665ec9a6e49d5e30938dd2b66d196205fc682",
+        "sparse/0/images.bin": "4d83a337bb31e7a76f2404717e839ac62f2d78cb15afb6d89f545b322f066210"
+      },
+      "seed": 0,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 6,
+      "original_input_frames": 209,
+      "train_registered": {
+        "metrics": {
+          "frames": 6,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 18.37827584061598,
+          "psnr_infinite": false,
+          "ssim": 0.7173496981461843,
+          "lpips_alex": 0.2832035745183627
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B14/train_registered",
+        "summary_sha256": "592e2717af6ff082b1b53e11f8363e9e5d80c074345430d29f44ff439ce81a41",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 209,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 13.926561941082799,
+          "psnr_infinite": false,
+          "ssim": 0.539843484973223,
+          "lpips_alex": 0.37009448069704776
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B14/train_input_reference",
+        "summary_sha256": "ae869e8a851e5c2b90d4b27c2685818cfeef8b3c915ed753a4dc64914ae62d7a",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 13.063108976711629,
+          "ssim": 0.5137400572950189,
+          "lpips_alex": 0.4115106707269495,
+          "frames": 11,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B14/validation_approved/summary.json",
+        "summary_sha256": "dcfe9e60095b763d15a2cfb3639c371e8280e69cf99667be13acf99f3b744641",
+        "reused": false
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 14.076356251587077,
+          "ssim": 0.5428706871138679,
+          "lpips_alex": 0.3553504960404502,
+          "frames": 9,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part2/Re10k-1/full/evaluation/test/summary.json",
+        "model_inputs": {
+          "schema_version": 2,
+          "plan_hash": "22d40bcc67dbc752f7637d929b4d9feec1e514c8de0ec13492417f9c8ba8694b",
+          "native_model_sha256": {
+            "hierarchy.ply": "27089f62658244776af4736a319d2dc0ee472c91ca3238fe266b58d23b637b90",
+            "metadata.json": "5261eb11a7ea8a4c9e021ee9079cf954ad96c3af7a8727db69559f016b570da6",
+            "sparse/0/cameras.bin": "8bed799e824f81e7fd9572a458a665ec9a6e49d5e30938dd2b66d196205fc682",
+            "sparse/0/images.bin": "4d83a337bb31e7a76f2404717e839ac62f2d78cb15afb6d89f545b322f066210"
+          },
+          "part2_protocol_hash": "64cbf5633a88549a416d824991e00072f62025f08261e7f48b0ea77cd12285f2",
+          "renderer": "native_i3dgs_hierarchy_full_K_v1",
+          "diagnostic": false,
+          "config_sha256": "595dae04efb41298289a0d032d30284d28d5f7c73456ff566ba8a2108e206db1",
+          "evaluation_config": {
+            "alignment": "single_training_only_sim3",
+            "target_projection": "full_fx_fy_cx_cy",
+            "render_tau": 1.0,
+            "shared_sparse_pose_comparison": true,
+            "lpips_network": "alex",
+            "reference_convention_must_be_verified": true
+          },
+          "implementation_sha256": {
+            "p4/part2/evaluation.py": "be8b9531881338307901a625ce09e878b4cb9b3d9f871fffd93f3a1cefa305ec",
+            "p4/part2/pipeline.py": "25afda5fc2b1d618124c86879715f5aca5841fda6f365747a943c44fb6acc486",
+            "p4/part2/assets.py": "28e61b896e52896fe6fb9c35dce038eecb89fb2fcfff73a2c6b982697621bed0",
+            "p4/part2/compatibility.py": "6f650e683e96220c7d103551fefdc410ba59f95685fe853b3498f60c2ed27388",
+            "scripts/part2_native.py": "0c6277c763d087fa5987bc61dbf1cc3d6e7a6d9ba0ec9266b3ee9756c9d3e086",
+            "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+            "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+            "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+            "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+          }
+        },
+        "coverage": {
+          "selected": 9,
+          "original_test": 35
+        }
+      },
+      "historical_loss": {
+        "native_log_sha256": "7726f2764251bc256f8f142345977db0b4adba9facf2f5b1b54d3056d678aa79",
+        "matching_lines": [],
+        "scalar_named_files": [],
+        "status": "NOT_RECORDED_IN_ORIGINAL_RUN"
+      }
+    },
+    {
+      "id": "B15",
+      "part": "part2",
+      "scene": "Re10k-1",
+      "label": "i3dgs-online-sparse",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part2/Re10k-1/sparse",
+      "model_hashes": {
+        "hierarchy.ply": "dabc1517d59a1bc1d267ecc14e65f26a1c5accc847f7be6cfe39013d443a08a1",
+        "metadata.json": "53b73b79a82b4e0567a6118f735da7f48465259b2879ddb9fb55a71462fc3d5a",
+        "sparse/0/cameras.bin": "9d2a614f5ef6c512b7d3406ca6274568a816d52858f635ecd55d2486e0830f52",
+        "sparse/0/images.bin": "94b3a40e8c20594e5e836de6ee2cb678f81c9c32928ac2f813ed196cdd1fcae7"
+      },
+      "seed": 0,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 5,
+      "original_input_frames": 10,
+      "train_registered": {
+        "metrics": {
+          "frames": 5,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 15.857112252698688,
+          "psnr_infinite": false,
+          "ssim": 0.6618768036365509,
+          "lpips_alex": 0.3301911801099777
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B15/train_registered",
+        "summary_sha256": "d8ba729a96e6c7d8268b4fd811f36a1b278b48d5dbf5586324fa223e78c57214",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 10,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 11.553381192796262,
+          "psnr_infinite": false,
+          "ssim": 0.41548661291599276,
+          "lpips_alex": 0.42802645117044447
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B15/train_input_reference",
+        "summary_sha256": "d5e68e565f5a4225623692740c070fc9891c31685f2627516991574549f0b25a",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 11.142584008401245,
+          "ssim": 0.4058710702440955,
+          "lpips_alex": 0.44556898962367664,
+          "frames": 11,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B15/validation_approved/summary.json",
+        "summary_sha256": "2e9ea9a3e6afb31ab8cf1d05a6edd066a05b1da554c64d82789ab4e1e986d73c",
+        "reused": false
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 11.649717604190423,
+          "ssim": 0.4129545854197608,
+          "lpips_alex": 0.41401293211513096,
+          "frames": 9,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part2/Re10k-1/sparse/evaluation/test/summary.json",
+        "model_inputs": {
+          "schema_version": 2,
+          "plan_hash": "db443292d7c1a7dbc83397ef146940edecd22c7eb35c3bb889562c7725cdc255",
+          "native_model_sha256": {
+            "hierarchy.ply": "dabc1517d59a1bc1d267ecc14e65f26a1c5accc847f7be6cfe39013d443a08a1",
+            "metadata.json": "53b73b79a82b4e0567a6118f735da7f48465259b2879ddb9fb55a71462fc3d5a",
+            "sparse/0/cameras.bin": "9d2a614f5ef6c512b7d3406ca6274568a816d52858f635ecd55d2486e0830f52",
+            "sparse/0/images.bin": "94b3a40e8c20594e5e836de6ee2cb678f81c9c32928ac2f813ed196cdd1fcae7"
+          },
+          "part2_protocol_hash": "0938f1381151b0c8d3f754a0d873326a74892c3f58d778d0c1af2858456dc4dc",
+          "renderer": "native_i3dgs_hierarchy_full_K_v1",
+          "diagnostic": false,
+          "config_sha256": "595dae04efb41298289a0d032d30284d28d5f7c73456ff566ba8a2108e206db1",
+          "evaluation_config": {
+            "alignment": "single_training_only_sim3",
+            "target_projection": "full_fx_fy_cx_cy",
+            "render_tau": 1.0,
+            "shared_sparse_pose_comparison": true,
+            "lpips_network": "alex",
+            "reference_convention_must_be_verified": true
+          },
+          "implementation_sha256": {
+            "p4/part2/evaluation.py": "be8b9531881338307901a625ce09e878b4cb9b3d9f871fffd93f3a1cefa305ec",
+            "p4/part2/pipeline.py": "25afda5fc2b1d618124c86879715f5aca5841fda6f365747a943c44fb6acc486",
+            "p4/part2/assets.py": "28e61b896e52896fe6fb9c35dce038eecb89fb2fcfff73a2c6b982697621bed0",
+            "p4/part2/compatibility.py": "6f650e683e96220c7d103551fefdc410ba59f95685fe853b3498f60c2ed27388",
+            "scripts/part2_native.py": "0c6277c763d087fa5987bc61dbf1cc3d6e7a6d9ba0ec9266b3ee9756c9d3e086",
+            "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+            "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+            "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+            "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+          }
+        },
+        "coverage": {
+          "selected": 9,
+          "original_test": 35
+        }
+      },
+      "historical_loss": {
+        "native_log_sha256": "dd3d2de1ebf78f44255283fac6d5110220c97aaaf5760a6ac02e243f1bb4be91",
+        "matching_lines": [],
+        "scalar_named_files": [],
+        "status": "NOT_RECORDED_IN_ORIGINAL_RUN"
+      }
+    },
+    {
+      "id": "B16",
+      "part": "part3",
+      "scene": "Waymo-405841",
+      "label": "C0@13000",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part3/Waymo-405841/seed2026/C0/R2",
+      "model_hashes": {
+        "point_cloud.ply": "5ac1e6467f596aa296418c38bc22634164ec31eb1661f29fa0fb9e1c69cd1981"
+      },
+      "seed": 2026,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 10,
+      "original_input_frames": 20,
+      "train_registered": {
+        "metrics": {
+          "frames": 10,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 43.11225683164764,
+          "psnr_infinite": false,
+          "ssim": 0.986550509929657,
+          "lpips_alex": 0.01678626425564289
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B16/train_registered",
+        "summary_sha256": "970f00d2157c77de67f3c8b8aff586878500d8f57403c8a5548a641c5b400eee",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 20,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 15.405126405969327,
+          "psnr_infinite": false,
+          "ssim": 0.47957976460456847,
+          "lpips_alex": 0.477090685069561
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B16/train_input_reference",
+        "summary_sha256": "797daed89b61239bcee2e5926dd5820d56e9c08b24d948f7cbbcbf505dfc431c",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 15.47849089029239,
+          "ssim": 0.4785611343383789,
+          "lpips_alex": 0.478217591047287,
+          "frames": 25,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B16/validation_approved/summary.json",
+        "summary_sha256": "c29951426004fa7a40334f4a69cb7ae2fe827e6432bdfadc6d16eb5150f1fdde",
+        "reused": false
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 15.528748345042295,
+          "ssim": 0.4820194602012634,
+          "lpips_alex": 0.4734257936477661,
+          "frames": 25,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part3/Waymo-405841/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+        "model_inputs": {
+          "schema_version": 2,
+          "plan_hash": "90de3e98d924332e3d7b335b9cad674281028c1269a8aea69050d6dd236690d7",
+          "ply_sha256": "5ac1e6467f596aa296418c38bc22634164ec31eb1661f29fa0fb9e1c69cd1981",
+          "training_protocol_hash": "7d6a49f04c7fe9518492be1b1b0e501ce4556146c4e45d6764e2d8d1df08e384",
+          "iteration": 13000,
+          "snapshot_metadata_hash": "0ee3e6e4f85bb657e12e094ca9b03e896038fdd1b7dbc10276ac13bc2b7b1c5d",
+          "run_config_hash": "038b7f6ba90fafd787b56a56968b8b7b37595d6697c1f69f86dbbe378aa93ddc",
+          "diagnostic": false,
+          "implementation_sha256": {
+            "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+            "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+            "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+            "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+          }
+        },
+        "coverage": {
+          "selected": 25,
+          "original_test": 25
+        }
+      },
+      "historical_loss": {
+        "status": "ALREADY_RECORDED",
+        "final_loss": {
+          "status": "AVAILABLE",
+          "kind": "raw_single_sampled_real_view_and_optional_pseudo_view_before_update_not_EMA",
+          "iteration": 13000,
+          "real_loss": 0.007307769265025854,
+          "pseudo_loss": null,
+          "pseudo_coefficient": 0.3,
+          "total_loss_reconstructed_from_logged_terms": 0.007307769265025854,
+          "not_full_train_set_metric": true,
+          "source": "runs/part3/Waymo-405841/seed2026/C0/R2/training_trace.json"
+        }
+      }
+    },
+    {
+      "id": "B17",
+      "part": "part3",
+      "scene": "Waymo-405841",
+      "label": "C1@13000",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2",
+      "model_hashes": {
+        "point_cloud.ply": "5b8ff760ce71669c10f05a903826917f5049a4c2a3268e781f4bc6d6113530ab"
+      },
+      "seed": 2026,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 10,
+      "original_input_frames": 20,
+      "train_registered": {
+        "metrics": {
+          "frames": 10,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 42.965298387182926,
+          "psnr_infinite": false,
+          "ssim": 0.9859013617038727,
+          "lpips_alex": 0.018060846999287606
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B17/train_registered",
+        "summary_sha256": "b9a40ab606fe2d00d9416b9b173ae44932a05f1e3b800b42c8f5e0acc9e13ba3",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 20,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 15.464764623865566,
+          "psnr_infinite": false,
+          "ssim": 0.4866959810256958,
+          "lpips_alex": 0.47020295560359954
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B17/train_input_reference",
+        "summary_sha256": "679229fecdd5779f3cb963aec5110a99b0f9e9a6bdf1cb22fe50dfcd9c4e9e61",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 15.485750325108393,
+          "ssim": 0.48484055638313295,
+          "lpips_alex": 0.47151395320892336,
+          "frames": 25,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B17/validation_approved/summary.json",
+        "summary_sha256": "de19cfb17b1f79bf2642330d6f932af322fc17807ffc1e4fb97c4bdcc9c24c27",
+        "reused": false
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 15.599074663084117,
+          "ssim": 0.4895140027999878,
+          "lpips_alex": 0.46652939200401305,
+          "frames": 25,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+        "model_inputs": {
+          "schema_version": 2,
+          "plan_hash": "90de3e98d924332e3d7b335b9cad674281028c1269a8aea69050d6dd236690d7",
+          "ply_sha256": "5b8ff760ce71669c10f05a903826917f5049a4c2a3268e781f4bc6d6113530ab",
+          "training_protocol_hash": "58cdb5f22723bba0a099fddbfbc5499e614f5fe8c281cfc55420fbefe1312397",
+          "iteration": 13000,
+          "snapshot_metadata_hash": "39f1a7a2ed53f43701d06669f9655bd6359f850912719936a25cecb964b544e8",
+          "run_config_hash": "6f42dd03b7b308ce626df0c727add767dca7d24ed4776aeb140fc9be3f0baa4c",
+          "diagnostic": false,
+          "implementation_sha256": {
+            "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+            "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+            "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+            "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+          }
+        },
+        "coverage": {
+          "selected": 25,
+          "original_test": 25
+        }
+      },
+      "historical_loss": {
+        "status": "ALREADY_RECORDED",
+        "final_loss": {
+          "status": "AVAILABLE",
+          "kind": "raw_single_sampled_real_view_and_optional_pseudo_view_before_update_not_EMA",
+          "iteration": 13000,
+          "real_loss": 0.007517769932746887,
+          "pseudo_loss": 0.030052505433559418,
+          "pseudo_coefficient": 0.3,
+          "total_loss_reconstructed_from_logged_terms": 0.016533521562814714,
+          "not_full_train_set_metric": true,
+          "source": "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/training_trace.json"
+        }
+      }
+    },
+    {
+      "id": "B18",
+      "part": "part3",
+      "scene": "Waymo-405841",
+      "label": "C2@13000",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2",
+      "model_hashes": {
+        "point_cloud.ply": "63f9e39a0d4c52b4ee9f69bafec4aa938008a2f3a870bcf313163a09839ef72c"
+      },
+      "seed": 2026,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 10,
+      "original_input_frames": 20,
+      "train_registered": {
+        "metrics": {
+          "frames": 10,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 42.57633616106817,
+          "psnr_infinite": false,
+          "ssim": 0.9861529350280762,
+          "lpips_alex": 0.0180147273465991
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B18/train_registered",
+        "summary_sha256": "2e7520a50e0bebe97f57ccee665a0afb14d00998fd4e25d6243ada15f055da15",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 20,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 15.406741315394706,
+          "psnr_infinite": false,
+          "ssim": 0.48214144110679624,
+          "lpips_alex": 0.4746174901723862
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B18/train_input_reference",
+        "summary_sha256": "f63b7d112143c6a244c576b2ec2e4ce11da3cec12be2932ed9b95790398958fb",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 15.449607018363116,
+          "ssim": 0.48062801837921143,
+          "lpips_alex": 0.47555694222450257,
+          "frames": 25,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B18/validation_approved/summary.json",
+        "summary_sha256": "fb5c310357d1eb60cf99d800f741b7655d943f4f8b1c860539ab48e717ff38a6",
+        "reused": false
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 15.529918511338803,
+          "ssim": 0.48406355261802675,
+          "lpips_alex": 0.4710996747016907,
+          "frames": 25,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+        "model_inputs": {
+          "schema_version": 2,
+          "plan_hash": "90de3e98d924332e3d7b335b9cad674281028c1269a8aea69050d6dd236690d7",
+          "ply_sha256": "63f9e39a0d4c52b4ee9f69bafec4aa938008a2f3a870bcf313163a09839ef72c",
+          "training_protocol_hash": "cfce5d4a770e2efbaa995353ac23720060ccf52b488b7c7a9852ee2a035d0e17",
+          "iteration": 13000,
+          "snapshot_metadata_hash": "f0e8455a808f0b894fa2f4ccdc617a96977e4e48ac6f22aa594ca478fcd6cfb7",
+          "run_config_hash": "10728d9648f09af6f14ee89d8ad5bd2fd0b87d016fada304b6702aa3390233eb",
+          "diagnostic": false,
+          "implementation_sha256": {
+            "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+            "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+            "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+            "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+          }
+        },
+        "coverage": {
+          "selected": 25,
+          "original_test": 25
+        }
+      },
+      "historical_loss": {
+        "status": "ALREADY_RECORDED",
+        "final_loss": {
+          "status": "AVAILABLE",
+          "kind": "raw_single_sampled_real_view_and_optional_pseudo_view_before_update_not_EMA",
+          "iteration": 13000,
+          "real_loss": 0.007261778227984905,
+          "pseudo_loss": 0.014363464899361134,
+          "pseudo_coefficient": 0.3,
+          "total_loss_reconstructed_from_logged_terms": 0.011570817697793244,
+          "not_full_train_set_metric": true,
+          "source": "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/training_trace.json"
+        }
+      }
+    },
+    {
+      "id": "B19",
+      "part": "part3",
+      "scene": "DL3DV-2",
+      "label": "C0@13000",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part3/DL3DV-2/seed2026/C0/R2",
+      "model_hashes": {
+        "point_cloud.ply": "5e948b643de9603d20a92b3010fd1fda48300eef4cc605aefde84cbf2eb1352d"
+      },
+      "seed": 2026,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 11,
+      "original_input_frames": 11,
+      "train_registered": {
+        "metrics": {
+          "frames": 11,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 41.4903759545716,
+          "psnr_infinite": false,
+          "ssim": 0.9938654953783209,
+          "lpips_alex": 0.0035086250440640883
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B19/train_registered",
+        "summary_sha256": "d637b9eda613feb9ccea3d217adf542714671d3803dbd46d16c4f7ef79713ec4",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 11,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 25.58932127263165,
+          "psnr_infinite": false,
+          "ssim": 0.8386330875483426,
+          "lpips_alex": 0.031059266660701145
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B19/train_input_reference",
+        "summary_sha256": "2a808a7d105fc2b97202d35e34fe525e49982c75802104dc926303d62f612a9d",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 18.51047576531426,
+          "ssim": 0.6458575913780614,
+          "lpips_alex": 0.19784193309514145,
+          "frames": 38,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B19/validation_approved/summary.json",
+        "summary_sha256": "2096a6a2ffdc5d5034d3c172f02e1275422cf9305da0e8d46db076365b0d785a",
+        "reused": false
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 18.58237260562113,
+          "ssim": 0.6465023496212103,
+          "lpips_alex": 0.19437758977978659,
+          "frames": 39,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part3/DL3DV-2/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+        "model_inputs": {
+          "schema_version": 2,
+          "plan_hash": "211ff545cf1bbe9f6472677d3bd675d624d3f8159068aff12745b29034003095",
+          "ply_sha256": "5e948b643de9603d20a92b3010fd1fda48300eef4cc605aefde84cbf2eb1352d",
+          "training_protocol_hash": "e9129f64c86168bef03943186c8d02cf105ee8b8f421807606e8b20b6037018b",
+          "iteration": 13000,
+          "snapshot_metadata_hash": "c0480f8fe60a1eee62d84c055d2e3ed64210edbf17de9601852cdf9ef7ae8bd0",
+          "run_config_hash": "80c63013882b4ff6a42e010499d73d858159c44b6437df2a8636740a5d5360ab",
+          "diagnostic": false,
+          "implementation_sha256": {
+            "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+            "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+            "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+            "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+          }
+        },
+        "coverage": {
+          "selected": 39,
+          "original_test": 39
+        }
+      },
+      "historical_loss": {
+        "status": "ALREADY_RECORDED",
+        "final_loss": {
+          "status": "AVAILABLE",
+          "kind": "raw_single_sampled_real_view_and_optional_pseudo_view_before_update_not_EMA",
+          "iteration": 13000,
+          "real_loss": 0.004454714246094227,
+          "pseudo_loss": null,
+          "pseudo_coefficient": 0.3,
+          "total_loss_reconstructed_from_logged_terms": 0.004454714246094227,
+          "not_full_train_set_metric": true,
+          "source": "runs/part3/DL3DV-2/seed2026/C0/R2/training_trace.json"
+        }
+      }
+    },
+    {
+      "id": "B20",
+      "part": "part3",
+      "scene": "DL3DV-2",
+      "label": "C1@13000",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2",
+      "model_hashes": {
+        "point_cloud.ply": "dff4952ce4fb645ee81a44313da6145d423ae88981b1798606d4a54b814ea3cc"
+      },
+      "seed": 2026,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 11,
+      "original_input_frames": 11,
+      "train_registered": {
+        "metrics": {
+          "frames": 11,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 41.468627904625784,
+          "psnr_infinite": false,
+          "ssim": 0.9933663281527433,
+          "lpips_alex": 0.0037987318778918548
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B20/train_registered",
+        "summary_sha256": "098974e5bf0b148885d82b61d2c482fe017e734a73b9ff4ec32d1192040a8130",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 11,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 25.635159707408558,
+          "psnr_infinite": false,
+          "ssim": 0.8395897041667592,
+          "lpips_alex": 0.031096288257024506
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B20/train_input_reference",
+        "summary_sha256": "43f3cf9fd5319d65ae4e1876652a6f031e95df18b7eaca7c01e5ed1b179b06b0",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 18.670523201899744,
+          "ssim": 0.6506532383592505,
+          "lpips_alex": 0.19303105006876745,
+          "frames": 38,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B20/validation_approved/summary.json",
+        "summary_sha256": "aef1b7e150b1b5f1ecdaa31b4482d486c34d77fb9a7c7dcd142d165cf7ef54aa",
+        "reused": false
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 18.74228003607999,
+          "ssim": 0.6507596052609957,
+          "lpips_alex": 0.1907249691012578,
+          "frames": 39,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+        "model_inputs": {
+          "schema_version": 2,
+          "plan_hash": "211ff545cf1bbe9f6472677d3bd675d624d3f8159068aff12745b29034003095",
+          "ply_sha256": "dff4952ce4fb645ee81a44313da6145d423ae88981b1798606d4a54b814ea3cc",
+          "training_protocol_hash": "ea7684bfecd48e918b46d9a12622eac5bb253bacae8a8e11f07384143e3eedc7",
+          "iteration": 13000,
+          "snapshot_metadata_hash": "611f285d2f32e4d924fe97e6c4ab78c6b2573ae433122e28c078d4dcb80678ae",
+          "run_config_hash": "50ee435da270ea3c4ddb688aaddbf6e95c938777f1cc3cf29b7140356283ec74",
+          "diagnostic": false,
+          "implementation_sha256": {
+            "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+            "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+            "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+            "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+          }
+        },
+        "coverage": {
+          "selected": 39,
+          "original_test": 39
+        }
+      },
+      "historical_loss": {
+        "status": "ALREADY_RECORDED",
+        "final_loss": {
+          "status": "AVAILABLE",
+          "kind": "raw_single_sampled_real_view_and_optional_pseudo_view_before_update_not_EMA",
+          "iteration": 13000,
+          "real_loss": 0.004713531583547592,
+          "pseudo_loss": 0.0375157967209816,
+          "pseudo_coefficient": 0.3,
+          "total_loss_reconstructed_from_logged_terms": 0.01596827059984207,
+          "not_full_train_set_metric": true,
+          "source": "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/training_trace.json"
+        }
+      }
+    },
+    {
+      "id": "B21",
+      "part": "part3",
+      "scene": "DL3DV-2",
+      "label": "C2@13000",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2",
+      "model_hashes": {
+        "point_cloud.ply": "5e727b86b0b161d3110b0c60a59b083210c9e96d80e65fd4fc111890a6248680"
+      },
+      "seed": 2026,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 11,
+      "original_input_frames": 11,
+      "train_registered": {
+        "metrics": {
+          "frames": 11,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 42.01854309373997,
+          "psnr_infinite": false,
+          "ssim": 0.9937907457351685,
+          "lpips_alex": 0.0036341351541605863
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B21/train_registered",
+        "summary_sha256": "ba4d919fb562262d6f9bc534886c3a157c28d07728fc0d0ba139bbeb55674089",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 11,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 25.619616916153607,
+          "psnr_infinite": false,
+          "ssim": 0.8391821655360135,
+          "lpips_alex": 0.031088881194591522
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B21/train_input_reference",
+        "summary_sha256": "8d7bb2c568074c3bba04261798d81d68223c841eea3dcd4f0f3f6b38b57387ae",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 18.533840710110802,
+          "ssim": 0.6475746647307747,
+          "lpips_alex": 0.19767575779635654,
+          "frames": 38,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B21/validation_approved/summary.json",
+        "summary_sha256": "c6b987c969c283300b7b54383f01228dfe9480fedb29901d81dc70d88977b2e3",
+        "reused": false
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 18.597602007153046,
+          "ssim": 0.6483263694323026,
+          "lpips_alex": 0.1947139443304294,
+          "frames": 39,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+        "model_inputs": {
+          "schema_version": 2,
+          "plan_hash": "211ff545cf1bbe9f6472677d3bd675d624d3f8159068aff12745b29034003095",
+          "ply_sha256": "5e727b86b0b161d3110b0c60a59b083210c9e96d80e65fd4fc111890a6248680",
+          "training_protocol_hash": "e7701f8f216fd2b977a5a8b447e7a617f619305eeb5b123da3f2d4ef3a672436",
+          "iteration": 13000,
+          "snapshot_metadata_hash": "05d61105eb4676d256f8337d7321f17147a8674938427594ccbb3306e6445da0",
+          "run_config_hash": "ce363972fc0d03f3951296b85c95df6257068947dd874f13263e8b3c89267263",
+          "diagnostic": false,
+          "implementation_sha256": {
+            "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+            "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+            "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+            "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+          }
+        },
+        "coverage": {
+          "selected": 39,
+          "original_test": 39
+        }
+      },
+      "historical_loss": {
+        "status": "ALREADY_RECORDED",
+        "final_loss": {
+          "status": "AVAILABLE",
+          "kind": "raw_single_sampled_real_view_and_optional_pseudo_view_before_update_not_EMA",
+          "iteration": 13000,
+          "real_loss": 0.004600703250616789,
+          "pseudo_loss": 0.018212677910923958,
+          "pseudo_coefficient": 0.3,
+          "total_loss_reconstructed_from_logged_terms": 0.010064506623893976,
+          "not_full_train_set_metric": true,
+          "source": "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/training_trace.json"
+        }
+      }
+    },
+    {
+      "id": "B22",
+      "part": "part3",
+      "scene": "Re10k-1",
+      "label": "C0@13000",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part3/Re10k-1/seed2026/C0/R2",
+      "model_hashes": {
+        "point_cloud.ply": "153bd7ef3ad02f96e5cfd93701f4ab474aac59eb26dd390c52edd4678dcb784d"
+      },
+      "seed": 2026,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 5,
+      "original_input_frames": 10,
+      "train_registered": {
+        "metrics": {
+          "frames": 5,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 45.655791149784775,
+          "psnr_infinite": false,
+          "ssim": 0.9971356868743897,
+          "lpips_alex": 0.0011365870013833046
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B22/train_registered",
+        "summary_sha256": "5f26a4ee3455f3f3baea10bc8ebf863f66c36ff16962d4568094f3d8db0c6f2c",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 10,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 14.873033001249846,
+          "psnr_infinite": false,
+          "ssim": 0.500723022222519,
+          "lpips_alex": 0.16354213133454323
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B22/train_input_reference",
+        "summary_sha256": "73cdb0822488a754f78b893752fee07e540da0b2ab9c25fb8e48fb99decfd219",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 14.825654956251212,
+          "ssim": 0.5032356381416321,
+          "lpips_alex": 0.17929253794930197,
+          "frames": 11,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B22/validation_approved/summary.json",
+        "summary_sha256": "14baa0f2f41e1b2fcfb41301475d85229635c824138ff73402c84ffc25347e7b",
+        "reused": false
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 14.466972239079688,
+          "ssim": 0.4814036455419328,
+          "lpips_alex": 0.18047317696942222,
+          "frames": 9,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part3/Re10k-1/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+        "model_inputs": {
+          "schema_version": 2,
+          "plan_hash": "db443292d7c1a7dbc83397ef146940edecd22c7eb35c3bb889562c7725cdc255",
+          "ply_sha256": "153bd7ef3ad02f96e5cfd93701f4ab474aac59eb26dd390c52edd4678dcb784d",
+          "training_protocol_hash": "283a9421b2c2f16e2237a8a8195ae29ce899e5da4bd155c85f30c0978f875ccd",
+          "iteration": 13000,
+          "snapshot_metadata_hash": "59b612509986b0a1d9e02c1a309ecf941acc43c7387c257a6b9bf00124da08b9",
+          "run_config_hash": "e772112eabca0dc4e802d5ab697978df7e4e563f284d8c171a9fd58c7cfbf3b9",
+          "diagnostic": false,
+          "implementation_sha256": {
+            "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+            "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+            "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+            "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+          }
+        },
+        "coverage": {
+          "selected": 9,
+          "original_test": 35
+        }
+      },
+      "historical_loss": {
+        "status": "ALREADY_RECORDED",
+        "final_loss": {
+          "status": "AVAILABLE",
+          "kind": "raw_single_sampled_real_view_and_optional_pseudo_view_before_update_not_EMA",
+          "iteration": 13000,
+          "real_loss": 0.0022936726454645395,
+          "pseudo_loss": null,
+          "pseudo_coefficient": 0.3,
+          "total_loss_reconstructed_from_logged_terms": 0.0022936726454645395,
+          "not_full_train_set_metric": true,
+          "source": "runs/part3/Re10k-1/seed2026/C0/R2/training_trace.json"
+        }
+      }
+    },
+    {
+      "id": "B23",
+      "part": "part3",
+      "scene": "Re10k-1",
+      "label": "C1@13000",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2",
+      "model_hashes": {
+        "point_cloud.ply": "0ed9e68d24ddbc5e4f456d37bd2da217d12da28e1b0914656ba825af58976dc3"
+      },
+      "seed": 2026,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 5,
+      "original_input_frames": 10,
+      "train_registered": {
+        "metrics": {
+          "frames": 5,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 43.954068160867195,
+          "psnr_infinite": false,
+          "ssim": 0.9968781471252441,
+          "lpips_alex": 0.0013221436296589673
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B23/train_registered",
+        "summary_sha256": "538c910e28b9e4f46a184de6a8a1ac887fdb09db259e0a0fcee75a1f84107899",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 10,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 15.119966549429083,
+          "psnr_infinite": false,
+          "ssim": 0.5122459948062896,
+          "lpips_alex": 0.14536960273981095
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B23/train_input_reference",
+        "summary_sha256": "cd259f8ecdc1e98a7cb17d625118164d53649a6cf24047fc96846259fb99e8d4",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 15.011816214255527,
+          "ssim": 0.5206667997620322,
+          "lpips_alex": 0.16112107173963028,
+          "frames": 11,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B23/validation_approved/summary.json",
+        "summary_sha256": "ea461c7a9ed6208f157462a3236511c0f61f3ce17bc45dfc3a524a8d72622414",
+        "reused": false
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 14.78551422501142,
+          "ssim": 0.4915359450711144,
+          "lpips_alex": 0.16093372139665815,
+          "frames": 9,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+        "model_inputs": {
+          "schema_version": 2,
+          "plan_hash": "db443292d7c1a7dbc83397ef146940edecd22c7eb35c3bb889562c7725cdc255",
+          "ply_sha256": "0ed9e68d24ddbc5e4f456d37bd2da217d12da28e1b0914656ba825af58976dc3",
+          "training_protocol_hash": "30589755419f8b2a1409e376551c98aead2bf8ff03efc04278eea84a7c28ce43",
+          "iteration": 13000,
+          "snapshot_metadata_hash": "d534ee78872169ff98290f6821cd52ebecc79339d665c3715013f72dfd1e4fdd",
+          "run_config_hash": "4b308b5174dfd719d4ab5d86efda34cb4232f43c97cf49cf8508c3f796233688",
+          "diagnostic": false,
+          "implementation_sha256": {
+            "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+            "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+            "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+            "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+          }
+        },
+        "coverage": {
+          "selected": 9,
+          "original_test": 35
+        }
+      },
+      "historical_loss": {
+        "status": "ALREADY_RECORDED",
+        "final_loss": {
+          "status": "AVAILABLE",
+          "kind": "raw_single_sampled_real_view_and_optional_pseudo_view_before_update_not_EMA",
+          "iteration": 13000,
+          "real_loss": 0.0025790988001972437,
+          "pseudo_loss": 0.02764436975121498,
+          "pseudo_coefficient": 0.3,
+          "total_loss_reconstructed_from_logged_terms": 0.010872409725561737,
+          "not_full_train_set_metric": true,
+          "source": "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/training_trace.json"
+        }
+      }
+    },
+    {
+      "id": "B24",
+      "part": "part3",
+      "scene": "Re10k-1",
+      "label": "C2@13000",
+      "selected_model": "/hpc2hdd/home/hyan904/project/Project_4/runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2",
+      "model_hashes": {
+        "point_cloud.ply": "2c12a7aca503fffa17fdfba3cd1646507e2d64edc08616f159eb55b345baa566"
+      },
+      "seed": 2026,
+      "n_seeds": 1,
+      "seed_standard_deviation": null,
+      "registered_frames": 5,
+      "original_input_frames": 10,
+      "train_registered": {
+        "metrics": {
+          "frames": 5,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 45.03895680875648,
+          "psnr_infinite": false,
+          "ssim": 0.9970135807991027,
+          "lpips_alex": 0.0032876548008061945
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B24/train_registered",
+        "summary_sha256": "aadc632c30eb53d5e1c7e66ffcd0976d4e5ff75f71f8ef125172a189daaf1527",
+        "scope": "registered_estimated_cameras"
+      },
+      "train_input_reference": {
+        "metrics": {
+          "frames": 10,
+          "aggregation": "arithmetic_mean_per_image",
+          "psnr_db": 14.981914499285784,
+          "psnr_infinite": false,
+          "ssim": 0.5071514189243317,
+          "lpips_alex": 0.15829296559095382
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B24/train_input_reference",
+        "summary_sha256": "9fb024951963315f3ff46f92427d4559f37ac353ddba13f66e69905f7f95abc6",
+        "scope": "all_input_reference_cameras"
+      },
+      "validation": {
+        "metrics": {
+          "psnr_db": 14.898217061754961,
+          "ssim": 0.5122274268757213,
+          "lpips_alex": 0.1750216788866303,
+          "frames": 11,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source": "runs/metrics_supplement_20261012/v1/cases/B24/validation_approved/summary.json",
+        "summary_sha256": "1993d81e6c4cb89c55c2149e6bcf378b012b5bab9932b7c1292380035443a03b",
+        "reused": false
+      },
+      "test": {
+        "status": "AVAILABLE",
+        "metrics": {
+          "psnr_db": 14.5997145934305,
+          "ssim": 0.48715974887212116,
+          "lpips_alex": 0.17294179813729393,
+          "frames": 9,
+          "aggregation": "arithmetic_mean_per_image"
+        },
+        "source_summary": "runs/baseline_practical_closure_20261011/results/tables/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+        "model_inputs": {
+          "schema_version": 2,
+          "plan_hash": "db443292d7c1a7dbc83397ef146940edecd22c7eb35c3bb889562c7725cdc255",
+          "ply_sha256": "2c12a7aca503fffa17fdfba3cd1646507e2d64edc08616f159eb55b345baa566",
+          "training_protocol_hash": "737a0e9c200f7ac193ce2e15e7f9306e4d9f793c17887a2d39ccf36fd06d9332",
+          "iteration": 13000,
+          "snapshot_metadata_hash": "7c971bab5226d2e24cb7bb2b7c7772776d1daba896f770e249fd9ea800f970cc",
+          "run_config_hash": "837b5ac320ebe3e5fd8fdddbebe467469497d4fdffdb58cf3ee24e7dea6242fa",
+          "diagnostic": false,
+          "implementation_sha256": {
+            "p4/evaluate.py": "48158b2f7338d3f095747a1d3a6ee8211ab95fe53d1dba2091807942a20282df",
+            "p4/geometry.py": "07240c62b7ac61e50d19b07d21989d2bf7602120663a57821901c0ccbb68ce1f",
+            "p4/train.py": "8bd2fc05bc57c2ba0b211b5f46ed4c388d5e76464701eb18c5b18e952cb20160",
+            "p4/verify_reference.py": "2b250d1f3777345f90e09643b77805fd38f91d60add3b657ec239d1470b21bb5"
+          }
+        },
+        "coverage": {
+          "selected": 9,
+          "original_test": 35
+        }
+      },
+      "historical_loss": {
+        "status": "ALREADY_RECORDED",
+        "final_loss": {
+          "status": "AVAILABLE",
+          "kind": "raw_single_sampled_real_view_and_optional_pseudo_view_before_update_not_EMA",
+          "iteration": 13000,
+          "real_loss": 0.0025626944843679667,
+          "pseudo_loss": 0.02036520093679428,
+          "pseudo_coefficient": 0.3,
+          "total_loss_reconstructed_from_logged_terms": 0.00867225476540625,
+          "not_full_train_set_metric": true,
+          "source": "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/training_trace.json"
+        }
+      }
+    }
+  ]
+}

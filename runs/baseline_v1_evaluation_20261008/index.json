@@ -1,0 +1,621 @@
+{
+  "status": "PROJECT_EVALUATION_CORRECTED_NOT_FULL_BASELINE_FROZEN",
+  "cases": [
+    {
+      "source_case": "runs/part1/Waymo-405841/colmap/gs/evaluation/test/iteration_30000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part1/Waymo-405841/colmap/gs/evaluation/test/iteration_30000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 16.944452408556373,
+        "ssim": 0.542456556558609,
+        "lpips_alex": 0.3368860042095184,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part1/Waymo-405841/vggt/gs/evaluation/test/iteration_30000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part1/Waymo-405841/vggt/gs/evaluation/test/iteration_30000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 17.434165177871684,
+        "ssim": 0.56353280544281,
+        "lpips_alex": 0.35872673988342285,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part1/Waymo-405841/vggt_omega/gs/evaluation/test/iteration_30000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part1/Waymo-405841/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 16.87820419949892,
+        "ssim": 0.5583471536636353,
+        "lpips_alex": 0.3624609065055847,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part2/Waymo-405841/full/evaluation/test",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part2/Waymo-405841/full/evaluation/test/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 16.1969807543634,
+        "ssim": 0.5584897530078888,
+        "lpips_alex": 0.5130229115486145,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part2/Waymo-405841/sparse/evaluation/test",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part2/Waymo-405841/sparse/evaluation/test/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 15.669299036610385,
+        "ssim": 0.5508719420433045,
+        "lpips_alex": 0.6085187339782715,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3/Waymo-405841/seed2026/R0/evaluation/test/iteration_7000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3/Waymo-405841/seed2026/R0/evaluation/test/iteration_7000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 15.523650735089626,
+        "ssim": 0.48655813574790957,
+        "lpips_alex": 0.4702928292751312,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3/Waymo-405841/seed2026/C0/R1/evaluation/test/iteration_10000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3/Waymo-405841/seed2026/C0/R1/evaluation/test/iteration_10000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 15.56829034624179,
+        "ssim": 0.4847447657585144,
+        "lpips_alex": 0.47111172914505006,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3/Waymo-405841/seed2026/C0/R2/evaluation/test/iteration_13000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3/Waymo-405841/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 15.528748345042295,
+        "ssim": 0.4820194602012634,
+        "lpips_alex": 0.4734257936477661,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R1/evaluation/test/iteration_10000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R1/evaluation/test/iteration_10000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 15.62688863426391,
+        "ssim": 0.4909395492076874,
+        "lpips_alex": 0.4669221615791321,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/evaluation/test/iteration_13000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/Waymo-405841/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 15.599074663084117,
+        "ssim": 0.4895140027999878,
+        "lpips_alex": 0.46652939200401305,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R1/evaluation/test/iteration_10000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R1/evaluation/test/iteration_10000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 15.539206516125297,
+        "ssim": 0.48517359018325806,
+        "lpips_alex": 0.4699117255210876,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/evaluation/test/iteration_13000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/Waymo-405841/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+      "scene": "Waymo-405841",
+      "coverage": {
+        "selected": 25,
+        "original_test": 25
+      },
+      "metrics": {
+        "psnr_db": 15.529918511338803,
+        "ssim": 0.48406355261802675,
+        "lpips_alex": 0.4710996747016907,
+        "frames": 25,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part1/DL3DV-2/colmap/gs/evaluation/test/iteration_30000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part1/DL3DV-2/colmap/gs/evaluation/test/iteration_30000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 25.58138277742169,
+        "ssim": 0.8418851861586938,
+        "lpips_alex": 0.04158460912414086,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part1/DL3DV-2/vggt/gs/evaluation/test/iteration_30000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part1/DL3DV-2/vggt/gs/evaluation/test/iteration_30000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 19.01327801327219,
+        "ssim": 0.507019810187511,
+        "lpips_alex": 0.11024657025551185,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part1/DL3DV-2/vggt_omega/gs/evaluation/test/iteration_30000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part1/DL3DV-2/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 21.691525101373134,
+        "ssim": 0.6869719379987472,
+        "lpips_alex": 0.12583838689785737,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part2/DL3DV-2/full/evaluation/test",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part2/DL3DV-2/full/evaluation/test/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 22.851507350076506,
+        "ssim": 0.7633279256331615,
+        "lpips_alex": 0.21316330822614524,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part2/DL3DV-2/sparse/evaluation/test",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part2/DL3DV-2/sparse/evaluation/test/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 22.26042919457906,
+        "ssim": 0.7401278370465988,
+        "lpips_alex": 0.29683383114826983,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3/DL3DV-2/seed2026/R0/evaluation/test/iteration_7000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3/DL3DV-2/seed2026/R0/evaluation/test/iteration_7000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 18.594022578788106,
+        "ssim": 0.6508786724163935,
+        "lpips_alex": 0.19367080325117478,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3/DL3DV-2/seed2026/C0/R1/evaluation/test/iteration_10000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3/DL3DV-2/seed2026/C0/R1/evaluation/test/iteration_10000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 18.608873699244704,
+        "ssim": 0.6489711556679163,
+        "lpips_alex": 0.19308171239800942,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3/DL3DV-2/seed2026/C0/R2/evaluation/test/iteration_13000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3/DL3DV-2/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 18.58237260562113,
+        "ssim": 0.6465023496212103,
+        "lpips_alex": 0.19437758977978659,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R1/evaluation/test/iteration_10000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R1/evaluation/test/iteration_10000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 18.739818839042027,
+        "ssim": 0.6516409210669689,
+        "lpips_alex": 0.19172625119487444,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/evaluation/test/iteration_13000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/DL3DV-2/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 18.74228003607999,
+        "ssim": 0.6507596052609957,
+        "lpips_alex": 0.1907249691012578,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R1/evaluation/test/iteration_10000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R1/evaluation/test/iteration_10000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 18.593961667692017,
+        "ssim": 0.6493920454612145,
+        "lpips_alex": 0.19424202799414977,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/evaluation/test/iteration_13000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/DL3DV-2/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+      "scene": "DL3DV-2",
+      "coverage": {
+        "selected": 39,
+        "original_test": 39
+      },
+      "metrics": {
+        "psnr_db": 18.597602007153046,
+        "ssim": 0.6483263694323026,
+        "lpips_alex": 0.1947139443304294,
+        "frames": 39,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part1/Re10k-1/colmap/gs/evaluation/test/iteration_30000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part1/Re10k-1/colmap/gs/evaluation/test/iteration_30000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 7.632186902805368,
+        "ssim": 0.16797757893800735,
+        "lpips_alex": 0.7363477150599161,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part1/Re10k-1/vggt/gs/evaluation/test/iteration_30000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part1/Re10k-1/vggt/gs/evaluation/test/iteration_30000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 11.13344658746339,
+        "ssim": 0.3060099283854167,
+        "lpips_alex": 0.38557923171255326,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part1/Re10k-1/vggt_omega/gs/evaluation/test/iteration_30000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part1/Re10k-1/vggt_omega/gs/evaluation/test/iteration_30000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 18.854196859248006,
+        "ssim": 0.677692691485087,
+        "lpips_alex": 0.05257492305503951,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part2/Re10k-1/full/evaluation/test",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part2/Re10k-1/full/evaluation/test/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 14.076356251587077,
+        "ssim": 0.5428706871138679,
+        "lpips_alex": 0.3553504960404502,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part2/Re10k-1/sparse/evaluation/test",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part2/Re10k-1/sparse/evaluation/test/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 11.649717604190423,
+        "ssim": 0.4129545854197608,
+        "lpips_alex": 0.41401293211513096,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3/Re10k-1/seed2026/R0/evaluation/test/iteration_7000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3/Re10k-1/seed2026/R0/evaluation/test/iteration_7000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 14.492881418827986,
+        "ssim": 0.48689257436328465,
+        "lpips_alex": 0.174096936153041,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3/Re10k-1/seed2026/C0/R1/evaluation/test/iteration_10000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3/Re10k-1/seed2026/C0/R1/evaluation/test/iteration_10000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 14.509865456944718,
+        "ssim": 0.48557692103915745,
+        "lpips_alex": 0.17177856216828027,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3/Re10k-1/seed2026/C0/R2/evaluation/test/iteration_13000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3/Re10k-1/seed2026/C0/R2/evaluation/test/iteration_13000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 14.466972239079688,
+        "ssim": 0.4814036455419328,
+        "lpips_alex": 0.18047317696942222,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R1/evaluation/test/iteration_10000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R1/evaluation/test/iteration_10000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 14.585643044321667,
+        "ssim": 0.48981503314442104,
+        "lpips_alex": 0.16776658594608307,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/evaluation/test/iteration_13000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/Re10k-1/seed2026/C1/R2/evaluation/test/iteration_13000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 14.78551422501142,
+        "ssim": 0.4915359450711144,
+        "lpips_alex": 0.16093372139665815,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R1/evaluation/test/iteration_10000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R1/evaluation/test/iteration_10000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 14.525440774045308,
+        "ssim": 0.48714005947113037,
+        "lpips_alex": 0.17490309311283958,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    },
+    {
+      "source_case": "runs/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/evaluation/test/iteration_13000",
+      "summary_path": "runs/baseline_v1_evaluation_20261008/part3_baseline_v1_candidate/Re10k-1/seed2026/C2/R2/evaluation/test/iteration_13000/summary.json",
+      "scene": "Re10k-1",
+      "coverage": {
+        "selected": 9,
+        "original_test": 35
+      },
+      "metrics": {
+        "psnr_db": 14.5997145934305,
+        "ssim": 0.48715974887212116,
+        "lpips_alex": 0.17294179813729393,
+        "frames": 9,
+        "aggregation": "arithmetic_mean_per_image"
+      },
+      "protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455"
+    }
+  ],
+  "count": 36,
+  "gpu_seconds": 0,
+  "source_protocol_sha256": "9a8559ed7cf5d205037c0b8e5b0528df22b5e86dc573cdb8299073de5d49c455",
+  "scope": "Only saved RGB metric membership/aggregation; camera/trajectory and official benchmark validation are separate."
+}
